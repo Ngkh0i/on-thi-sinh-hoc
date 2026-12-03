@@ -81,3 +81,17 @@
   .visual-story .story-check {break-inside:avoid;clear:both;padding:2mm 0}
   .visual-story * {animation:none!important;transition:none!important}
 }
+@media print {
+  .visual-story [data-story-frame]:has(.story-photo) .story-photo {
+    float:none;
+    width:auto;
+    margin:0 0 1.3mm calc(47% + 3mm);
+    display:flow-root;
+  }
+  .visual-story [data-story-frame]:has(.story-photo) .story-photo img {
+    float:left;
+    margin:0 2mm 1mm 0;
+  }
+  .visual-story [data-story-frame]:has(.story-photo) .story-photo small {display:block;line-height:1.32}
+  .visual-story [data-story-frame]:has(.story-photo) > p {margin-inline-start:calc(47% + 3mm)}
+}
