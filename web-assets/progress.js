@@ -85,7 +85,8 @@
     if (r.streak>=2) stats.solid++;
     timing(stats,r,now);
   }
-  const loopLabels={mini:"Tiểu mục",chapter:"Bộ 80 câu",exam:"Đề đã nộp"};
+  let imageRound=null;
+  const loopLabels={images:"Câu sau hình",mini:"Tiểu mục",chapter:"Bộ 80 câu",exam:"Đề đã nộp"};
   const attemptDate=new Intl.DateTimeFormat("vi-VN",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit"});
   function resumeUrl(page,id) {
     return page.url+"?on=tiep-tuc&buoi="+encodeURIComponent(id)+"#on-lai";
@@ -143,7 +144,7 @@
   function showSaved(rows,readable){
     const host=root.querySelector("[data-saved-loops]");
     if(!host)return;
-    const loops=rows.flatMap(row=>row.loops).sort((a,b)=>b.time-a.time);
+    const loops=rows.flatMap(row=>row.loops).concat(imageRound?[imageRound]:[]).sort((a,b)=>b.time-a.time);
     const counter=root.querySelector("[data-loop-count]");
     counter.textContent=loops.length ? fmt(loops.length)+" buổi" : "";
     if(!loops.length){
@@ -175,7 +176,8 @@
       counts.append(el("strong","Còn "+fmt(s.remaining)+"/"+fmt(s.total)+" câu"),el("span",fmt(s.wrong)+" sai"),el("span",fmt(s.marked)+" đánh dấu"));
       body.append(counts);
       if(s.unknown)body.append(el("p","Bản cũ chưa lưu đủ lý do cho "+fmt(s.unknown)+" câu. Các số sai và đánh dấu ở trên chỉ tính phần xác định được.","meta"));
-      const link=anchor(resumeUrl(s.page,s.id),"Học tiếp",i===0?"button":"button secondary");
+      const link=anchor(s.type==="images"?"#on-hinh":resumeUrl(s.page,s.id),"Học tiếp",i===0?"button":"button secondary");
+      if(s.type==="images")link.addEventListener("click",()=>window.dispatchEvent(new Event("study:resume-images")));
       link.setAttribute("aria-label","Học tiếp · "+s.title+(s.sub?" · "+s.sub:""));
       box.append(body,link);return box;
     });
@@ -379,6 +381,7 @@
   for (const field of [kind,filter]) field?.addEventListener("change",paint);
   window.addEventListener("pageshow",schedule);
   window.addEventListener("study:progress",schedule);
+  window.addEventListener("study:image-round",e=>{imageRound=e.detail;schedule();});
   window.addEventListener("storage", e => {
     if (!e.key || [testKey,extraKey,formKey,notebookKey].some(k=>e.key.startsWith(k))) schedule();
   });
