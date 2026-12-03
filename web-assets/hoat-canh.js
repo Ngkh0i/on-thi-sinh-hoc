@@ -84,3 +84,54 @@
     draw(0, false);
   }
 })();
+
+// Compact concept diagrams
+(() => {
+  for (const diagram of document.querySelectorAll('[data-section-map]')) {
+    const action = diagram.querySelector('[data-map-recall]');
+    const caption = diagram.querySelector('.map-caption');
+    if (!action || !caption) continue;
+    const entries = [...diagram.querySelectorAll('[data-map-node]')].map((node, i) => {
+      const button = document.createElement('button');
+      button.className = 'map-node';
+      button.type = 'button';
+      button.textContent = 'Hiện nhãn ' + (i + 1);
+      button.setAttribute('data-covered', '');
+      button.addEventListener('click', () => {
+        button.replaceWith(node);
+        const next = diagram.querySelector('button[data-covered]');
+        if (next) next.focus();
+        else { reset(); action.focus(); }
+      });
+      return {node, button};
+    });
+    let testing = false;
+    function reset() {
+      testing = false;
+      for (const {node,button} of entries) if (button.isConnected) button.replaceWith(node);
+      caption.hidden = false;
+      action.textContent = 'Tự nhớ các nhãn';
+      action.setAttribute('aria-pressed','false');
+    }
+    action.addEventListener('click', () => {
+      if (testing) { reset(); return; }
+      testing = true;
+      caption.hidden = true;
+      for (const {node,button} of entries) node.replaceWith(button);
+      action.textContent = 'Hiện toàn bộ sơ đồ';
+      action.setAttribute('aria-pressed','true');
+      entries[0].button.focus();
+    });
+    action.hidden = false;
+    action.setAttribute('aria-pressed','false');
+    let printOpen = false;
+    const key = diagram.querySelector('.map-key');
+    window.addEventListener('beforeprint', () => {
+      reset();
+      printOpen = key.open;
+      key.open = true;
+    });
+    window.addEventListener('afterprint', () => { key.open = printOpen; });
+  }
+})();
+
