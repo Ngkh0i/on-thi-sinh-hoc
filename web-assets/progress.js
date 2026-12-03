@@ -176,8 +176,15 @@
       counts.append(el("strong","Còn "+fmt(s.remaining)+"/"+fmt(s.total)+" câu"),el("span",fmt(s.wrong)+" sai"),el("span",fmt(s.marked)+" đánh dấu"));
       body.append(counts);
       if(s.unknown)body.append(el("p","Bản cũ chưa lưu đủ lý do cho "+fmt(s.unknown)+" câu. Các số sai và đánh dấu ở trên chỉ tính phần xác định được.","meta"));
-      const link=anchor(s.type==="images"?"#on-hinh":resumeUrl(s.page,s.id),"Học tiếp",i===0?"button":"button secondary");
-      if(s.type==="images")link.addEventListener("click",()=>window.dispatchEvent(new Event("study:resume-images")));
+      const link=anchor(s.type==="images"?"?reprendre=images#on-hinh":resumeUrl(s.page,s.id),"Học tiếp",i===0?"button":"button secondary");
+      if(s.type==="images")link.addEventListener("click",event=>{
+        if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button>0)return;
+        event.preventDefault();
+        if(location.hash!=="#on-hinh")history.replaceState(history.state,"","#on-hinh");
+        const desk=document.getElementById("on-hinh");
+        desk.scrollIntoView({block:"start"});
+        window.dispatchEvent(new Event("study:resume-images"));
+      });
       link.setAttribute("aria-label","Học tiếp · "+s.title+(s.sub?" · "+s.sub:""));
       box.append(body,link);return box;
     });

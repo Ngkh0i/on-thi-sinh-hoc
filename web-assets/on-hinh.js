@@ -332,6 +332,12 @@
     find(desk,".image-question")?.focus({preventScroll:true});
   });
   drawUnsure(); render();
+  if (desk && new URLSearchParams(location.search).get("reprendre")==="images") {
+    const current=new URL(location.href);
+    current.searchParams.delete("reprendre");
+    history.replaceState(history.state,"",current.href);
+    window.dispatchEvent(new Event("study:resume-images"));
+  }
   window.addEventListener("storage",e=>{
     if (!e.key || e.key.startsWith(prefix) || e.key.startsWith("on-thi:qua-trinh:1:")) {
       syncReading.forEach(refresh=>refresh()); drawUnsure(); render();
