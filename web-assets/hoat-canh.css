@@ -148,3 +148,4 @@
   .map-key summary {font-size:8.5pt}
 }
 
+@media print {.visual-story header{break-inside:avoid-page;break-after:avoid-page}.visual-story .story-type{break-after:avoid-page}.visual-story header h4{font:600 14pt/1.25 var(--body-face,Arial,sans-serif)}}
