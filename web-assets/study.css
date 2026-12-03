@@ -900,3 +900,22 @@ a.term-link:hover,a.term-link:focus-visible {color:var(--accent);text-decoration
 .vocab-index li span[lang=en]{color:#704930}
 @media screen{.reading-vi-only .english-note{display:none}}
 @media print{.english-note{color:#4f4237}}
+
+/* Reading and navigation affordances for the three courses */
+.story-directory {list-style:none;margin:0;padding:0}
+.story-directory li {display:grid;grid-template-columns:minmax(10rem,15rem) 1fr;gap:.35rem 1rem;border-block-end:1px solid var(--line);padding:.72rem 0;align-items:baseline}
+.story-directory small {font-weight:600;color:var(--muted)}
+.story-link {font-weight:600;text-decoration-thickness:1px;text-underline-offset:.22em}
+.story-in-menu {list-style:disclosure-closed}
+@media(max-width:40rem){.story-directory li{grid-template-columns:1fr;gap:.1rem}}
+@media screen and (prefers-reduced-motion:no-preference) {
+  .masthead a,.reader-menu nav a,.course-grid a,.story-link {transition:color .16s ease,text-underline-offset .16s ease}
+  .masthead a:hover,.reader-menu nav a:hover,.course-grid a:hover,.story-link:hover {text-underline-offset:.29em}
+  .button,.course-grid article {transition:background-color .16s ease,border-color .16s ease,box-shadow .16s ease}
+  .course-grid article:focus-within {border-color:var(--accent)}
+  @media (hover:hover) {
+    .course-grid article:hover {border-color:#ac7e62;box-shadow:0 2px 6px #50301c10}
+  }
+  .button:active {transform:translateY(1px)}
+}
+
