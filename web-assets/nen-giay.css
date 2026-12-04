@@ -1,0 +1,14 @@
+/* The classroom paper and woven selvedges are only painted on screen. */
+@media screen and (forced-colors: none) {
+  :root body {
+    --paper-edge: clamp(5px, 1.5vw, 24px);
+    min-height: 100vh;
+    background-color: var(--paper);
+    background-image: url("lisere-tisse.svg"), url("lisere-tisse.svg"), url("papier-fin.svg");
+    background-position: left top, right top, left top;
+    background-size: var(--paper-edge) 240px, var(--paper-edge) 240px, 144px 144px;
+    background-repeat: repeat-y, repeat-y, repeat;
+  }
+  :where(main.wrap) { background-color: var(--paper); }
+  :where(main.wrap > .hero) { background-image: url("papier-fin.svg"); }
+}
