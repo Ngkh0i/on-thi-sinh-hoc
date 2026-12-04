@@ -119,6 +119,31 @@
     });
     controls.hidden = false; draw();
   }
+  for (const series of many(document, "[data-evidence]")) {
+    const frames = many(series, "[data-evidence-frame]");
+    frames.forEach(allowZoom);
+    const controls = find(series, ".evidence-controls");
+    if (!controls) continue;
+    const previous = find(controls, "[data-back]");
+    const next = find(controls, "[data-forward]");
+    const position = find(controls, "output");
+    const prediction = find(series, "[data-before-result]");
+    let index = 0;
+    function drawStep() {
+      frames.forEach((frame,i) => { frame.hidden = index !== i; });
+      if (prediction) prediction.hidden = index !== frames.length - 2;
+      position.textContent = "Bước " + (index + 1) + " / " + frames.length;
+      previous.disabled = index === 0;
+      next.disabled = index === frames.length - 1;
+      next.textContent = prediction && index === frames.length - 2 ? "Xem kết quả →" : "Bước sau →";
+    }
+    previous.addEventListener("click", () => { if (index > 0) index--; drawStep(); });
+    next.addEventListener("click", () => { if (index < frames.length - 1) index++; drawStep(); });
+    controls.hidden = false;
+    drawStep();
+  }
+
+
   const syncReading = [];
   for (const mark of many(document, "[data-unsure-key]")) {
     const checkbox = find(mark, "input");
@@ -128,10 +153,10 @@
     syncReading.push(refresh); refresh(); mark.hidden = false;
   }
   for (const mark of many(document, "[data-image-key]")) {
-    const item = mark.closest("[data-story], [data-process]");
+    const item = mark.closest("[data-story], [data-process], [data-evidence]");
     const id = mark.dataset.imageKey;
     const checkbox = find(mark, "input");
-    const story = item.hasAttribute("data-story");
+    const story = item.matches("[data-story], [data-evidence]");
     const choices = many(item, story ? "[data-story-answer]" : "[data-choice]");
     const answer = story ? choices.findIndex(el => el.dataset.result === "1") : Number(find(item,"[data-answer]").dataset.answer);
     function refresh() {
@@ -145,7 +170,10 @@
         feedback.hidden = false;
       }
     }
-    choices.forEach((el,i) => el.addEventListener("click", () => record(id,{choice:i, wrong:i!==answer})));
+    choices.forEach((el,i) => el.addEventListener("click", () => {
+      record(id,{choice:i, wrong:i!==answer});
+      if (item.hasAttribute("data-evidence")) refresh();
+    }));
     checkbox.addEventListener("change", () => record(id,{flag:checkbox.checked}));
     mark.hidden = false; syncReading.push(refresh); refresh();
   }
