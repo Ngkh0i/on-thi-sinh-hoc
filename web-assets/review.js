@@ -165,6 +165,7 @@
                 if(!entry.open || entry.childElementCount>1)return;
                 scene(entry,item);entry.append(el("p","practice-question",item.q),el("p","","Bạn chọn · "+item.options[r.lastChoice]),
                   el("p","","Đáp án đúng · "+item.options[item.answer]),el("p","practice-prose",item.why));
+                window.studyChoicePanel?.(entry,item.options,item.answer,r.lastChoice,item.choiceNotes,item.options.map((_,n)=>n));
               });
               history.append(entry);
             }
@@ -259,6 +260,10 @@
     const main=el("div","practice-body");dialog.append(main);dialog.scrollTop=0;h.focus();return main;
   }
   function scene(container,item){
+    if(item.priorChoice) {
+      const v=item.priorChoice, note=el("details","choice-erratum");
+      note.append(el("summary","","Ghi chú hiệu đính"),el("p","","Ở bản cũ, một phương án ghi “"+v.before+"”. "+v.reason+" Khi ôn lại lượt cũ, có thể đối chiếu với câu chữ này."));container.append(note);
+    }
     if(!item.scene)return;
     const block=el("div","review-scene"); block.innerHTML=data.scenes[item.scene];
     // Diagrams may reuse clip paths in the main chapter; give the duplicate its own IDs.
@@ -356,7 +361,7 @@
     const feedback=el("div","practice-feedback");feedback.setAttribute("aria-live","polite");
     function reveal(n,restored=false) {
       if(!restored || !read(data.page,item.id).tries)recordMC(item,n,false,true,{loop:(id.startsWith("loop:")?"":id+":")+s.run+":"+s.round+":"+item.id});
-      window.studyDisplayAnswer(feedback,fs,n,item.answer,item.why);
+      window.studyDisplayAnswer(feedback,fs,n,item.answer,item.why,item.choiceNotes);
       explainChoice(feedback,item,n);
       window.studyDiagnostic?.(feedback,item.id);
       feedback.append(action("Tiếp tục",()=>{
@@ -402,7 +407,7 @@
       answer.append(el("summary","","Đối chiếu lập luận"),el("p","",item.connect.answer));
       block.append(el("strong","","Thử đổi tình huống"),el("p","",item.connect.prompt),answer);box.append(block);
     }
-    const guide=data.guides?.[item.part];if(!guide || n===item.answer)return;
+    const guide=data.guides?.[item.part];if(!guide || n===item.answer || item.choiceNotes)return;
     const reason=guide.items?.[item.id]?.wrong?.[n];
     box.append(el("p","practice-prose",reason || ("Đối chiếu kiến thức của tiểu mục · "+guide.reason)));
   }
@@ -431,7 +436,7 @@
     const feedback=el("div","practice-feedback");feedback.setAttribute("aria-live","polite");
     function gradeChoice(choice){
       recordMC(item,choice,uncertain.checked,true,{exam:saved.attemptId});
-      window.studyDisplayAnswer(feedback,fs,choice,item.answer,item.why);
+      window.studyDisplayAnswer(feedback,fs,choice,item.answer,item.why,item.choiceNotes);
       const state=read(data.page,"exam-session");
       status.textContent=Object.values(state.answers).filter(a=>Number.isInteger(a.choice)).length+"/"+queue.length+" câu đã chọn.";
     }
@@ -498,6 +503,7 @@
         const label=el("label","practice-confidence");label.append(flag,document.createTextNode(" Muốn làm lại câu "+(index+1)));
         d.append(label);
         scene(d,i);d.append(el("p","practice-question",i.q),el("p","","Bạn chọn: "+i.options[a.choice]),el("p","","Đáp án: "+i.options[i.answer]),el("p","practice-prose",i.why));
+        window.studyChoicePanel?.(d,i.options,i.answer,a.choice,i.choiceNotes,i.options.map((_,n)=>n));
         window.studyDiagnostic?.(d,i.id);
         out.append(d);
       });
@@ -520,7 +526,7 @@
       uncertain.disabled=true;
       if(right&&!unsure)rightCount++;else misses.push(item);
       savePath(at+1);
-      window.studyDisplayAnswer(feedback,fs,value,item.answer,item.why);
+      window.studyDisplayAnswer(feedback,fs,value,item.answer,item.why,item.choiceNotes);
       explainChoice(feedback,item,value);
       window.studyDiagnostic?.(feedback,item.id);
       feedback.append(el("p","meta",(!right||unsure)?"Câu này đã vào danh sách cần ôn.":"Lần ôn tiếp theo · "+dateText(r.due)+"."));
@@ -531,6 +537,8 @@
   }
   function writeAnswer(main,item){
     let r=read(data.page,item.id);
+    const extension=item.mastery;
+    if(extension)main.append(el("h4","",extension.title),el("p","practice-prose",extension.extension));
     const input=el("textarea","practice-draft");input.rows=5;input.setAttribute("aria-label","Bài viết của bạn");input.value=r.draft||"";
     const feedback=el("div","practice-feedback");feedback.setAttribute("aria-live","polite");
     input.addEventListener("input",()=>change(item.id,z=>{z.draft=input.value;}));
@@ -539,9 +547,20 @@
       const firstDraft=input.value;
       reveal.disabled=true;input.readOnly=true;
       feedback.replaceChildren(el("strong","","Lời giải để đối chiếu"),el("p","practice-prose",item.why));
-      const criteria=item.criteria.length?item.criteria:["Tôi nêu đúng kết luận của bài mẫu.","Tôi giải thích được vì sao kết luận phù hợp với dữ kiện.","Tôi đã kiểm tra điều kiện, giả định hoặc ví dụ còn thiếu."];
+      if(extension){
+        const steps=el("ol","mastery-steps");
+        extension.method.forEach(line=>steps.append(el("li","",line)));
+        feedback.append(el("strong","","Cách giải phần vận dụng"),steps,el("p","practice-prose",extension.model));
+      }
+      const baseCriteria=item.criteria.length?item.criteria:["Tôi nêu đúng kết luận của bài mẫu.","Tôi giải thích được vì sao kết luận phù hợp với dữ kiện.","Tôi đã kiểm tra điều kiện, giả định hoặc ví dụ còn thiếu."];
+      const criteria=extension?[...baseCriteria,extension.point9,extension.point10]:baseCriteria;
+      const weighted=extension?(baseCriteria.length===4?[2,2,2,2,1,1]:[3,3,2,1,1]):criteria.map(()=>1);
+      const total=weighted.reduce((a,b)=>a+b,0);
+      const tally=el("output","mastery-tally");
+      const showTally=()=>{if(extension)tally.textContent="Tự chấm · "+marks.reduce((s,m,i)=>s+(m.checked?weighted[i]:0),0)+"/10";};
       feedback.append(el("strong","",item.criteria.length?"Đánh dấu từng ý đã có trong bài của bạn":"Tự kiểm lập luận"));
-      const marks=criteria.map((c,j)=>{const l=el("label","self-mark"), box=el("input");box.type="checkbox";box.checked=!!r.pendingMarks?.[j];box.addEventListener("change",()=>change(item.id,z=>{z.pendingMarks={...(z.pendingMarks||{}),[j]:box.checked};}));l.append(box,document.createTextNode(" "+c));feedback.append(l);return box;});
+      const marks=criteria.map((c,j)=>{const l=el("label","self-mark"), box=el("input");box.type="checkbox";box.checked=!!r.pendingMarks?.[j];box.addEventListener("change",()=>change(item.id,z=>{z.pendingMarks={...(z.pendingMarks||{}),[j]:box.checked};}));l.append(box,document.createTextNode(" "+(extension?weighted[j]+" đ · ":"")+c));box.addEventListener("change",showTally);feedback.append(l);return box;});
+      if(extension){showTally();feedback.append(tally);}
       const label=el("label","practice-revise","Ghi phần cần sửa hoặc cách giải thích tốt hơn");const revise=el("textarea");revise.rows=3;revise.value=r.revision||"";label.append(revise);feedback.append(label);
       revise.addEventListener("input",()=>change(item.id,z=>{z.revision=revise.value;}));
       if(r.history?.length){
@@ -549,10 +568,10 @@
         const last=r.history[r.history.length-1];past.append(el("p","practice-prose",last.text),el("p","practice-prose",last.revision||""),el("p","meta",last.score+"/"+last.total+" ý tự chấm · "+dateText(last.at)));feedback.append(past);
       }
       feedback.append(action("Lưu tự chấm và tiếp tục",()=>{
-        const score=marks.filter(m=>m.checked).length, now=Date.now();
-        change(item.id,z=>{z.history=[...(z.history||[]),{text:firstDraft,revision:revise.value,score,total:marks.length,at:now}].slice(-3);
-          z.draft="";z.revision="";z.pendingMarks={};z.selfDate=now;z.tries=(z.tries||0)+1;z.right=score===marks.length;
-          z.due=now+(score===marks.length?3:1)*DAY;});
+        const score=marks.reduce((s,m,i)=>s+(m.checked?weighted[i]:0),0), now=Date.now();
+        change(item.id,z=>{z.history=[...(z.history||[]),{text:firstDraft,revision:revise.value,score,total,at:now}].slice(-3);
+          z.draft="";z.revision="";z.pendingMarks={};z.selfDate=now;z.tries=(z.tries||0)+1;z.right=score===total;
+          z.due=now+(score===total?3:1)*DAY;});
         refresh();next();
       },true));
     },true);

@@ -212,7 +212,64 @@
     dialog.showModal();
   });
 
-  function displayAnswer(box, fieldset, value, answer, explanation) {
+  // Reading an alternative is independent of submitting or changing an answer.
+  for(const directory of document.querySelectorAll(".mastery-directory")){
+    const search=directory.querySelector(".mastery-search");
+    const input=search.querySelector("input"),count=search.querySelector("output");
+    const normalize=text=>text.toLocaleLowerCase("vi").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replaceAll("đ","d");
+    const groups=[...directory.querySelectorAll("[data-mastery-group]")].map(group=>({
+      group,chapter:normalize(group.querySelector("h3").textContent),
+      items:[...group.querySelectorAll("li")].map(item=>({item,label:normalize(item.textContent)}))}));
+    function filter(){
+      const words=normalize(input.value.trim()).split(/\s+/).filter(Boolean);
+      let visible=0;
+      for(const {group,chapter,items} of groups){
+        let found=0;
+        for(const {item,label} of items){
+          item.hidden=!words.every(w=>(chapter+" "+label).includes(w));
+          if(!item.hidden)found++;
+        }
+        group.hidden=!found;visible+=found;
+      }
+      count.textContent=words.length?(visible?visible+" bài phù hợp":"Chưa có bài khớp từ khóa này."):"";
+    }
+    input.addEventListener("input",filter);search.hidden=false;
+  }
+
+
+  function choicePanel(box, options, answer, selected, notes, order) {
+    if (!Array.isArray(notes) || notes.length !== options.length) return;
+    const panel=document.createElement("section");
+    panel.className="choice-insight";
+    panel.setAttribute("aria-label","Lập luận theo phương án");
+    const title=document.createElement("strong"),message=document.createElement("p");
+    message.className="choice-reason";
+    const controls=document.createElement("div");
+    controls.className="choice-controls";
+    const group=document.createElement("div");
+    group.className="choice-switch";
+    group.setAttribute("role","group");group.setAttribute("aria-label","Đối chiếu các phương án");
+    const label=document.createElement("span");
+    label.textContent="Đối chiếu từng phương án";controls.append(label,group);
+    const buttons=[];
+    const show=i=>{
+      title.textContent=(i===answer?"Đúng · ":"Vì sao loại ")+String.fromCharCode(65+order.indexOf(i))+". "+options[i];
+      message.textContent=notes[i];
+      buttons.forEach(({b,n})=>b.setAttribute("aria-pressed",String(n===i)));
+    };
+    order.forEach((n,pos)=>{
+      const b=document.createElement("button");b.type="button";
+      const letter=String.fromCharCode(65+pos);
+      b.textContent=letter;b.setAttribute("aria-label",letter+". "+options[n]);
+      b.title=options[n];b.addEventListener("click",()=>show(n));
+      buttons.push({b,n});group.append(b);
+    });
+    panel.append(controls,title,message);show(selected);box.append(panel);
+  }
+  window.studyChoicePanel=choicePanel;
+
+
+  function displayAnswer(box, fieldset, value, answer, explanation, notes) {
     const selected = String(value), correct = String(answer), right = selected === correct;
     const radios = [...fieldset.querySelectorAll('input[type="radio"]')];
     for (const radio of radios) {
@@ -232,16 +289,25 @@
       picked.textContent = "Bạn chọn " + option(selected);
       box.append(picked);
     }
+    if (!notes && fieldset.dataset.choiceNotes) notes=JSON.parse(fieldset.dataset.choiceNotes);
+    if (notes) {
+      const order=radios.map(r=>Number(r.value));
+      const labels=[];
+      radios.forEach(r=>{labels[Number(r.value)]=r.closest("label").textContent.trim().replace(/^[A-Z]\.\s*/,"");});
+      choicePanel(box,labels,Number(answer),Number(value),notes,order);
+    }
     const key = document.createElement("p");
     key.textContent = "Đáp án đúng · " + option(correct);
     box.append(key);
+    // Show the full worked key once. Direct editorial feedback may add a different insight.
+    if (typeof explanation === "string" && right && notes?.[Number(value)]===explanation) return;
     if (typeof explanation === "string") {
       const reason = document.createElement("p");
       reason.className = "practice-prose";
       reason.textContent = explanation;
       box.append(reason);
     } else {
-      box.append(explanation);
+      if (!right || !notes || explanation.textContent.trim()!==notes[Number(value)]) box.append(explanation);
     }
   }
   window.studyDisplayAnswer = displayAnswer;
@@ -292,7 +358,9 @@
         label.setAttribute("aria-label", "Đã chọn " + count + " trên " + questions.length + " câu");
       }
       for (const box of form.querySelectorAll(".rubric")) {
-        box.querySelector("[data-rubric-score]").textContent = box.querySelectorAll(":checked").length + "/" + box.querySelectorAll("[data-criterion]").length;
+        const criteria=[...box.querySelectorAll("[data-criterion]")];
+        const sum=rows=>rows.reduce((total,mark)=>total+Number(mark.dataset.weight||1),0);
+        box.querySelector("[data-rubric-score]").textContent=sum(criteria.filter(mark=>mark.checked))+"/"+sum(criteria);
       }
       return selected;
     }
@@ -448,7 +516,22 @@
       box.setAttribute("aria-live", "polite");
       field.append(box);
     }
+    const revision=field.dataset.choiceRevision?JSON.parse(field.dataset.choiceRevision):null;
+    let historical=false;
+    if(revision && Number(radio.value)===revision.slot){
+      const revisionKey="on-thi:cau-hieu-dinh:1:"+revision.id;
+      try {
+        if(fresh)localStorage.setItem(revisionKey,"1");
+        else historical=localStorage.getItem(revisionKey)!=="1";
+      } catch {}
+    }
     displayAnswer(box, field, radio.value, field.dataset.correct, reason);
+    if(historical){
+      const title=box.querySelector(".answer-verdict");
+      title.textContent="Lựa chọn đã lưu trước khi hiệu đính";
+      const picked=title.nextElementSibling;
+      if(picked?.tagName==="P")picked.textContent="Trong bản trước, phương án bạn chọn ghi “"+revision.before+"”. "+revision.reason;
+    }
     field.dataset.gradedChoice = radio.value;
     const retry = document.createElement("button");
     retry.type = "button"; retry.className = "button secondary"; retry.textContent = "Thử lại câu này";

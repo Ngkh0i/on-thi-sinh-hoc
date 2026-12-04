@@ -310,7 +310,7 @@
     stage.append(figures, link("Mở hình trong bài học",q.url));
     const question=node("h4",q.q,"image-question");question.tabIndex=-1;stage.append(question);
     const choices=node("div",undefined,"image-options");
-    const feedback=node("p",undefined,"image-feedback"); feedback.setAttribute("role","status");
+    const feedback=node("div",undefined,"image-feedback"); feedback.setAttribute("role","status");
     const pick = i => {
       if (loop.choice !== null) return;
       loop.choice=i;
@@ -347,6 +347,7 @@
         const reason=Array.isArray(q.why)?q.why[loop.choice]:q.why;
         feedback.textContent=(loop.choice===q.answer?"Đúng. ":"Chưa đúng. ")+"Đáp án "+String.fromCharCode(65+q.answer)+". "+q.options[q.answer]+". "+reason;
       }
+      if(answered && Array.isArray(q.why)) window.studyChoicePanel?.(feedback,q.options,q.answer,loop.choice,q.why,q.options.map((_,n)=>n));
       if(answered) window.studyDiagnostic?.(feedback,q.id,"after");
       next.disabled=!answered;
       next.textContent=loop.pos===loop.queue.length-1?"Kết thúc lượt này":"Câu tiếp theo";
