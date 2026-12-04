@@ -24,26 +24,50 @@
   :root body { --paper-edge: clamp(10px,1.85vw,16px); background-position:left top,right top,left top; background-size:var(--paper-edge) 160px,var(--paper-edge) 160px,144px 144px; }
   main.wrap::before {height:13px;background-size:min(8rem,27%) 13px,144px 144px;}
 }
-@media screen and (prefers-color-scheme: dark) and (forced-colors: none) {
+
+/* Shared palette. With no active dark scheme, the authored light colours take over. */
+@media screen and (forced-colors:none) {
   html:root {
-    color-scheme: dark;
-        --night-paper: #28211b;
-    --night-leaf: #302821;
-    --night-tint: #3b2d23;
-    --night-line: #78614f;
-    --night-ink: #f0e5db;
-    --night-muted: #d2bca7;
-    --night-accent: #f4aa77;
-    --night-sage: #abd4ba;
-    --night-moss: #293b32;
-    --night-blue: #bacdea;
-    --night-slate: #2c3442;
-    --night-gold: #ead098;
-    --night-ochre: #403626;
-    --night-success: #a4d8af;
-    --night-error: #ffb098;
+    --night-paper: var(--use-night) #28211b;
+    --night-leaf: var(--use-night) #302821;
+    --night-tint: var(--use-night) #3b2d23;
+    --night-line: var(--use-night) #947c68;
+    --night-ink: var(--use-night) #f6eae1;
+    --night-muted: var(--use-night) #dfcbb9;
+    --night-accent: var(--use-night) #ffb586;
+    --night-sage: var(--use-night) #b3ddc3;
+    --night-moss: var(--use-night) #293b32;
+    --night-blue: var(--use-night) #c4d6f2;
+    --night-slate: var(--use-night) #2c3442;
+    --night-gold: var(--use-night) #f1d9a3;
+    --night-ochre: var(--use-night) #403626;
+    --night-success: var(--use-night) #b9e5c2;
+    --night-error: var(--use-night) #ffba9d;
+    --plate-paper: var(--use-night) #fff5ea;
+    --plate-ink: var(--use-night) #382b23;
   }
-  .lens-plate svg, .story-image svg, .diagram-zoom svg, .visual svg[viewBox],
-  .visual img[src$=".svg"], .opening-figure img[src$=".svg"] {background-color:#fff5ea;color:#382b23;}
+  html:root[data-ui-mode=dark] { --use-night: ; color-scheme:dark; }
+  html:root[data-ui-mode=light] { color-scheme:light; }
+  .atlas-illustration svg,.process-frame svg,.lens-plate svg,.story-image svg,.diagram-zoom svg,.visual svg[viewBox],.visual img[src$=".svg"],.opening-figure img[src$=".svg"] {
+    background-color:var(--plate-paper, revert); color:var(--plate-ink, inherit);
+  }
+  html .atlas-illustration svg a:is(:hover,:focus-visible) text {fill:#6e2a0a;}
+  body .answer-option-correct {color:var(--night-success,#355331);}
+  body .answer-option-incorrect {color:var(--night-error,#79371d);}
+  :root .theme-choice {border-color:var(--line);background:var(--paper);color:var(--ink);}
+  .theme-choice input:checked + span {background:var(--accent);color:var(--night-paper,#fffaf4);}
 }
+@media screen and (prefers-color-scheme:dark) and (forced-colors:none) {
+  html:root:not([data-ui-mode=light]) { --use-night: ; color-scheme:dark; }
+}
+.theme-choice {display:inline-flex;flex-wrap:nowrap;align-items:center;position:relative;gap:2px;border:1px solid;border-radius:6px;margin:0;padding:2px;min-inline-size:0;font:600 .83rem/1.25 "Segoe UI",system-ui,sans-serif;}
+.theme-choice legend,.theme-choice input {position:absolute;inline-size:1px;block-size:1px;margin:-1px;padding:0;clip-path:inset(50%);overflow:hidden;white-space:nowrap;}
+.theme-choice label {margin:0;display:block;cursor:pointer;}
+.theme-choice label span {display:flex;min-height:30px;align-items:center;padding:0 .65em;white-space:nowrap;border-radius:4px;}
+.theme-choice input:focus-visible + span {outline:2px solid var(--accent);outline-offset:2px;}
+@media (forced-colors:active) {
+  .theme-choice input:checked + span {outline:2px solid Highlight;outline-offset:-2px;text-decoration:underline;}
+  .theme-choice input:focus-visible + span {outline:2px dashed Highlight;}
+}
+@media print { .theme-choice {display:none;} }
 
