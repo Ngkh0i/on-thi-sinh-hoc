@@ -1,15 +1,15 @@
 @import url("../web-assets/nen-giay.css");
 :root {
   color-scheme: light;
-  --paper: #f8f8f4;
-  --white: #fff;
-  --ink: #222820;
-  --muted: #50594e;
-  --line: #d8ded4;
-  --strong-line: #bdc9be;
-  --accent: #214f38;
-  --accent-dark: #163925;
-  --tint: #edf2ec;
+  --paper: var(--night-paper, #f8f8f4);
+  --white: var(--night-leaf, #fff);
+  --ink: var(--night-ink, #222820);
+  --muted: var(--night-sage, #50594e);
+  --line: var(--night-moss, #d8ded4);
+  --strong-line: var(--night-line, #bdc9be);
+  --accent: var(--night-ink, #214f38);
+  --accent-dark: var(--night-ink, #163925);
+  --tint: var(--night-moss, #edf2ec);
   font-family: "Segoe UI", system-ui, sans-serif;
   line-height: 1.62;
   color: var(--ink);
@@ -260,7 +260,7 @@ textarea {
 }
 
 @media print {
-  :root { background: #fff; color: #000; font-size: 10.5pt; }
+  :root { background: var(--night-leaf, #fff); color: var(--night-ink, #000); font-size: 10.5pt; }
   .wrap { width: 100%; }
   .masthead, .agenda, .button, .skip-link, .back-link { display: none; }
   .hero { display: block; padding-block: 0 .8rem; }

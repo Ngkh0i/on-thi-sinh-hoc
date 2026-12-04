@@ -1,13 +1,13 @@
 /* Reading surfaces, illustrations and image-based practice share the book's warm paper. */
 :root{
-  --mechanism:#285952;--mechanism-wash:#e8f0e9;
-  --observation:#485779;--observation-wash:#eceef5;
-  --recall:#795919;--recall-wash:#faf0d8;
-  --leaf:#fffbf5;--edge:#d9c4b1;--light-shade:0 1px 2px #4b30131a,0 6px 18px -12px #50371e50;
+  --mechanism:var(--night-sage, #285952);--mechanism-wash:var(--night-moss, #e8f0e9);
+  --observation:var(--night-blue, #485779);--observation-wash:var(--night-slate, #eceef5);
+  --recall:var(--night-gold, #795919);--recall-wash:var(--night-ochre, #faf0d8);
+  --leaf:var(--night-leaf, #fffbf5);--edge:var(--night-line, #d9c4b1);--light-shade:0 1px 2px #4b30131a,0 6px 18px -12px #50371e50;
 }
 [hidden]{display:none!important}
 @media screen {
-  body{background:var(--paper);color:#352922}
+  body{background:var(--paper);color:var(--night-ink, #352922)}
   .masthead{background:var(--leaf);border-bottom:1px solid var(--edge);box-shadow:0 2px 10px #66412909}
   .masthead-inner{align-items:center;row-gap:.4rem}
   .masthead .brand{color:var(--accent);font-weight:730}
@@ -24,7 +24,7 @@
   .chapter-subsection>h3{border-top:2px solid var(--accent);padding-top:.85rem;line-height:1.34;letter-spacing:-.012em}
   .visual-story,.section-map{background:var(--leaf);border:1px solid var(--edge);border-inline-start:4px solid var(--mechanism)}
   .visual-story header .story-type,.section-map>header h4{color:var(--mechanism)}
-  .story-steps button[aria-pressed=true],.story-steps button[aria-pressed=true]:hover{background:var(--mechanism);border-color:var(--mechanism);color:white}
+  .story-steps button[aria-pressed=true],.story-steps button[aria-pressed=true]:hover{background:var(--mechanism);border-color:var(--mechanism);color:var(--night-leaf, white)}
   .chapter-assessment{border-top:3px solid var(--observation)}
   .bank-key,.map-application{border-inline-start:3px solid var(--observation);padding-inline-start:.8rem}
   .section-map .map-application{margin-top:.8rem;padding:.75rem .85rem;background:var(--observation-wash);border-radius:.3rem}
@@ -37,14 +37,14 @@
   .section-map .lens>h5{font:600 1.06rem/1.4 var(--body-face);margin:0 0 .65rem;color:var(--mechanism)}
   .lens-controls,.lens-groups,.lens-turn,.desk-actions,.desk-links,.image-mark,.image-round{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}
   .lens-controls{justify-content:space-between;row-gap:.55rem}
-  .lens-groups{border:1px solid var(--edge);padding:.16rem;border-radius:.55rem;gap:.15rem;background:#f7eee2}
+  .lens-groups{border:1px solid var(--edge);padding:.16rem;border-radius:.55rem;gap:.15rem;background:var(--night-tint, #f7eee2)}
   .lens button,.image-desk button,.unsure-item button{cursor:pointer;font:600 .9rem/1.32 var(--body-face);min-height:2.6rem;padding:.45rem .7rem;color:var(--ink);background:var(--leaf);border:1px solid var(--edge);border-radius:.45rem}
   .lens button:hover:not(:disabled),.image-desk button:hover:not(:disabled),.unsure-item button:hover{border-color:var(--accent);box-shadow:var(--light-shade)}
   .lens button:disabled,.image-desk button:disabled{opacity:.56;cursor:default}
   .lens .lens-groups button{border:0;background:transparent;color:var(--mechanism)}
-  .lens .lens-groups button[aria-pressed=true]{background:var(--mechanism);color:#fff}
+  .lens .lens-groups button[aria-pressed=true]{background:var(--mechanism);color:var(--night-leaf, #fff)}
   .lens-turn output{font-size:.79rem;font-weight:650;color:var(--muted);font-variant-numeric:tabular-nums}
-  .lens-frames figure,.review-pictures figure{margin:.7rem 0 0;padding:.65rem clamp(.45rem,1.6vw,.9rem);border:1px solid var(--edge);border-radius:.5rem;background:#fffdf8;min-width:0}
+  .lens-frames figure,.review-pictures figure{margin:.7rem 0 0;padding:.65rem clamp(.45rem,1.6vw,.9rem);border:1px solid var(--edge);border-radius:.5rem;background:var(--night-leaf, #fffdf8);min-width:0}
   .lens-frames figcaption,.review-pictures figcaption{font:650 .99rem/1.45 var(--body-face);color:var(--ink);margin:0 0 .4rem}
   .lens-frames figcaption span{font-size:.78em;font-weight:730;letter-spacing:.04em;color:var(--mechanism);margin-right:.24rem}
   .lens-frames figure>p,.review-pictures figure>p{margin:.4rem 0 0;color:var(--muted);line-height:1.53;font-size:.95em}
@@ -60,7 +60,7 @@
   .image-totals,.image-round{margin-block:.65rem;color:var(--mechanism);font-weight:650}
   .image-round{padding:.6rem .7rem;border-radius:.4rem;background:var(--mechanism-wash);gap:.7rem}
   .image-round progress{accent-color:var(--mechanism);height:.5rem;width:min(100%,8rem)}
-  .image-desk .desk-primary{color:#fff;background:var(--accent);border-color:var(--accent)}
+  .image-desk .desk-primary{color:var(--night-leaf, #fff);background:var(--accent);border-color:var(--accent)}
   .image-trial{margin-top:.8rem}
   .image-trial>small,.unsure-item>small{color:var(--muted)}
   .review-pictures{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));margin:.6rem 0}
@@ -70,7 +70,7 @@
   .image-options button{text-align:left;font-weight:500}
   .image-desk .image-options button:disabled{opacity:1}
   .image-options .is-true{color:var(--mechanism);background:var(--mechanism-wash);border:2px solid var(--mechanism)}
-  .image-options .is-error{color:var(--accent);background:#f7e5d7;border:2px dashed var(--accent)}
+  .image-options .is-error{color:var(--accent);background:var(--night-tint, #f7e5d7);border:2px dashed var(--accent)}
   .image-feedback,.image-warning{padding:.7rem .85rem;margin:.65rem 0;border-left:3px solid var(--observation);background:var(--observation-wash)}
   .desk-actions{margin-top:.55rem}
   .unsure-item{border-top:1px solid var(--edge);padding:.8rem 0}
@@ -92,13 +92,13 @@
 @media print{
   .lens-controls,.image-mark,.desk-links{display:none!important}
   .section-map,.section-map>.lens,.lens-frames{break-inside:auto!important;page-break-inside:auto!important}
-  .section-map{background:white;border:0;border-top:.35mm solid #285952;padding:1.5mm 0;box-shadow:none}
+  .section-map{background:var(--night-leaf, white);border:0;border-top:.35mm solid var(--night-sage, #285952);padding:1.5mm 0;box-shadow:none}
   .lens{margin:1mm 0 2mm}
   .lens h5{margin:1mm 0;break-after:avoid}
   .lens-frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:3mm;row-gap:1.6mm}
-  .lens-frames figure,.lens-frames figure[hidden]{display:block!important;break-inside:avoid-page;padding:1mm 1.3mm;margin:0;border:.2mm solid #c6b5a4;border-radius:1mm}
+  .lens-frames figure,.lens-frames figure[hidden]{display:block!important;break-inside:avoid-page;padding:1mm 1.3mm;margin:0;border:.2mm solid var(--night-line, #c6b5a4);border-radius:1mm}
   .lens-frames figcaption{font:600 8.7pt/1.23 var(--body-face);margin:0 0 .4mm}
-  .lens-frames figcaption span{color:#285952}
+  .lens-frames figcaption span{color:var(--night-sage, #285952)}
   .lens-plate svg{width:100%;height:auto;max-height:32mm;display:block;margin:auto}
   .section-map .lens-frames figure p{font:8.3pt/1.28 var(--body-face);margin:.7mm 0 0}
   .section-map .map-application{break-inside:avoid}
@@ -119,7 +119,7 @@
   .plate-dialog h2{font-size:clamp(1.3rem,3vw,1.8rem);flex:1 1 12rem}
   .plate-dialog button,.lens .plate-zoom,.image-desk .plate-zoom{font:600 .81rem/1.35 var(--body-face);color:var(--mechanism);padding:.38rem .5rem;border:1px solid var(--edge);border-radius:.36rem;cursor:pointer;background:var(--leaf)}
   .lens .plate-zoom,.image-desk .plate-zoom{margin-left:auto;min-height:1.95rem}
-  .plate-scroll{overflow-x:auto;max-width:100%;margin:.7rem 0 1rem;border-block:1px solid var(--edge);background:#fffdf8}
+  .plate-scroll{overflow-x:auto;max-width:100%;margin:.7rem 0 1rem;border-block:1px solid var(--edge);background:var(--night-leaf, #fffdf8)}
   .plate-scroll svg{display:block;width:100%;height:auto}
   .plate-scroll.plate-wide svg{min-width:65rem}
   .course-image-entry{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem 1rem;margin-block:1rem;padding:.85rem 1rem;border-inline-start:4px solid var(--mechanism);background:var(--mechanism-wash);border-radius:.4rem}
