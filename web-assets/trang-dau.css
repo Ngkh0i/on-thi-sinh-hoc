@@ -1,0 +1,117 @@
+/* Home only. The book, the quizzes and print layouts use their own typography. */
+@media screen {
+  body:has(.front-home) > .masthead > .wrap,
+  body:has(.front-home) > main.wrap {
+    width: min(74rem, calc(100% - clamp(2rem, 8vw, 8rem)));
+    margin-inline: auto;
+  }
+  .front-masthead {background:var(--paper);border-bottom:1px solid var(--edge);box-shadow:none}
+  .front-masthead .masthead-inner {display:flex;align-items:center;gap:1rem;min-height:4rem}
+  .front-masthead .masthead-inner::after {
+    font:500 .72rem/1.2 var(--body-face);font-variant-numeric:tabular-nums;
+    margin:0;border-left:1px solid var(--edge);padding-inline-start:1rem;
+  }
+  .front-brand {display:inline-flex;align-items:center;gap:.55rem;margin-right:auto;color:var(--ink);text-decoration:none;font:600 1.24rem/1.22 var(--heading-face)}
+  .front-brand .front-icon {width:1.7rem;height:1.7rem;color:var(--accent);stroke-width:2}
+  .front-masthead nav {display:flex;align-items:center;gap:clamp(.75rem,2.6vw,2rem)}
+  .front-masthead nav a {padding:.38rem 0;font-size:.91rem;font-weight:600;color:var(--muted);text-decoration:none}
+  .front-masthead nav a:hover,.front-masthead nav a:focus-visible,.front-brand:hover {color:var(--accent);text-decoration:underline;text-underline-offset:.26em}
+  .front-home {--front-rule:#d7bfa9;--front-dark:#382b24;--front-surface:#fffbf5;--front-shadow:0 2px 2px #66412908,0 8px 22px -18px #663e2b55;color:var(--front-dark)}
+  .front-spread {display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);gap:clamp(2rem,7vw,7rem);padding:clamp(1.9rem,4.2vw,4rem) 0 clamp(2rem,4.3vw,4rem)}
+  .front-copy h1 {margin:0;color:var(--front-dark);font:400 clamp(3.55rem,6.7vw,6.3rem)/.98 var(--heading-face);letter-spacing:-.045em}
+  .front-copy h1 em {color:var(--accent);font-weight:400}
+  .front-copy > p {max-width:35ch;margin:1.05rem 0 1.35rem;color:var(--muted);font-size:clamp(.99rem,1.65vw,1.16rem);line-height:1.5}
+  .front-actions {display:flex;align-items:center;flex-wrap:wrap;gap:.7rem 1.3rem}
+  .front-actions a {display:inline-flex;align-items:center;gap:.8rem;min-height:2.85rem;font-weight:650;font-size:.94rem}
+  .front-actions span,.front-specimen-link span {font-family:system-ui,sans-serif;font-size:1.08em}
+  .front-primary {border:1px solid var(--accent);border-radius:.35rem;padding:.6rem 1rem;color:#fffaf4;background:var(--accent);text-decoration:none;box-shadow:var(--front-shadow)}
+  .front-primary:hover,.front-primary:focus-visible {color:#fff;background:#693419}
+  .front-secondary {color:var(--front-dark);text-decoration-thickness:1px;text-underline-offset:.24rem}
+  .front-specimen {min-width:0;background:var(--front-surface);border:1px solid var(--front-rule);border-radius:.5rem;box-shadow:var(--front-shadow);overflow:hidden;margin:0}
+  .front-view {position:relative;aspect-ratio:1.95;isolation:isolate;overflow:hidden;background:#6b6c68}
+  .front-slide {position:absolute;left:0;top:50%;width:100%;aspect-ratio:1;transform:translateY(-44%)}
+  .front-slide img {display:block;width:100%;height:auto}
+  .front-pin {position:absolute;top:44%;left:65%;display:block;pointer-events:none;color:white}
+  .front-pin i {position:absolute;width:.55rem;height:.55rem;transform:translate(-50%,-50%);border:1.5px solid white;border-radius:50%;box-shadow:0 0 0 1px #433d33}
+  .front-pin::after {content:"";position:absolute;left:.23rem;top:-.18rem;width:1.7rem;border-top:1px solid white;transform:rotate(-31deg);transform-origin:left center}
+  .front-pin b {position:absolute;top:-1.9rem;left:1.55rem;white-space:nowrap;font:600 .72rem/1 var(--body-face);color:#352922;background:#fffbf4;border:1px solid #765f4d;border-radius:.2rem;padding:.28rem .38rem}
+  .front-specimen figcaption {display:flex;align-items:center;justify-content:space-between;gap:.45rem .8rem;padding:.68rem .85rem;font-size:.86rem;color:var(--front-dark)}
+  .front-specimen figcaption > div {display:grid;gap:.06rem}
+  .front-specimen figcaption em {font:italic 1.04rem/1.15 var(--heading-face)}
+  .front-credit {width:fit-content;color:var(--muted);font-size:.73rem;text-underline-offset:.14em}
+  .front-specimen-link {color:var(--accent);font-weight:650;text-underline-offset:.18em}
+  .front-subjects {border-top:3px solid var(--accent);padding-block:clamp(1rem,2vw,1.5rem) clamp(1.5rem,3vw,2.6rem);scroll-margin-top:.8rem}
+  .front-home h2 {letter-spacing:-.028em}
+  .front-subjects > h2 {font-size:clamp(1.6rem,3vw,2.35rem);margin:0 0 .95rem}
+  .front-course-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.65rem,1.6vw,1.25rem)}
+  .front-course {--course-ink:var(--mechanism);--course-paper:#e9f0e9;min-width:0;display:flex;flex-direction:column;padding:clamp(.95rem,1.65vw,1.4rem);background:var(--front-surface);border:1px solid var(--front-rule);border-top:3px solid var(--course-ink);border-radius:.45rem;box-shadow:var(--front-shadow)}
+  .front-course[data-subject="vi-sinh-vat"] {--course-ink:var(--recall);--course-paper:#f8eedb}
+  .front-course[data-subject="sinh-hoc-phan-tu-di-truyen"] {--course-ink:var(--observation);--course-paper:#eceef5}
+  .front-course-head {display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.9rem;color:var(--course-ink)}
+  .front-course-head .front-icon {height:2.5rem;width:2.5rem;border-radius:.62rem;background:var(--course-paper);padding:.25rem}
+  .front-count {font-size:.8rem;font-weight:600;line-height:1.3}
+  .front-course h3 {margin:0 0 .28rem;font:600 clamp(1.33rem,1.9vw,1.78rem)/1.13 var(--heading-face);letter-spacing:-.025em;text-wrap:balance}
+  .front-course h3 a {color:var(--front-dark);text-decoration:none}
+  .front-course h3 a:hover,.front-course h3 a:focus-visible {color:var(--course-ink);text-decoration:underline;text-underline-offset:.15em}
+  .front-course p {margin:0 0 1rem;color:var(--muted);font-size:.92rem;line-height:1.5}
+  .front-course nav {display:flex;flex-wrap:wrap;gap:.3rem .9rem;align-content:center;margin-top:auto;padding-top:.6rem;border-top:1px solid var(--front-rule)}
+  .front-course nav a {min-height:1.85rem;display:inline-flex;align-items:center;font-weight:600;font-size:.82rem;color:var(--course-ink);text-decoration-thickness:1px;text-underline-offset:.17em}
+  .front-home > :is(#hoc-qua-hinh,#thu-vien-qua-trinh,#tien-do) {border-top:1px solid var(--front-rule);padding-block:clamp(1.3rem,2.6vw,2.4rem)}
+  .front-home #hoc-qua-hinh .story-directory {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;list-style:none;padding:0;margin:.7rem 0 0}
+  .front-home #hoc-qua-hinh .story-directory li {display:grid;align-content:start;gap:.15rem;margin:0;padding:.6rem .8rem;background:var(--front-surface);border-left:2px solid var(--mechanism)}
+  .front-home #hoc-qua-hinh small {display:block;color:var(--muted)}
+  .front-home #thu-vien-qua-trinh label input {border-radius:.38rem}
+  .front-home > details {padding-block:1rem;border-top:1px solid var(--front-rule)}
+  :where(.front-home,.front-masthead) :focus-visible {outline:3px solid var(--observation);outline-offset:3px}
+  @media(max-width:54rem) {
+    .front-masthead .masthead-inner::after {display:none}
+    .front-spread {grid-template-columns:1fr 1fr;gap:1.4rem}
+    .front-specimen figcaption {gap:.32rem;flex-wrap:wrap}
+    .front-course nav {gap:.15rem .65rem}
+  }
+  @media(max-width:42rem) {
+    body:has(.front-home) > .masthead > .wrap, body:has(.front-home) > main.wrap {width:calc(100% - 1.8rem)}
+    .front-masthead .masthead-inner {min-height:3.25rem;gap:.3rem .8rem;padding-block:.35rem;justify-content:space-between}
+    .front-brand {font-size:1.05rem;gap:.3rem;margin:0}.front-brand .front-icon {width:1.35rem;height:1.35rem}
+    .front-masthead nav {gap:.55rem}.front-masthead nav a {font-size:.78rem}
+    .front-spread {display:block;padding:1.2rem 0 1.1rem}
+    .front-copy h1 {font-size:clamp(2.4rem,9.9vw,4rem);line-height:1.09}
+    .front-copy h1 br {display:none}.front-copy h1 em::before {content:" "}
+    .front-copy > p {max-width:43ch;margin:.5rem 0 .75rem;font-size:.95rem}
+    .front-actions {gap:.55rem 1rem}
+    .front-actions a {min-height:2.65rem;font-size:.88rem}
+    .front-primary {padding:.46rem .75rem}
+    .front-specimen {display:grid;grid-template-columns:minmax(5.7rem,36%) 1fr;margin-top:.85rem}
+    .front-view {aspect-ratio:auto;min-height:5.4rem}
+    .front-specimen figcaption {padding:.4rem .6rem;display:grid;justify-content:start;gap:.25rem}
+    .front-specimen figcaption em {font-size:.98rem}
+    .front-specimen-link {font-size:.81rem}.front-credit {font-size:.72rem}
+    .front-pin::after,.front-pin b {display:none}
+    .front-subjects {padding-top:.85rem}
+    .front-subjects > h2 {margin-bottom:.6rem}
+    .front-course-grid {grid-template-columns:1fr;gap:.5rem}
+    .front-course {position:relative;display:grid;grid-template-columns:2.15rem minmax(0,1fr);gap:.18rem .65rem;padding:.63rem .8rem;border-top-width:1px;border-left:3px solid var(--course-ink)}
+    .front-course-head {display:contents}.front-course-head .front-icon {grid-column:1;grid-row:1 / 3;width:2.15rem;height:2.15rem;align-self:center;color:var(--course-ink)}
+    .front-count {grid-column:2;grid-row:1;font-size:.68rem;line-height:1.1;color:var(--course-ink)}
+    .front-course h3 {grid-column:2;grid-row:2;margin:0;font-size:1.2rem;line-height:1.2}
+    .front-course p {grid-column:2;margin:0;font-size:.81rem;line-height:1.35}
+    .front-course nav {grid-column:1/-1;min-width:0;gap:.1rem .85rem;padding-top:.25rem;margin-top:.25rem}
+    .front-course nav a {min-height:1.65rem;font-size:.78rem}
+    .front-home #hoc-qua-hinh .story-directory {grid-template-columns:1fr}
+  }
+  @media(max-width:22rem) {
+    .front-brand {width:100%}
+    .front-masthead nav a {padding:0 0 .25rem}
+    .front-course nav {gap:.1rem .62rem}
+  }
+  @media(prefers-reduced-motion:no-preference) {
+    .front-course,.front-specimen {transition:box-shadow .16s ease,border-color .16s ease}
+    .front-course:focus-within {border-color:var(--course-ink);box-shadow:0 3px 12px #412e1c17}
+  }
+}
+@media print {
+  .front-pin,.front-actions,.front-masthead,.front-icon {display:none}
+  .front-specimen img {width:35mm;height:35mm}
+  .front-copy h1 br {display:none}
+}
+

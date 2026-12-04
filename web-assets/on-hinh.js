@@ -319,6 +319,7 @@
         const reason=Array.isArray(q.why)?q.why[loop.choice]:q.why;
         feedback.textContent=(loop.choice===q.answer?"Đúng. ":"Chưa đúng. ")+"Đáp án "+String.fromCharCode(65+q.answer)+". "+q.options[q.answer]+". "+reason;
       }
+      if(answered) window.studyDiagnostic?.(feedback,q.id,"after");
       next.disabled=!answered;
       next.textContent=loop.pos===loop.queue.length-1?"Kết thúc lượt này":"Câu tiếp theo";
     }

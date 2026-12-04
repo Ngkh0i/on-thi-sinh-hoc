@@ -358,6 +358,7 @@
       if(!restored || !read(data.page,item.id).tries)recordMC(item,n,false,true,{loop:(id.startsWith("loop:")?"":id+":")+s.run+":"+s.round+":"+item.id});
       window.studyDisplayAnswer(feedback,fs,n,item.answer,item.why);
       explainChoice(feedback,item,n);
+      window.studyDiagnostic?.(feedback,item.id);
       feedback.append(action("Tiếp tục",()=>{
         change(id,x=>{
           if(x.run!==s.run || x.pending[0]!==item.id || x.round!==s.round)return;
@@ -497,6 +498,7 @@
         const label=el("label","practice-confidence");label.append(flag,document.createTextNode(" Muốn làm lại câu "+(index+1)));
         d.append(label);
         scene(d,i);d.append(el("p","practice-question",i.q),el("p","","Bạn chọn: "+i.options[a.choice]),el("p","","Đáp án: "+i.options[i.answer]),el("p","practice-prose",i.why));
+        window.studyDiagnostic?.(d,i.id);
         out.append(d);
       });
       out.append(action("Về đề thi",()=>dialog.close()));refresh();
@@ -520,6 +522,7 @@
       savePath(at+1);
       window.studyDisplayAnswer(feedback,fs,value,item.answer,item.why);
       explainChoice(feedback,item,value);
+      window.studyDiagnostic?.(feedback,item.id);
       feedback.append(el("p","meta",(!right||unsure)?"Câu này đã vào danh sách cần ôn.":"Lần ôn tiếp theo · "+dateText(r.due)+"."));
       const seen=action("Đã đối chiếu lời giải",()=>{change(item.id,z=>{z.seen=Date.now()});seen.textContent="Đã ghi nhận";seen.disabled=true;refresh();});
       feedback.append(seen,action(at+1===queue.length?"Xem kết quả":"Câu tiếp theo",next,true));refresh();

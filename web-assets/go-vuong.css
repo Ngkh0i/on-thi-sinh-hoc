@@ -1,0 +1,64 @@
+@media screen {
+  .diagnostic {
+    --diag-ink: #264d47;
+    border: 1px solid #c6d4c8;
+    border-inline-start: 3px solid var(--diag-ink);
+    border-radius: .45rem;
+    background: #f2f5ed;
+    color: #362c25;
+    margin: .7rem 0;
+    text-align: start;
+    max-inline-size: 54rem;
+    min-inline-size: 0;
+    font: 400 1rem/1.53 var(--body-face, "Segoe UI", sans-serif);
+  }
+  .diagnostic > .diagnostic-open {
+    padding: .65rem .85rem;
+    color: var(--diag-ink);
+    font: 650 .96em/1.4 var(--body-face, "Segoe UI", sans-serif);
+    cursor: pointer;
+    width: auto;
+  }
+  .diagnostic[open] > .diagnostic-open { border-bottom: 1px solid #c6d4c8; }
+  .diagnostic .diagnostic-body { padding: .7rem clamp(.65rem, 2vw, 1.1rem) 1rem; }
+  .diagnostic .diagnostic-topic, .diagnostic .diagnostic-step {
+    font-size: .85em; font-weight: 650; margin: 0 0 .3rem; color: var(--diag-ink);
+  }
+  .diagnostic .diagnostic-heading {
+    font: 650 1.03em/1.5 var(--body-face, "Segoe UI", sans-serif);
+    color: #362c25; margin: .3rem 0 .54rem; overflow-wrap: anywhere;
+  }
+  .diagnostic .diagnostic-options { display: flex; gap: .4rem; flex-wrap: wrap; }
+  .diagnostic button.diagnostic-option, .diagnostic .diagnostic-actions button {
+    cursor: pointer; color: #324c44; background: #fffaf1; border: 1px solid #a9bdb0;
+    box-shadow: none; border-radius: .4rem; padding: .52rem .75rem; text-align: start;
+    max-width: 100%; min-height: 2.55rem; font: 550 .94em/1.42 var(--body-face, "Segoe UI", sans-serif);
+  }
+  .diagnostic button.diagnostic-option[aria-pressed=true] {
+    color: #fff; background: #285952; border-color: #285952;
+  }
+  .diagnostic button.diagnostic-option[data-answer=wrong] { color: #67351e; background: #f2decf; border-color: #995933; }
+  .diagnostic .diagnostic-route:not(:empty) { margin-top: .95rem; border-top: 1px solid #becdc1; padding-top: .65rem; }
+  .diagnostic .diagnostic-explanation { margin: .3rem 0 .7rem; }
+  .diagnostic .diagnostic-figure {
+    background: #fffaf4; border: 1px solid #d6cbbb; border-radius: .45rem;
+    padding: .5rem; margin: .55rem 0 .8rem; overflow: hidden;
+  }
+  .diagnostic .diagnostic-figure svg { display: block; margin: auto; height: auto; width: 100%; max-width: 34rem; }
+  .diagnostic .diagnostic-figure figcaption { display: block; text-align: start; color: #574a42; font: 400 .92em/1.48 var(--body-face,"Segoe UI",sans-serif); margin: .4rem .15rem 0; }
+  .diagnostic .diagnostic-transfer { margin: .7rem 0 0; padding: .7rem 0 0; border-top: 1px solid #c6d4c8; }
+  .diagnostic .diagnostic-transfer-feedback:not([hidden]) {
+    border-inline-start: 3px solid var(--diag-ink); padding: .5rem .65rem; margin: .65rem 0 .25rem; background: #e6eee2; font-weight: 500;
+  }
+  .diagnostic .diagnostic-transfer-feedback[data-answer=wrong] { background: #f8eadd; border-color: #86401f; }
+  .diagnostic .diagnostic-actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .7rem; }
+  .diagnostic .diagnostic-actions button { font-size: .85em; background: transparent; }
+  .diagnostic :is(button,summary):focus-visible, .diagnostic-heading:focus-visible { outline: 2px solid #485779; outline-offset: 2px; }
+  @media(max-width:550px) {
+    .diagnostic .diagnostic-options { flex-direction: column; align-items: stretch; }
+    .diagnostic button.diagnostic-option { min-height: 2.75rem; }
+  }
+}
+@media print { details.diagnostic { display:none!important } }
+
+.print-edition .diagnostic-paper{margin:3mm 0;border-block:1px solid #bbab97;padding:2.5mm 0;color:#30261f}.diagnostic-paper>h4{font:600 15pt/1.2 var(--body-face);color:#86401f;margin:0 0 1.5mm}.diagnostic-paper h5{font:650 10.5pt/1.35 var(--body-face);color:#285952;margin:1.8mm 0 .75mm;break-after:avoid}.diagnostic-paper p,.diagnostic-paper li{font-size:9pt;line-height:1.35;margin:.65mm 0}.diagnostic-paper .diagnostic-options{padding-inline-start:6mm;margin:1mm 0}.diagnostic-path{break-inside:avoid-page;border-inline-start:.65mm solid #b9c8c0;padding-inline-start:2.5mm;margin:1.6mm 0}.diagnostic-path figure{margin:1mm 0;break-inside:avoid}.diagnostic-path svg{width:auto;max-width:100%;height:30mm;display:block;margin:auto}.diagnostic-path figcaption{font-size:8.6pt;color:#574c40}.diagnostic-try{break-inside:avoid-page;border-top:.25mm solid #c9b9a8;margin-top:2mm}.diagnostic-paper>h4,.diagnostic-paper>h5,.diagnostic-paper>p{break-after:avoid}
