@@ -25,6 +25,7 @@
   .visual-story,.section-map{background:var(--leaf);border:1px solid var(--edge);border-inline-start:4px solid var(--mechanism)}
   .visual-story header .story-type,.section-map>header h4{color:var(--mechanism)}
   .story-steps button[aria-pressed=true],.story-steps button[aria-pressed=true]:hover{background:var(--mechanism);border-color:var(--mechanism);color:var(--night-leaf, white)}
+  .story-steps button[aria-pressed=true] span{color:inherit}
   .chapter-assessment{border-top:3px solid var(--observation)}
   .bank-key,.map-application{border-inline-start:3px solid var(--observation);padding-inline-start:.8rem}
   .section-map .map-application{margin-top:.8rem;padding:.75rem .85rem;background:var(--observation-wash);border-radius:.3rem}
