@@ -20,6 +20,8 @@
     if (event.key === key || event.key === null) restore();
   });
   document.addEventListener('DOMContentLoaded', () => {
+    const main = document.querySelector('main#noi-dung:not([tabindex])');
+    if (main) main.tabIndex = -1;
     const header = document.querySelector('.masthead-inner');
     if (!header) return;
     group = document.createElement('fieldset');
