@@ -1,0 +1,30 @@
+.chang-lesson {border-block:2px solid var(--accent);padding:1.1rem 0 1.5rem;margin:1.2rem 0 2rem;scroll-margin-block-start:2rem}
+.chang-lesson header h3 {font-family:var(--heading-face,Georgia,serif);font-size:clamp(1.65rem,2.1vw,2.35rem);line-height:1.2;margin:0 0 .65rem;text-wrap:balance}
+.chang-lesson header p {font-size:1.08em;line-height:1.55}
+.chang-lesson h4 {font-size:1.2em;margin:1.2rem 0 .55rem;color:var(--accent)}
+.chang-lesson h5 {font-size:1em;line-height:1.45;margin:.2rem 0}
+.chang-spread {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1.2rem;align-items:start;margin-block:1em}
+.chang-spread h4 {margin-top:0}
+.chang-figure {min-width:0}
+.chang-figure figure {margin:0}
+.chang-figure img,.chang-review-scene img {background:#fffaf4}
+.chang-figure img {display:block;max-width:100%;height:auto;margin:auto}
+.chang-figure>p {padding-inline-start:.65em;border-inline-start:3px solid var(--observation)}
+.chang-steps {padding-inline-start:1.6rem}
+.chang-steps li {padding-inline-start:.25em;margin-block:.75em}
+.chang-steps li::marker {font-weight:700;color:var(--mechanism)}
+.chang-steps p {margin:.25em 0}
+.chang-lesson table {width:100%;border-collapse:collapse;line-height:1.45;margin:.6rem 0 1.2rem;font-variant-numeric:tabular-nums}
+.chang-lesson td,.chang-lesson th {text-align:start;vertical-align:top;border-bottom:1px solid var(--edge);padding:.5em .65em}
+.chang-lesson thead {background:var(--observation-wash)}
+.chang-prediction {border-inline-start:3px solid var(--mechanism);background:var(--mechanism-wash);padding:.25rem .9rem .65rem;margin:.75rem 0}
+.chang-reveal summary {font-weight:650;cursor:pointer}
+.chang-question {margin:1.1rem 0;border-top:1px solid var(--edge);padding-block:.65em;scroll-margin-top:1.5rem}
+.chang-question h5 {margin-bottom:.65rem}
+.chang-options {display:grid;gap:.35rem}
+.chang-options button {display:flex;text-align:start;gap:.65em;padding:.55em .75em;color:inherit;font:inherit;line-height:1.45;background:var(--leaf);border:1px solid var(--edge);border-radius:.3rem;cursor:pointer}
+.chang-options button span {font-weight:700;color:var(--accent)}
+.chang-options button:hover,.chang-options button:focus-visible,.chang-options button[aria-pressed=true] {border-color:var(--accent);outline:1px solid var(--accent);outline-offset:-1px}
+.chang-question [data-story-feedback] {background:var(--observation-wash);padding:.65em .85em;border-inline-start:3px solid var(--observation);margin:.55em 0}
+.chang-question [data-image-key] {display:inline-flex;align-items:center;gap:.4em;margin-top:.45em}
+

@@ -167,6 +167,13 @@
         choices.forEach((b,i) => checkedState(b, i===prev.choice));
         const feedback = find(item,"[data-story-feedback]");
         feedback.textContent = (prev.choice === answer ? "Đúng. " : "Chưa đúng. ") + choices[prev.choice].dataset.reason;
+        if (item.hasAttribute("data-guided-test")) {
+          const labels = choices.map(b => b.textContent.trim().replace(/^[A-D]\.\s*/, ""));
+          feedback.textContent = (prev.choice === answer ? "Đúng. " : "Chưa đúng. ") +
+              "Đáp án " + String.fromCharCode(65 + answer) + ". " + item.dataset.guidedTest;
+          window.studyChoicePanel?.(feedback, labels, answer, prev.choice,
+              choices.map(b => b.dataset.reason), choices.map((_, i) => i));
+        }
         feedback.hidden = false;
       }
     }
