@@ -1,0 +1,29 @@
+[data-pulse-guide] {margin:1.4rem 0 2.5rem; padding-block:1rem; border-block:2px solid var(--accent); scroll-margin-top:5rem;}
+.pulse-guide h3 {font:600 clamp(1.65rem,3.8vw,2.45rem)/1.15 var(--heading-face);margin:0 0 .7rem;}
+.pulse-guide .pulse-lead {font-size:1.1em;font-weight:600;}
+.pulse-guide h4 {font-size:1.2em;margin:1.55rem 0 .65rem;color:var(--accent);}
+.pulse-guide h5 {font-size:1em;margin:.3em 0;}
+.pulse-guide .pulse-step {border-inline-start:2px solid var(--line);padding-inline-start:.8em;margin:.95em 0;}
+.pulse-guide .pulse-step p {margin:.27em 0;}
+.pulse-guide .pulse-plot {display:block;max-width:32rem;width:100%;height:auto;color:var(--ink);background:var(--leaf,var(--paper));border:1px solid var(--line);border-radius:5px;}
+.pulse-guide table {border-collapse:collapse;width:100%;margin:.7em 0;font-size:.94em;}
+.pulse-guide th,.pulse-guide td {padding:.32em .44em;border-bottom:1px solid var(--line);text-align:start;overflow-wrap:anywhere;}
+.pulse-guide fieldset {min-width:0;border:0;border-top:1px solid var(--line);padding:.6em 0;margin:1em 0;}
+.pulse-guide legend {font-weight:650;line-height:1.5;padding:0;}
+.pulse-guide form label {display:flex;gap:.5em;align-items:baseline;cursor:pointer;margin:.46em 0;line-height:1.5;}
+.pulse-guide .pulse-verdict,.pulse-guide [data-pulse-score] {font-weight:650;}
+.pulse-guide .pulse-predict,.pulse-guide aside {border-inline-start:3px solid var(--accent);padding:.6em .85em;margin:1em 0;background:var(--tint);}
+.pulse-guide fieldset:disabled label {cursor:default;}
+.pulse-guide summary {cursor:pointer;font-weight:600;}
+.pulse-guide [data-pulse-results] li {margin:.5em 0;}
+.pulse-guide :is(h4,h5) {scroll-margin-top:5rem;}
+@media screen { .pulse-guide.pulse-ready:not(.pulse-compare) .pulse-slower {display:none;} }
+@media print {
+  .pulse-guide {border-block-width:1pt;margin:2mm 0;padding:2mm 0;}
+  .pulse-guide h3,.pulse-guide h4,.pulse-guide h5 {break-after:avoid;margin:2.5mm 0 1mm;}
+  .pulse-guide .pulse-step {margin:1.5mm 0;}
+  .pulse-guide .pulse-plot {max-height:48mm;width:95mm;break-inside:avoid;}
+  .pulse-guide button,.pulse-guide .pulse-link {display:none;}
+  .pulse-guide [data-pulse-results][hidden] {display:block!important;}
+}
+
