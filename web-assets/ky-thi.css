@@ -1,0 +1,29 @@
+.final-section,.final-sheet {--final-edge:var(--edge,var(--line));color:var(--ink);margin-block:2rem}
+.final-section h2,.final-section h3,.final-case h2,.final-submit h2 {font-family:var(--heading-face,Georgia,serif);line-height:1.22}
+.final-section h2,.final-section h3 {border-top:2px solid var(--accent);padding-top:.72rem}
+.final-section table {width:100%;border-collapse:collapse;margin:1rem 0}
+.final-section :is(th,td) {text-align:start;vertical-align:top;padding:.6rem;border-bottom:1px solid var(--final-edge)}
+.final-links {list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem}
+.final-links li {border-inline-start:3px solid var(--mechanism,var(--accent));background:var(--leaf,var(--paper));padding:.65rem .85rem}
+.final-links small {display:block;margin-top:.4em}
+.final-sheet {max-width:58rem;margin-inline:auto}
+.final-bar {display:flex;flex-wrap:wrap;gap:.7rem 1.3rem;align-items:center;padding:.8rem 1rem;border-block:1px solid var(--accent);background:var(--leaf,var(--paper))}
+.final-bar a {margin-inline-start:auto}
+.final-case {border-top:2px solid var(--accent);margin:2.2rem 0;padding:1rem 0}
+.final-case header p {margin:0}
+.final-case h2 {font-size:1.65rem;margin:.25rem 0 .65rem}
+.final-stem {background:var(--observation-wash,var(--tint));border-inline-start:3px solid var(--observation,var(--accent));padding:.4rem 1rem;line-height:1.65}
+.final-sheet fieldset {border:0;min-width:0;margin:1.25rem 0 1.7rem;padding:0;scroll-margin-top:3rem}
+.final-sheet legend {font-size:1.08rem;line-height:1.5;font-weight:650;margin-bottom:.55rem}
+.final-sheet legend small {display:block;color:var(--accent);font-size:.85rem;font-weight:700;margin-bottom:.25rem}
+.final-choice {display:flex;align-items:baseline;gap:.65em;line-height:1.5;border:1px solid var(--final-edge);border-radius:.3rem;padding:.52rem .7rem;margin:.35rem 0;background:var(--leaf,var(--paper));cursor:pointer}
+.final-choice:has(input:checked) {border-color:var(--accent)}
+.final-choice b {color:var(--accent)}
+.final-choice.final-right {border-inline-start:4px solid var(--mechanism,var(--accent))}
+.final-choice.final-miss {border-inline-start:4px dashed var(--accent)}
+.final-qactions {display:flex;gap:1em;align-items:center;margin:.6em 0}
+.final-feedback:not(:empty),.final-submit {background:var(--leaf,var(--paper));padding:.8rem 1rem;border-inline-start:3px solid var(--accent)}
+.final-feedback li {margin:.4em 0}
+.final-sheet [hidden] {display:none!important}
+
+.final-stem table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:.75em 0}.final-stem :is(th,td){text-align:start;vertical-align:top;padding:.35em .55em;border-block-end:1px solid var(--final-edge)}
