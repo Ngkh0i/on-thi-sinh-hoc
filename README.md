@@ -2,6 +2,14 @@
 
 [Mở trang học trực tuyến](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/) hoặc [xem ngay bài thẩm thấu](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?xem=vn03).
 
+## Ôn cuối kỳ không bấm giờ
+
+- [Tế bào](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?thi=tb) và [Vi sinh](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?thi=vs) có 7 đề mỗi môn, mỗi đề 50 câu. Câu nhiều đáp án chỉ được tính khi chọn đúng trọn bộ. Đọc bảng và hình đi kèm trước khi chọn. Có thể chấm từng câu, đánh dấu và chuyển câu.
+- [SHPT và Di truyền](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?thi=dt) có 7 đề, mỗi đề 10 câu tự luận. Hãy thử nói câu trả lời trước, ghép các mệnh đề rồi sắp xếp chúng. Nếu đang bí, chọn **Gỡ từng ý** để xem hai phương án cho từng luận điểm. Điểm luyện dựa trên những ý đúng, không chấm văn phong hay trình tự. Mỗi câu có bài ghép mẫu, câu hỏi biến đổi giả thiết và mục **Góc A4** để chọn ý chép tay. Đây là đề tự soạn. Đề đầu dùng dữ kiện giả định để luyện một số chủ đề có trong gợi ý ôn tập.
+- **Gợi ý** cho phép mở lời giải khi chưa biết bắt đầu. **Xem hình**, **Tra ý chính** và **Mở hoạt ảnh và bài liên quan** đưa học liệu vào ngay câu đang làm. Dùng hỗ trợ được ghi nhận riêng, không trừ điểm.
+- **Vô tận** trộn cả 7 đề của môn. Câu làm sai xuất hiện lại sau bốn câu khác. Câu để sau quay lại sau tám câu. Muốn tập trung, mở **Câu sai & đã đánh dấu**. Chọn lại câu đã đánh dấu để bỏ dấu sao khi không cần ôn nữa.
+- Tiến độ các đề mới được lưu riêng trên trình duyệt này. Phần **Tiến độ** ở trang chủ tổng hợp theo môn. **Kho 8 đề cũ** giữ nguyên bài làm trước đây.
+
 ## Nếu… thì sao?
 
 Mở [Bến Sông](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?neu=plc), [phố bánh](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?neu=mirna) hoặc [nhà nổi](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?neu=co-bop). Mỗi môn có 8 truyện phân nhánh. Chọn tên cơ chế trong danh sách để chuyển truyện.

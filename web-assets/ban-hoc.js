@@ -38,7 +38,7 @@ function load(k){try{return JSON.parse(localStorage.getItem(keep+k))||ram[k]||{}
 function save(k,v){ram[k]=v;try{localStorage.setItem(keep+k,JSON.stringify(v));return true}catch{return false}}
 const resources={};
 function js(name){return resources[name]??=new Promise((ok,fail)=>{
- const tag=el('script');tag.src=new URL(name+'.js'+(['on-nhanh','ghi-nho'].includes(name)?'?v=4':''),assets);tag.onload=ok;tag.onerror=()=>{delete resources[name];fail()};document.head.append(tag);
+ const tag=el('script');tag.src=new URL(name+'.js'+(name==='on-nhanh'?'?v=5':name==='ghi-nho'?'?v=4':''),assets);tag.onload=ok;tag.onerror=()=>{delete resources[name];fail()};document.head.append(tag);
 })}
 function dialog(name,cls=''){
  const box=el('dialog','bh-dialog '+cls,`<header class="bh-bar"><strong></strong><button type="button" aria-label="Đóng" class="bh-close">${icon('close')}</button></header><div class="bh-body"></div>`);
@@ -193,7 +193,7 @@ function course(){
  const art=el('figure','bh-cover',`<div></div><figcaption>${models[0][5]}${labBtn(models[0],'Thử ngay','bh-link')}</figcaption>`);
  const text=el('div','bh-course-text');text.append(...hero.childNodes);hero.append(text,art);hero.classList.add('bh-course');
  js('hinh-sinh').then(()=>{$('div',art).innerHTML=window.coverArt(s===T?'T':s===V?'V':'D')});
- $('p.meta',hero).textContent=`${catalog[s].length} chương   ·   ${catalog[s].reduce((n,c)=>n+c[3].length,0)} tiểu mục   ·   8 đề thi thử`;
+ $('p.meta',hero).textContent=`${catalog[s].length} chương   ·   ${catalog[s].reduce((n,c)=>n+c[3].length,0)} tiểu mục   ·   7 đề cuối kỳ  ·  8 đề cũ`;
  const find=p=>links.find(a=>a.getAttribute('href').endsWith(p));
  ctas.replaceChildren(find('theo-chuong.html'),find('bai-tap.html'),find('de-thi.html'));
  const more=el('nav','bh-extra');more.setAttribute('aria-label','Tài liệu và ôn tập');
@@ -345,12 +345,62 @@ function start(){
     }
  }
 
+ const cks=['tb','vs','dt'],ck=cks[subjects.indexOf(slug)]||'tb';
+ const target=x=>new URL((base.protocol==='file:'?'index.html':'')+'?thi='+x,base).href;
+ const newLink=(x,title,kind='')=>anchor(target(x),title,kind);
+ const main=$('.front-home');
+ const panel=main?$('#tien-do'):(file==='on-lai.html'?$('.progress-view'):null);
+ if(panel){
+  const block=el('section','ot-records');
+  if(main)panel.querySelector('p')?.after(block);else panel.before(block);
+  const records=()=>{
+   const rows=cks.map((key,i)=>{
+    if(slug&&ck!==key)return '';
+    const {runs={},mist={},flags={}}=load('cuoi-ky-v1-'+key);
+    const done=Array.from({length:7},(_,j)=>runs[j+1]).filter(x=>x?.finished).length;
+    const weak=new Set([...Object.keys(mist),...Object.keys(flags)]).size;
+    const seen=runs['vo-tan']?.seen||0;
+    return '<a href="'+target(key)+'"><b>'+['Tế bào','Vi sinh','SHPT & Di truyền'][i]+'</b><span>'+done+'/7 đề · '+weak+' câu cần ôn'+(seen?' · '+seen+' câu vô tận':'')+'</span></a>';
+   });
+   block.innerHTML='<h3>Ôn cuối kỳ</h3><div>'+rows.join('')+'</div>';
+  };
+  records();window.addEventListener('pageshow',records);window.addEventListener('storage',records)
+ }
+ const requested=main&&new URLSearchParams(location.search).get('thi');
+ if(main){
+  const link=$('.front-primary');if(link)link.innerHTML='Chọn môn ↓';
+  $('.front-actions .bh-act').outerHTML=newLink('tb','Ôn cuối kỳ','ot-main');
+  all('.front-course').forEach((card,n)=>{
+   const a=$('a[href$="de-thi.html"]',card);
+   if(a){a.href=target(cks[n]);a.textContent='Ôn cuối kỳ'}
+   else $('nav',card).insertAdjacentHTML('beforeend',newLink(cks[n],'Ôn cuối kỳ','bh-link'));
+  });
+ }
+ if(slug){
+   if($('.bh-course .actions')){
+    const old=$('.bh-course .actions a[href$="de-thi.html"]');
+    if(old){old.textContent='Kho đề cũ';old.insertAdjacentHTML('beforebegin',newLink(ck,'Ôn cuối kỳ','ot-main'))}
+   }
+   if(file==='de-thi.html')$('main > header')?.insertAdjacentHTML('afterend','<p class="bh-row">'+newLink(ck,'Ôn cuối kỳ · 7 đề mới','ot-main')+'<span>Vừa làm vừa học, không giới hạn thời gian.</span></p>');
+   if(chapter)$('.bh-mini')?.insertAdjacentHTML('beforeend',newLink(ck,'Ôn cuối kỳ','bh-link'));
+   if(location.pathname.includes('/de-thi/'))$('.crumb')?.insertAdjacentHTML('afterend',newLink(ck,'Ôn cuối kỳ','bh-link'));
+ }
+ if(main||slug){
+  const st=el('link');st.rel='stylesheet';st.href=new URL('on-thi.css',assets);document.head.append(st);
+ }
  if($('.front-home,.bh-course')||chapter){
    const style=el('link');style.rel='stylesheet';style.href=new URL('on-nhanh.css',assets);document.head.append(style);
    const shared={catalog,slug,code,js,reference,addr,zoom,labList,openLab,names,load,save,icon};
    const memoryStyle=el('link');memoryStyle.rel='stylesheet';memoryStyle.href=new URL('ghi-nho.css',assets);document.head.append(memoryStyle);
    const forkStyle=el('link');forkStyle.rel='stylesheet';forkStyle.href=new URL('neu-thi.css',assets);document.head.append(forkStyle);
-   js('ghi-nho').then(()=>window.HocNho(shared));
+   const memoryReady=js('ghi-nho').then(()=>window.HocNho(shared));
+   if(cks.includes(requested)){
+    all('.masthead a[href^="#"]').forEach(a=>a.href=new URL('index.html'+a.hash,base).href);
+    const root=el('div','ot-page','Đang mở phòng ôn…');main.before(root);main.hidden=true;
+    js('on-thi').then(()=>window.OnThi({...shared,root,sub:requested,base,memoryReady})).catch(err=>{
+      console.error(err);root.innerHTML='<p>Chưa mở được đề. Hãy tải lại trang.</p><a href="./">Trang học</a>'
+    });
+   }
    js('on-nhanh').then(()=>window.SinhReel(shared));
  }
 }

@@ -51,7 +51,7 @@
 // Load the same learning and reference tools on every page, including offline copies.
 (() => {
   const assets = new URL('.', document.currentScript.src);
-  for (const file of ['tra-nhanh.js','ban-hoc.js?v=4']) {
+  for (const file of ['tra-nhanh.js','ban-hoc.js?v=5']) {
     const script = document.createElement('script');
     script.src = new URL(file, assets);
     script.async = false;

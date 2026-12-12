@@ -30,6 +30,7 @@ function url(item){
   else history.replaceState(history.state,'',loc);
  }catch{}
 }
+window.MoOnNhanh=c=>{if(byId.has(c))open('',c)};
 function launchButton(host,c='',subject='',label='Ôn nhanh',cls='bh-link'){
  if(!host)return;
  const b=document.createElement('button');
