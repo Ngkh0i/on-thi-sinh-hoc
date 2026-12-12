@@ -259,7 +259,7 @@ reduce.addEventListener('change',()=>{if(reduce.matches&&p&&q)seek(frame)});
 // One Back action returns to the reader, even after swiping across several courses.
 window.addEventListener('popstate',()=>{
  const item=new URLSearchParams(location.search).get('xem');
- if(p?.open&&!item&&!document.querySelector('.mn-dialog[open]')&&!['chuyen','vong','the'].some(k=>new URLSearchParams(location.search).has(k))){
+ if(p?.open&&!item&&!document.querySelector('.mn-dialog[open]')&&!['chuyen','vong','the','neu'].some(k=>new URLSearchParams(location.search).has(k))){
    for(const child of document.querySelectorAll('dialog[open].bh-dialog,#tra-nhanh[open]'))child.close();
    p.close();
  }else if(!p&&byId.has(item))open('',item);

@@ -2,12 +2,23 @@
 
 [Mở trang học trực tuyến](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/) hoặc [xem ngay bài thẩm thấu](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?xem=vn03).
 
+## Nếu… thì sao?
+
+Mở [Bến Sông](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?neu=plc), [phố bánh](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?neu=mirna) hoặc [nhà nổi](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?neu=co-bop). Mỗi môn có 8 truyện phân nhánh. Chọn tên cơ chế trong danh sách để chuyển truyện.
+
+1. Đọc mở đầu và thử giải thích chuyện gì sắp xảy ra. Mở **Nhân vật và cơ chế** nếu cần gợi ý.
+2. Dự đoán kết cục A rồi thử B khi một điều kiện thay đổi. Hai nhánh là hai tình huống để đối chiếu. Chọn **So sánh A và B** rồi kéo thanh thời gian để xem cùng thời điểm.
+3. Chọn **Hỏi ngược** để suy ra cơ chế từ dữ kiện. Xem phần giới hạn của câu chuyện để biết chỗ nào cần dùng đúng thuật ngữ khi làm bài.
+4. Mục có dấu ↺ còn câu sai. Dấu ✓ cho biết đã trả lời đúng cả ba câu. Kết quả được lưu trong trình duyệt đang dùng. Mở lời giải không tính điểm.
+
+Sau câu hỏi ngược, thử **Kể nối hai truyện**. Có 12 cặp để luyện giải thích bằng lời. Chẳng hạn, nối [chiếc nhẫn của Trí](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?neu=trp) với [xưởng ghim của cô Ê](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?neu=nguoc) để phân biệt điều hòa phiên mã và ức chế ngược enzyme. Để tìm các bài cùng chủ đề, mở **Tìm bài**, chọn **Nếu…** rồi gõ “điều hòa”.
+
 ## Nhớ bằng câu chuyện và hình
 
 - [Hai cánh cổng ở phố Đường](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?chuyen=shpt-ch-03) kể về hai cách điều hòa gene. Chọn **Kể tiếp** rồi **Ghép vai** để nối nhân vật với vai trò sinh học. Nút nghe kể chỉ xuất hiện khi trình duyệt có giọng tiếng Việt trên thiết bị.
 - [Chu trình Krebs](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?vong=krebs) cho phép dừng, tua, phóng to và tự xếp bước. Với [lac và trp](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?vong=lac-trp), hãy đổi từng điều kiện. Hai tuyến có thể cùng tồn tại được luyện bằng cách nhận diện trạng thái.
 - [Ôn năm ý](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?the=hom-nay) ưu tiên thẻ đến hẹn và ý trọng tâm. Tự nói câu trả lời trước khi lật thẻ. Thẻ chưa nhớ được hẹn lại sau 10 phút. Nếu tự đánh giá đã nhớ ở các lượt liên tiếp, thời gian chờ tăng từ 1 đến 3, 7 rồi 14 ngày. Ôn lại riêng một thẻ từ đúng tiểu mục. Lịch thẻ được lưu trên trình duyệt, tách khỏi điểm thi thử.
-- Nút **Tìm bài** trong khung học mở mục lục có thể tìm không dấu gồm 34 chuyện, 15 hoạt ảnh, 73 hoạt động từng bước và 212 thẻ. Từ một kết quả có thể đọc bài hoặc mở phần tra cứu tương ứng.
+- Nút **Tìm bài** trong khung học mở mục lục có thể tìm không dấu gồm 34 chuyện, 24 truyện phân nhánh, 15 hoạt ảnh chu trình, 73 hoạt động từng bước và 212 thẻ. Từ một kết quả có thể đọc bài hoặc mở phần tra cứu tương ứng.
 
 ## Ôn nhanh
 

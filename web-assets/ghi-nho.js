@@ -17,9 +17,25 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
  const localKey=(id,part)=>loopKeys.find(k=>loops[k][0]===id&&(!part||loops[k][1]===part));
  const loopFor=id=>localKey(id)||(chapters[id].s===group[2]?'lac-trp':chapters[id].s===group[1]?'nam-men':'krebs');
  const firstLoop=lead==='vn05'?'krebs':loopFor(lead);
- const labels={chuyen:'Chuyện kể',vong:'Chu trình',the:'Thẻ nhớ'},modes=Object.keys(labels);
+ const cases={
+  plc:['vn09',7],akt:['vn09',8],no:['vn09',9],chet:['vn09',5],thoi:['vn08',3],co:['vn07',6],proton:['vn05',9],anh:['vn06',4],
+  trp:['shpt-ch-03',3],histone:['shpt-ch-04',3],noi:['shpt-ch-03',5],mirna:['shpt-ch-04',4],'luan-chuyen':['shpt-ch-06',4],tham:['shpt-ch-08',1],'bat-hoat-x':['shpt-ch-09',4],'can-tro':['shpt-ch-10',4],
+  'co-bop':['vsv-ch-09-10',4],'hai-nhan':['vsv-ch-09-10',4],'nam-nhay':['vsv-ch-09-10',8],nguoc:['vsv-ch-07',5],men:['vsv-ch-07',5],'dau-vet':['vsv-ch-12',4],'khoi-luong':['vsv-tuan-13',3],'hieu-suat':['vsv-tuan-14',4]
+ };
+ const caseIds=Object.keys(cases),casePool=caseIds.filter(k=>scope.includes(cases[k][0]));
+ const related=(id,part)=>caseIds.filter(k=>cases[k][0]===id&&(!part||cases[k][1]===part));
+ const nextCase=(ids)=>{
+   const state=load('tinh-huong');
+   return ids.find(k=>state[k]?.some(q=>q?.right===false))||ids.find(k=>![0,1,2].every(i=>state[k]?.[i]?.right))||ids[0];
+ };
+ const bestMatch=(id,n)=>{
+   const options=related(id,n);
+   return options.includes(lastCase)?lastCase:nextCase(options);
+ };
+ const questionFor=(id,n)=>bestMatch(id,n)||bestMatch(id)||nextCase(caseIds.filter(k=>chapters[cases[k][0]].s===chapters[id].s));
+ const labels={chuyen:'Chuyện kể',neu:'Nếu…',vong:'Chu trình',the:'Thẻ nhớ'},modes=Object.keys(labels);
  const record=()=>load('tri-nho'),today=()=>Date.now();
- let mem=record(),box,content,live,mode,choice,current=lead,lastLoop=firstLoop,ticket=0,detach=()=>{},onKey=null,silentClose=false,backURL,currentPart=1;
+ let mem=record(),box,content,live,mode,choice,current=lead,lastLoop=firstLoop,lastCase=null,ticket=0,detach=()=>{},onKey=null,silentClose=false,backURL,currentPart=1;
  const tag=(m,id,label,cls='')=>`<button type="button" class="mn-open ${cls}" data-mn="${m}" data-lesson="${esc(id)}">${label}</button>`;
  const keyFor=(id,n)=>chapters[id].parts[n-1][1],byCourse=s=>allCards.filter(k=>!s||cards[k].s===s);
  const due=(list=allCards)=>list.filter(k=>mem[k]?.due<=today());
@@ -28,25 +44,43 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
   const counts=byCourse(slug),chaptersCount=scope.length,loopsCount=loopKeys.filter(k=>scope.includes(loops[k][0])).length;
   area.insertAdjacentHTML('afterend',`<nav class="mn-dock" aria-label="Ghi nhớ theo chủ đề">
    ${tag('chuyen',lead,`<i>${icon('book')}</i><span><b>Học qua chuyện kể</b><small>${chaptersCount} chuyện · Ghép vai</small></span>`)}
+   ${tag('neu',nextCase(casePool),`<i><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6Q12 8 5 8H3m18 0h-2q-7 0-7 6M7 4 3 8l4 4m10-8 4 4-4 4"/><circle cx="12" cy="20" r="1.8"/></svg></i><span><b>Nếu… thì sao?</b><small data-neu-info>${casePool.length} chuyện · Hai kết cục</small></span>`,'nr-entry')}
    ${tag('vong',firstLoop,`<i><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 0 1 14-4l2 3m0-5v5h-5M20 14a8 8 0 0 1-14 4l-2-3m0 5v-5h5"/></svg></i><span><b>Chu trình & điều hòa</b><small>${loopsCount} hoạt ảnh · Xếp bước</small></span>`)}
    ${tag('the','hom-nay',`<i><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9H2V3h14v2M6 7h15v13H6zM10 13l3 3 5-5"/></svg></i><span><b>Nhớ lại 5 ý</b><small data-card-info>${counts.length} thẻ · Tự kiểm</small></span>`)}
   </nav>`);
   refreshDock();
  }
+ function caseLabel(k, state){
+   const a=state[k]||[],done=a.filter(q=>q?.right).length;
+   const sign=a.some(q=>q?.right===false)?'↺ ':done===3?'✓ ':done?done+'/3 · ':'';
+   return sign+NgaRe[k].topic;
+ }
  function refreshDock(){
+  if(box&&mode==='neu'&&window.NgaRe){
+   const state=load('tinh-huong');
+   all('.mn-picker option',box).forEach(o=>{if(NgaRe[o.value])o.textContent=caseLabel(o.value,state)});
+  }
   const spot=$('[data-card-info]');if(!spot)return;
   const set=byCourse(slug),n=due(set).length,seen=set.filter(k=>mem[k]).length;
+  const alt=$('[data-neu-info]'),recorded=load('tinh-huong');
+  if(alt){
+   const total=casePool.reduce((v,k)=>v+(recorded[k]?.filter(a=>a?.right).length||0),0);
+   const wrong=casePool.reduce((v,k)=>v+(recorded[k]?.filter(a=>a?.right===false).length||0),0);
+   alt.classList.toggle('mn-due-now',!!wrong);
+   alt.textContent=wrong?wrong+' câu cần ôn':total?total+' / '+casePool.length*3+' câu đúng':casePool.length+' chuyện · Hai kết cục';
+   alt.closest('button').dataset.lesson=nextCase(casePool);
+  }
   spot.classList.toggle('mn-due-now',n>0);spot.textContent=n?n+' thẻ đến hẹn':seen?seen+'/'+set.length+' thẻ đã ôn':set.length+' thẻ · Tự kiểm';
  }
  dock();
  all('.bh-ch .bh-row').forEach((row,i)=>{
-  const id=scope[i];row.insertAdjacentHTML('beforeend',tag('chuyen',id,'Chuyện kể','bh-act')+(localKey(id)?tag('vong',localKey(id),'Hoạt ảnh','bh-act'):'')+tag('the',keyFor(id,1),'Thẻ nhớ','bh-act'));
+  const id=scope[i];row.insertAdjacentHTML('beforeend',tag('chuyen',id,'Chuyện kể','bh-act')+(related(id).length?tag('neu',related(id)[0],'Nếu… thì sao?','bh-act'):'')+(localKey(id)?tag('vong',localKey(id),'Hoạt ảnh','bh-act'):'')+tag('the',keyFor(id,1),'Thẻ nhớ','bh-act'));
  });
  if(chapters[code]){
-   $('.bh-mini')?.insertAdjacentHTML('beforeend',tag('chuyen',code,'Chuyện kể','bh-act bh-link')+(localKey(code)?tag('vong',localKey(code),'Chu trình','bh-act bh-link'):''));
+   $('.bh-mini')?.insertAdjacentHTML('beforeend',tag('chuyen',code,'Chuyện kể','bh-act bh-link')+(related(code).length?tag('neu',related(code)[0],'Nếu… thì sao?','bh-act bh-link'):'')+(localKey(code)?tag('vong',localKey(code),'Chu trình','bh-act bh-link'):''));
    all('.chapter-subsection').forEach((part,i)=>{
-     const hit=localKey(code,i+1);
-     $('.bh-part',part)?.insertAdjacentHTML('beforeend',(hit?tag('vong',hit,'Xem chuyển động','bh-act'):'')+tag('the',part.id,'Thẻ nhớ','bh-act'));
+     const hit=localKey(code,i+1),paths=related(code,i+1);
+     $('.bh-part',part)?.insertAdjacentHTML('beforeend',(hit?tag('vong',hit,'Xem chuyển động','bh-act'):'')+tag('the',part.id,'Thẻ nhớ','bh-act')+paths.map(k=>tag('neu',k,paths.length===1?'Nếu… thì sao?':({nguoc:'Phản hồi',men:'Lên men','co-bop':'Không bào','hai-nhan':'Hai nhân'})[k],'bh-act')).join(''));
    });
  }
  window.addEventListener('pageshow',()=>{mem=record();refreshDock()});
@@ -54,6 +88,7 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
  function requested(){
   const a=new URLSearchParams(location.search);
   if(chapters[a.get('chuyen')]&&Object.hasOwn(chapters,a.get('chuyen')))return ['chuyen',a.get('chuyen')];
+  if(caseIds.includes(a.get('neu')))return ['neu',a.get('neu')];
   if(loopKeys.includes(a.get('vong')))return ['vong',a.get('vong')];
   if(a.get('the')==='hom-nay'||Object.hasOwn(cards,a.get('the')))return ['the',a.get('the')];
  }
@@ -84,6 +119,8 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
  function announce(s){live.textContent=s}
  function bottom(id,part,extra=''){
    const sec=keyFor(id,part),{s}=chapters[id];
+   const path=bestMatch(id,part)||(mode==='chuyen'?bestMatch(id):null);
+   if(path&&mode!=='neu')extra=tag('neu',path,'Nếu… thì sao?')+extra;
    return `<div class="mn-deeper">${extra}${button('Tra ý chính','notes')}<a href="${addr(s,id,sec)}">Đọc bài</a><a href="${addr(s,id,sec+'-trac-nghiem')}">Luyện thêm ${icon('go')}</a></div>`;
  }
  function hookNotes(id,part,pause=()=>{}){
@@ -94,8 +131,8 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
  }
  function nav(){
    for(const tab of all('.mn-tab',box))tab.setAttribute('aria-pressed',tab.dataset.mode===mode);
-   const picker=$('.mn-picker',box);
-   picker.innerHTML=mode==='vong'?group.map(s=>`<optgroup label="${names[s]}">${loopKeys.filter(k=>chapters[loops[k][0]].s===s).map(k=>`<option value="${k}">${esc(NhoVong[k].title)}</option>`).join('')}</optgroup>`).join('')
+   const picker=$('.mn-picker',box),answers=load('tinh-huong');
+   picker.innerHTML=mode==='neu'?group.map(s=>`<optgroup label="${names[s]}">${caseIds.filter(k=>chapters[cases[k][0]].s===s).map(k=>`<option value="${k}">${esc(caseLabel(k,answers))}</option>`).join('')}</optgroup>`).join(''):mode==='vong'?group.map(s=>`<optgroup label="${names[s]}">${loopKeys.filter(k=>chapters[loops[k][0]].s===s).map(k=>`<option value="${k}">${esc(NhoVong[k].title)}</option>`).join('')}</optgroup>`).join('')
     :mode==='chuyen'?chapterItems(id=>NhoBai[id].title):'<option value="hom-nay">'+(slug?'5 ý trong môn':'5 ý liên môn')+'</option>'+chapterItems(id=>chapters[id].name);
    picker.value=mode==='the'&&choice!=='hom-nay'?current:choice;
    picker.onchange=()=>go(mode,mode==='the'&&picker.value!=='hom-nay'?keyFor(picker.value,1):picker.value);
@@ -104,14 +141,14 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
  async function open(m,value){
    if(box)return go(m,value);
    const my=++ticket;
-   mem=record();current=lead;lastLoop=firstLoop;
+   mem=record();current=lead;lastLoop=firstLoop;lastCase=null;
    backURL=new URL(location.href);modes.forEach(k=>backURL.searchParams.delete(k));
    box=document.createElement('dialog');box.className='mn-dialog';box.setAttribute('aria-label','Học và ghi nhớ');
    box.innerHTML=`<div class="mn-header"><div class="mn-tabs">${modes.map(k=>`<button class="mn-tab" data-mode="${k}">${labels[k]}</button>`).join('')}</div><button autofocus class="mn-close" aria-label="Đóng">${icon('close')}</button></div>
    <div class="mn-sub"><select class="mn-picker" aria-label="Chọn nội dung"></select><span class="mn-topic"></span><button type="button" class="mn-find-toggle" aria-label="Tìm bài và chu trình" aria-expanded="false" disabled>${icon('search')}<span>Tìm bài</span></button></div>
    <div class="mn-finder" hidden>
    <label>Tìm nhanh trong ba môn<input type="search" placeholder="Thử “lac”, “Krebs”, “giảm phân”…" aria-label="Tìm nhanh trong ba môn"></label>
-   <div class="mn-kinds">${[['','Tất cả'],['vong','Hoạt ảnh'],['chuyen','Chuyện'],['muc','Từng bước'],['the','Thẻ nhớ']].map(([k,v])=>`<button type="button" data-kind="${k}" aria-pressed="${!k}">${v}</button>`).join('')}</div>
+   <div class="mn-kinds">${[['','Tất cả'],['neu','Nếu…'],['vong','Hoạt ảnh'],['chuyen','Chuyện'],['muc','Từng bước'],['the','Thẻ nhớ']].map(([k,v])=>`<button type="button" data-kind="${k}" aria-pressed="${!k}">${v}</button>`).join('')}</div>
    <div class="mn-total" role="status"></div><div class="mn-hits"></div></div>
    <div class="mn-scroll"><div class="mn-content">Đang mở bài…</div></div><div class="mn-live" role="status"></div>`;
    document.body.append(box);content=$('.mn-content',box);live=$('.mn-live',box);
@@ -133,11 +170,12 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
    box.showModal();writeUrl(m,value,true);
    try{
     await Promise.all(files.map(js));
+    await Promise.all(['nga-te-bao','nga-gen','nga-vi-sinh','neu-thi'].map(js)).catch(()=>{});
     if(my!==ticket||!box?.open)return;
     for(const tab of all('.mn-tab',box))tab.onclick=()=>{
      const k=tab.dataset.mode;if(k===mode){if(!$('.mn-finder',box).hidden)$('.mn-find-toggle',box).click();return}
-     const n=mode==='vong'?loops[choice][1]:mode==='the'?currentPart:NhoBai[current].part;
-     go(k,k==='chuyen'?current:k==='vong'?(localKey(current,n)||localKey(current)||(chapters[loops[lastLoop][0]].s===chapters[current].s?lastLoop:loopFor(current))):keyFor(current,n));
+     const n=mode==='vong'?loops[choice][1]:mode==='neu'?cases[choice][1]:mode==='the'?currentPart:NhoBai[current].part;
+     go(k,k==='neu'?questionFor(current,n):k==='chuyen'?current:k==='vong'?(localKey(current,n)||localKey(current)||(chapters[loops[lastLoop][0]].s===chapters[current].s?lastLoop:loopFor(current))):keyFor(current,n));
     };
     go(m,value);
     $('.mn-find-toggle',box).disabled=false;makeFinder();
@@ -151,11 +189,21 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
  function go(m,value){
    if(!$('.mn-finder',box).hidden)$('.mn-find-toggle',box).click();
    stop();mode=m;choice=value;announce('');
+   if(m==='neu'){
+    if(!window.NeuThi||!caseIds.every(k=>window.NgaRe?.[k])){
+      content.innerHTML='Chưa tải đủ các câu chuyện. '+button('Thử lại','reload');
+      connect('reload',()=>{silentClose=true;close();open(m,value)});return;
+    }
+    current=cases[value][0];lastCase=value;
+   }
    if(m==='chuyen')current=value;
    if(m==='vong'){current=loops[value][0];lastLoop=value}
    if(m==='the'&&cards[value])current=cards[value].c;
    writeUrl(m,value);nav();
-   if(m==='chuyen')renderStory(value);
+   if(m==='neu'){
+     const session=window.NeuThi({box,content,load,save,addr,zoom,js,esc,tag,icon,bottom,hookNotes,announce,shuffle,group,chapters,caseIds,go,refreshDock},value);
+     detach=session.close;onKey=session.key;
+   }else if(m==='chuyen')renderStory(value);
    else if(m==='vong')renderLoop(value);
    else renderCard(value);
    content.parentElement.scrollTop=0;
@@ -182,6 +230,18 @@ window.HocNho = function({catalog,slug,code,addr,icon,js,zoom,reference,load,sav
    const register=(kind,label,id,text,more,dest,url)=>{
     bundle.push({kind,label,id,text,src:clean(text),more:clean(more),dest,url});
    };
+   const signals={
+    plc:'truyền tín hiệu G protein chất truyền tin thứ hai',akt:'truyền tín hiệu kinase phosphatase',no:'truyền tín hiệu giãn cơ trơn',
+    chet:'chết tế bào theo chương trình nội sinh ngoại sinh',thoi:'chu kỳ tế bào checkpoint phân bào',co:'co cơ trượt sợi',
+    proton:'ghép cặp oxy hóa phosphoryl hóa chuỗi hô hấp',anh:'quang hợp pha sáng',
+    trp:'biểu hiện gene phiên mã nhân sơ đồng ức chế',histone:'biểu hiện gene chromatin nhiễm sắc chất phiên mã nhân thực biểu sinh',
+    noi:'biểu hiện gene sau phiên mã RNA splicing',mirna:'biểu hiện gene dịch mã microRNA', 'luan-chuyen':'biểu hiện gene dịch mã phân hủy protein',
+    'bat-hoat-x':'biểu hiện gene biểu sinh nhiễm sắc thể giới tính',nguoc:'phản hồi âm dị lập thể chuyển hóa enzyme','co-bop':'áp suất thẩm thấu cân bằng nội môi'
+   };
+   for(const k of caseIds){
+    const d=window.NgaRe?.[k];if(!d)continue;
+    register('neu','Nếu… thì sao?',d.code,d.title,[d.topic,signals[k]?'điều hòa '+signals[k]:'',d.intro,d.turn,...d.cast.flat(),...d.forks.flatMap(a=>[a.label,a.ask,a.why]),d.reverse.ask].join(' '),k);
+   }
    for(const k of loopKeys){
      const d=NhoVong[k];
      register('vong','Hoạt ảnh',d.code,d.title,[d.lead,...d.steps.flat(),d.question,d.answer].join(' '),k);
