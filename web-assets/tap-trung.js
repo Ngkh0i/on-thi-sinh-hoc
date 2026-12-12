@@ -47,7 +47,7 @@
       const resume=node('a',u.phase==='done'?'Mở lại bài':'Tiếp tục từ chỗ đã dừng');resume.href=a.href;row.append(resume);
       if(full && (u.flag||u.evidence===0||u.transfer===0||u.transfer===1||u.evidence===1)){
         const revisit=new URL(a.href);revisit.searchParams.set('revoir',u.evidence<2 || u.transfer==null?'evidence':'transfer');
-        const retry=node('a','Reprendre le point à revoir');retry.href=revisit.href;row.append(retry);
+        const retry=node('a','Ôn lại phần còn vướng');retry.href=revisit.href;row.append(retry);
       }
       dest.append(row);
     }

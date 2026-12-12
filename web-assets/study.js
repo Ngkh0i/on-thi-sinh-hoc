@@ -72,6 +72,7 @@
           : Math.min(175, innerHeight * .25);
         let index = 0;
         for (const [i, section] of sections.entries()) {
+          if (!section.getClientRects().length) continue;
           if (section.getBoundingClientRect().top > boundary) break;
           index = i + 1;
         }
@@ -630,8 +631,9 @@
   }
   function contextAtScreen() {
     const edge = Math.min(innerHeight * .34, 235);
-    let active = contexts[0];
+    let active = contexts.find(c=>c.getClientRects().length) || contexts[0];
     for (const context of contexts) {
+      if (!context.getClientRects().length) continue;
       if (context.getBoundingClientRect().top > edge) break;
       active = context;
     }

@@ -1,0 +1,107 @@
+/* A reading margin that keeps the underlying chapter and practice state in place. */
+html.tn-active { overflow:hidden; }
+#tra-nhanh {
+  --leaf:var(--night-leaf,#fffaf4);
+  --sage:var(--night-sage,#305b4c);
+  --pad:clamp(.9rem,3vw,1.65rem);
+  position:fixed; inset:0 0 0 auto; width:min(39rem,100vw); max-width:100vw;
+  height:100vh; height:100dvh; max-height:100dvh; margin:0; border:0; border-inline-start:1px solid var(--line);
+  padding:0; background:var(--paper); color:var(--ink); font:1rem/1.55 var(--body-face); overflow:hidden;
+  box-shadow:-12px 0 45px rgb(47 33 22 / .15); overscroll-behavior:contain;
+}
+#tra-nhanh[open] {display:flex;flex-direction:column}
+#tra-nhanh [hidden] {display:none!important}
+#tra-nhanh::backdrop {background:rgba(44,34,26,.42)}
+#tra-nhanh :is(button,input,select) {font:inherit;color:inherit;line-height:1.35;min-width:0}
+#tra-nhanh :is(button,select,summary) {cursor:pointer}
+#tra-nhanh button {display:inline-flex;align-items:center;background:none;border:0;text-align:left;padding:0}
+#tra-nhanh .tn-head {
+  flex:none; padding:calc(.85rem + env(safe-area-inset-top)) var(--pad) .8rem;
+  background:url("lua-ngang.svg") right 1.2rem top / min(8rem,22%) .75rem no-repeat,url("papier-fin.svg"),var(--paper);
+  border-bottom:1px solid var(--line); max-height:55dvh;overflow:auto;
+}
+#tra-nhanh .tn-bar {display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+#tra-nhanh .tn-bar h2 {font:500 clamp(1.35rem,4vw,1.85rem)/1.2 var(--heading-face);margin:0}
+#tra-nhanh .tn-close {font-size:.89rem;gap:.4rem;min-height:40px;color:var(--accent);font-weight:600;white-space:nowrap}
+#tra-nhanh .tn-close span {font:1.55rem/1 var(--body-face)}
+#tra-nhanh .tn-form {display:grid;gap:.55rem;margin-top:.7rem;min-width:0}
+#tra-nhanh .tn-search {display:flex;gap:.5rem;background:var(--leaf);align-items:center;border:1px solid var(--line);border-radius:.45rem;padding:0 .65rem;color:var(--accent)}
+#tra-nhanh .tn-search:focus-within {border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+#tra-nhanh .tn-search input {width:100%;padding:.65rem 0;border:0;border-radius:0;background:transparent;color:var(--ink);font-size:1rem;outline:none}
+#tra-nhanh .tn-search input::placeholder {color:var(--muted);opacity:.9}
+#tra-nhanh .tn-selects {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem}
+#tra-nhanh select {background-color:var(--leaf);border:1px solid var(--line);border-radius:.38rem;font-size:.91rem;font-weight:500;width:100%;padding:.5rem .42rem;min-height:2.55rem;text-overflow:ellipsis}
+#tra-nhanh select:disabled {opacity:.74;cursor:default}
+#tra-nhanh .tn-back {color:var(--accent);font-size:.94rem;font-weight:600;min-height:2.4rem}
+#tra-nhanh .tn-status {font-size:.86rem;color:var(--muted);margin:.6rem 0 0}
+#tra-nhanh .tn-pane {flex:auto;overflow:auto;overscroll-behavior:contain;padding:0 var(--pad) calc(1.5rem + env(safe-area-inset-bottom));overflow-wrap:anywhere;scrollbar-gutter:stable;scroll-padding-block:1rem;outline:0}
+#tra-nhanh .tn-shortcuts {display:flex;flex-wrap:wrap;gap:.4rem;padding:1rem 0 .6rem}
+#tra-nhanh .tn-chip,#tra-nhanh .foundation-chips a {display:inline-flex;align-items:center;padding:.42rem .72rem;min-height:2.4rem;border:1px solid var(--line);border-radius:1.4rem;background:var(--leaf);font-size:.88rem;font-weight:600;color:var(--accent);text-decoration:none}
+#tra-nhanh .tn-row {display:flex;align-items:center;justify-content:space-between;gap:.75rem;border-bottom:1px solid var(--line);width:100%;padding:.95rem .2rem;line-height:1.4}
+#tra-nhanh .tn-row::after {content:'';display:block;flex:none;width:.46rem;height:.46rem;border:solid var(--accent);border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin-right:.3rem}
+#tra-nhanh .tn-row :is(strong,small,.tn-en) {display:block}
+#tra-nhanh .tn-row strong {font-weight:600}
+#tra-nhanh :is(small,.tn-en,.tn-meta) {font-size:.85rem;line-height:1.45;color:var(--muted)}
+#tra-nhanh .tn-row small {margin-top:.2rem}
+#tra-nhanh .tn-lesson small {margin:0 0 .12rem;color:var(--sage)}
+#tra-nhanh .tn-word {display:grid;grid-template-columns:1fr 1fr;gap:.2rem .75rem;padding:.75rem 0;border-bottom:1px solid var(--line)}
+#tra-nhanh .tn-word small {grid-column:1/-1}
+#tra-nhanh .tn-more {margin:1rem 0}
+#tra-nhanh :is(.tn-intro,.tn-empty,.tn-reading,.tn-sources) {padding-top:1.1rem}
+#tra-nhanh :is(.tn-body h2,.tn-body h3,.tn-intro h3,.tn-entry>strong) {display:block;color:var(--ink);font:500 clamp(1.4rem,3vw,1.8rem)/1.23 var(--heading-face);margin:.3rem 0 .65rem}
+#tra-nhanh .tn-entry>strong a {text-underline-offset:.18em;text-decoration-thickness:1px}
+#tra-nhanh .tn-entry>strong .english-note,#tra-nhanh h2 .english-note {display:block;font:normal .96rem/1.4 var(--body-face);margin-top:.3rem}
+#tra-nhanh .tn-entry p {margin:.65rem 0}
+#tra-nhanh .tn-entry .notebook-terms {margin:1rem 0}
+#tra-nhanh .tn-meta,#tra-nhanh .atlas-groupname {color:var(--sage);font-weight:600;font-size:.87rem;margin:0 0 .35rem}
+#tra-nhanh :is(.tn-related,.atlas-uses,.atlas-parent,.atlas-check,.formula-card) {padding:.9rem 0;margin:.5rem 0 0;border-top:1px solid var(--line)}
+#tra-nhanh summary {color:var(--accent);font-weight:600}
+#tra-nhanh summary::marker {color:var(--accent)}
+#tra-nhanh .tn-table {overflow:auto;max-width:100%;margin:.8rem 0;font-size:.94rem}
+#tra-nhanh table {display:table;border-collapse:collapse;width:100%;margin:0;overflow-wrap:normal}
+#tra-nhanh :is(td,th) {padding:.5rem;text-align:left;vertical-align:top;border:1px solid var(--line);min-width:min(7rem,24vw)}
+#tra-nhanh th {background:var(--tint)}
+#tra-nhanh .tn-graphic {overflow:auto;width:100%;background:#fff9f1;color:#382b23;border-radius:.38rem}
+#tra-nhanh .tn-graphic svg {display:block;width:100%;height:auto;max-width:none;max-height:none;color:#382b23}
+#tra-nhanh .tn-expanded svg {width:max(200%,38rem)}
+#tra-nhanh .tn-zoom {font-size:.85rem;font-weight:600;color:var(--accent);padding:.36rem 0;min-height:2.15rem}
+#tra-nhanh .atlas-paths {display:grid;gap:.45rem;grid-template-columns:repeat(3,minmax(0,1fr));margin:.85rem 0}
+#tra-nhanh .atlas-path {display:flex;flex-direction:column;gap:.2rem;font-size:.88rem;text-decoration:none}
+#tra-nhanh .atlas-path svg {width:100%;color:var(--accent)}
+#tra-nhanh .atlas-path>span:last-child {font-size:.77rem;color:var(--muted)}
+#tra-nhanh .atlas-card {display:block;margin:0;padding:0;min-width:0}
+#tra-nhanh .atlas-card figure {margin:1rem 0 0;padding:0}
+#tra-nhanh .atlas-card figcaption,#tra-nhanh .atlas-card h4 {font-weight:600;color:var(--sage);margin:.4rem 0}
+#tra-nhanh .atlas-frames {margin:1rem 0;border-left:2px solid var(--line);padding:0 0 0 .9rem}
+#tra-nhanh .atlas-frame {padding:.25rem 0 .65rem}
+#tra-nhanh .atlas-formula {font:500 1.23rem/1.35 var(--heading-face);color:var(--accent);margin:0 0 .42rem}
+#tra-nhanh .atlas-example {background:var(--tint);padding:.7rem .9rem;border-radius:.35rem}
+#tra-nhanh .foundation-chips {display:flex;gap:.45rem;flex-wrap:wrap;margin-top:.65rem}
+#tra-nhanh .tn-sources a {display:inline-block;margin-block:.3rem}
+@media(hover:hover){
+  #tra-nhanh :is(.tn-row,.tn-chip,.foundation-chips a,.tn-zoom):hover {color:var(--accent);background:var(--tint)}
+}
+@media(max-width:37rem){
+  #tra-nhanh .tn-head {padding-bottom:.55rem;padding-top:calc(.5rem + env(safe-area-inset-top))}
+  #tra-nhanh .tn-form {margin-top:.35rem;gap:.42rem}
+  #tra-nhanh .tn-pane {scrollbar-gutter:auto}
+  #tra-nhanh .tn-selects select {font-size:.87rem}
+  #tra-nhanh .tn-search input::placeholder {font-size:.86rem}
+  #tra-nhanh .tn-status {margin-top:.4rem}
+}
+@media(prefers-reduced-motion:no-preference){
+  #tra-nhanh[open] {animation:tn-show .18s ease-out}
+  @keyframes tn-show {from{opacity:.2;transform:translateX(2rem)}to{opacity:1;transform:none}}
+}
+@media print{#tra-nhanh{display:none!important}}
+#tra-nhanh .tn-jump {display:inline-flex;align-items:center;min-height:2.8rem;padding-block:.55rem;margin-top:.5rem;font-weight:600}
+#tra-nhanh .foundation-draw {display:grid;grid-template-columns:1fr;gap:.8rem;margin-block:1rem}
+#tra-nhanh .foundation-draw>figure {padding:.8rem;border:1px solid var(--line);background:var(--leaf);border-radius:.4rem;margin:0}
+#tra-nhanh .foundation-draw figcaption {margin-top:0}
+#tra-nhanh .foundation-draw .lens-plate {display:block;padding:0}
+#tra-nhanh .foundation-draw .tn-graphic svg {max-width:none}
+#tra-nhanh .tn-entry .formula-card {padding-bottom:.25rem}
+#tra-nhanh .tn-entry .formula-card summary {min-height:1.9rem}
+#tra-nhanh .tn-entry .notebook-term summary {padding:.42rem .6rem}
+#tra-nhanh .tn-word strong {font-weight:600}
+#tra-nhanh :is(.tn-graphic,.tn-table):focus-visible{outline:2px solid var(--accent);outline-offset:1px}
