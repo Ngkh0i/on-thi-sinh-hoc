@@ -344,7 +344,7 @@
     const back=el("a","return-to-progress","Lưu và về Tiến độ môn");
     back.href="../on-lai.html#dang-on";main.append(back);
     scene(main,item); main.append(el("p","practice-question",item.q)); showHint(main,item);
-    const fs=el("fieldset","review-options");fs.append(el("legend","sr-practice","Chọn đáp án"));
+    const fs=el("fieldset","review-options");fs.dataset.focusItem=item.id;fs.dataset.focusNotes=JSON.stringify(item.choiceNotes || []);fs.append(el("legend","sr-practice","Chọn đáp án"));
     const flag=el("input");flag.type="checkbox";flag.checked=s.flag;
     const label=el("label","practice-confidence");label.append(flag,document.createTextNode(" Muốn làm lại ở lượt sau"));
     function remember(x) {
@@ -429,21 +429,22 @@
     const item=queue[at], picked=saved.answers[item.id]||{};
     const main=shell("Thi thử trắc nghiệm",data.title+" · "+(at+1)+"/"+queue.length);
     scene(main,item);main.append(el("p","practice-question",item.q));
-    const fs=el("fieldset","review-options");fs.append(el("legend","sr-practice","Chọn một phương án"));
+    const fs=el("fieldset","review-options");fs.dataset.focusItem=item.id;fs.dataset.focusExam="1";fs.append(el("legend","sr-practice","Chọn một phương án"));
     const order=saved.orders[item.id]||mix(item.options.map((_,i)=>i));
     if(!saved.orders[item.id])change("exam-session",s=>{s.orders[item.id]=order;});
     const updateAnswer=(field,value)=>change("exam-session",s=>{s.answers[item.id]={...(s.answers[item.id]||{}),[field]:value};});
     const feedback=el("div","practice-feedback");feedback.setAttribute("aria-live","polite");
-    function gradeChoice(choice){
-      recordMC(item,choice,uncertain.checked,true,{exam:saved.attemptId});
-      window.studyDisplayAnswer(feedback,fs,choice,item.answer,item.why,item.choiceNotes);
-      const state=read(data.page,"exam-session");
-      status.textContent=Object.values(state.answers).filter(a=>Number.isInteger(a.choice)).length+"/"+queue.length+" câu đã chọn.";
-    }
     order.forEach((n,j)=>{
       const l=el("label","review-option"),r=el("input");r.type="radio";r.name="exam-answer";r.value=n;
       r.checked=picked.choice===n;
-      r.addEventListener("change",()=>{updateAnswer("choice",n);gradeChoice(n);refresh();});
+      r.disabled=Number.isInteger(picked.choice);
+      r.addEventListener("change",()=>{
+        if(Number.isInteger(read(data.page,"exam-session").answers[item.id]?.choice))return;
+        updateAnswer("choice",n);
+        fs.querySelectorAll('input[type="radio"]').forEach(input=>{input.disabled=true;});
+        const state=read(data.page,"exam-session");
+        status.textContent=Object.values(state.answers).filter(a=>Number.isInteger(a.choice)).length+"/"+queue.length+" câu đã chọn.";
+      });
       l.append(r,el("span","","ABCD"[j]+". "+item.options[n]));fs.append(l);
     });
     const uncertain=el("input");uncertain.type="checkbox";uncertain.checked=!!picked.unsure;
@@ -465,8 +466,8 @@
     },true));
     const answered=Object.values(saved.answers).filter(a=>Number.isInteger(a.choice)).length;
     status.textContent=answered+"/"+queue.length+" câu đã chọn.";
-    main.append(el("p","meta","Điểm thi dùng lựa chọn đầu tiên của mỗi câu. Bạn có thể đánh dấu để ôn lại cả sau khi xem lời giải."),flag,fs,feedback,nav,status);
-    if(Number.isInteger(picked.choice)) gradeChoice(picked.choice);
+    main.append(el("p","meta","Lựa chọn đầu tiên được ghi vào bài thi. Bạn có thể ghim hai ý để cân nhắc trước khi chọn. Lời giải mở sau khi nộp đề."),flag,fs,feedback,nav,status);
+
   }
   function examResults(answers,correct,submitted){
       const out=shell("Kết quả thi thử",data.title);
@@ -503,6 +504,11 @@
         const label=el("label","practice-confidence");label.append(flag,document.createTextNode(" Muốn làm lại câu "+(index+1)));
         d.append(label);
         scene(d,i);d.append(el("p","practice-question",i.q),el("p","","Bạn chọn: "+i.options[a.choice]),el("p","","Đáp án: "+i.options[i.answer]),el("p","practice-prose",i.why));
+        const comparison=el("div","focus-result-anchor");
+        comparison.dataset.focusItem=i.id;
+        comparison.dataset.focusResult=JSON.stringify(i.options);
+        comparison.dataset.focusNotes=JSON.stringify(i.choiceNotes || []);
+        d.append(comparison);
         window.studyChoicePanel?.(d,i.options,i.answer,a.choice,i.choiceNotes,i.options.map((_,n)=>n));
         window.studyDiagnostic?.(d,i.id);
         out.append(d);
@@ -510,7 +516,7 @@
       out.append(action("Về đề thi",()=>dialog.close()));refresh();
   }
   function chooseAnswer(main,item){
-    const fs=el("fieldset","review-options");fs.append(el("legend","sr-practice","Chọn một phương án"));
+    const fs=el("fieldset","review-options");fs.dataset.focusItem=item.id;fs.dataset.focusNotes=JSON.stringify(item.choiceNotes || []);fs.append(el("legend","sr-practice","Chọn một phương án"));
     for(const [index,n] of mix(item.options.map((_,i)=>i)).entries()){
       const label=el("label","review-option");const input=el("input");input.type="radio";input.name="current-answer";input.value=n;
       label.append(input,el("span","","ABCD"[index]+". "+item.options[n]));fs.append(label);
