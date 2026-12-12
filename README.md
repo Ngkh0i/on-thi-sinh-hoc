@@ -2,6 +2,13 @@
 
 [Mở trang học trực tuyến](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/) hoặc [xem ngay bài thẩm thấu](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?xem=vn03).
 
+## Nhớ bằng câu chuyện và hình
+
+- [Hai cánh cổng ở phố Đường](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?chuyen=shpt-ch-03) kể về hai cách điều hòa gene. Chọn **Kể tiếp** rồi **Ghép vai** để nối nhân vật với vai trò sinh học. Nút nghe kể chỉ xuất hiện khi trình duyệt có giọng tiếng Việt trên thiết bị.
+- [Chu trình Krebs](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?vong=krebs) cho phép dừng, tua, phóng to và tự xếp bước. Với [lac và trp](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?vong=lac-trp), hãy đổi từng điều kiện. Hai tuyến có thể cùng tồn tại được luyện bằng cách nhận diện trạng thái.
+- [Ôn năm ý](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?the=hom-nay) ưu tiên thẻ đến hẹn và ý trọng tâm. Tự nói câu trả lời trước khi lật thẻ. Thẻ chưa nhớ được hẹn lại sau 10 phút. Nếu tự đánh giá đã nhớ ở các lượt liên tiếp, thời gian chờ tăng từ 1 đến 3, 7 rồi 14 ngày. Ôn lại riêng một thẻ từ đúng tiểu mục. Lịch thẻ được lưu trên trình duyệt, tách khỏi điểm thi thử.
+- Nút **Tìm bài** trong khung học mở mục lục có thể tìm không dấu gồm 34 chuyện, 15 hoạt ảnh, 73 hoạt động từng bước và 212 thẻ. Từ một kết quả có thể đọc bài hoặc mở phần tra cứu tương ứng.
+
 ## Ôn nhanh
 
 Mỗi chương có một bài ngắn gồm ba cảnh và một câu vận dụng. Chạm vào hình để tạm dừng, chọn một đoạn trên thanh thời gian để xem kỹ, vuốt ngang để đổi cảnh hoặc vuốt lên trên hình để chuyển bài. Trên máy tính, dùng phím mũi tên trái và phải để đổi cảnh, lên và xuống để đổi bài, phím 1, 2 hoặc 3 để chọn đáp án.

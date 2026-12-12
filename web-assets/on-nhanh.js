@@ -175,7 +175,8 @@ async function show(next){
   const anchor=window.SinhMoc[id], lab=labList.find(l=>l[3]===id),links=node('.sn-links');
   links.innerHTML=`<button class="sn-note">${icon('book')} Tra nhanh</button>
   ${lab?'<button class="sn-lab">'+icon('play')+' Mô phỏng</button>':''}
-  <a href="${addr(s,id,anchor)}">Đọc bài</a><a href="${addr(s,id,anchor+'-trac-nghiem')}">Luyện thêm</a>`;
+  <button class="sn-to-story" data-mn="chuyen" data-lesson="${id}">Chuyện kể</button><a href="${addr(s,id,anchor)}">Đọc bài</a><a href="${addr(s,id,anchor+'-trac-nghiem')}">Luyện thêm</a>`;
+  node('.sn-to-story').onclick=stop;
   node('.sn-note').onclick=()=>{stop();reference(anchor+'-chot',s)};
   if(lab)node('.sn-lab').onclick=()=>{stop();openLab(lab[1])};
 
@@ -258,13 +259,13 @@ reduce.addEventListener('change',()=>{if(reduce.matches&&p&&q)seek(frame)});
 // One Back action returns to the reader, even after swiping across several courses.
 window.addEventListener('popstate',()=>{
  const item=new URLSearchParams(location.search).get('xem');
- if(p?.open&&!item){
+ if(p?.open&&!item&&!document.querySelector('.mn-dialog[open]')&&!['chuyen','vong','the'].some(k=>new URLSearchParams(location.search).has(k))){
    for(const child of document.querySelectorAll('dialog[open].bh-dialog,#tra-nhanh[open]'))child.close();
    p.close();
  }else if(!p&&byId.has(item))open('',item);
 });
 document.addEventListener('click',e=>{
- if(!p?.open||e.defaultPrevented||e.button!==0||e.altKey||e.ctrlKey||e.shiftKey||e.metaKey)return;
+ if(!p?.open||document.querySelector('.mn-dialog[open]')||e.defaultPrevented||e.button!==0||e.altKey||e.ctrlKey||e.shiftKey||e.metaKey)return;
  const a=e.target.closest('dialog a[href]');
  if(!a||a.target==='_blank'||!a.pathname?.includes('/chuong/'))return;
  // Going to a lesson replaces the temporary player entry, leaving its launching page intact.

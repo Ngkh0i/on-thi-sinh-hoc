@@ -38,7 +38,7 @@ function load(k){try{return JSON.parse(localStorage.getItem(keep+k))||ram[k]||{}
 function save(k,v){ram[k]=v;try{localStorage.setItem(keep+k,JSON.stringify(v));return true}catch{return false}}
 const resources={};
 function js(name){return resources[name]??=new Promise((ok,fail)=>{
- const tag=el('script');tag.src=new URL(name+'.js',assets);tag.onload=ok;tag.onerror=()=>{delete resources[name];fail()};document.head.append(tag);
+ const tag=el('script');tag.src=new URL(name+'.js'+(name==='on-nhanh'?'?v=3':''),assets);tag.onload=ok;tag.onerror=()=>{delete resources[name];fail()};document.head.append(tag);
 })}
 function dialog(name,cls=''){
  const box=el('dialog','bh-dialog '+cls,`<header class="bh-bar"><strong></strong><button type="button" aria-label="Đóng" class="bh-close">${icon('close')}</button></header><div class="bh-body"></div>`);
@@ -347,7 +347,10 @@ function start(){
 
  if($('.front-home,.bh-course')||chapter){
    const style=el('link');style.rel='stylesheet';style.href=new URL('on-nhanh.css',assets);document.head.append(style);
-   js('on-nhanh').then(()=>window.SinhReel({catalog,slug,code,js,reference,addr,zoom,labList,openLab,names,load,save,icon}));
+   const shared={catalog,slug,code,js,reference,addr,zoom,labList,openLab,names,load,save,icon};
+   const memoryStyle=el('link');memoryStyle.rel='stylesheet';memoryStyle.href=new URL('ghi-nho.css',assets);document.head.append(memoryStyle);
+   js('ghi-nho').then(()=>window.HocNho(shared));
+   js('on-nhanh').then(()=>window.SinhReel(shared));
  }
 }
 if(document.readyState==='complete')start();

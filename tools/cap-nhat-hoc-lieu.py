@@ -110,5 +110,18 @@ desk.write_bytes(updated.encode('utf-8'))
 
 (root/'web-assets/tra-nhanh-data.js').write_bytes(new_data.replace('\n','\r\n').encode('utf8'))
 
+from pathlib import Path
+from lxml import html
+import json,urllib.parse as u
 
+# Maintain links between the three learning modes and the step-by-step activities.
+dom=html.fromstring((root/'index.html').read_text(encoding='utf-8'))
+rows=[]
+for a in dom.xpath('//*[@data-lib-item]/a'):
+ url=u.urlsplit(a.get('href'))
+ path=root/url.path
+ assert 'id="'+url.fragment+'"' in path.read_text(encoding='utf8')
+ rows.append([path.stem,url.fragment,a.text_content().strip()])
+assert len(rows)==73
+(root/'web-assets/muc-qua-trinh.js').write_bytes(('window.MucQuaTrinh='+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+';\n').encode())
 
