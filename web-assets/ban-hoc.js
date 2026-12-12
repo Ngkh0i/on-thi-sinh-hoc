@@ -345,6 +345,10 @@ function start(){
     }
  }
 
+ if($('.front-home,.bh-course')||chapter){
+   const style=el('link');style.rel='stylesheet';style.href=new URL('on-nhanh.css',assets);document.head.append(style);
+   js('on-nhanh').then(()=>window.SinhReel({catalog,slug,code,js,reference,addr,zoom,labList,openLab,names,load,save,icon}));
+ }
 }
 if(document.readyState==='complete')start();
 else {

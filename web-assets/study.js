@@ -70,6 +70,12 @@
         const boundary = narrow.matches
           ? Math.min(innerHeight * .45, layout.querySelector(".reader-rail").getBoundingClientRect().bottom + 75)
           : Math.min(175, innerHeight * .25);
+        // In continuous mode a jump to the quiz passes every preceding heading.
+        const quiz = document.getElementById(location.hash.slice(1))?.closest(".chapter-assessment");
+        if (quiz?.getClientRects().length && quiz.getBoundingClientRect().top <= boundary + 48) {
+          present(0);
+          return;
+        }
         let index = 0;
         for (const [i, section] of sections.entries()) {
           if (!section.getClientRects().length) continue;
@@ -82,7 +88,7 @@
         const target = document.getElementById(location.hash.slice(1));
         const section = target?.closest(".chapter-subsection");
         if (section && sections.includes(section)) present(sections.indexOf(section) + 1);
-        else if (target?.closest(".chapter-assessment")) present(sections.length);
+        else if (target?.closest(".chapter-assessment")) present(0);
         else positionOnPage();
       }
       function setPanel(open) {

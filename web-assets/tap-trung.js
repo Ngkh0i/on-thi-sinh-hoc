@@ -57,6 +57,9 @@
   // Originals remain on the page. Give SVG definitions unique IDs in the reading lens.
   function picture(original){
     const copy=original.cloneNode(true), stamp='lens'+(++serial)+'-';
+    // These clones also appear inside answer buttons. Keep only the illustration.
+    all('.bh-zoom-btn',copy).forEach(control=>control.remove());
+    copy.removeAttribute('data-bh-bound');
     const list=[copy,...all('*',copy)], ids=new Map();
     list.forEach(el=>{if(el.id){ids.set(el.id,stamp+el.id);el.id=stamp+el.id;}});
     list.forEach(el=>{
@@ -390,7 +393,15 @@ function focusArt(code, initial = {}, onChange = () => {}) {
       document.body.append(lens);
       lens.addEventListener('close',()=>{
         const url=new URL(location.href);
-        if(url.searchParams.has('focus')){url.searchParams.delete('focus');url.searchParams.delete('revoir');url.hash=active==='case'?'hoc-tap-trung':active;history.replaceState(history.state,'',url);}
+        if(url.searchParams.has('focus')){
+          const oldURL=location.href;
+          url.searchParams.delete('focus');
+          url.searchParams.delete('revoir');
+          url.hash=active==='case'?'hoc-tap-trung':active;
+          history.replaceState(history.state,'',url);
+          // replaceState does not notify the section reader when a focus deep link closes.
+          window.dispatchEvent(new HashChangeEvent('hashchange',{oldURL,newURL:location.href}));
+        }
         trigger?.focus({preventScroll:true});renderShelf();
       });
     }

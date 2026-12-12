@@ -1,6 +1,12 @@
 # Ôn tập Sinh học
 
-Giải nén cả thư mục và mở [index.html](index.html) bằng Chrome, Edge, Firefox hoặc Safari phiên bản mới. Có thể học ngoại tuyến. Các nguồn tham khảo bên ngoài cần kết nối Internet.
+[Mở trang học trực tuyến](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/) hoặc [xem ngay bài thẩm thấu](https://ngkh0i.github.io/hoc-tin-sinh-hoc/sinh-hoc/?xem=vn03).
+
+## Ôn nhanh
+
+Mỗi chương có một bài ngắn gồm ba cảnh và một câu vận dụng. Chạm vào hình để tạm dừng, chọn một đoạn trên thanh thời gian để xem kỹ, vuốt ngang để đổi cảnh hoặc vuốt lên trên hình để chuyển bài. Trên máy tính, dùng phím mũi tên trái và phải để đổi cảnh, lên và xuống để đổi bài, phím 1, 2 hoặc 3 để chọn đáp án.
+
+Chọn **Cần ôn** để thử lại câu sai, **Đã lưu** để xem các bài đã đánh dấu. Mở **Tra nhanh** để đọc phần liên quan ngay bên cạnh hoặc **Luyện thêm** để làm câu hỏi trong chương. Có thể sao chép đường dẫn trên thanh địa chỉ để chia sẻ một bài cụ thể.
 
 ## Chọn cách học
 
@@ -16,4 +22,4 @@ Tiến độ và tùy chọn nằm trong trình duyệt. Bản ngoại tuyến v
 
 Bản tích hợp dựa trên học liệu web v1.0.36. Nhánh này độc lập với lịch phát hành tự động. Các trang bài học, đề thi, bảng tra và hình gốc được giữ để bảo toàn địa chỉ cũ.
 
-Sau khi cập nhật bài, chạy `python tools/cap-nhat-hoc-lieu.py` ở thư mục gốc với Python 3 và lxml. Công cụ cập nhật mục lục và dữ liệu tra cứu cục bộ. Kiểm tra lại đích đến của chín mô phỏng nếu đổi mã hoặc thứ tự tiểu mục. Cả ba môn dùng chung giao diện trong `web-assets/ban-hoc.js` và `web-assets/ban-hoc.css`.
+Sau khi cập nhật bài, chạy `python tools/cap-nhat-hoc-lieu.py` ở thư mục gốc với Python 3 và lxml. Sau đó chạy `python tools/tao-canh.py` để tạo lại hình và liên kết cho các bài ngắn. Công cụ đầu tiên cập nhật mục lục và dữ liệu tra cứu cục bộ. Kiểm tra lại đích đến của chín mô phỏng nếu đổi mã hoặc thứ tự tiểu mục. Cả ba môn dùng chung giao diện trong `web-assets/ban-hoc.js` và `web-assets/ban-hoc.css`.
