@@ -23,6 +23,10 @@
     const test = by(item, "[data-answer]");
     const choices = all(test, "[data-choice]");
     const answer = Number(test.dataset.answer);
+    const notes = JSON.parse(test.dataset.processNotes || "[]");
+    const labels = choices.map(b => b.textContent.trim().replace(/^[A-Z]\.\s*/, ""));
+    const order = labels.map((_, i) => i);
+    let displayed = -1;
     let choice = Number.isInteger(old.choice) && choices[old.choice] ? old.choice : null;
     const back = by(item, "[data-prev]");
     const next = by(item, "[data-next]");
@@ -37,7 +41,18 @@
       by(item, "[data-state]").textContent = passed ? "Đã hoàn thành" : viewed.size ? "Đã xem " + viewed.size + "/" + steps.length : "";
       choices.forEach((button,i) => button.setAttribute("aria-pressed",String(i === choice)));
       const attempted = choice !== null;
-      feedback.textContent = attempted ? (choice === answer ? "Đúng. " : "Chưa đúng. ") + by(test,".process-key p").textContent : "";
+      if (displayed !== choice) {
+        displayed = choice;
+        const panel = typeof window.studyChoicePanel === "function" && notes.length === labels.length;
+        if (attempted && panel) {
+          feedback.textContent = choice === answer ? "Bạn đã chọn đúng." :
+            "Chưa đúng. Đáp án " + String.fromCharCode(65 + answer) + ". " + labels[answer];
+          window.studyChoicePanel(feedback, labels, answer, choice, notes, order);
+        } else {
+          feedback.textContent = attempted ? (choice === answer ? "Đúng. " : "Chưa đúng. ") +
+            (notes[choice] || by(test,".process-key p").textContent) : "";
+        }
+      }
       by(test,".process-key").hidden = true;
       save(key,{index,viewed:[...viewed],choice});
     }
