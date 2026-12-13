@@ -47,7 +47,7 @@
       const resume=node('a',u.phase==='done'?'Mở lại bài':'Tiếp tục từ chỗ đã dừng');resume.href=a.href;row.append(resume);
       if(full && (u.flag||u.evidence===0||u.transfer===0||u.transfer===1||u.evidence===1)){
         const revisit=new URL(a.href);revisit.searchParams.set('revoir',u.evidence<2 || u.transfer==null?'evidence':'transfer');
-        const retry=node('a','Reprendre le point à revoir');retry.href=revisit.href;row.append(retry);
+        const retry=node('a','Làm lại bước còn vướng');retry.href=revisit.href;row.append(retry);
       }
       dest.append(row);
     }
@@ -75,7 +75,8 @@
     const finalItems=new Map((final?.items||[]).map(q=>[q.id,q]));
     function mount(field){
       if(known.has(field))return;
-      const opts=field.dataset.focusResult?JSON.parse(field.dataset.focusResult).map((text,i)=>({text,i})):all('.option, .review-option, .final-choice',field).map(label=>({
+      const displayOptions=field.dataset.focusResult?JSON.parse(field.dataset.focusResult):null;
+      const opts=displayOptions?(field.dataset.focusOrder?JSON.parse(field.dataset.focusOrder):displayOptions.map((_,i)=>i)).map(i=>({text:displayOptions[i],i})):all('.option, .review-option, .final-choice',field).map(label=>({
         text:label.textContent.trim().replace(/^[A-F]\.\s*/,''),i:Number(one('input',label)?.value)}));
       if(opts.length<2)return;
       known.add(field);
@@ -91,7 +92,8 @@
       }
       function permitted(){
         if(field.dataset.focusExam)return false;
-        if(final?.exam)return !!one('.final-feedback li',field);
+        if(record)return !!one('.final-feedback li',field);
+        if(field.querySelector('[name="loop-answer"]'))return !!field.closest('.practice-body')?.querySelector('.answer-verdict');
         return true;
       }
       function draw(){
@@ -102,8 +104,25 @@
           if(explain&&permitted()&&notes()[opts[j].i])box.append(node('p',notes()[opts[j].i],'focus-why'));cols.append(box);});
         display.append(cols);
         if(pair.length!==2)return;
+        // Only mark a compact difference when two options share enough wording.
+        const ps=all(':scope > div > p:first-of-type',cols);
+        if(ps.length===2){
+          const [a,b]=ps.map(p=>p.textContent.trim().split(/\s+/));
+          let left=0,right=0,n=Math.min(a.length,b.length);
+          while(left<n&&a[left]===b[left])left++;
+          while(right<n-left&&a[a.length-1-right]===b[b.length-1-right])right++;
+          if(left+right>=Math.max(1,Math.ceil(Math.max(a.length,b.length)*.42))){
+            [a,b].forEach((words,i)=>{
+              const length=words.length-left-right;
+              if(length<1||length>8)return;
+              const mark=node('mark',words.slice(left,left+length).join(' '),'bio-distinct');
+              ps[i].replaceChildren(words.slice(0,left).join(' ')+(left?' ':''),mark,(right?' ':'')+words.slice(left+length).join(' '));
+            });
+          }
+        }
+
         if(!permitted())display.append(node('small','Bạn có thể so hai ý trong lúc làm đề. Lời giải mở sau khi nộp.'));
-        else if(notes().length && !explain)display.append(button('Xem lý do của hai ý',()=>{explain=true;draw();}));
+        else if(notes().length && !explain)display.append(button('Xem lý do của hai ý',()=>{explain=true;const body=field.closest('.practice-body');if(body)body.dataset.hintUsed='1';draw();}));
         else if(!notes().length)display.append(node('small','Chi tiết nào trong đề ủng hộ từng ý? Đối chiếu lời giải của câu sau khi trả lời.'));
       }
       wrap.addEventListener('toggle',()=>{
@@ -119,13 +138,14 @@
       });
       // Keep these controls outside the answer field. They must never submit a choice.
       field.after(wrap);
-      if(record&&final.exam){
+      if(record){
         const fb=one('.final-feedback',field);
         if(fb)new MutationObserver(()=>{if(wrap.open&&display)draw();}).observe(fb,{childList:true});
         new MutationObserver(()=>{wrap.hidden=field.hidden;}).observe(field,{attributes:true,attributeFilter:['hidden']});
         wrap.hidden=field.hidden;
-      }else if(record){
-        new MutationObserver(()=>{wrap.hidden=field.hidden;}).observe(field,{attributes:true,attributeFilter:['hidden']});wrap.hidden=field.hidden;
+      }else if(field.querySelector('[name="loop-answer"]')){
+        const fb=field.closest('.practice-body')?.querySelector('.practice-feedback');
+        if(fb)new MutationObserver(()=>{if(wrap.open&&display)draw();}).observe(fb,{childList:true});
       }
     }
     const selector='fieldset.question,fieldset.review-options,fieldset[data-final-q],.focus-result-anchor';
@@ -551,4 +571,306 @@ function focusArt(code, initial = {}, onChange = () => {}) {
     }
     openLens(deep,null);
   }
+})();
+;
+;(() => {
+  'use strict';
+  // Work only with feedback that the exam has already made available.
+  // This module never reads answer keys and never changes a score or a queue.
+  const all=(root,query)=>Array.from(root.querySelectorAll(query));
+  const create=(tag,cls,text)=>{
+    const el=document.createElement(tag);el.className=cls;
+    if(text)el.textContent=text;return el;
+  };
+  function reviewMap(area,rows){
+    area.querySelector('.exam-jump')?.remove();
+    const due=rows.filter(row=>row.wrong || row.flag);
+    if(!due.length)return;
+    const map=create('nav','exam-jump');
+    map.setAttribute('aria-label','Đọc lại lời giải theo số câu');
+    for(const [group,title] of [[true,'Câu sai'],[false,'Đúng nhưng đã đánh dấu']]){
+      const set=due.filter(row=>row.wrong===group);
+      if(!set.length)continue;
+      const line=create('div',group?'exam-fix':'exam-flag');
+      line.append(create('b','',title));
+      for(const row of set){
+        const b=create('button','',row.number);
+        b.type='button';b.setAttribute('aria-label','Xem câu '+row.number+' · '+title);
+        b.onclick=()=>{
+          const el=row.element;
+          if(el.matches('details'))el.open=true;
+          const heading=el.querySelector('summary,legend')||el;
+          heading.tabIndex=-1;heading.focus({preventScroll:true});
+          el.scrollIntoView({block:'start'});
+        };
+        line.append(b);
+      }
+      map.append(line);
+    }
+    if(area.matches('.practice-body'))area.querySelector('.exam-answer-detail')?.before(map);
+    else area.querySelector('[data-final-message]')?.after(map);
+  }
+  function history(area){
+    const refresh=()=>reviewMap(area,all(area,'details[data-exam-number]').map(el=>({
+      element:el,number:el.dataset.examNumber,wrong:el.dataset.examWrong==='true',
+      flag:!!el.querySelector('.practice-confidence input:checked')
+    })));
+    refresh();
+    area.addEventListener('change',e=>{if(e.target.closest('.practice-confidence'))refresh();});
+  }
+  function sheet(root){
+    const rows=[];
+    for(const field of all(root,'[data-final-q]')){
+      const labels=all(field,'.final-choice');
+      for(const l of labels)l.removeAttribute('data-exam-state');
+      if(field.hidden)continue;
+      const box=field.querySelector('.final-feedback');
+      const notes=all(box,'li');
+      if(!notes.length)continue;
+      const over=[],miss=[],order=[];
+      for(const [i,label] of labels.entries()){
+        const chosen=!!label.querySelector('input:checked'),right=label.classList.contains('final-right');
+        const letter=String.fromCharCode(65+i);
+        if(chosen && !right)over.push(letter);
+        if(!chosen && right)miss.push(letter);
+        const tag=right ? (chosen?'Đã chọn đúng':'Còn thiếu') : (chosen?'Chọn dư':'');
+        if(tag)label.dataset.examState=tag;
+        const li=notes[i];
+        if(!li)continue;
+        const level=chosen!==right?0:chosen?1:2;
+        if(level===0)li.classList.add('exam-pivot');
+        li.firstElementChild.textContent=letter+' · '+(right?(chosen?'Đã chọn đúng. ':'Còn thiếu. '):(chosen?'Cần loại. ':'Loại. '));
+        order.push({li,level});
+      }
+      const wrong=!!(over.length||miss.length);
+      const number=field.id.match(/\d+$/)?.[0]||field.dataset.finalQ;
+      if(wrong){
+        const parts=[];
+        if(over.length)parts.push('Chọn dư '+over.join(', '));
+        if(miss.length)parts.push('còn thiếu '+miss.join(', '));
+        box.querySelector('strong').textContent=over.length===1 && miss.length===1 && labels.some(l=>l.querySelector('[type=radio]')) ?
+          'Bạn chọn '+over[0]+' · Đáp án đúng là '+miss[0]+'.' : parts.join(' · ')+'.';
+        const ul=box.querySelector('ul');
+        for(const {li} of order.sort((a,b)=>a.level-b.level))ul.append(li);
+      }
+      rows.push({element:field,number,wrong,flag:!!field.querySelector('[data-flag]:checked')});
+    }
+    const area=root.querySelector('.final-submit');
+    if(area)reviewMap(area,root.querySelector('[data-final-submit]')?.hidden?rows:[]);
+  }
+  window.bioExamGuide={history,sheet};
+  const root=document.querySelector('.final-sheet');
+  if(root)sheet(root);
+})();
+
+;
+;(() => {
+  'use strict';
+  // Read-only study bridges. The original quiz handlers remain the only score writers.
+  const packet = document.getElementById('review-packet');
+  if (!packet || !document.querySelector('.chapter-subsection')) return;
+  const items = new Map(JSON.parse(packet.textContent).items.filter(x=>x.type==='mini').map(x=>[x.id,x]));
+  if(!items.size)return;
+  const all = (el,sel)=>Array.from(el.querySelectorAll(sel));
+  const make = (tag,cls,txt='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=txt;return el;};
+  const plain = n=>{
+    if(!n)return '';
+    const c=n.cloneNode(true);
+    all(c,'.english-note,button,summary,svg,.visually-hidden,.sr-only').forEach(x=>x.remove());
+    return c.textContent.replace(/\s+/g,' ').replace(/ +([,.])/g,'$1').trim();
+  };
+  // Explicitly paired points only. Never treat two different labels as the same condition.
+  function pairPoints(frame){
+    const svg=frame.querySelector('.lens-plate svg'), note=frame.querySelector(':scope>p');
+    if(!svg || !note || !note.textContent.startsWith('Số liệu giả định. Theo thứ tự '))return;
+    const texts=all(svg,'text');
+    const atY=y=>texts.filter(t=>Number(t.getAttribute('y'))===y).map(t=>t.textContent.trim());
+    const columns=atY(34), unit=atY(16);
+    if(columns.length!==2 || unit.length!==1)return;
+    const points=all(svg,'ellipse').map(dot=>{
+      const x=dot.getAttribute('cx');
+      const stack=texts.filter(t=>t.getAttribute('x')===x);
+      const label=stack.filter(t=>Number(t.getAttribute('y'))>=126).map(t=>t.textContent.trim()).join(' ');
+      const value=stack.filter(t=>Number(t.getAttribute('y'))>34&&Number(t.getAttribute('y'))<126);
+      return {label,value:value.length===1?value[0].textContent.trim():'',group:[dot,...stack]};
+    });
+    if(points.length!==6 || points.some(p=>!p.label||!/^[−-]?\d+(?:[.,]\d+)?$/.test(p.value)))return;
+    const labels=points.slice(0,3).map(p=>p.label);
+    if(new Set(labels).size!==3 || labels.some((l,i)=>l!==points[i+3].label))return;
+    const order=labels.join(', ');
+    if(!note.textContent.includes('Theo thứ tự '+order+','))return;
+    const [before,after]=note.textContent.split(order);
+    if(!after || before+order+after!==note.textContent)return;
+    const buttons=[];
+    const readout=make('output','unit-pair-read');
+    readout.hidden=true;readout.setAttribute('aria-live','polite');
+    const paint=idx=>{
+      points.forEach((p,i)=>p.group.forEach(n=>n.classList.toggle('unit-point-lit',idx===i%3)));
+      buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(idx===i)));
+      readout.hidden=idx<0;
+      readout.textContent=idx<0?'':labels[idx]+' · '+unit[0]+' · '+columns[0]+' '+points[idx].value+'   /   '+columns[1]+' '+points[idx+3].value;
+    };
+    note.replaceChildren(before);
+    labels.forEach((l,i)=>{
+      const b=make('button','unit-tag',l);b.type='button';b.title='Đối chiếu '+l+' ở hai ô trên hình';
+      b.setAttribute('aria-pressed','false');buttons.push(b);
+      b.onclick=()=>paint(b.getAttribute('aria-pressed')==='true'?-1:i);
+      b.onkeydown=e=>{if(e.key==='Escape')paint(-1);};
+      for(const k of [i,i+3])for(const n of points[k].group){
+        n.classList.add('unit-point');n.addEventListener('click',()=>b.click());
+      }
+      if(i)note.append(', ');note.append(b);
+    });
+    note.append(after);note.after(readout);
+  }
+  document.querySelectorAll('.chapter-subsection [data-evidence-frame]').forEach(pairPoints);
+  // A one-line prediction, deliberately transient, with no effect on correctness.
+  for(const task of document.querySelectorAll('.chapter-subsection .evidence-task,.chapter-subsection .story-check')){
+    const choices=task.querySelector('.evidence-options,.story-answers');
+    const result=task.querySelector('[data-story-feedback]');
+    if(!choices || !result || result.textContent.trim() || task.querySelector('textarea'))continue;
+    const entry=make('label','unit-guess');
+    const label=make('span','','Dự đoán');
+    const draft=make('input','');
+    draft.type='text';draft.maxLength=220;draft.autocomplete='off';
+    draft.placeholder='Theo hình, tôi nghĩ… vì…';
+    draft.setAttribute('aria-label','Viết dự đoán trước khi chọn nếu muốn. Nháp chỉ ở trang đang mở.');
+    entry.append(label,draft);choices.before(entry);
+    draft.onkeydown=e=>{
+      if(e.key==='Enter'&&!e.isComposing){e.preventDefault();choices.querySelector('button')?.focus();}
+    };
+    function finishDraft(e){
+      if(!e.target.closest('[data-story-answer]'))return;
+      choices.removeEventListener('click',finishDraft);
+      if(!draft.value.trim()){entry.remove();return;}
+      entry.classList.add('unit-frozen');
+      entry.replaceChildren(make('strong','','Bạn dự đoán'),make('span','',draft.value.trim()));
+      result.before(entry);
+    }
+    choices.addEventListener('click',finishDraft);
+  }
+  // A matched quotation comes only from the current subsection. Require an exact shared phrase.
+  function findLine(section,item){
+    const sources=all(section,'.foundation-steps>li,.genetics-theory>p,.closing-note>p,.reading-leadin>p:first-child,.section-map>.map-caption,.foundation-trap');
+    const parts=t=>t.toLocaleLowerCase('vi').match(/[\p{L}\p{N}′]+/gu)||[];
+    const reference=parts(item.options[item.answer]+' · '+item.why);
+    const excluded=new Set('và vì như một khi nếu hoặc trong là của cho có thì không với này được phải các đó từ những thể chỉ bằng cùng cần về tới ở để hơn nhiều làm nên giữa sau trước vào dưới trên cách kết quả'.split(' '));
+    let best=null,top=0;
+    for(const source of sources){
+      const line=plain(source);
+      if(!line || line===item.why || line.length>530)continue;
+      const w=parts(line);
+      for(let i=0;i<w.length;i++)for(let j=0;j<reference.length;j++){
+        if(w[i]!==reference[j])continue;
+        let len=0,weight=0;
+        while(i+len<w.length && w[i+len]===reference[j+len]){
+          const token=w[i+len++];
+          if(!excluded.has(token) && token.length>=2 && /\p{L}/u.test(token))weight++;
+        }
+        if(weight>=2&&len>=2&&weight*10+len>top){best=line;top=weight*10+len;}
+      }
+    }
+    return best;
+  }
+  function connect(body){
+    const field=body.querySelector('.review-options[data-focus-item]:not([data-focus-exam])');
+    const item=items.get(field?.dataset.focusItem);
+    if(!item)return;
+    const box=body.querySelector('.practice-feedback'), checked=field.querySelector('input:checked');
+    if(!box || !box.children.length || !checked || box.querySelector('.unit-return'))return;
+    const right=Number(checked.value)===item.answer;
+    if(right && !body.querySelector('.practice-confidence input:checked'))return;
+    const section=document.getElementById(item.part);
+    if(!section?.matches('.chapter-subsection'))return;
+    const line=findLine(section,item);
+    const topic=plain(section.querySelector(':scope>h3')).replace(/^\d+\.\s*/,'');
+    const related=make('details','unit-return');
+    related.append(make('summary','',(line?'Đọc lại ý liên quan':'Nhìn lại sơ đồ tiểu mục')+' · '+topic));
+    if(line)related.append(make('p','unit-line',line));
+    const map=section.querySelector('.map-track'), caption=section.querySelector('.map-caption');
+    if(map){
+      const list=make('ol','unit-track'+(map.classList.contains('map-flow')?' unit-flow':''));
+      all(map,'.map-word').forEach(n=>list.append(make('li','',plain(n))));
+      if(list.children.length)related.append(list);
+    }
+    if(caption&&plain(caption)!==line)related.append(make('p','',plain(caption)));
+    const spot=box.querySelector('.follow-on,.meta,button.button');
+    if(spot)spot.before(related);else box.append(related);
+  }
+  // Limit observation to quiz dialogs. This also supports re-opening an unfinished round.
+  const seen=new WeakSet();
+  function attach(dialog){
+    if(seen.has(dialog))return;seen.add(dialog);
+    const sync=()=>{const body=dialog.querySelector('.practice-body');if(body)connect(body);};
+    new MutationObserver(sync).observe(dialog,{subtree:true,childList:true});sync();
+  }
+  document.querySelectorAll('dialog.review-dialog').forEach(attach);
+  new MutationObserver(events=>{
+    for(const e of events)for(const n of e.addedNodes)if(n.matches?.('dialog.review-dialog'))attach(n);
+  }).observe(document.body,{childList:true});
+})();
+
+;
+;(() => {
+  "use strict";
+  // Reuse the graded form, including its own listeners, scoring and saved draft.
+  if (!document.getElementById("review-packet")) return;
+  document.addEventListener("click", event => {
+    const reveal = event.target.closest?.(".review-dialog .practice-body > button");
+    if (!reveal?.disabled) return;
+    const body = reveal.parentElement;
+    const draft = body.querySelector(".practice-draft[readonly]");
+    const review = body.querySelector(".practice-feedback");
+    const labels = Array.from(review?.querySelectorAll("label.self-mark") || []);
+    const revise = review?.querySelector(".practice-revise textarea");
+    if (!draft || !labels.length || !revise || review.querySelector(".essay-compare")) return;
+    const criteriaTitle = labels[0].previousElementSibling;
+    const own = document.createElement("div");
+    own.className = "essay-own";
+    const heading = document.createElement("strong");
+    heading.textContent = "Bài bạn viết";
+    const sample = document.createElement("div");
+    sample.className = "essay-model";
+    sample.tabIndex = -1;
+    sample.setAttribute("role", "group");
+    sample.setAttribute("aria-label", "Đối chiếu với lời giải");
+    if (draft.nextElementSibling?.matches(".meta")) draft.nextElementSibling.hidden = true;
+    reveal.hidden = true;
+    own.append(heading, draft);
+    const pair = document.createElement("div");
+    pair.className = "essay-compare";
+    sample.append(...review.childNodes);
+    pair.append(own, sample);
+    review.append(pair);
+    const bar = document.createElement("div");
+    bar.className = "essay-marks";
+    const filter = document.createElement("button");
+    filter.type = "button";
+    criteriaTitle.before(bar);
+    bar.append(criteriaTitle, filter);
+    criteriaTitle.textContent = "Tích những ý đã có trong bài";
+    const boxes = labels.map(label => label.querySelector("input"));
+    let missingOnly = false;
+    function refresh(changed) {
+      const count = boxes.filter(box => !box.checked).length;
+      if (!count || count === boxes.length) missingOnly = false;
+      filter.disabled = !count || count === boxes.length;
+      filter.setAttribute("aria-pressed", String(missingOnly));
+      filter.textContent = !count ? "Đã đủ " + boxes.length + " ý" :
+        missingOnly ? "Hiện đủ " + boxes.length + " ý" : "Chỉ xem " + count + " ý chưa tích";
+      labels.forEach((row, index) => { row.hidden = missingOnly && boxes[index].checked; });
+      revise.placeholder = count ? "Chọn một ý chưa tích. Viết lại bằng lời của bạn và chỉ ra dữ kiện ủng hộ ý đó." :
+        "Dữ kiện nào thay đổi sẽ khiến bạn cần xem lại kết luận?";
+      if (changed && changed.closest("label").hidden) {
+        const next = boxes.find((box, i) => !box.checked && i > boxes.indexOf(changed));
+        (next || boxes.find(box => !box.checked) || revise).focus({ preventScroll: true });
+      }
+    }
+    filter.addEventListener("click", () => { missingOnly = !missingOnly; refresh(); });
+    boxes.forEach(box => box.addEventListener("change", () => refresh(box)));
+    refresh();
+    draft.style.height = Math.max(100, draft.scrollHeight + 4) + "px";
+    sample.focus({ preventScroll: true });
+    pair.scrollIntoView({block: "nearest"});
+  });
 })();

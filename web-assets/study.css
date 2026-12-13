@@ -920,3 +920,124 @@ a.term-link:hover,a.term-link:focus-visible {color:var(--accent);text-decoration
   .button:active {transform:translateY(1px)}
 }
 
+
+/* A common reading surface for lessons, practice, references and exams. */
+@media screen {
+  :root {
+    --bio-tone: var(--accent);
+    --bio-card: color-mix(in srgb, var(--paper) 94%, var(--ink));
+    --bio-leaf: color-mix(in srgb, var(--paper) 96%, var(--ink));
+    --bio-soft: color-mix(in srgb, var(--paper) 91%, var(--bio-tone));
+    --bio-rule: color-mix(in srgb, var(--line) 75%, var(--paper));
+    --bio-elevation: 0 3px 4px #3c211009, 0 12px 30px #3c21100a;
+  }
+  :root[data-bio-course="vi-sinh-vat"] { --bio-tone:color-mix(in srgb,#96651b 55%,var(--ink)) }
+  :root[data-bio-course="sinh-hoc-te-bao"] { --bio-tone:color-mix(in srgb,#14796d 54%,var(--ink)) }
+  :root[data-bio-course="sinh-hoc-phan-tu-di-truyen"] { --bio-tone:color-mix(in srgb,#515d8a 53%,var(--ink)) }
+  :root { scroll-padding-block-start:1rem }
+  body :is(a,button,summary,input,textarea,select):focus-visible { outline:2px solid var(--bio-tone); outline-offset:4px }
+  body :is(a,button,summary) { text-underline-offset:.22em }
+  body :is(h1,h2,h3,legend) { text-wrap:pretty }
+  body main.wrap :is(.hero,.review-overview,.reader-content,.reader-rail,.review-index-row,.front-home,.bank-group) { background-color:var(--paper) }
+  body .hero h1 .english-note,body .reader-content h3 .english-note { display:block; margin-top:.24rem; font:400 1.04rem/1.45 var(--body-face); letter-spacing:normal; color:var(--muted) }
+  body main.wrap > .hero,body .chapter-opening .hero { padding-block:1rem 1.4rem }
+  body main.wrap > .hero .meta,body main.wrap .chapter-opening .hero .meta { margin:0 0 .6rem; font-weight:700; color:var(--bio-tone); letter-spacing:.03em }
+  body main.wrap > .hero h1,body main.wrap .chapter-opening .hero h1 { font-size:clamp(2.12rem,3.25vw,3rem); line-height:1.13; letter-spacing:-.024em; text-wrap:balance; margin:.25rem 0 .8rem }
+  body main.wrap > .hero .lead { margin-bottom:.45rem; line-height:1.55; max-width:73ch }
+  body main .chapter-opening { padding:0 0 1.05rem; border-bottom:0; gap:clamp(1.5rem,4vw,4.4rem) }
+  body main .chapter-opening .hero { padding:.8rem 0 }
+  body main .chapter-opening .opening-figure { width:100%; max-width:29rem; padding:.8rem; border:1px solid var(--bio-rule); border-radius:.6rem; box-shadow:var(--bio-elevation); gap:.6rem }
+  body main .chapter-opening .opening-figure img { background:white; border-radius:.28rem; height:clamp(10rem,15vw,14rem) }
+  body main .chapter-opening .opening-figure > span { line-height:1.45; color:var(--bio-tone) }
+  body .bio-opening-question { display:block; position:relative; margin:1.2rem 0; color:var(--ink); border-inline-start:3px solid var(--bio-tone); padding:.1rem .95rem .2rem; font-weight:600; font-size:1.055rem; line-height:1.5; text-decoration:none; text-wrap:pretty }
+  .bio-opening-question span { display:block; font-size:.83rem; color:var(--bio-tone); font-weight:700; margin-bottom:.17rem }
+  .bio-opening-question:hover { text-decoration:underline; text-decoration-color:var(--bio-tone) }
+  body main .chapter-opening .bio-start { display:flex; gap:.6rem; flex-wrap:wrap; align-items:center }
+  body main .chapter-opening .bio-start p { margin:0; padding:0 }
+  body main .chapter-opening .bio-start .button { margin:0; font-size:.93rem; padding:.5rem .85rem }
+  body .front-home .front-spread { padding-block:clamp(1.5rem,3.1vw,3rem); background:var(--paper) }
+  body .front-home .front-copy h1 { letter-spacing:-.035em; line-height:1.01 }
+  body .front-home .front-copy p { max-width:43ch; line-height:1.55 }
+  .bio-resume { display:block; font-weight:650; margin:0 0 .4rem; color:var(--ink) }
+  body .front-home .front-specimen .bio-specimen { background:#fff;display:flex;align-items:center;justify-content:center }
+  body .front-home .bio-specimen img { width:100%;height:100%;object-fit:contain;padding:.5rem }
+  body .front-home .bio-specimen + figcaption a { flex:none }
+  body .front-home .front-course { border-top-width:3px; border-radius:0 0 .55rem .55rem; box-shadow:var(--bio-elevation) }
+  body main .hero .actions.bio-routes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.7rem; align-items:stretch; width:100%; margin:1.65rem 0 .2rem; padding:1.25rem 0; border-block:1px solid var(--line) }
+  .bio-route { min-width:0; padding-left:1.15rem; border-left:2px solid var(--bio-rule) }
+  .bio-route:first-child { border-color:var(--bio-tone) }
+  body .bio-route h2 { font:600 1.35rem/1.25 var(--heading-face); margin:0 0 .65rem; color:var(--ink) }
+  body main.wrap .bio-route a:is(.button,.bio-continue) { display:block; background:transparent; box-shadow:none; text-decoration:none; min-height:0; border:0; color:var(--accent); padding:.35rem 0; margin:0; font:500 .99rem/1.45 var(--body-face); text-align:left }
+  body main.wrap .bio-route a::after { content:" ↗"; font-weight:400; font-size:.88em }
+  body main.wrap .bio-route a:is(.bio-continue,.bio-paper) { color:var(--bio-tone); font-weight:700 }
+  body .bio-routes .bio-route a:hover { text-decoration:underline }
+  body .chapter-opening + .review-overview,body main .review-overview#on-lai { padding:1.1rem 1.3rem; margin:0 0 1.5rem; border:1px solid var(--bio-rule); border-left:3px solid var(--bio-tone); border-radius:0 .45rem .45rem 0; box-shadow:var(--bio-elevation) }
+  body .review-overview .review-meters { gap:1.6rem; margin:.85rem 0 }
+  body .review-overview .review-actions { margin-top:.9rem; gap:.55rem }
+  body .review-overview .review-actions .button { font-size:.94rem; margin:0; padding:.53rem .8rem }
+  body .review-overview .review-status:empty { display:none }
+  body main .chapter-subsection { padding-top:1.35rem; border-block-start:2px solid var(--bio-tone) }
+  body .reader-content .chapter-subsection > h3 { line-height:1.26; margin:0 0 1.1rem; color:var(--ink) }
+  body .reader-content .chapter-subsection > h3 .english-note { font-size:.96rem }
+  body main .reader-content .core-knowledge { border-inline-start:4px solid var(--bio-tone); background:var(--bio-soft); padding:1.15rem 1.4rem }
+  body .reader-content :is(.core-knowledge,.chapter-subsection) p { text-wrap:pretty; line-height:1.67 }
+  body .reader-rail a[aria-current] { text-decoration-thickness:2px; font-weight:650 }
+  body main .bank-group { margin-top:1.5rem; border-top:2px solid var(--bio-tone); padding-top:1.15rem }
+  body main .bank-group > h4:first-child { font:600 1.45rem/1.3 var(--heading-face); color:var(--bio-tone); margin:.25rem 0 1rem }
+  body :is(.bank-group,.chapter-assessment,.mock-paper) fieldset.question { margin:1.8rem 0 .35rem; padding:0; min-width:0 }
+  body fieldset.question legend { font-weight:650; color:var(--ink); line-height:1.56; margin-bottom:.65rem }
+  body fieldset.question .question-code { font-weight:700; color:var(--bio-tone); font-variant-numeric:tabular-nums }
+  body fieldset.question .options { display:grid; gap:.36rem; justify-items:stretch }
+  body fieldset.question .options label.option { width:100%; max-width:100%; justify-self:stretch }
+  body fieldset.question .option,body .review-dialog label.review-option,body .final-choice { border-radius:.42rem; padding:.62rem .82rem; border:1px solid var(--bio-rule); line-height:1.5 }
+  body :is(fieldset.question .option,.review-dialog label.review-option,.final-choice):has(input:enabled):hover {
+    border-color:var(--bio-tone); background-color:var(--bio-soft); cursor:pointer }
+  body :is(fieldset.question .option,.review-dialog label.review-option,.final-choice):has(input:checked:enabled):not([class*="correct"],[class*="wrong"],[class*="right"],[class*="miss"]) { box-shadow:inset 3px 0 var(--bio-tone) }
+  body .focus-pair .bio-distinct { background:var(--bio-soft); color:var(--bio-tone); font-weight:700; box-shadow:0 1px 0 currentColor }
+  body .review-dialog[open] { width:min(92vw,52rem); padding:1.4rem 1.8rem 1.7rem; max-height:92vh; scrollbar-gutter:stable; border-radius:.8rem; box-shadow:0 22px 96px #1b100f47; border:1px solid var(--bio-rule); border-top:4px solid var(--bio-tone) }
+  body .review-dialog::backdrop { background:#241c19a6 }
+  body .review-dialog .practice-top { gap:1rem; margin-bottom:.8rem }
+  .practice-top .meta { max-width:80%; font-weight:600; line-height:1.4; font-variant-numeric:tabular-nums }
+  body .review-dialog h2#practice-title { font:600 1.6rem/1.24 var(--heading-face); margin:.6rem 0 1rem; color:var(--ink) }
+  body .review-dialog .practice-question { font-size:1.1rem; font-weight:650; line-height:1.53; text-wrap:pretty; margin:.8rem 0 }
+  body .review-dialog .practice-feedback:not(:empty) { margin-top:1rem; border-top:2px solid var(--bio-tone); padding-top:.85rem }
+  body .review-dialog .practice-confidence { line-height:1.45; margin:.65rem 0 }
+  body .review-dialog .practice-feedback > button { margin:.65rem .55rem 0 0 }
+  body .review-dialog .practice-confidence:has(input:checked) { font-weight:600; color:var(--bio-tone) }
+  .bio-summary { list-style:none; padding:0; margin:1.3rem 0 }
+  .bio-summary li { display:grid; grid-template-columns:7rem 1fr; padding:.7rem .45rem; border-top:1px solid var(--line); line-height:1.48; font-size:.95rem }
+  .bio-summary li.bio-revisit { background:var(--bio-soft); color:var(--bio-tone) }
+  .bio-summary li a { text-decoration:none; color:var(--ink) }
+  .bio-summary li a:hover { text-decoration:underline }
+  body .bio-row { background:none; color:var(--bio-tone); font:inherit; font-weight:650; border:0; padding:.25em 0; text-underline-offset:.2em; cursor:pointer; text-decoration:underline dotted }
+  body .bio-row[aria-pressed=true] { text-decoration:underline solid 2px }
+  body table[data-bio-compare] td.bio-delta { background:var(--bio-soft); font-weight:650; box-shadow:inset 0 -2px var(--bio-tone) }
+  body table[data-bio-compare] .bio-compare-hint { display:block; color:var(--muted); text-align:left; font:500 .84rem/1.45 var(--body-face); padding:.2rem 0 .36rem }
+  .bio-papers .bio-assessment-stats { margin-block:1.7rem; border-top:1px solid var(--line); padding-top:.5rem }
+  body .bio-papers #de-cuoi-ky { margin:.8rem 0 1rem; border-top:0 }
+  body .bio-papers #de-cuoi-ky > h2 { border-top:2px solid var(--bio-tone) }
+  body .bio-papers ol.mock-list { max-width:none; width:100% }
+  body .bio-papers ol.mock-list > li { display:grid; grid-template-columns:4rem 1fr auto; align-items:baseline }
+  .bio-test-progress { color:var(--muted); font-size:.85rem; font-variant-numeric:tabular-nums }
+  body .bio-papers :is(.final-section > h2,.mock-list + h2),body .bio-papers > h2 { font-size:1.55rem; margin:1.1rem 0 .55rem; line-height:1.24 }
+  body .bio-papers .final-links li { border-color:var(--bio-tone); padding:.8rem 1rem; box-shadow:var(--bio-elevation) }
+  body .bio-papers .final-links a,body .bio-papers .mock-list a { font-weight:650; text-decoration:none; line-height:1.43 }
+  body .bio-papers .final-links a:hover,body .bio-papers .mock-list a:hover { text-decoration:underline }
+  body .bio-papers .mock-list li { padding:.5rem .3rem; line-height:1.45 }
+  body .review-index-row { padding:.8rem 0; border-top:1px solid var(--line) }
+}
+@media screen and (min-width:1150px) {
+  body .review-dialog[open]:has(.practice-body > .review-scene):not(:has(.exam-answer-detail)) { width:min(92vw,79rem) }
+  body .review-dialog[open] .practice-body:has(> .review-scene):not(:has(.exam-answer-detail)) { display:grid; grid-template-columns:minmax(0,1.02fr) minmax(0,1fr); column-gap:1.85rem; align-items:start }
+  body .review-dialog[open] .practice-body:has(> .review-scene):not(:has(.exam-answer-detail)) > * { grid-column:2; min-width:0 }
+  body .review-dialog[open] .practice-body:has(> .review-scene):not(:has(.exam-answer-detail)) > .review-scene { position:sticky; top:0; grid-column:1; grid-row:1 / span 19; max-height:73vh; overflow:auto; padding:0 1.1rem 0 0; border-right:1px solid var(--line); margin:0; font-size:.96rem }
+  body .review-dialog .review-scene > :first-child { margin-top:0 }
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  body .bio-route a,body .review-option,body fieldset.question .option,body .opening-figure { transition:border-color .15s,background-color .15s,box-shadow .15s }
+  body .opening-figure:hover { border-color:var(--bio-tone) }
+}
+@media print {
+ .bio-row { border:none; padding:0; font:inherit; background:none }
+ .bio-compare-only,.bio-compare-hint { display:none }
+}

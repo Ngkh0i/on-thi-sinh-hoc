@@ -108,7 +108,69 @@
     const record=read(data.page,i.id);
     return record.tries && record.due<=Date.now();
   }
+    // Group the chapter's existing questions by the situation shown on the page.
+  const linkedButton=document.querySelector('[data-run="mix"]');
+  const sets=linkedButton ? Array.from(document.querySelectorAll('.bank-group'),(section,index)=>{
+    const list=Array.from(section.querySelectorAll('fieldset.question[id]'),f=>byAnchor.get(f.id)).filter(i=>i?.type==="mc");
+    const title=section.querySelector("h4")?.textContent.trim()||"Cụm "+(index+1);
+    return {list,title,index:index+1,signature:list.map(i=>i.id).join(".")};
+  }).filter(g=>g.list.length===5) : [];
+  const linkKey="cum-lien-ket-5";
+  let workingSet;
+  function pickSet(){
+    const state=read(data.page,linkKey);
+    const started=sets.find(g=>g.signature===state.signature);
+    if(started&&Number.isInteger(state.at)&&state.at>0&&state.at<5)return {group:started,state};
+    // Keep the shared evidence together. Rotate a just-finished set to avoid an immediate repeat.
+    const ranked=sets.map(group=>{
+      const records=group.list.map(i=>read(data.page,i.id));
+      const score=records.reduce((s,r)=>s+(!r.tries?1:r.due<=Date.now()?(r.right===false||r.unsure?36:6):0),0);
+      const time=Math.max(...records.map(r=>r.last||0));
+      return {group,score:score-(group===started&&state.at===5&&sets.length>1?200:0),time};
+    });
+    ranked.sort((a,b)=>b.score-a.score||a.time-b.time||a.group.index-b.group.index);
+    return {group:ranked[0].group,state:{}};
+  }
+  function linkedLabel(){
+    if(!sets.length)return;
+    const {group,state}=pickSet();
+    linkedButton.textContent=state.at?"Tiếp cụm "+group.index+" · đã làm "+state.at+"/5":"Luyện 5 câu · cụm "+group.index;
+    linkedButton.title=group.title;
+    linkedButton.setAttribute("aria-label",linkedButton.textContent+" · "+group.title.replace(/^Cụm\s+\d+\s*[·–:]\s*/i,""));
+  }
+  function resumeLinked(){
+    const state=read(data.page,linkKey);
+    if(workingSet.signature===state.signature && Number.isInteger(state.at)&&state.at>0&&state.at<5){
+      at=state.at;
+      misses=queue.slice(0,at).filter(i=>(state.misses||[]).includes(i.id));
+      rightCount=at-misses.length;
+    }
+  }
+  function saveLinked(position){
+    if(sessionType!=="linked")return;
+    change(linkKey,s=>{
+      s.signature=workingSet.signature;s.at=position;s.misses=misses.map(i=>i.id);s.time=Date.now();
+    });
+    const pending=position<queue.length;
+    document.dispatchEvent(new CustomEvent("bio:bookmark",{detail:{id:"on-lai",pending,
+      title:(pending?"Đã làm "+position+"/5 · ":"Đã hoàn thành · ")+workingSet.title}}));
+  }
+  function linkedReport(main){
+    const summary=el("ol","bio-summary");
+    queue.forEach((i,n)=>{
+      const row=el("li"), missed=misses.includes(i);
+      const a=el("a","",i.q);
+      a.href="#"+i.anchor;
+      a.addEventListener("click",()=>dialog.close());
+      row.append(el("strong","",(n+1)+(missed?" · Xem lại":" · Đúng")),a);
+      if(missed)row.className="bio-revisit";
+      summary.append(row);
+    });
+    main.append(summary);
+  }
+
   function refresh(){
+    linkedLabel();
     stats(panel,totals(data.page,types));
     const bankButton=document.querySelector("[data-chapter-loop]");
     if(bankButton){
@@ -128,7 +190,7 @@
         for(const h of [...submitted].reverse()){
           const label=dateText(h.at)+" · "+h.score+"/30";
           const questions=items.filter(i=>i.type==="mc");
-          if(questions.every(i=>Number.isInteger(h.answers?.[i.id]?.choice)))prior.append(action(label,()=>{begin(questions,"history",questions.length);examResults(h.answers,h.score,h.at);}));
+          if(questions.every(i=>Number.isInteger(h.answers?.[i.id]?.choice)))prior.append(action(label,()=>{begin(questions,"history",questions.length);examResults(h.answers,h.score,h.at,h.orders || (saved.finished && h.at===saved.lastDate ? saved.orders : null));}));
           else prior.append(el("p","meta",label+" · Từ bản đề trước"));
         }
         panel.append(prior);
@@ -233,8 +295,9 @@
   }
   function begin(list,mode,cap=5) {
     if(!list.length){notice.textContent="Chưa có câu cần ôn ở mục này. Bạn có thể chọn “Luyện 5 câu” để học tiếp.";return;}
-    queue=["exam","history","path","loop"].includes(mode)?list.slice():mix(list).sort((a,b)=>priority(a)-priority(b)).slice(0,cap);
+    queue=["exam","history","path","loop","linked"].includes(mode)?list.slice():mix(list).sort((a,b)=>priority(a)-priority(b)).slice(0,cap);
     at=0;misses=[];rightCount=0;sessionType=mode;
+    if(mode==="linked")resumeLinked();
     if(mode==="path"){
       const saved=pathState(list);
       if(saved.at>0 && saved.at<list.length){
@@ -254,7 +317,7 @@
   }
   function shell(heading,kicker) {
     dialog.replaceChildren();
-    const top=el("div","practice-top");top.append(el("span","meta",kicker),action(sessionType==="loop"?"Dừng và lưu":"Đóng",()=>dialog.close()));
+    const top=el("div","practice-top");top.append(el("span","meta",kicker),action(["loop","linked","path"].includes(sessionType)?"Dừng và lưu":"Đóng",()=>dialog.close()));
     const h=el("h2","",heading);h.id="practice-title";h.tabIndex=-1;
     dialog.append(top,h);
     const main=el("div","practice-body");dialog.append(main);dialog.scrollTop=0;h.focus();return main;
@@ -293,12 +356,13 @@
     if(at>=queue.length){
       const main=shell("Kết quả lượt ôn",data.title);
       main.append(el("p","",sessionType==="written"?"Đã đối chiếu "+queue.length+" bài viết.":"Đúng và chắc "+rightCount+"/"+queue.length+" câu."));
+      if(sessionType==="linked")linkedReport(main);
       if(misses.length)main.append(action("Thử lại "+misses.length+" câu còn vướng",()=>begin(misses.slice(),"mc",misses.length),true));
       else if(sessionType!=="written")main.append(el("p","meta","Lần nhớ lại đúng sau ít nhất 24 giờ sẽ được ghi riêng trên thanh tiến độ."));
       main.append(action("Về bài học",()=>dialog.close()));refresh();return;
     }
     const item=queue[at], written=!isTest(item.type);
-    const main=shell(written?(item.type==="recall"?"Tự nhớ kiến thức":"Tự luận và đối chiếu"):"Luyện trắc nghiệm",data.title+" · "+(at+1)+"/"+queue.length);
+    const main=shell(written?(item.type==="recall"?"Tự nhớ kiến thức":"Tự luận và đối chiếu"):sessionType==="linked"?workingSet.title:"Luyện trắc nghiệm",data.title+" · "+(at+1)+"/"+queue.length);
     if(sessionType==="path")main.append(el("p","meta",at<10?"Tự kiểm kiến thức · câu "+(at+1)+" trong 10 câu":"Nối kiến thức · câu "+(at-9)+" trong 3 câu"));
     scene(main,item);
     const question=el("p","practice-question",item.q);main.append(question);
@@ -399,6 +463,7 @@
     const info=el("details","genetics-theory");info.append(el("summary","",guide.items?.[item.id]?"Gợi ý cho câu này":"Gợi ý nền của tiểu mục"));
     info.append(el("p","",guide.items?.[item.id]?.hint || guide.hint),el("p","",guide.read));
     const figure=document.getElementById(item.part+"-hinh-on");if(figure)for(const child of figure.children)info.append(child.cloneNode(true));
+    info.addEventListener("toggle",()=>{if(info.open)main.dataset.hintUsed="1";});
     main.append(info);
   }
   function explainChoice(box,item,n){
@@ -460,16 +525,16 @@
       if(gap!==-1){navigate(gap);dialog.querySelector(".practice-body").prepend(el("p","review-storage","Hãy chọn phương án cho câu còn trống này trước khi nộp."));return;}
       if(state.finished)return;
       const now=Date.now(),correct=queue.filter(i=>state.answers[i.id].choice===i.answer).length;
-      change("exam-session",s=>{s.finished=true;s.lastScore=correct;s.lastDate=now;s.history=[...(s.history||[]),{at:now,score:correct,answers:{...s.answers}}].slice(-5);});
+      change("exam-session",s=>{s.finished=true;s.lastScore=correct;s.lastDate=now;s.history=[...(s.history||[]),{at:now,score:correct,answers:{...s.answers},orders:{...s.orders}}].slice(-5);});
       for(const i of queue){const a=state.answers[i.id];recordMC(i,a.choice,!!a.unsure,true,{exam:state.attemptId});}
-      examResults(state.answers,correct,now);
+      examResults(state.answers,correct,now,state.orders);
     },true));
     const answered=Object.values(saved.answers).filter(a=>Number.isInteger(a.choice)).length;
     status.textContent=answered+"/"+queue.length+" câu đã chọn.";
     main.append(el("p","meta","Lựa chọn đầu tiên được ghi vào bài thi. Bạn có thể ghim hai ý để cân nhắc trước khi chọn. Lời giải mở sau khi nộp đề."),flag,fs,feedback,nav,status);
 
   }
-  function examResults(answers,correct,submitted){
+  function examResults(answers,correct,submitted,orders){
       const out=shell("Kết quả thi thử",data.title);
       out.append(el("p","practice-question",correct+"/"+queue.length+" câu đúng."));
       const paper=queue.slice(), loopId="exam-loop:"+submitted, markId="exam-flags:"+submitted;
@@ -483,12 +548,20 @@
       function update(){
         const count=candidates().length, state=read(data.page,loopId);
         practice.disabled=!count;
-        practice.textContent=count?((state.pending?.length && !state.done)?"Tiếp tục ôn đến hết":"Ôn đến khi hết")+" · "+count+" câu đã chọn":"Đã đúng hết · có thể đánh dấu câu để ôn thêm";
+        const running=state.pending?.length && !state.done;
+        const remaining=running?new Set([...state.pending,...(state.again || [])]).size:count;
+        practice.textContent=count?(running?"Tiếp tục ôn · còn "+remaining:state.done?"Ôn lại từ đầu · "+count:"Ôn đến khi hết · "+count)+" câu":"Đã đúng hết · có thể đánh dấu câu để ôn thêm";
       }
       update();out.append(practice);
       queue.forEach((i,index)=>{
         const a=answers[i.id], d=el("details","exam-answer-detail");
-        d.append(el("summary","","Câu "+(index+1)+" · "+(a.choice===i.answer?"Đúng":"Chưa đúng")+(a.unsure?" · Còn phân vân":"")));
+        const savedOrder=orders?.[i.id], base=i.options.map((_,n)=>n);
+        const knownOrder=Array.isArray(savedOrder) && savedOrder.length===base.length && base.every(n=>savedOrder.includes(n));
+        const order=knownOrder?savedOrder:base;
+        const shown=n=>(knownOrder?String.fromCharCode(65+order.indexOf(n))+". ":"")+i.options[n];
+        d.dataset.examWrong=String(a.choice!==i.answer);
+        d.dataset.examNumber=String(index+1);
+        d.append(el("summary","","Câu "+(index+1)+" · "+(a.choice===i.answer?"Đúng":"Chưa đúng")+(a.unsure?" · Còn phân vân khi nộp":"")));
         const flag=el("input");flag.type="checkbox";flag.checked=isMarked(i);
         flag.onchange=()=>{
           change(markId,s=>{s[i.id]=flag.checked;});
@@ -503,16 +576,19 @@
         };
         const label=el("label","practice-confidence");label.append(flag,document.createTextNode(" Muốn làm lại câu "+(index+1)));
         d.append(label);
-        scene(d,i);d.append(el("p","practice-question",i.q),el("p","","Bạn chọn: "+i.options[a.choice]),el("p","","Đáp án: "+i.options[i.answer]),el("p","practice-prose",i.why));
+        scene(d,i);d.append(el("p","practice-question",i.q),el("p","exam-choice-line",a.choice===i.answer?"Bạn chọn đúng · "+shown(i.answer):"Bạn chọn · "+shown(a.choice)),...(a.choice===i.answer?[]:[el("p","exam-key-line","Đáp án · "+shown(i.answer))]),el("p","practice-prose",i.why));
         const comparison=el("div","focus-result-anchor");
         comparison.dataset.focusItem=i.id;
+        comparison.dataset.focusOrder=JSON.stringify(order);
+        if(!knownOrder && i.choiceNotes?.length)d.append(el("small","meta","Lượt cũ chưa lưu thứ tự. Các chữ cái bên dưới theo thứ tự gốc."));
         comparison.dataset.focusResult=JSON.stringify(i.options);
         comparison.dataset.focusNotes=JSON.stringify(i.choiceNotes || []);
         d.append(comparison);
-        window.studyChoicePanel?.(d,i.options,i.answer,a.choice,i.choiceNotes,i.options.map((_,n)=>n));
+        window.studyChoicePanel?.(d,i.options,i.answer,a.choice,i.choiceNotes,order);
         window.studyDiagnostic?.(d,i.id);
         out.append(d);
       });
+      window.bioExamGuide?.history(out);
       out.append(action("Về đề thi",()=>dialog.close()));refresh();
   }
   function chooseAnswer(main,item){
@@ -527,19 +603,20 @@
     fs.addEventListener("change",()=>{
       if(feedback.hasChildNodes())return;
       const selected=fs.querySelector("input:checked");
-      const value=Number(selected.value), right=value===item.answer, unsure=uncertain.checked;
+      const value=Number(selected.value), right=value===item.answer, assisted=!!(main.dataset.hintUsed||main.querySelector("details.genetics-theory[open],.focus-compare .focus-why")), unsure=uncertain.checked||assisted;
       const r=recordMC(item,value,unsure,true);
+      if(assisted)uncertain.checked=true;
       uncertain.disabled=true;
       if(right&&!unsure)rightCount++;else misses.push(item);
-      savePath(at+1);
+      savePath(at+1);saveLinked(at+1);
       window.studyDisplayAnswer(feedback,fs,value,item.answer,item.why,item.choiceNotes);
       explainChoice(feedback,item,value);
       window.studyDiagnostic?.(feedback,item.id);
-      feedback.append(el("p","meta",(!right||unsure)?"Câu này đã vào danh sách cần ôn.":"Lần ôn tiếp theo · "+dateText(r.due)+"."));
+      feedback.append(el("p","meta",(right&&assisted)?"Đúng sau khi xem gợi ý. Câu này được giữ lại để lần tới bạn tự giải.":(!right||unsure)?"Câu này đã vào danh sách cần ôn.":"Lần ôn tiếp theo · "+dateText(r.due)+"."));
       const seen=action("Đã đối chiếu lời giải",()=>{change(item.id,z=>{z.seen=Date.now()});seen.textContent="Đã ghi nhận";seen.disabled=true;refresh();});
       feedback.append(seen,action(at+1===queue.length?"Xem kết quả":"Câu tiếp theo",next,true));refresh();
     });
-    main.append(el("p","meta","Chọn đáp án để xem lời giải. Nếu còn phân vân, đánh dấu trước khi chọn."),confidence,fs,feedback);
+    main.append(el("p","meta","Chọn để xem lời giải. Đánh dấu trước nếu bạn chưa chắc."),confidence,fs,feedback);
   }
   function writeAnswer(main,item){
     let r=read(data.page,item.id);
@@ -588,6 +665,10 @@
     if(!button)return;
     notice.textContent="";
     if(button.dataset.loop){startLoop(units.get(button.dataset.loop).filter(i=>i.type==="mini"));return;}
+    if(button.dataset.run==="mix"&&sets.length){
+      workingSet=pickSet().group;
+      begin(workingSet.list,"linked",5);return;
+    }
     if(button.dataset.run==="exam"){launchExam();return;}
     if(button.dataset.repeatGroup){const group=document.getElementById(button.dataset.repeatGroup);const set=[...group.querySelectorAll("fieldset[id]")].map(f=>byAnchor.get(f.id)).filter(Boolean);begin(set,"mc",set.length);return;}
     if(button.dataset.pathMini || button.dataset.retryMini){
@@ -659,6 +740,12 @@
   window.addEventListener("hashchange",revealTheoryAnchor);revealTheoryAnchor();
   window.addEventListener("storage",refresh);window.addEventListener("pageshow",refresh);refresh();
   const request=new URLSearchParams(location.search);
+  if(request.get("on")==="cum" && sets.length){
+    const current=pickSet();
+    if(current.state.at){workingSet=current.group;begin(workingSet.list,"linked",5);}
+    const cleaned=new URL(location.href);cleaned.searchParams.delete("on");
+    try{history.replaceState(history.state,"",cleaned.href);}catch{}
+  }
   if(request.get("on")==="tiep-tuc") resumeSavedLoop(request.get("buoi"));
   if(request.get("on")==="den-hen")document.querySelector('[data-run="due"]')?.click();
 })();

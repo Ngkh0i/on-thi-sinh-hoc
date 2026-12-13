@@ -133,8 +133,9 @@
       }else if ((locked&&active.has(id))||(!s.first&&!exam&&s.checked[id]))showExplanation(field,item,picked);
     }
     for (const block of root.querySelectorAll('.final-case')) block.hidden=!block.querySelector('fieldset:not([hidden])');
-    for (const nav of root.querySelectorAll('.final-related')) nav.hidden = exam && !s.first;
+    for (const nav of root.querySelectorAll('.final-related')) nav.hidden = inRound() || (exam && !s.first);
     summary();
+    window.bioExamGuide?.sheet(root);
   }
   function need(field,item) {
     const box=field.querySelector('.final-feedback');
