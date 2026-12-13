@@ -43,6 +43,20 @@
     for(let i=copy.length-1;i>0;i--) { const j=Math.floor(Math.random()*(i+1)); [copy[i],copy[j]]=[copy[j],copy[i]]; }
     return copy;
   }
+  // In a worked explanation A–D can be choice labels, sample names or gene symbols.
+  // Keep the original order for these questions. Never rewrite the science by replacing letters.
+  function labelled(item){
+    return [item.why,...(item.choiceNotes||[])].some(s=>/(^|[^\p{L}\p{N}])([ABCD])(?=$|[^\p{L}\p{N}])/u.test(s||""));
+  }
+  function optionOrder(item){
+    const base=item.options.map((_,i)=>i);
+    return labelled(item)?base:mix(base);
+  }
+  function originalOrder(item,order){
+    if(!labelled(item)||!order?.some((v,i)=>v!==i))return "";
+    return "Nếu lời giải nhắc chữ cái của phương án, đối chiếu thứ tự gốc với lượt này · "+
+      order.map((_,i)=>String.fromCharCode(65+i)+" → "+String.fromCharCode(65+order.indexOf(i))).join(" · ");
+  }
   function isTest(t) {return t==="mc" || t==="mini";}
   function totals(page,types) {
     const t={n:0,done:0,secure:0,due:0,essays:0,written:0,writtenDue:0,feedback:0,next:Infinity};
@@ -426,6 +440,8 @@
     function reveal(n,restored=false) {
       if(!restored || !read(data.page,item.id).tries)recordMC(item,n,false,true,{loop:(id.startsWith("loop:")?"":id+":")+s.run+":"+s.round+":"+item.id});
       window.studyDisplayAnswer(feedback,fs,n,item.answer,item.why,item.choiceNotes);
+      const mapping=originalOrder(item,order);
+      if(mapping)feedback.prepend(el("p","review-storage",mapping));
       explainChoice(feedback,item,n);
       window.studyDiagnostic?.(feedback,item.id);
       feedback.append(action("Tiếp tục",()=>{
@@ -442,7 +458,7 @@
         loopScreen();refresh();
       },true));
     }
-    const order=s.order || mix(item.options.map((_,i)=>i));
+    const order=s.order || optionOrder(item);
     if(!s.order)change(id,x=>{x.order=order;});
     order.forEach((n,pos)=>{
       const opt=item.options[n];
@@ -495,7 +511,7 @@
     const main=shell("Thi thử trắc nghiệm",data.title+" · "+(at+1)+"/"+queue.length);
     scene(main,item);main.append(el("p","practice-question",item.q));
     const fs=el("fieldset","review-options");fs.dataset.focusItem=item.id;fs.dataset.focusExam="1";fs.append(el("legend","sr-practice","Chọn một phương án"));
-    const order=saved.orders[item.id]||mix(item.options.map((_,i)=>i));
+    const order=saved.orders[item.id]||optionOrder(item);
     if(!saved.orders[item.id])change("exam-session",s=>{s.orders[item.id]=order;});
     const updateAnswer=(field,value)=>change("exam-session",s=>{s.answers[item.id]={...(s.answers[item.id]||{}),[field]:value};});
     const feedback=el("div","practice-feedback");feedback.setAttribute("aria-live","polite");
@@ -576,6 +592,8 @@
         };
         const label=el("label","practice-confidence");label.append(flag,document.createTextNode(" Muốn làm lại câu "+(index+1)));
         d.append(label);
+        const mapping=originalOrder(i,order);
+        if(mapping)d.append(el("p","review-storage",mapping));
         scene(d,i);d.append(el("p","practice-question",i.q),el("p","exam-choice-line",a.choice===i.answer?"Bạn chọn đúng · "+shown(i.answer):"Bạn chọn · "+shown(a.choice)),...(a.choice===i.answer?[]:[el("p","exam-key-line","Đáp án · "+shown(i.answer))]),el("p","practice-prose",i.why));
         const comparison=el("div","focus-result-anchor");
         comparison.dataset.focusItem=i.id;
@@ -593,7 +611,7 @@
   }
   function chooseAnswer(main,item){
     const fs=el("fieldset","review-options");fs.dataset.focusItem=item.id;fs.dataset.focusNotes=JSON.stringify(item.choiceNotes || []);fs.append(el("legend","sr-practice","Chọn một phương án"));
-    for(const [index,n] of mix(item.options.map((_,i)=>i)).entries()){
+    for(const [index,n] of optionOrder(item).entries()){
       const label=el("label","review-option");const input=el("input");input.type="radio";input.name="current-answer";input.value=n;
       label.append(input,el("span","","ABCD"[index]+". "+item.options[n]));fs.append(label);
     }
