@@ -229,3 +229,83 @@
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 })();
+
+
+// Bản đồ Sinh học • Đọc cùng đề. These links never grade or write progress.
+;(() => {
+  const match = location.pathname.match(/\/(vi-sinh-vat|sinh-hoc-te-bao|sinh-hoc-phan-tu-di-truyen)\/([^/]*)\/?([^/]*)$/);
+  if (!match) return;
+  const [, slug, directory, page] = match;
+  const subject = {'vi-sinh-vat':'v', 'sinh-hoc-te-bao':'t', 'sinh-hoc-phan-tu-di-truyen':'d'}[slug];
+  const nested = directory === 'chuong' || directory === 'de-thi';
+  if (nested ? !page : page || !/^(?:(?:index|theo-chuong|de-thi|on-lai|so-tay|bai-tap)\.html)?$/.test(directory)) return;
+  const base = (nested ? '../../' : '../') + 'web-assets/ban-do.html#';
+  const connect = () => {
+    const main = document.querySelector('main#noi-dung');
+    const hero = main?.querySelector('header.hero');
+    if (!hero || document.getElementById('bio-bridge-style')) return;
+    const style = document.createElement('style');
+    style.id = 'bio-bridge-style';
+    style.textContent = `
+      .bio-bridge.bio-inline{display:inline-block;font-size:.92rem;font-weight:600;line-height:1.5;padding:.24rem .12rem;overflow-wrap:anywhere}
+      .bio-bridge.bio-row{display:block;font-size:.95rem;margin-top:.5rem;width:fit-content;max-width:100%;overflow-wrap:anywhere}
+      .final-feedback:empty + .bio-bridge,.final-feedback[hidden] + .bio-bridge{display:none!important}
+      @media print{.bio-bridge{display:none!important}}
+    `;
+    document.head.append(style);
+    function link(host, route, label, css='bio-row', context='') {
+      const a = document.createElement('a');
+      a.href = base + route;
+      a.className = 'bio-bridge ' + css;
+      a.textContent = label + ' ↗';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.setAttribute('aria-label', label + (context ? ' · ' + context : '') + ' (mở thẻ mới)');
+      host.append(a);
+      return a;
+    }
+    if (directory === 'chuong') {
+      const chapter = page.match(/^((?:vn\d{2}|(?:vsv|shpt)-(?:ch|tuan)-\d{2}(?:-\d{2})?))(?:-luyen-cuoi-ky)?\.html$/)?.[1];
+      if (!chapter) return;
+      link(hero, 'chapter/' + chapter, 'Sơ đồ các nhánh trong chương');
+      for (const section of main.querySelectorAll('.chapter-subsection[id]')) {
+        const unit = section.id === 'vsv-ch-07-so-sanh' ? 'vsv-ch-07-muc-9' : section.id;
+        if (!unit.startsWith(chapter + '-muc-') || !/-muc-\d+$/.test(unit)) continue;
+        const host = section.querySelector('.reading-leadin .focus-actions') || section.querySelector('.reading-leadin');
+        if (host) link(host, 'u/' + unit, 'Sơ đồ và câu liên quan', 'bio-inline', section.querySelector('h3')?.textContent);
+      }
+      return;
+    }
+    if (directory === 'de-thi') {
+      const number = page.match(/^de-(0[1-8])\.html$/)?.[1];
+      if (!number) return;
+      const code = subject + number;
+      link(hero, 'set/' + code, 'Các nhánh kiến thức của đề ' + number);
+      for (const node of main.querySelectorAll('.mock-key .bank-keys > li[id]')) {
+        const n = node.id.match(/-tn-(\d{2})$/)?.[1];
+        if (n) link(node, 'q/' + code + '.' + n, 'Luyện lại và nối kiến thức', 'bio-row', 'TN' + n);
+      }
+      for (const node of main.querySelectorAll('.mock-key .mock-solution')) {
+        const n = node.querySelector('h4')?.textContent.match(/^TL(\d{2})\b/)?.[1];
+        if (n) link(node, 'e/' + code + '.' + n, 'Lập dàn ý từ các từ khóa', 'bio-row', 'TL' + n);
+      }
+      for (const field of main.querySelectorAll('fieldset[data-final-q]')) {
+        const n = field.dataset.finalQ.match(/-q(\d{2})$/)?.[1];
+        const output = field.querySelector('.final-feedback');
+        if (n && output) output.after(link(field, 'q/' + code + '.' + n, 'Luyện lại và nối kiến thức', 'bio-row', 'Câu ' + n));
+      }
+      return;
+    }
+    const actions = hero.querySelector('.actions');
+    const intro = link(actions || hero, 'course/' + subject, 'Bản đồ kiến thức và luyện đề', actions ? 'button secondary' : 'bio-row');
+    if (actions?.firstElementChild) actions.firstElementChild.after(intro);
+    if (directory === 'de-thi.html') {
+      for (const item of main.querySelectorAll('li > div > a[href^="de-thi/de-"]')) {
+        const n = item.getAttribute('href').match(/de-(0[1-8])\.html$/)?.[1];
+        if (n) link(item.parentNode, 'set/' + subject + n, 'Xem các nhánh của đề ' + n);
+      }
+    }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', connect, {once:true});
+  else connect();
+})();
