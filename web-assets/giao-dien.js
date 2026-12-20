@@ -264,6 +264,7 @@
       host.append(a);
       return a;
     }
+    if (subject === 't' && !nested) link(hero, 'paper/01', 'Chữa đề giấy · 15 đề mentor');
     if (directory === 'chuong') {
       const chapter = page.match(/^((?:vn\d{2}|(?:vsv|shpt)-(?:ch|tuan)-\d{2}(?:-\d{2})?))(?:-luyen-cuoi-ky)?\.html$/)?.[1];
       if (!chapter) return;
@@ -272,7 +273,7 @@
         const unit = section.id === 'vsv-ch-07-so-sanh' ? 'vsv-ch-07-muc-9' : section.id;
         if (!unit.startsWith(chapter + '-muc-') || !/-muc-\d+$/.test(unit)) continue;
         const host = section.querySelector('.reading-leadin .focus-actions') || section.querySelector('.reading-leadin');
-        if (host) link(host, 'u/' + unit, 'Sơ đồ và câu liên quan', 'bio-inline', section.querySelector('h3')?.textContent);
+        if (host) link(host, 'map/' + unit, 'Sơ đồ và câu liên quan', 'bio-inline', section.querySelector('h3')?.textContent);
       }
       return;
     }
