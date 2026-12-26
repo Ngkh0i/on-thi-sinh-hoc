@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "IELTS",
+    "title": "Academic Task 1 · chọn và so dữ liệu",
+    "action": "Mỗi bài dành khoảng 20 phút. Với bảng số liệu, so các nhóm và mốc thay đổi. Với quy trình, theo hết cả nhánh bị loại lẫn nhánh quay lại.",
+    "goal": "Bài tối thiểu 150 từ. Đánh dấu overview và hai so sánh có bằng chứng. Dùng nhánh General Training riêng nếu thi GT.",
+    "anchor": [
+      "ENX0001",
+      "EN0598",
+      "EN0694",
+      "ENP0789",
+      "EN02"
+    ],
+    "start": 28,
+    "end": 35
+  },
+  "lessons": [
+    {
+      "n": 9,
+      "chapter": 5,
+      "id": "EN-09",
+      "title": "Task 1 · Tỷ lệ đi học bằng xe đạp",
+      "objective": "Viết báo cáo Academic Task 1 ít nhất 150 từ từ bảng tỷ lệ, chọn xu thế nổi bật, nhóm đối tượng và dùng đúng điểm phần trăm.",
+      "refs": [
+        "ENY0608",
+        "EN0696",
+        "ENX0001"
+      ],
+      "teach": [
+        [
+          "Đọc bảng theo hai chiều",
+          "Dành khoảng 20 phút cho Academic Writing Task 1. Trước khi viết, xác định đối tượng được đếm, đơn vị, các mốc năm và mỗi hàng có cộng thành 100% hay không. Đọc ngang để tìm thứ hạng trong một năm và đọc dọc để tìm mức đổi của một nhóm. Nếu chỉ có ba mốc rời, hãy thận trọng với steadily, tức đều đặn, vì chưa biết diễn biến ở từng năm giữa hai mốc."
+        ],
+        [
+          "Tách tổng quan khỏi chi tiết",
+          "Mở bài bằng một câu xác định bảng đo gì. Phần overview có thể chọn hai chuyển động làm thay đổi thứ hạng và một nhóm tương đối ổn định. Chẳng hạn, The gap between the two leading categories had disappeared by the final year mạnh hơn All categories changed vì chỉ rõ một quan hệ. Các đoạn tiếp theo dùng số để chứng minh. Không cần thêm nguyên nhân hoặc ý kiến chính sách khi bảng không cung cấp."
+        ],
+        [
+          "Chọn thước đo cho chênh lệch",
+          "Từ 10% lên 30% là tăng 20 percentage points, tăng tương đối 200% hoặc đạt ba lần mức cũ. Tránh tăng by 20% vì khi đó 10% chỉ thành 12%. Với hai nhóm, the figure for A was twice that for B dùng that thay cho the figure để so cùng đơn vị. Hãy đối chiếu mẫu có nhận xét chính thức sau khi tự viết. Điểm trên tài liệu tham khảo thuộc về bài mẫu trong tài liệu ấy."
+        ]
+      ],
+      "vocab": [
+        [
+          "the proportion of",
+          "tỷ lệ của một nhóm trong tổng thể",
+          "The chart shows the proportion of students who walk to school.",
+          "Xác định rõ ai nằm ở mẫu số, chẳng hạn toàn bộ học sinh được hỏi."
+        ],
+        [
+          "stand at",
+          "ở mức, đạt mức",
+          "The figures for the two districts now stand at 24% and 31%.",
+          "Dạng quá khứ là stood at. At đứng trước mức, không phải độ tăng."
+        ],
+        [
+          "draw level with",
+          "vươn lên ngang bằng",
+          "Cycling could draw level with driving next year.",
+          "Chỉ dùng khi hai mức bằng nhau. Dạng quá khứ là drew level with."
+        ],
+        [
+          "percentage points",
+          "điểm phần trăm",
+          "The share rose from 32% to 37%, a gain of five percentage points.",
+          "Lấy hiệu trực tiếp của hai tỷ lệ đã viết theo phần trăm."
+        ],
+        [
+          "remain broadly stable",
+          "vẫn tương đối ổn định",
+          "The smaller categories may remain broadly stable.",
+          "Broadly cho phép dao động nhẹ. Unchanged đòi mức không đổi khi so hai mốc."
+        ],
+        [
+          "taken together",
+          "xét gộp lại",
+          "Taken together, rail and coach travel made up half of all journeys.",
+          "Chỉ cộng khi hai nhóm không chồng lấn và có cùng mẫu số."
+        ]
+      ],
+      "reading": [
+        "Hai bảng thống kê cùng mang tên đi lại",
+        "A university publishes two tables under the heading “How we travel”. The first is based on a Monday survey in which each of 800 students named the single mode they had used for the longest part of their journey to campus. The second draws on a week of travel diaries completed by 200 volunteers. Here, every leg of a journey counts separately. A student who walked to a station and then took a train would contribute one entry to the Monday survey, assuming the train covered the greater distance, and two to the diary for that same outward journey. The Monday table puts walking at 12%. In the diary table it accounts for 28% of recorded legs. The editor has resisted describing this as a rise in walking over the week."
+      ],
+      "listening": [
+        "Nhóm khảo sát thống nhất cách ghi chú biểu đồ",
+        "Before you send the chart to the printers, there are two labels to check. The draft says households. We actually interviewed individual commuters, and more than one person from the same home could take part. Also, the bars show percentages. We’d discussed putting the total number interviewed above each bar, but that would make the figure rather crowded. Leave those numbers in the note below the chart. One last thing. The pale bars refer to the earlier survey, despite what the first version of the key says."
+      ],
+      "guide": [],
+      "order": [
+        "The table compares the shares of four ways of travelling to school.",
+        "Overall, the two leading modes were equally popular in the final survey.",
+        "That tie followed a rise in cycling and a fall in bus use.",
+        "The gap between those two modes had stood at 35 percentage points in the first survey.",
+        "The table xác định phạm vi. Overall báo kết quả nổi bật, that tie truy lại tình thế ngang nhau. Those two modes chỉ cụ thể cycling và bus use sau khi được gọi tên, đưa người đọc trở về mức chênh ban đầu."
+      ],
+      "questions": [
+        [
+          "R",
+          "Which pair of units explains why 12% and 28% cannot be read as a trend?",
+          "Students naming a main mode versus recorded journey legs",
+          "Students travelling on foot versus students travelling by rail",
+          "Outbound journeys on Monday versus return journeys later",
+          "Bảng đầu đếm một lựa chọn mỗi sinh viên, bảng sau đếm từng chặng. Hai tỷ lệ có mẫu số khác loại.",
+          "Cả 12% lẫn 28% cùng nói về đi bộ. Khác biệt nằm ở đơn vị đếm, không phải đổi sang đường sắt.",
+          "Ví dụ cùng một chuyến đi đến trường cho thấy có thể tạo một hoặc hai mục ghi, không hề tách hai chiều như vậy."
+        ],
+        [
+          "R",
+          "For the example student, what would the first table record for the outward journey?",
+          "Rail only",
+          "Walking and rail",
+          "Walking only",
+          "Đoạn đường tàu xa hơn nên theo quy tắc longest part chỉ chọn tàu.",
+          "Hai mục đi bộ và tàu xuất hiện trong nhật ký từng chặng, không ở bảng đầu.",
+          "Đi bộ là chặng đầu nhưng ngắn hơn. Khảo sát ưu tiên độ dài thay vì thứ tự."
+        ],
+        [
+          "L",
+          "Which heading correctly identifies the people interviewed?",
+          "Individual commuters",
+          "Participating households",
+          "One representative per home",
+          "Actually interviewed individual commuters xác định từng người đi làm là đơn vị khảo sát.",
+          "Households là nhãn cũ trong bản nháp đang được yêu cầu sửa.",
+          "More than one person from the same home could take part bác giới hạn một đại diện."
+        ],
+        [
+          "L",
+          "Where should the sample sizes appear in the final version?",
+          "In a note beneath the chart",
+          "Above the relevant bars",
+          "Inside the revised colour key",
+          "Leave those numbers in the note below the chart chỉ đúng vị trí cỡ mẫu.",
+          "Đặt trên cột là phương án đã bàn nhưng bị bỏ do quá rối.",
+          "Chú giải màu phân biệt khảo sát trước và sau, không phải nơi ghi tổng người."
+        ],
+        [
+          "V",
+          "Tỷ trọng từ 24% lên 30%. Điền đơn vị. The share rose by six ___.",
+          "percentage points",
+          "per cent",
+          "times",
+          "Lấy 30 trừ 24 được 6 điểm phần trăm.",
+          "Mức tăng tương đối là 6 chia 24 bằng 25%, nên six per cent không đúng.",
+          "Mức cuối gấp 1,25 lần mức đầu, hoàn toàn không tăng sáu lần."
+        ],
+        [
+          "G",
+          "Chọn cách so sánh hai tỷ lệ dùng từ thay thế đúng. The figure for rail was twice ___ for buses.",
+          "that",
+          "those",
+          "than",
+          "That thay cho danh từ số ít the figure, hai vế cùng so tỷ lệ.",
+          "Those thay cho số nhiều figures, không hòa hợp với the figure.",
+          "Twice không nối thẳng bằng than trong cấu trúc này. Có thể dùng twice as high as."
+        ],
+        [
+          "W",
+          "Xe đạp 10 → 18 → 30%, xe buýt 45 → 38 → 30%. Câu tổng quan nào nêu đúng điểm nổi bật?",
+          "Cycling caught up with bus travel by the final year.",
+          "Cycling overtook bus travel midway through the period.",
+          "Both modes increased their shares at a similar rate.",
+          "Caught up with diễn đạt việc từ thấp hơn đạt mức ngang bằng ở mốc cuối.",
+          "Mốc giữa 18% vẫn dưới 38%, và mốc cuối chỉ ngang bằng.",
+          "Xe buýt mất tỷ trọng trong khi xe đạp tăng, nên không thể nói cả hai cùng tăng."
+        ],
+        [
+          "W",
+          "Chỉ biết tỷ lệ đi bộ lần lượt là 15%, 14% và 16%, chưa có tổng số học sinh. Câu nào đủ chứng cứ?",
+          "Walking accounted for a fairly stable share.",
+          "The number of walkers rose by exactly one pupil.",
+          "Better pavements encouraged more pupils to walk.",
+          "Khoảng dao động 14–16% nhỏ và share chỉ đúng đại lượng đo.",
+          "Hiệu một điểm phần trăm không cho biết số người khi thiếu mẫu số.",
+          "Bảng không ghi chất lượng vỉa hè hay nguyên nhân lựa chọn."
+        ],
+        [
+          "S",
+          "“So did three times as many people cycle?” Chỉ có tỷ lệ 10% và 30%. Trả lời thế nào cho chính xác?",
+          "The share tripled. We’d need the totals to compare numbers.",
+          "Exactly. The number of cyclists must have tripled as well.",
+          "No. A twenty-point increase means twenty more cyclists.",
+          "Tripled mô tả đúng tỷ lệ. Số người còn phụ thuộc tổng học sinh từng năm.",
+          "Khẳng định về số tuyệt đối chỉ suy ra được khi tổng hai năm bằng nhau và tỷ lệ chính xác.",
+          "Hai mươi điểm phần trăm không tương đương hai mươi người nếu chưa biết tổng."
+        ],
+        [
+          "S",
+          "Giải thích “a gap of 35 percentage points” khi so 45% với 10%. Cách nói nào vừa dễ hiểu vừa giữ đúng đơn vị?",
+          "Out of every hundred pupils, that’s 45 compared with 10.",
+          "There were exactly 35 more pupils on the bus in the school.",
+          "The bus share was 35 per cent higher than the cycling share.",
+          "Quy về mỗi 100 học sinh giúp nghe được hai mức và chênh lệch 35 trong cùng thang.",
+          "Câu ngầm coi toàn trường chỉ có 100 học sinh dù chưa có tổng.",
+          "Tính tương đối, 45 cao hơn 10 tới 350%, nên nói 35 per cent higher là sai."
+        ]
+      ],
+      "write": [
+        "IELTS Academic Writing Task 1. Khoảng 20 phút, ít nhất 150 từ. The table shows the percentage of pupils at one school by their main means of travel to school in three years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.¶Year — Bus — Car — Walking — Bicycle¶2005 — 45% — 30% — 15% — 10%¶2015 — 38% — 30% — 14% — 18%¶2025 — 30% — 24% — 16% — 30%",
+        "The table compares the proportions of pupils at a particular school who travelled there mainly by bus, by car, on foot or by bicycle in 2005, 2015 and 2025.¶Overall, cycling went from being the least common way of getting to school to sharing first place with bus travel. The proportion of pupils who walked changed relatively little across the three surveys.¶In 2005, bus passengers accounted for 45% of pupils, compared with just 10% for cyclists. By 2015 the gap between the two groups had narrowed to 20 percentage points, with the respective figures standing at 38% and 18%. In the final survey, both modes accounted for 30%, exactly three times the initial share in the case of cycling.¶The proportion travelling by car remained at 30% in the first two surveys before falling to 24% in 2025. Walking, by contrast, dipped from 15% to 14% and then edged up to 16%. Taken together, walking and cycling accounted for 46% of pupils in 2025, up from a quarter in 2005.",
+        "Đoạn mở ghi đúng đối tượng và ba mốc. Tổng quan chọn sự đổi hạng của xe đạp và ổn định tương đối của đi bộ. Đoạn ba minh chứng khoảng cách thu hẹp từ 35 xuống 20 rồi 0 điểm. Đoạn cuối gộp đi bộ với xe đạp vì mỗi học sinh chỉ có một phương tiện chính. Khi sửa, thử thay câu mơ hồ both changed bằng quan hệ có thể kiểm lại trong bảng.",
+        "Có overview về thứ hạng và nhóm ổn định",
+        "Phân biệt tỷ trọng, chênh lệch và số người",
+        "Ít nhất 150 từ, so sánh có số và không thêm nguyên nhân"
+      ],
+      "speak": [
+        "Part 3. Nói 40–55 giây với giám khảo. Would a rise in the share of pupils cycling to school be enough to call a transport policy successful?",
+        "I’d want to know what the policy was meant to achieve. If the idea was to get more children to travel under their own steam, I’d look at walking as well as cycling. Some of the new cyclists might simply have given up walking. If the aim was to make the roads safer, I’d ask quite a different question. How often do children have a near miss on the way to school, relative to the number of journeys they make? A change in that rate would tell me rather more about safety.",
+        "Câu mở đặt tiêu chí trước khi đánh giá. Under their own steam là tự dùng sức để di chuyển. Nhấn walking as well as cycling rồi đổi nhịp ở safer. Relative to giúp so những nơi có số chuyến khác nhau.",
+        "Nêu mục tiêu chính sách trước khi kết luận",
+        "Đưa một khả năng giải thích thay đổi",
+        "Đề xuất thước đo phù hợp mục tiêu thứ hai"
+      ],
+      "links": {
+        "R": [
+          [
+            "the single mode they had used for the longest part",
+            "Cách chọn phương tiện trong khảo sát thứ Hai",
+            "",
+            "Hai từ single và longest cho thấy mỗi sinh viên chỉ ghi một phương thức ứng với chặng dài nhất."
+          ],
+          [
+            "every leg of a journey counts separately",
+            "Đơn vị đếm trong nhật ký đi lại",
+            "",
+            "Một lượt đi bộ ra ga rồi đi tàu tạo ra hai bản ghi vì mỗi chặng được tính riêng."
+          ],
+          [
+            "has resisted describing this as a rise in walking",
+            "Thận trọng khi so sánh hai tỷ lệ",
+            "",
+            "Con số 12% tính theo phương thức chính của sinh viên, còn 28% tính theo số chặng. Chênh lệch này chưa chứng minh việc đi bộ tăng lên."
+          ]
+        ],
+        "L": [
+          [
+            "We actually interviewed individual commuters",
+            "Sửa đơn vị khảo sát trên bản nháp",
+            "",
+            "Từ actually đính chính nhãn hộ gia đình vì nhiều người cùng nhà có thể tham gia riêng lẻ."
+          ],
+          [
+            "Leave those numbers in the note below the chart",
+            "Chỗ đặt tổng số người trả lời",
+            "",
+            "Cụm those numbers chỉ cỡ mẫu vừa nhắc tới. Các cột vẫn thể hiện tỷ lệ phần trăm."
+          ],
+          [
+            "The pale bars refer to the earlier survey",
+            "Sửa cách đọc màu cột",
+            "",
+            "Người nói gắn màu nhạt với đợt khảo sát trước và cảnh báo bản chú giải đầu tiên đã ghi sai."
+          ]
+        ],
+        "W": [
+          [
+            "sharing first place with bus travel",
+            "Nêu thay đổi thứ hạng trong tổng quan",
+            "",
+            "Từ sharing cho thấy xe đạp từ vị trí cuối vươn lên đồng hạng nhất với xe buýt."
+          ],
+          [
+            "the gap between the two groups had narrowed to 20 percentage points",
+            "Định lượng khoảng cách giữa hai nhóm năm 2015",
+            "",
+            "Lấy 38% trừ 18% được 20 điểm phần trăm. Đây là khoảng cách còn lại giữa hai tỷ lệ."
+          ],
+          [
+            "Taken together, walking and cycling accounted for 46% of pupils in 2025",
+            "Gộp hai hình thức tự di chuyển",
+            "",
+            "Cụm Taken together báo phép cộng tỷ lệ đi bộ 16% với tỷ lệ đi xe đạp 30% trong cùng năm."
+          ]
+        ],
+        "S": [
+          [
+            "what the policy was meant to achieve",
+            "Xác định mục tiêu trước khi chọn thước đo",
+            "",
+            "Người nói cần biết chính sách muốn tăng vận động hay cải thiện an toàn vì hai mục tiêu cần dữ liệu khác nhau."
+          ],
+          [
+            "Some of the new cyclists might simply have given up walking",
+            "Nêu cách giải thích khác cho số người đạp xe tăng",
+            "",
+            "Một số em có thể chuyển từ đi bộ sang xe đạp. Khi ấy tổng số em tự vận động đến trường có thể giữ nguyên."
+          ],
+          [
+            "relative to the number of journeys they make",
+            "Chọn mẫu số để so sánh độ an toàn",
+            "",
+            "Tính số lần suýt va chạm theo số chuyến giúp so sánh khi học sinh đi lại nhiều ít khác nhau."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "chapter": 5,
+      "id": "EN-10",
+      "title": "Task 1 · Vòng đời của chai hoàn trả",
+      "objective": "Viết báo cáo quy trình ít nhất 150 từ, phân biệt nhánh bị loại với nhánh xử lý lại, dùng bị động và mệnh đề thời gian chính xác.",
+      "refs": [
+        "EN10",
+        "EN0605",
+        "ENP0789"
+      ],
+      "teach": [
+        [
+          "Đọc quy trình như một dòng vật liệu",
+          "Xác định vật đầu vào, đầu ra và nơi có mũi tên quay lại. Khi có nhánh, đánh dấu vật nào rời quy trình và vật nào quay lại sau một công đoạn. Ví dụ, trong 80 cups, 5 discarded, 10 washed twice, vẫn còn 75 cốc nếu những cốc rửa lại đều đạt. Số lần xử lý có thể lớn hơn số vật được xử lý."
+        ],
+        [
+          "Chọn chủ ngữ cho chuỗi thao tác",
+          "Trong The bottles are sorted, washed and dried, ba phân từ cùng dựa vào are. Có thể đổi chủ ngữ khi cần nêu bộ phận máy như A scanner separates the two groups. Sau Once inspected, phải đặt vật được kiểm tra làm chủ ngữ ngay sau dấu phẩy. Once inspected, workers pack the bottles dễ khiến người đọc hiểu chính công nhân được kiểm tra."
+        ],
+        [
+          "Viết tổng quan về cấu trúc",
+          "Với quy trình có nhánh, một tổng quan tốt có thể nêu nhóm được đưa trở lại sử dụng, nhóm rời khỏi hệ thống và công đoạn phải lặp. Chỉ mô tả lợi ích như tiết kiệm năng lượng nếu đầu bài có số liệu hoặc nhãn chỉ rõ. Phần chi tiết nên theo đường đi của vật, dùng while để tách hai nhánh và before để nối các bước."
+        ]
+      ],
+      "vocab": [
+        [
+          "be screened for",
+          "được kiểm tra để tìm dấu hiệu nào đó",
+          "Each container must be screened for cracks.",
+          "Sau for là lỗi cần phát hiện. Dùng by để nêu bộ phận thực hiện."
+        ],
+        [
+          "set apart from",
+          "được tách riêng khỏi",
+          "Damaged crates are set apart from the rest.",
+          "Trong ngữ cảnh phân loại vật, from giới thiệu nhóm còn lại."
+        ],
+        [
+          "pass inspection",
+          "đạt yêu cầu kiểm tra",
+          "Only bottles that pass inspection enter the filling line.",
+          "Thường dùng không có mạo từ khi inspection chỉ thủ tục chung."
+        ],
+        [
+          "undergo a second wash",
+          "trải qua lượt rửa thứ hai",
+          "Some trays undergo a second wash before packing.",
+          "Chủ ngữ chịu quá trình nhưng undergo ở dạng chủ động, quá khứ là underwent."
+        ],
+        [
+          "feed back into",
+          "đưa trở lại một khâu của hệ thống",
+          "The two conveyor belts feed back into the main line.",
+          "Back cho biết dòng quay lại. Dùng are fed back into nếu chủ ngữ là vật được đưa về."
+        ],
+        [
+          "in batches of",
+          "theo từng lô có số lượng là",
+          "The lamps are tested in batches of twenty.",
+          "Con số theo sau of là kích thước mỗi lô, không phải tổng số lô."
+        ]
+      ],
+      "reading": [
+        "Nhật ký xử lý thùng đựng trái cây",
+        "A depot reports both the number of crates it receives and the number of washes its machines perform. The distinction matters when a customer asks why the two totals differ. Every crate carries a permanent code, which is read at the gate and again as the crate enters a washer. On Tuesday, 600 distinct codes were read at the gate. The sorting team sent 30 cracked crates directly to a repair shop, and all the others entered a washer. Of these, 50 went through the machine once more because traces of old labels remained. No crate was washed a third time. The depot billed its customer for each distinct crate washed, although it used the larger total when calculating machine time."
+      ],
+      "listening": [
+        "Kỹ sư mô tả thử nghiệm làm sạch khay",
+        "In the original layout the trays passed through a dryer as soon as they left the washer. The new line has a camera in between. It checks for bits of paper still stuck to the corners. Trays that fail the check go straight back to the washer. You might expect us to send them through the dryer first, but that would mean drying them twice. There’s a second camera at the packing station. That one reads the code on each tray so that we can send it back to the right owner."
+      ],
+      "guide": [],
+      "order": [
+        "A scanner first checks each returned bottle for damage.",
+        "Any bottle rejected at this initial check leaves the line.",
+        "Those that remain are washed and checked for dirt.",
+        "Bottles that fail this second check are washed again before packing.",
+        "This initial check gắn với scanner và lỗi hư hại. Those that remain phải theo bước loại chai. This second check chỉ lần tìm vết bẩn sau rửa, vì vậy washed again đứng cuối."
+      ],
+      "questions": [
+        [
+          "R",
+          "How many crates formed the basis of the customer’s bill?",
+          "570",
+          "600",
+          "620",
+          "Có 600 mã khác nhau, trừ 30 thùng sang sửa còn 570 thùng được rửa. Mỗi mã thuộc nhóm này chỉ tính phí một lần.",
+          "Tổng nhận ở cổng bao gồm 30 thùng nứt chưa qua máy.",
+          "Con số 620 tính cả 50 lượt rửa thêm. Kho dùng nó tính thời gian máy."
+        ],
+        [
+          "R",
+          "What specifically explains the excess of wash cycles over the number of distinct crates washed?",
+          "Label fragments survived an initial wash.",
+          "Cracks were found after a second wash.",
+          "Each code was recorded at two locations.",
+          "Old labels remained khiến 50 thùng phải qua máy lần nữa, tạo chênh lệch giữa lượt và vật.",
+          "Thùng nứt bị tách trước khi rửa. Dữ liệu không ghi phát hiện nứt sau lần hai.",
+          "Quét mã ở hai chỗ giúp theo dõi, bản thân việc quét không tạo thêm chu kỳ rửa."
+        ],
+        [
+          "L",
+          "Complete the sequence for a tray that passes the first check. Washer → first camera → ___. ONE WORD ONLY.",
+          "dryer",
+          "washer",
+          "camera",
+          "A camera in between được chèn giữa máy rửa và máy sấy. Khay đạt đi tiếp đến dryer.",
+          "Chỉ khay không đạt mới quay về máy rửa.",
+          "Có camera thứ hai nhưng ở khâu đóng gói, sau bước sấy."
+        ],
+        [
+          "L",
+          "What is the purpose of the camera at the packing station?",
+          "To identify where a tray should be sent",
+          "To spot paper stuck to a tray’s corners",
+          "To count the number of drying cycles",
+          "Reads the code để trả khay về đúng chủ. Đích gửi là mục đích của lần đọc mã đó.",
+          "Kiểm tra mẩu giấy ở góc là nhiệm vụ của camera trước máy sấy.",
+          "Drying them twice giải thích vì sao đổi vị trí kiểm tra. Không có camera đếm lần sấy."
+        ],
+        [
+          "V",
+          "A plant handles 120 bottles in batches of 24. How many full batches are there?",
+          "Five",
+          "Twenty-four",
+          "Ninety-six",
+          "In batches of 24 cho biết mỗi lô 24 chai. Chia 120 cho 24 được 5 lô.",
+          "Hai mươi bốn là số chai trong một lô, chưa phải số lô.",
+          "Chín mươi sáu là số chai còn lại sau khi tách một lô, không trả lời số lô."
+        ],
+        [
+          "G",
+          "Câu nào đặt đúng đối tượng được kiểm tra ở đầu mệnh đề chính sau “Once inspected, …”?",
+          "the bottles are sent for washing.",
+          "workers send the bottles for washing.",
+          "the next stage involves washing the bottles.",
+          "The bottles là vật được kiểm tra, đồng thời là chủ ngữ của are sent.",
+          "Workers khiến cụm rút gọn bị hiểu là công nhân vừa được kiểm tra.",
+          "The next stage biến giai đoạn thành vật chịu kiểm tra, làm lệch chủ thể."
+        ],
+        [
+          "W",
+          "Có 100 khay, 12 khay được rửa lần hai rồi đều đạt, không khay nào bị loại. Báo cáo nào đúng?",
+          "All 100 trays were retained after 112 washes in total.",
+          "The second wash reduced the final total to 88 trays.",
+          "A total of 112 different trays were washed and retained.",
+          "Một trăm lượt đầu cộng mười hai lượt thêm thành 112, vẫn có 100 khay riêng biệt.",
+          "Mười hai khay về rửa lại rồi được giữ, không bị trừ khỏi đầu ra.",
+          "Different trays đồng nhất lượt rửa với số vật, tính lặp mười hai khay."
+        ],
+        [
+          "W",
+          "Sơ đồ chỉ cho biết chai hỏng sang nghiền, còn chai nguyên được rửa và nạp lại. Câu tổng quan nào bám sơ đồ?",
+          "Intact bottles are reused, while damaged ones leave the filling cycle.",
+          "Crushing damaged bottles makes the entire process cheaper to operate.",
+          "Bottles are crushed before being washed and returned to the filling line.",
+          "While phân hai đường đi, nêu tái sử dụng với chai nguyên và rời dây chuyền nạp với chai hỏng.",
+          "Cheaper là đánh giá chi phí chưa có trong dữ kiện.",
+          "Câu gom hai nhánh thành một chuỗi và cho chai đã nghiền quay lại nạp."
+        ],
+        [
+          "S",
+          "Bạn cần giải thích vì sao không nên sấy khay trước khi kiểm tra sạch. Cách nào nêu đúng cơ chế?",
+          "If it needs another wash, you’d just have to dry it twice.",
+          "If it needs another wash, it must belong to another owner.",
+          "If you dry it first, the code can never be read again.",
+          "Sau lượt rửa lại khay lại ướt, nên sấy trước tạo việc làm hai lần.",
+          "Mã chủ sở hữu và nhu cầu rửa thêm là hai thông tin độc lập.",
+          "Bản nghe nói camera sau khâu sấy vẫn đọc mã. Never còn khẳng định tuyệt đối."
+        ],
+        [
+          "S",
+          "Giải thích “the line” trong câu “Rejected bottles leave the line” cho người mới làm. Chọn cách đúng.",
+          "It’s the sequence of machines the bottles move through.",
+          "It’s the row of customers waiting to collect their orders.",
+          "It’s a mark showing how much liquid a bottle can hold.",
+          "Trong quy trình nhà máy, line chỉ dây chuyền thiết bị xử lý vật liệu.",
+          "Line có thể là hàng người ở ngữ cảnh khác, nhưng câu đang nói chai bị loại.",
+          "Vạch dung tích nằm trên chai, không phải nơi một chai có thể bị tách ra khỏi quy trình."
+        ]
+      ],
+      "write": [
+        "IELTS Academic Writing Task 1. Khoảng 20 phút, ít nhất 150 từ. The diagram shows how a depot processes a batch of returned glass bottles. Summarise the main stages and make comparisons where relevant.¶1,000 bottles returned by shops → damage inspection.¶40 damaged → crushing → glass sent to another plant. 960 intact → washing → cleanliness check.¶900 clean → filling line. 60 still dirty → second wash → all 60 pass the repeat check → same filling line.¶Filling → sealing → packing in crates of 24 → delivery to shops.",
+        "The diagram illustrates how a depot handles a consignment of 1,000 glass bottles returned by shops, from the initial inspection through to the delivery of refilled bottles.¶Overall, most bottles complete a cycle that takes them back to the shops. Damaged bottles leave the process at the first inspection, whereas bottles that are still dirty after washing can rejoin the filling line after further treatment.¶On arrival, the bottles are examined for damage. Forty are removed and crushed, and the resulting glass is sent to a separate plant. The remaining 960 bottles are washed and then inspected for cleanliness. Of these, 900 are ready to be filled immediately.¶The other 60 undergo a second wash. All of them pass the subsequent check and join the larger group at the filling stage. Once the 960 bottles have been filled and sealed, they are packed in crates, each of which holds 24 bottles. The depot therefore dispatches 40 full crates to the shops.",
+        "Tổng quan đi theo đường quay lại cửa hàng và nêu hai nhánh khác nhau. Of these bám sát 960 chai đã rửa. All of them quy về 60 chai xử lý lại, nên số chai được nạp bằng 900 cộng 60. Số 40 thùng ở cuối được suy trực tiếp từ 960 chia 24, khác với 40 chai hỏng ban đầu.",
+        "Có tổng quan về vòng tái sử dụng và nhánh rời hệ thống",
+        "Đúng 960 chai nạp lại và 40 thùng giao",
+        "Ít nhất 150 từ, chủ ngữ bị động rõ và không đoán lợi ích"
+      ],
+      "speak": [
+        "Part 3. Giám khảo hỏi What might persuade people to return containers instead of throwing them away? Nói 40–55 giây, xét cả tiền đặt cọc và một trở ngại thực tế.",
+        "A small deposit would probably help, especially if you could get it back on your next shopping trip. But I think the decisive thing is where you can return the containers. We used to have a collection point on the other side of town, and by the time you’d paid for the bus, you’d spent more than you’d get back. If every corner shop took the bottles, even a modest deposit might be enough to change what people do.",
+        "Điều kiện get it back gắn phần thưởng với hành động. Dừng nhẹ sau town, rồi nhấn spent more để làm rõ chi phí. Câu cuối dùng giả định If every corner shop took… might… để đưa ra giải pháp có điều kiện.",
+        "Giải thích cách tiền cọc tác động",
+        "Nêu một chi phí hoặc bất tiện cụ thể",
+        "Điều chỉnh đề xuất bằng câu giả định"
+      ],
+      "links": {
+        "R": [
+          [
+            "600 distinct codes were read at the gate",
+            "Số thùng riêng biệt đi vào kho",
+            "",
+            "Mỗi thùng mang một mã cố định. Từ distinct cho biết 600 là số mã khác nhau ghi nhận ở cổng."
+          ],
+          [
+            "50 went through the machine once more",
+            "Nguồn phát sinh lượt rửa thêm",
+            "",
+            "Cụm once more cho biết 50 thùng còn dính nhãn cũ đã qua máy một lần và cần rửa lần hai."
+          ],
+          [
+            "billed its customer for each distinct crate washed",
+            "Căn cứ tính tiền cho khách",
+            "",
+            "Trong 600 thùng, 30 thùng đi sửa ngay. Khách trả tiền cho 570 thùng được rửa dù máy thực hiện 620 lượt."
+          ]
+        ],
+        "L": [
+          [
+            "The new line has a camera in between",
+            "Điểm mới giữa máy rửa và máy sấy",
+            "",
+            "Cụm in between nối với hai thiết bị vừa nhắc. Camera đầu tiên kiểm tra giấy còn bám trước khi sấy."
+          ],
+          [
+            "Trays that fail the check go straight back to the washer",
+            "Hướng đi của khay chưa sạch",
+            "",
+            "Từ straight cho biết khay quay về máy rửa ngay, tránh phải sấy hai lần."
+          ],
+          [
+            "That one reads the code on each tray",
+            "Chức năng của camera tại khâu đóng gói",
+            "",
+            "Cụm That one chỉ camera thứ hai. Mã trên khay giúp xác định đúng chủ để trả lại."
+          ]
+        ],
+        "W": [
+          [
+            "Damaged bottles leave the process at the first inspection",
+            "Nhánh bị loại hẳn khỏi chu trình",
+            "",
+            "Chai hỏng bị tách ngay khi kiểm tra đầu vào rồi nghiền để chuyển thủy tinh sang nhà máy khác."
+          ],
+          [
+            "join the larger group at the filling stage",
+            "Điểm nhập lại của nhóm rửa lần hai",
+            "",
+            "Sau khi đạt yêu cầu, 60 chai nhập với 900 chai sạch ngay từ lần đầu tại công đoạn chiết rót."
+          ],
+          [
+            "The depot therefore dispatches 40 full crates to the shops",
+            "Suy ra số kiện hàng cuối quy trình",
+            "",
+            "Từ therefore báo kết quả của phép chia 960 chai đã đóng nắp cho sức chứa 24 chai mỗi thùng."
+          ]
+        ],
+        "S": [
+          [
+            "the decisive thing is where you can return the containers",
+            "Xác định yếu tố quyết định việc trả chai",
+            "",
+            "Sau khi thừa nhận tiền cọc có ích, người nói chuyển trọng tâm sang vị trí điểm thu hồi."
+          ],
+          [
+            "you’d spent more than you’d get back",
+            "Minh họa bằng chi phí đi xe buýt",
+            "",
+            "Tiền xe tới điểm thu ở bên kia thị trấn vượt khoản cọc được hoàn, khiến việc đi trả chai kém hấp dẫn."
+          ],
+          [
+            "If every corner shop took the bottles",
+            "Đề xuất điều kiện để mức cọc thấp vẫn hiệu quả",
+            "",
+            "Giả định cửa hàng gần nhà đều nhận chai giúp giải thích vì sao người dân có thể đổi thói quen dù tiền cọc ít."
+          ]
+        ]
+      }
+    }
+  ]
+}

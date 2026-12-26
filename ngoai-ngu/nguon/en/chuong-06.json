@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "IELTS",
+    "title": "Task 2 · phát triển và nối luận điểm",
+    "action": "Mỗi bài dành khoảng 40 phút. Từ một nhận định, giải thích cơ chế, thêm ví dụ và thử một phản ví dụ. Sửa câu nào khẳng định rộng hơn lập luận.",
+    "goal": "Bài tối thiểu 250 từ trong khoảng 40 phút. So với nhận xét giám khảo, sửa một đoạn rồi viết lại bài sau hai ngày.",
+    "anchor": [
+      "ENX0002",
+      "ENP0034",
+      "ENP0036",
+      "EN0741",
+      "EN0759"
+    ],
+    "start": 36,
+    "end": 43
+  },
+  "lessons": [
+    {
+      "n": 11,
+      "chapter": 6,
+      "id": "EN-11",
+      "title": "Task 2 · Ngân sách thể thao dành cho ai?",
+      "objective": "Viết bài Discuss both views and give your own opinion ít nhất 250 từ, xây dựng lập luận cho cả hai bên rồi bảo vệ ưu tiên bằng một tiêu chí rõ.",
+      "refs": [
+        "ENY0202",
+        "ENP0036",
+        "ENX0002"
+      ],
+      "teach": [
+        [
+          "Đọc đủ ba yêu cầu",
+          "Trong dạng Discuss both views and give your own opinion, thử viết ba dòng nháp. Một dòng giải thích sức hấp dẫn của mỗi phía và một dòng nêu điều gì quyết định lựa chọn của bạn. Với ngân sách thể thao, tiêu chí có thể là số người tiếp cận được hoặc giá trị của một năng lực khó thay thế. Chọn một tiêu chí rồi giải thích vì sao nó quan trọng. Hai bên cần được bàn thực chất, không cần đếm số câu cho bằng nhau."
+        ],
+        [
+          "Phát triển một ý thay vì gom khẩu hiệu",
+          "Government funding encourages exercise vẫn còn thiếu mắt xích. Hỏi ai gặp trở ngại gì, tiền giải quyết trở ngại đó ra sao và hành vi nào có thể đổi. Chẳng hạn, tiền thuê sân trong nhà cao khiến một đội phải ngừng tập vào mùa mưa. Trợ giá theo giờ giúp họ duy trì lịch. Gắn ví dụ giả định bằng could hoặc might, tránh bịa số liệu nghiên cứu."
+        ],
+        [
+          "Dùng phép nối có nội dung",
+          "Trong A pool may already exist. The cost of getting there can still put families off, there và the cost kéo ý từ sự tồn tại của cơ sở sang khả năng tiếp cận. Dùng however khi có quan hệ ngược thực sự. Khi cần nhượng bộ, viết While this would help a small group, it would leave… rồi kiểm tra this quy về biện pháp nào. Sau lượt viết đầu khoảng 40 phút, đối chiếu nhận xét giám khảo và viết lại đoạn yếu nhất sau hai ngày."
+        ]
+      ],
+      "vocab": [
+        [
+          "earmark funds for",
+          "dành riêng kinh phí cho",
+          "The council could earmark funds for coaching.",
+          "Funds thường ở số nhiều khi nói kinh phí. For giới thiệu mục đích."
+        ],
+        [
+          "cater for",
+          "đáp ứng nhu cầu của",
+          "The centre should cater for beginners as well as competitors.",
+          "Sau for thường là người dùng hoặc nhu cầu của họ."
+        ],
+        [
+          "beyond the reach of",
+          "vượt quá khả năng tiếp cận của",
+          "A steep membership fee can put regular training beyond the reach of local families.",
+          "Cấu trúc put A beyond the reach of B cho biết B khó có được A do chi phí hoặc trở ngại khác."
+        ],
+        [
+          "in the long run",
+          "về lâu dài",
+          "Early maintenance may cost less in the long run.",
+          "Dùng khi phân biệt tác động dài hạn với chi phí ban đầu."
+        ],
+        [
+          "a case for",
+          "lý lẽ ủng hộ một lựa chọn",
+          "There is a case for sharing the training hall.",
+          "Sau for có thể là danh từ hay động từ đuôi ing."
+        ],
+        [
+          "on the grounds that",
+          "với lý do rằng",
+          "They opposed the cut on the grounds that it would reduce access.",
+          "Cụm trang trọng dùng để nêu căn cứ của một quan điểm, chưa khẳng định căn cứ đó đúng."
+        ]
+      ],
+      "reading": [
+        "Hai đề xuất cho sân tập trong nhà",
+        "A regional sports board has enough money either to fit a specialist floor in its training hall or to extend the opening hours of three neighbourhood gyms. A former gymnast argues that the floor would allow promising athletes to practise difficult routines locally. At present, only families able to finance weekly travel to the capital can sustain that level of training. The manager of a neighbourhood gym counters that many of his members work rotating shifts. They have access to excellent equipment on paper but can rarely get there before closing time. A third member of the board asks whether the proposed longer hours would include weekends. The manager concedes that his current budget covers weekday evenings alone. The board has requested estimates for Saturday staffing before making a decision."
+      ],
+      "listening": [
+        "Phỏng vấn huấn luyện viên sau buổi họp",
+        "You might expect me to back the new running track, given that I coach runners. I would have done a year ago. Since then, though, the college has offered us its track on Saturday mornings. What we’re short of now is people who can take a beginners’ group while I work with the faster runners. The council offered to pay for one extra session a week. I’d rather it paid for a second coach at the session we already have. That would let a parent and a child train at the same time."
+      ],
+      "guide": [],
+      "order": [
+        "A town may have a well-equipped gym that closes before most residents finish work.",
+        "For those residents, adding more machines would do little to improve access.",
+        "Paying staff to keep the doors open later would address the actual obstacle.",
+        "That change could turn an occasional weekend visit into a regular weekday habit.",
+        "Those residents gắn với nhóm chưa tan làm. More machines bị loại vì không đổi giờ đóng cửa. The actual obstacle được giải quyết bằng việc có nhân viên trực muộn, và that change dẫn sang tác động lên thói quen."
+      ],
+      "questions": [
+        [
+          "R",
+          "Which argument complicates the idea that investment in elite sport benefits only the wealthy?",
+          "A local specialist floor could remove a travel barrier.",
+          "The capital already offers training to local gymnasts.",
+          "Neighbourhood gyms have high-quality equipment.",
+          "Chi phí đi thủ đô hằng tuần loại nhiều gia đình. Sàn chuyên dụng tại chỗ có thể mở cơ hội cho vận động viên ít tiền.",
+          "Việc có nơi tập ở thủ đô chưa giải quyết chi phí di chuyển đến đó.",
+          "Trang thiết bị ở phòng tập khu dân cư thuộc đề xuất về giờ mở cửa, không trực tiếp thay thế sàn chuyên dụng."
+        ],
+        [
+          "R",
+          "What remains unresolved at the end of the meeting?",
+          "The cost of opening on Saturdays",
+          "Whether the current budget includes weekdays",
+          "Whether the specialist floor has been installed",
+          "Board has requested estimates for Saturday staffing cho thấy chi phí nhân sự thứ Bảy vẫn chờ báo giá.",
+          "Người quản lý đã xác nhận kinh phí hiện chỉ bao gồm các tối trong tuần.",
+          "Lắp sàn đang là một trong hai đề xuất chưa được quyết định, không có chuyện hội đồng chưa rõ đã lắp hay chưa."
+        ],
+        [
+          "L",
+          "What changed the coach’s view of the need for a new track?",
+          "An existing track became available.",
+          "Saturday training was discontinued.",
+          "The council withdrew an offer of extra time.",
+          "Trường cho dùng đường chạy sáng thứ Bảy, thay đổi nhu cầu xây mới so với một năm trước.",
+          "Thứ Bảy nay lại là thời điểm được sử dụng đường chạy của trường.",
+          "Hội đồng đưa ra đề nghị tăng buổi. Huấn luyện viên muốn dùng tiền theo cách khác."
+        ],
+        [
+          "L",
+          "Which arrangement would best meet the coach’s current priority?",
+          "Two coaches working concurrently",
+          "The same coach running successive groups",
+          "A second weekly slot for advanced runners",
+          "Second coach at the session we already have giúp hai trình độ tập đồng thời.",
+          "Successive groups tập nối tiếp, trái với mục tiêu cha mẹ và con tập cùng giờ.",
+          "Thêm buổi cho người giỏi không tạo người hướng dẫn nhóm mới tại buổi hiện có."
+        ],
+        [
+          "V",
+          "“Reserve part of the budget specifically for instructors.” Which wording is closest?",
+          "Earmark funds for instructors.",
+          "Raise funds from instructors.",
+          "Account for instructors’ spending.",
+          "Earmark diễn đạt việc dành trước tiền cho mục tiêu cụ thể.",
+          "Raise funds from đổi người được tài trợ thành nguồn góp tiền.",
+          "Account for spending là giải trình mức chi, chưa nói dành tiền cho ai."
+        ],
+        [
+          "G",
+          "Chọn cách nhượng bộ đúng. ___ a new pool would help the team, the running costs are high.",
+          "While",
+          "Despite",
+          "However",
+          "While đứng trước mệnh đề hoàn chỉnh và mang nghĩa mặc dù trong cấu trúc này.",
+          "Despite cần danh từ hoặc dạng ing. Muốn theo sau bằng mệnh đề cần thêm the fact that.",
+          "However mang nghĩa tuy nhiên thường nối hai câu độc lập có dấu câu thích hợp, không làm liên từ phụ thuộc ở đây."
+        ],
+        [
+          "W",
+          "Đề yêu cầu bàn cả hai hướng cấp vốn và nêu quan điểm. Luận đề nào xác định rõ lựa chọn có điều kiện?",
+          "I favour public gyms unless a specialist facility would remove a serious barrier to entry.",
+          "This essay will discuss both public gyms and specialist facilities before reaching a conclusion.",
+          "Gym users and competitive athletes have different needs in different places around the world.",
+          "I favour đặt ưu tiên rõ, unless nêu trường hợp có thể làm thay đổi quyết định.",
+          "Lời hứa sẽ bàn luận chưa cho biết người viết đánh giá thế nào.",
+          "Câu nêu sự khác biệt chung mà không chọn hoặc cân nhắc cách phân bổ."
+        ],
+        [
+          "W",
+          "Sau nhận định “Longer opening hours can make existing facilities more useful”, câu nào giải thích cơ chế trực tiếp nhất?",
+          "Shift workers could train after work without paying to join a second gym.",
+          "Fitness is a subject of increasing importance in many parts of the world.",
+          "Many towns with impressive gym facilities also have successful sports teams.",
+          "Khớp giờ tan ca với giờ mở cửa giải thích vì sao cơ sở sẵn có nay hữu ích hơn.",
+          "Tầm quan trọng của sức khỏe không nối thời gian mở cửa với hành vi người dùng.",
+          "Hai hiện tượng cùng tồn tại không giải thích tác dụng của việc mở lâu hơn."
+        ],
+        [
+          "S",
+          "“Why might a town still pay for a specialist venue?” Câu nào đưa ra ngoại lệ thuyết phục?",
+          "It may be the only way local divers can train safely.",
+          "Most people in town probably prefer a short walk.",
+          "The sports centre has been there for quite a long time.",
+          "Tính độc nhất của điều kiện tập an toàn lý giải việc trả cho một địa điểm chuyên dụng.",
+          "Sở thích đi bộ của số đông chưa tạo lý do cho một công trình chuyên môn.",
+          "Tuổi đời trung tâm không chỉ ra lý do tài trợ một địa điểm đặc thù."
+        ],
+        [
+          "S",
+          "Giám khảo chất vấn “Isn’t that unfair to ordinary residents?” Cách nào trả lời trực tiếp rồi giới hạn đề xuất?",
+          "It could be, so I’d reserve some sessions for the public.",
+          "Fairness is a word that people use in many different ways.",
+          "As I was saying, athletes generally need a lot of practice.",
+          "It could be thừa nhận rủi ro. Reserve some sessions đưa ra biện pháp bảo vệ quyền tiếp cận.",
+          "Câu chuyển sang định nghĩa fairness mà chưa xét phản đối cụ thể.",
+          "Nhu cầu của vận động viên lặp luận điểm cũ, chưa xử lý quyền lợi cư dân."
+        ]
+      ],
+      "write": [
+        "IELTS Writing Task 2. Khoảng 40 phút, ít nhất 250 từ. Some people think public money for sport should be spent mainly on facilities for everyone. Others think the priority should be specialist facilities for talented athletes. Discuss both views and give your own opinion. Give reasons and include relevant examples.",
+        "A council deciding how to spend its sports budget faces a choice between improving opportunities for ordinary residents and providing the conditions in which gifted athletes can excel. I would generally give priority to facilities open to everyone, while making an exception where specialist provision is essential to give talented people a fair chance.¶The strongest argument for specialist facilities is that certain skills simply cannot be developed in an ordinary sports centre. A promising young diver, for instance, needs a pool of sufficient depth and access to platforms of different heights. If the nearest suitable pool is several hours away, the cost of regular travel may determine who continues in the sport. In such circumstances, a publicly funded regional centre could make selection depend more on ability and less on family income.¶For most towns, however, the greater need is to make everyday exercise feasible for a much larger group. A parent with an hour to spare after work is unlikely to spend half of it travelling to a distant leisure complex. A modest local court, with lighting and affordable evening sessions, could be used several times a week by people in precisely that position. The cumulative benefit of enabling hundreds of residents to exercise regularly is a compelling reason to fund these smaller sites first.¶I would therefore ask councils to establish what residents can realistically use before commissioning a prestigious new venue. Where ordinary facilities are already accessible and a clear gap in specialist provision remains, neighbouring towns could share the expense of a regional centre. This would preserve a route into demanding sports without making basic opportunities to exercise depend on where people live.",
+        "Mở bài nêu ưu tiên và giới hạn ngay từ đầu. Đoạn hai trình bày lập luận mạnh của bên chuyên dụng bằng chuỗi độ sâu hồ, quãng đường và thu nhập gia đình. Đoạn ba dùng quỹ thời gian của phụ huynh để giải thích ưu tiên số đông. Kết bài chuyển tiêu chí thành thứ tự chi và cách chia phí. Tự kiểm theo Task Response, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy. Mẫu tự soạn không có band giám khảo.",
+        "Thảo luận thực chất cả hai hướng và giữ lập trường",
+        "Giải thích từng ví dụ bằng quan hệ cụ thể",
+        "Ít nhất 250 từ, câu và đoạn liên kết rõ, soát hòa hợp và mạo từ"
+      ],
+      "speak": [
+        "Part 3. Trả lời giám khảo trong 45–60 giây. Should local councils pay for sports coaching as well as sports facilities? Nêu một trường hợp bạn sẽ đổi cách ưu tiên.",
+        "In some places I’d actually put coaching first. There’s a basketball court near where I live, and for years it was almost always empty in the mornings. Then a volunteer started running a session for complete beginners, and suddenly people who’d never have gone along on their own had a reason to turn up. A council could pay someone to do that regularly. Mind you, if the surface of the court was breaking up, I’d spend the money on repairs first. A good coach can help you get over your nerves, but they can’t make a dangerous court safe.",
+        "Actually nhấn điểm có thể trái kỳ vọng, còn mind you mở ngoại lệ tự nhiên. Câu cuối đối chiếu sự e ngại và an toàn thật, tránh lặp kết luận. Ngắt sau repairs first rồi nhấn nerves và safe.",
+        "Có lựa chọn rõ giữa người hướng dẫn và cơ sở",
+        "Giải thích cách người mới bắt đầu tham gia",
+        "Đưa trường hợp đổi ưu tiên cùng lý do"
+      ],
+      "links": {
+        "R": [
+          [
+            "only families able to finance weekly travel to the capital",
+            "Rào cản tài chính với vận động viên trẻ",
+            "",
+            "Từ only giới hạn cơ hội tập nâng cao vào những gia đình đủ tiền đi thủ đô hằng tuần, củng cố lý do đầu tư sàn tập tại chỗ."
+          ],
+          [
+            "can rarely get there before closing time",
+            "Khoảng cách giữa quyền tiếp cận và khả năng sử dụng",
+            "",
+            "Phòng tập có thiết bị tốt nhưng người làm việc luân phiên thường đến quá muộn để sử dụng."
+          ],
+          [
+            "his current budget covers weekday evenings alone",
+            "Giới hạn của đề xuất kéo dài giờ mở cửa",
+            "",
+            "Từ alone loại cuối tuần khỏi dự toán hiện tại. Hội đồng còn cần biết chi phí nhân sự cho thứ Bảy."
+          ]
+        ],
+        "L": [
+          [
+            "the college has offered us its track on Saturday mornings",
+            "Thay đổi khiến huấn luyện viên xét lại ưu tiên",
+            "",
+            "Lời đề nghị của trường giúp đội có đường chạy vào sáng thứ Bảy, làm giảm nhu cầu xây đường mới."
+          ],
+          [
+            "The council offered to pay for one extra session a week",
+            "Phương án hội đồng đưa ra",
+            "",
+            "Cụm one extra session cho biết khoản tiền được đề nghị để tăng số buổi tập hằng tuần."
+          ],
+          [
+            "a second coach at the session we already have",
+            "Cách huấn luyện viên muốn dùng ngân sách",
+            "",
+            "Từ second bổ nghĩa cho coach. Thêm người hướng dẫn trong giờ tập cũ cho phép hai nhóm tập cùng lúc."
+          ]
+        ],
+        "W": [
+          [
+            "while making an exception where specialist provision is essential",
+            "Đặt giới hạn cho lập trường ưu tiên số đông",
+            "",
+            "Ngay ở mở bài, tác giả dành chỗ cho đầu tư chuyên biệt khi đó là điều kiện thiết yếu để tài năng có cơ hội công bằng."
+          ],
+          [
+            "make selection depend more on ability and less on family income",
+            "Nêu lợi ích công bằng của trung tâm chuyên biệt",
+            "",
+            "Ví dụ vận động viên nhảy cầu cho thấy giảm gánh nặng đi xa có thể giúp năng lực quyết định ai tiếp tục theo môn này."
+          ],
+          [
+            "neighbouring towns could share the expense of a regional centre",
+            "Đề xuất cách dung hòa hai nhu cầu",
+            "",
+            "Khi người dân đã có chỗ tập cơ bản, các thị trấn có thể góp tiền đáp ứng phần nhu cầu chuyên biệt còn thiếu."
+          ]
+        ],
+        "S": [
+          [
+            "In some places I’d actually put coaching first",
+            "Nêu ưu tiên có giới hạn theo địa phương",
+            "",
+            "Cụm In some places dành chỗ cho những nơi có điều kiện khác với sân bóng gần nhà người nói."
+          ],
+          [
+            "people who’d never have gone along on their own had a reason to turn up",
+            "Giải thích tác dụng của buổi tập nhập môn",
+            "",
+            "Lớp do tình nguyện viên tổ chức tạo động lực tới sân cho những người trước đó ngại tự đi tập."
+          ],
+          [
+            "if the surface of the court was breaking up",
+            "Nêu ngoại lệ làm đảo thứ tự chi tiêu",
+            "",
+            "Khi mặt sân xuống cấp tới mức nguy hiểm, sửa sân phải được ưu tiên vì huấn luyện viên không thể loại bỏ rủi ro đó."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "chapter": 6,
+      "id": "EN-12",
+      "title": "Task 2 · Vì sao đồ hỏng thường bị thay mới?",
+      "objective": "Xử lý đủ hai câu hỏi về nguyên nhân và giải pháp, kiểm tra tính khả thi bằng phản ví dụ và viết bài hoàn chỉnh trong khoảng 40 phút.",
+      "refs": [
+        "ENY1009",
+        "EN0741",
+        "EN0754"
+      ],
+      "teach": [
+        [
+          "Ghép từng giải pháp với đúng nguyên nhân",
+          "Với đề Why is this happening? What could be done about it?, viết hai cặp trên giấy trước khi viết. Nếu khách ngại phí kiểm tra không rõ ràng, bảng giá ban đầu xử lý sự bất định. Nếu máy thiếu linh kiện, bảng giá không giải quyết được. Có thể tổ chức theo từng cặp hoặc tách một đoạn nguyên nhân, một đoạn giải pháp. Quan trọng là người đọc nhìn ra mối nối."
+        ],
+        [
+          "Kiểm tra phản ví dụ trước khi bảo vệ đề xuất",
+          "Lấy chính giải pháp mình thích và tìm trường hợp nó thất bại. Chẳng hạn, sửa một thiết bị cũ có thể quá đắt dù người dùng biết rõ giá. Thay vì viết Everyone must repair every appliance, giới hạn đối tượng và nêu chủ thể thực hiện như Manufacturers could stock commonly replaced parts for a stated period. Một ngoại lệ hữu ích sẽ dẫn tới điều chỉnh cụ thể."
+        ],
+        [
+          "Điều kiện giả định và hòa hợp",
+          "If spare parts were easier to obtain, more owners might opt for repair diễn tả thay đổi giả định ở hiện tại. Giữ were ở vế if và might cộng động từ nguyên mẫu ở vế sau. Với The cost of replacement parts is high, danh từ chính là cost, nên parts không quyết định số của động từ. Dành vài phút cuối dò chủ ngữ và giới hạn của từng khẳng định."
+        ]
+      ],
+      "vocab": [
+        [
+          "opt for",
+          "chọn một phương án sau khi cân nhắc",
+          "Some households opt for a second-hand appliance.",
+          "Theo sau for là danh từ. Trước động từ có thể dùng opt to repair."
+        ],
+        [
+          "rule of thumb",
+          "nguyên tắc ước chừng dựa vào kinh nghiệm",
+          "As a rule of thumb, compare the quote with the price of a replacement.",
+          "Không dùng cụm này để mô tả quy định bắt buộc trong luật."
+        ],
+        [
+          "obtain a quote",
+          "xin báo giá",
+          "Customers can obtain a quote before authorising the work.",
+          "Quote ở đây là giá dự kiến cho công việc, khác với câu trích dẫn."
+        ],
+        [
+          "out of stock",
+          "tạm hết hàng",
+          "The part is currently out of stock.",
+          "Chưa khẳng định nhà sản xuất ngừng làm vĩnh viễn."
+        ],
+        [
+          "pass on the cost",
+          "chuyển khoản chi phí sang bên khác",
+          "A shop may pass on the cost to its customers.",
+          "Dùng to để chỉ bên cuối cùng chịu chi phí."
+        ],
+        [
+          "a viable alternative to",
+          "một lựa chọn thay thế có tính khả thi cho",
+          "Repair should be a viable alternative to buying a new machine.",
+          "To là giới từ nên có thể theo sau bằng buying."
+        ]
+      ],
+      "reading": [
+        "Một chính sách bảo hành được thử lại",
+        "When a cooperative opened a repair counter, it promised to waive its inspection fee for customers who went ahead with a repair. Several owners nevertheless preferred to replace their appliances without bringing them in. Interviews revealed an unexpected concern. Owners were willing to pay for an inspection but feared being left without an essential appliance while they waited for a part. The cooperative subsequently offered a loan machine to customers whose repairs were expected to take more than three days. Requests for inspections rose that quarter. Yet the cooperative had also started collecting faulty machines from customers’ homes, making it difficult to identify which change had mattered most. Its next survey will ask customers which service, if either, influenced their decision to arrange an inspection."
+      ],
+      "listening": [
+        "Chủ cửa hàng giải thích báo giá cho khách",
+        "I’ve had a look at your mixer. The motor’s fine, which is a relief, because replacing that would cost almost as much as a new machine. It’s the switch that’s worn out. We usually keep one in the shop, but we fitted the last one yesterday. The supplier can deliver another on Friday. You’ll see a charge for the inspection on the estimate. If you decide to go ahead, I’ll deduct that amount from the final bill. What I can’t include in the quote is delivery back to your home. That depends on your postcode."
+      ],
+      "guide": [],
+      "order": [
+        "Repair shops often charge a fee just to identify a fault.",
+        "That initial outlay can deter owners who are unsure what the final bill will be.",
+        "One response would be to deduct the fee from the cost of any work authorised.",
+        "Even this concession would offer little help if essential parts were unavailable.",
+        "That initial outlay nối phí kiểm tra với tâm lý do dự. One response đưa ra cách khấu trừ phí. This concession nhắc chính ưu đãi đó trước khi xét ngoại lệ thiếu phụ tùng."
+      ],
+      "questions": [
+        [
+          "R",
+          "What did the interviews reveal about customers who hesitated?",
+          "They were concerned about doing without the appliance.",
+          "They objected to paying any inspection fee at all.",
+          "They expected repaired machines to fail within three days.",
+          "Feared being left without an essential appliance chỉ bất tiện trong thời gian chờ phụ tùng.",
+          "Owners were willing to pay trực tiếp bác quan điểm không chịu phí nào.",
+          "Ba ngày là ngưỡng cho mượn máy, chưa có dự đoán về lúc máy sẽ hỏng lại."
+        ],
+        [
+          "R",
+          "Why can the rise in inspection requests not be attributed solely to loan machines?",
+          "Home collection began during the same period.",
+          "Most repairs had already taken less than three days.",
+          "The next survey had already ruled out a lending effect.",
+          "Dịch vụ đến nhà lấy máy xuất hiện cùng lúc, tạo lời giải thích cạnh tranh cho số yêu cầu tăng.",
+          "Không có phân bố thời lượng sửa, nên không biết đa số mất bao lâu.",
+          "Will ask cho thấy khảo sát còn ở tương lai, chưa thể có kết luận."
+        ],
+        [
+          "L",
+          "Complete the repair note. Component to replace, ONE WORD ONLY.",
+          "switch",
+          "motor",
+          "mixer",
+          "It’s the switch that’s worn out nhấn bộ phận đã hao mòn cần thay.",
+          "The motor’s fine xác nhận động cơ chưa hỏng. Giá thay động cơ chỉ là giả định.",
+          "Mixer chỉ cả máy đang được sửa, không phải bộ phận hỏng."
+        ],
+        [
+          "L",
+          "Which item still cannot be priced on the current estimate?",
+          "Return delivery",
+          "Fault inspection",
+          "A replacement switch",
+          "Phí giao máy về nhà còn phụ thuộc postcode nên chưa thể ghi vào báo giá.",
+          "Phí kiểm tra đã hiện trên estimate và sẽ được trừ nếu khách đồng ý sửa.",
+          "Công tắc đang hết ở cửa hàng, nhưng chủ cửa hàng chỉ xác định khoản chưa báo được là giao máy về nhà."
+        ],
+        [
+          "V",
+          "A part is “out of stock” until Friday. What can be inferred?",
+          "It is unavailable for immediate supply.",
+          "Its production has ended permanently.",
+          "It will be supplied at no extra charge.",
+          "Out of stock cho biết chưa có hàng sẵn để cấp ngay.",
+          "Until Friday cho một mốc dự kiến có lại. Chưa có ý ngừng sản xuất.",
+          "Tình trạng kho không quyết định phụ tùng có được miễn phí hay không."
+        ],
+        [
+          "G",
+          "Hoàn thành giả định hiện tại. If parts ___ cheaper, repair ___ a viable option for more people.",
+          "were / might become",
+          "would be / might became",
+          "were / might becoming",
+          "Were nêu điều kiện giả định và might become nêu kết quả có thể xảy ra.",
+          "Would be đặt sai vế trong giả định thông thường này. Sau might cũng không dùng became.",
+          "Might cần động từ nguyên mẫu. Becoming một mình không thể theo ngay sau might."
+        ],
+        [
+          "W",
+          "Nguyên nhân nêu ra là người lao động không thể đợi ở nhà cả ngày để giao máy cho thợ. Giải pháp nào xử lý trực tiếp trở ngại đó?",
+          "Offer evening drop-off slots near workplaces.",
+          "Reduce the price of spare parts for older models.",
+          "Publish guides comparing the energy use of new appliances.",
+          "Điểm gửi gần nơi làm và sau giờ làm giảm nhu cầu nghỉ ở nhà chờ thợ.",
+          "Giảm giá linh kiện xử lý chi phí chứ chưa giải quyết lịch giao máy.",
+          "So năng lượng của máy mới có ích khi mua sắm nhưng không thay đổi khâu bàn giao máy hỏng."
+        ],
+        [
+          "W",
+          "Đề xuất bắt mọi gia đình sửa máy. Phản ví dụ nào đủ cụ thể để giới hạn từ every?",
+          "A repair may cost more than a safe replacement.",
+          "Households differ greatly in size and income.",
+          "Some people are satisfied with their current appliances.",
+          "Khi sửa đắt hơn thay máy an toàn, quy tắc bắt sửa mọi trường hợp gây chi phí khó biện minh.",
+          "Khác biệt thu nhập chưa trực tiếp chỉ ra tình huống sửa máy là bất hợp lý.",
+          "Hài lòng với máy hiện tại không đánh giá được một quyết định sau khi máy bị hỏng."
+        ],
+        [
+          "S",
+          "“Would you pay more for a repairable phone?” Câu nào nói rõ điều kiện để chấp nhận giá cao?",
+          "Possibly, if I knew parts would be available for years.",
+          "Phones have become more expensive over the last decade.",
+          "I paid for a new screen once when I was travelling.",
+          "Possibly trả lời có điều kiện. Khả năng mua linh kiện lâu dài là yếu tố quyết định.",
+          "Xu thế giá trên thị trường không cho biết người nói chấp nhận chi thêm trong hoàn cảnh nào.",
+          "Một lần thay màn hình chưa so được giá mua ban đầu và điều kiện chấp nhận."
+        ],
+        [
+          "S",
+          "Bạn muốn sửa nhận định “Price is the only thing that matters” sau khi xét thời gian chờ. Câu nào điều chỉnh hợp lý?",
+          "I’d qualify that. Being without a fridge for a week matters too.",
+          "What I mean is that price is the one and only consideration.",
+          "In other words, nobody ever thinks about the price of a repair.",
+          "I’d qualify that báo thu hẹp nhận định. Ví dụ tủ lạnh bổ sung yếu tố thời gian.",
+          "One and only nhấn mạnh lại chính sự tuyệt đối cần sửa.",
+          "Nobody ever đảo sang cực ngược lại, bỏ qua vai trò giá vẫn có thể đáng kể."
+        ]
+      ],
+      "write": [
+        "IELTS Writing Task 2. Khoảng 40 phút, ít nhất 250 từ. In many places, people replace household appliances when they break down instead of having them repaired. Why does this happen? What could be done to encourage more people to choose repair? Give reasons and relevant examples.",
+        "When a washing machine breaks down, buying another can seem simpler than arranging a repair, even to someone keen to avoid waste. Two features of the repair market help explain this choice. The final bill is difficult to predict, and customers often have no idea how long they will have to manage without the appliance.¶A retailer can quote a price for a new machine immediately. A technician, by contrast, may need to visit a home and dismantle part of the machine simply to establish what has gone wrong. A customer who pays for this visit risks finding that the repair itself is unaffordable. Repair firms could reduce that risk by publishing a fixed diagnostic charge and crediting it towards any work the customer subsequently approves. A written estimate before work begins would also allow a meaningful comparison with the price of a replacement.¶Time presents a separate problem. A family with young children might willingly pay for a new pump but be reluctant to wait three weeks for it to arrive. Manufacturers could keep a regional supply of components that fail frequently and tell buyers how long these parts will remain available. For less common faults, a retailer could lend customers a basic machine while they wait, perhaps in return for a refundable deposit.¶There will still be cases in which replacing an appliance makes sense, particularly when several expensive components have failed at once. The aim should be to give owners a reasonably priced, timely repair option. If they can establish both the cost and the likely delay before committing themselves, fewer will buy a new machine simply to escape uncertainty.",
+        "Mở bài trả lời câu hỏi nguyên nhân bằng hai yếu tố phân biệt được. Mỗi đoạn thân bài ghép một cơ chế với người có thể xử lý, từ thợ báo phí đến nhà sản xuất giữ linh kiện. Might willingly pay… but be reluctant cho thấy giảm giá chưa đủ nếu phải chờ lâu. Kết bài xét trường hợp hỏng nhiều bộ phận và giữ mục tiêu khuyến khích, không đẩy sang bắt buộc.",
+        "Trả lời cả why và what could be done",
+        "Mỗi giải pháp có chủ thể và khớp nguyên nhân",
+        "Ít nhất 250 từ, có ví dụ và một giới hạn hợp lý"
+      ],
+      "speak": [
+        "Part 3. Nói 45–60 giây với giám khảo. Who should be responsible for keeping products in use for longer, consumers or manufacturers? Thử nêu một phản ví dụ ngay trong câu trả lời.",
+        "I think manufacturers have more control over it, at least at the design stage. I can look after my headphones, but if the battery’s glued inside a sealed case, there’s a limit to what I can do when it wears out. A company could make that one part easy to replace and sell it separately. Of course, that wouldn’t help if I kept leaving my headphones out in the rain. So I’d expect the maker to give me a reasonable chance of fixing them, and I’d take responsibility for looking after them day to day.",
+        "At least at the design stage thu hẹp phán đoán. Nhấn glued và separately để chỉ điều nhà sản xuất kiểm soát. Tình huống để tai nghe dưới mưa tạo ngoại lệ cho vai trò người dùng, rồi câu cuối phân chia trách nhiệm.",
+        "Có lựa chọn kèm phạm vi",
+        "Giải thích qua cấu tạo một sản phẩm",
+        "Đưa ngoại lệ và phân chia trách nhiệm"
+      ],
+      "links": {
+        "R": [
+          [
+            "feared being left without an essential appliance",
+            "Phát hiện nỗi lo phía sau quyết định mua mới",
+            "",
+            "Khách sẵn lòng trả phí kiểm tra nhưng e thiếu thiết bị thiết yếu trong lúc đợi linh kiện."
+          ],
+          [
+            "had also started collecting faulty machines from customers’ homes",
+            "Yếu tố làm khó việc xác định nguyên nhân",
+            "",
+            "Dịch vụ nhận máy tại nhà cũng được triển khai nên số yêu cầu kiểm tra tăng chưa thể quy hết cho việc cho mượn máy."
+          ],
+          [
+            "which service, if either, influenced their decision",
+            "Cách hỏi khảo sát tránh áp đặt kết luận",
+            "",
+            "Cụm if either cho phép khách trả lời rằng cả hai dịch vụ đều không ảnh hưởng tới quyết định của họ."
+          ]
+        ],
+        "L": [
+          [
+            "It’s the switch that’s worn out",
+            "Xác định bộ phận thực sự bị hỏng",
+            "",
+            "Cấu trúc It’s … that nhấn mạnh công tắc. Chi phí thay động cơ chỉ là giả định vì động cơ vẫn tốt."
+          ],
+          [
+            "I’ll deduct that amount from the final bill",
+            "Cách xử lý phí kiểm tra nếu khách đồng ý sửa",
+            "",
+            "Cụm that amount chỉ phí kiểm tra trên dự toán. Khoản này được trừ khi tính tiền sửa cuối cùng."
+          ],
+          [
+            "What I can’t include in the quote is delivery back to your home",
+            "Khoản chưa thể đưa vào báo giá",
+            "",
+            "Phí chuyển máy về nhà phụ thuộc mã bưu chính nên thợ chưa thể tính khoản này vào giá đã báo."
+          ]
+        ],
+        "W": [
+          [
+            "A written estimate before work begins",
+            "Giải pháp giảm bất định về chi phí",
+            "",
+            "Biết giá dự kiến bằng văn bản trước khi sửa giúp khách so sánh với giá mua máy thay thế."
+          ],
+          [
+            "Time presents a separate problem",
+            "Chuyển từ trở ngại tài chính sang thời gian chờ",
+            "",
+            "Từ separate mở mạch lập luận mới về gia đình đủ tiền mua bơm nhưng khó chờ ba tuần để nhận phụ tùng."
+          ],
+          [
+            "particularly when several expensive components have failed at once",
+            "Thừa nhận trường hợp mua mới hợp lý",
+            "",
+            "Tình huống nhiều linh kiện đắt tiền cùng hỏng giới hạn phạm vi kết luận ủng hộ sửa chữa."
+          ]
+        ],
+        "S": [
+          [
+            "at least at the design stage",
+            "Khoanh phạm vi trách nhiệm của nhà sản xuất",
+            "",
+            "Cụm at least gắn nhận định về quyền kiểm soát của hãng với giai đoạn thiết kế, để ngỏ vai trò người dùng về sau."
+          ],
+          [
+            "if the battery’s glued inside a sealed case",
+            "Minh họa rào cản sửa chữa do thiết kế",
+            "",
+            "Pin dán chặt trong vỏ kín khiến người dùng khó tự thay khi pin hao mòn dù đã giữ gìn tai nghe."
+          ],
+          [
+            "if I kept leaving my headphones out in the rain",
+            "Đưa phản ví dụ để nhận phần trách nhiệm cá nhân",
+            "",
+            "Thiết kế dễ thay pin cũng khó giúp được người thường xuyên để tai nghe ngoài mưa. Ví dụ này dẫn tới kết luận về việc bảo quản hằng ngày."
+          ]
+        ]
+      }
+    }
+  ]
+}

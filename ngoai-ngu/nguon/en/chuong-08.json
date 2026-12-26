@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "C2",
+    "title": "Độ chính xác ở văn bản khó",
+    "action": "Xác định đại từ đang trỏ đến ai và thước đo nào làm một dự báo có vẻ chính xác. Tìm một câu mà chỉ cần đổi một từ thì kết luận đổi theo.",
+    "goal": "Một đoạn giải thích trung lập và một phản biện 90 giây. Không đổi điểm C2 sang band IELTS.",
+    "anchor": [
+      "EN0214",
+      "EN0449",
+      "EN0743",
+      "EN0791",
+      "EN40"
+    ],
+    "start": 52,
+    "end": 58
+  },
+  "lessons": [
+    {
+      "n": 15,
+      "chapter": 8,
+      "id": "EN-15",
+      "title": "C2 · Ai thực sự viết bức thư?",
+      "objective": "Truy dấu đại từ trong câu nhiều tầng, nhận biết mức độ chắc chắn của từ chỉ nguồn gốc và diễn đạt lại tranh luận học thuật cho người đọc phổ thông.",
+      "refs": [
+        "EN0449",
+        "EN0743",
+        "ENY0109"
+      ],
+      "teach": [
+        [
+          "Tách tác giả, người chép và người ký",
+          "A letter in Reed’s hand chỉ nét chữ của Reed. A letter attributed to Reed là thư được cho là do Reed viết, còn a letter signed by Reed xác nhận người ký. Ba vai trò có thể trùng hoặc khác nhau. Khi đọc văn bản khó, lập bảng ghi người, hành động và vật mang dấu vết. Cụm of the two copies, only the latter… buộc bạn xác định lại thứ tự hai bản vừa nêu."
+        ],
+        [
+          "Phạm vi phủ định trong câu nhiều tầng",
+          "There is little evidence that she dictated the letter cho biết rất ít chứng cứ ủng hộ, vẫn chưa đủ để nói she did not dictate it. Tương tự, not necessarily chỉ việc suy luận chưa bắt buộc. Với It was the copy, not the original, that carried the stamp, bỏ khung It was… that để kiểm tra câu lõi The copy carried the stamp. Đưa phần được nhấn trở lại khi nói, hạ giọng ở phần đã biết."
+        ],
+        [
+          "Dịch mức độ chắc chắn cho độc giả",
+          "Trong bài phổ thông, thay provenance bằng where the document came from nếu không mất ý. Dùng appears to have been added để tách suy luận về một hành động trong quá khứ khỏi điều nhìn thấy hiện nay. Giữ nguyên thuật ngữ then chốt nếu diễn nôm sẽ làm lẫn người chép và người nghĩ ra lời văn. Bài tập C2 giúp rèn độ chính xác, không cung cấp phép quy đổi sang band IELTS."
+        ]
+      ],
+      "vocab": [
+        [
+          "in her own hand",
+          "bằng chính nét chữ của bà ấy",
+          "The note in the margin is in her own hand.",
+          "Nét chữ cho biết người cầm bút. Người ấy có thể chép lời của người khác."
+        ],
+        [
+          "attribute to",
+          "quy một tác phẩm hoặc phát biểu cho ai",
+          "The poem that editors attribute to Grey survives in two copies.",
+          "Ở câu thông thường, đặt tác phẩm giữa attribute và to, như attribute the poem to Grey."
+        ],
+        [
+          "the latter",
+          "đối tượng thứ hai trong hai đối tượng vừa nêu",
+          "Of the draft and the fair copy, only the latter was signed.",
+          "Khi có ba đối tượng hoặc câu dài dễ lẫn, gọi lại tên sẽ rõ hơn."
+        ],
+        [
+          "on the strength of",
+          "dựa vào bằng chứng hoặc căn cứ nào đó",
+          "The editor changed the date on the strength of a postal mark.",
+          "Cụm này cho biết cơ sở ra quyết định, chưa đánh giá căn cứ ấy tốt hay xấu."
+        ],
+        [
+          "fall short of",
+          "chưa đủ để đạt đến một ngưỡng",
+          "The similarities fall short of proof.",
+          "Sau of dùng danh từ hoặc dạng ing. Không dùng động từ nguyên mẫu ngay sau of."
+        ],
+        [
+          "leave open the possibility",
+          "vẫn để ngỏ khả năng",
+          "The gaps in the record leave open the possibility that a page was lost.",
+          "That dẫn vào khả năng còn tồn tại khi chứng cứ chưa khép lại vấn đề."
+        ]
+      ],
+      "reading": [
+        "Ghi chú biên tập về một lá thư chưa gửi",
+        "A. An unsigned appeal for a public reading room has long been printed among the letters of Elin Ward. The attribution rests on a catalogue made by her nephew, who filed the appeal with family correspondence. His heading, “Letters of E. Ward”, is less helpful than it appears. Elsewhere in the same catalogue it encompasses letters received by Ward as well as those she sent.¶B. Two manuscripts survive, a heavily revised draft and a fair copy intended for the printer. The former is in the hand of Ward’s secretary, Ellis. The latter is in Ward’s own hand, apart from a sentence in the margin which Ellis appears to have supplied. Until recently, editions reproduced the fair copy without distinguishing this addition.¶C. It is tempting to assign the argument to Ward and the mechanics of composition to Ellis. Yet, of the three proposals around which the appeal is organised, two first appear in that marginal sentence. To credit Ellis with the entire appeal on that basis would merely invert the old assumption. A more defensible editorial decision would be to print both versions and leave the distribution of responsibility unresolved."
+      ],
+      "listening": [
+        "Người phụ trách kho giấy tờ đính chính nhãn hiện vật",
+        "The label used to say the envelope had been addressed by Ward. We’ve kept the envelope on display, but we’ve changed that wording. What our handwriting specialist recognised was the name of the street, which Ward had written on a slip of paper inside the envelope. The address on the outside is in quite a different hand. One visitor suggested that the slip must have been a set of instructions for a messenger. It could have been, though the street was also where Ward bought her paper. We’ve settled for describing the slip and the envelope separately, without suggesting why one ended up inside the other."
+      ],
+      "guide": [],
+      "order": [
+        "An early catalogue listed the appeal under Ward’s name.",
+        "That entry was taken to identify her as its author.",
+        "Yet the same heading also covered letters addressed to her.",
+        "Its evidential value for authorship is therefore limited.",
+        "That entry cần mục lục vừa được nhắc tới. Yet chỉ ra cùng tiêu đề có cả thư gửi đến, từ đó mới có cơ sở kết luận mục lục yếu ở phương diện xác định tác giả."
+      ],
+      "questions": [
+        [
+          "R",
+          "Matching Information. Which paragraph uses the substance of a small textual addition to question a proposed division of labour?",
+          "C",
+          "B",
+          "A",
+          "Đoạn C nêu hai trong ba đề xuất xuất hiện đầu tiên ở câu bên lề. Chi tiết nội dung này làm khó cách chia người nghĩ ý và người chép.",
+          "Đoạn B xác định có câu bên lề cùng nét chữ có thể thuộc Ellis, chưa phân tích sức nặng của hai đề xuất.",
+          "Đoạn A chất vấn tiêu đề mục lục chứ chưa xét phần văn bản được thêm."
+        ],
+        [
+          "R",
+          "YES, NO or NOT GIVEN? The editor regards the marginal sentence as sufficient grounds for replacing Ward with Ellis as sole author.",
+          "NO",
+          "YES",
+          "NOT GIVEN",
+          "Merely invert the old assumption phê phán chính việc đổi sang một tác giả duy nhất khác. Tác giả đề nghị để ngỏ trách nhiệm của hai người.",
+          "Câu thêm chứa ý quan trọng, nhưng chưa đủ quy toàn bộ lá thư cho Ellis.",
+          "Tác giả bình luận trực tiếp phương án credit Ellis with the entire appeal nên có lập trường xác định."
+        ],
+        [
+          "L",
+          "Complete with ONE WORD from the recording in each gap. The specialist identified Ward’s handwriting in the ___ of the street, written on a slip of ___.",
+          "name / paper",
+          "address / paper",
+          "name / envelope",
+          "Name of the street và slip of paper là hai cụm nguyên văn, chỉ dấu vết trên tờ giấy nhỏ.",
+          "Address xuất hiện khi nói về mặt ngoài phong bì, nơi có nét chữ khác. Người nói dùng name ở chỗ trống đầu.",
+          "Envelope là vật chứa tờ giấy, không phải vật liệu trong cụm a slip of paper."
+        ],
+        [
+          "L",
+          "What position did the revised label take on the messenger hypothesis?",
+          "It withheld an explanation of the slip’s purpose.",
+          "It rejected the idea in favour of a stationery purchase.",
+          "It accepted the idea while questioning the messenger’s identity.",
+          "Without suggesting why cho biết nhãn chỉ mô tả hai vật, chưa chọn công dụng của tờ giấy.",
+          "Cửa hàng giấy mở thêm một cách hiểu, không được xác nhận là lý do chắc chắn.",
+          "It could have been giữ giả thuyết ở mức có thể, không xác nhận sứ giả hay bàn danh tính."
+        ],
+        [
+          "V",
+          "“The evidence falls short of establishing authorship.” Which paraphrase preserves the writer’s commitment?",
+          "It is insufficient to establish who wrote the text.",
+          "It establishes that the proposed author was not involved.",
+          "It comes close enough for the attribution to be treated as fact.",
+          "Falls short of đặt bằng chứng dưới ngưỡng để kết luận chắc về tác giả.",
+          "Thiếu chứng cứ xác lập không tự chứng minh người ấy vắng mặt.",
+          "Close enough for… fact bỏ mất ý chưa đạt ngưỡng của fall short."
+        ],
+        [
+          "G",
+          "Chọn cấu trúc để nhấn bản chép sạch mang lời ghi thêm. It was the fair copy ___ the addition.",
+          "that carried",
+          "which carrying",
+          "that it carried",
+          "Bỏ It was và that còn The fair copy carried the addition. Thành phần nhấn là chủ ngữ của carried.",
+          "Which carrying thiếu động từ hữu hạn ở mệnh đề sau khung nhấn.",
+          "It lặp lại chủ ngữ mà that đang đại diện, làm mệnh đề thừa một chủ thể."
+        ],
+        [
+          "W",
+          "Nhãn hiện vật chỉ xác nhận nét chữ. Câu nào tránh gán thêm quyền tác giả?",
+          "Ward copied out the main text in her own hand.",
+          "Ward independently devised every proposal in the text.",
+          "Ellis dictated the entire text to Ward word for word.",
+          "Copied out diễn tả hành động viết bản sạch, giữ đúng giới hạn của nét chữ.",
+          "Independently devised khẳng định người nghĩ ra toàn bộ đề xuất, vượt bằng chứng về chữ viết.",
+          "Dictated thêm một cách phối hợp cụ thể giữa Ellis và Ward chưa có trong hai bản."
+        ],
+        [
+          "W",
+          "Bạn sửa “The marginal sentence proves Ellis wrote the appeal.” Câu nào giữ giá trị của chi tiết mà giảm đúng mức kết luận?",
+          "The addition suggests Ellis may have shaped the argument.",
+          "The addition is irrelevant to any question of authorship.",
+          "The addition proves the rest of the manuscript is a forgery.",
+          "May have shaped giữ khả năng đóng góp ý tưởng do câu thêm chứa hai đề xuất, không quy cả văn bản.",
+          "Irrelevant phủ nhận cả giá trị nội dung mà đoạn C dùng để đặt vấn đề.",
+          "Forgery cáo buộc làm giả trong khi các bản chỉ khác nhau ở phần bổ sung và nét chữ."
+        ],
+        [
+          "S",
+          "Giải thích cho khách tham quan vì sao tên người trên mục lục chưa đủ. Câu nào tự nhiên và sát ngữ liệu?",
+          "The heading includes letters to her as well as letters from her.",
+          "Catalogues were rarely made by people who understood handwriting.",
+          "The heading lists people who never actually met the writer.",
+          "To và from nêu chính xác hai chiều thư từ dưới cùng tên và dễ nhấn khi nói.",
+          "Không có đánh giá tổng quát về năng lực của người lập mục lục các thời.",
+          "Mục lục không cho biết những người liên quan có gặp tác giả ngoài đời hay chưa."
+        ],
+        [
+          "S",
+          "Người nghe hỏi “So did they definitely write it together?” Chọn câu đáp thẳng và cân nhắc chứng cứ.",
+          "Possibly, but we can’t tell who contributed which ideas.",
+          "Definitely. Two sets of handwriting always mean joint authorship.",
+          "No. An unsigned letter cannot have more than one author.",
+          "Possibly giữ khả năng cộng tác. Mệnh đề sau chỉ ra giới hạn phân chia đóng góp.",
+          "Nét chữ có thể thuộc người chép. Always biến hai người cầm bút thành hai tác giả chắc chắn.",
+          "Không ký tên không hạn chế số người có thể cùng sáng tác."
+        ]
+      ],
+      "write": [
+        "Viết lời giới thiệu 120–150 từ bằng tiếng Anh cho độc giả phổ thông dựa vào bài đọc. Nêu hai khó khăn khi gán tác giả, giải thích ý nghĩa nội dung của câu bên lề và đề xuất cách xuất bản. Tránh thuật ngữ chưa giải thích.",
+        "Who wrote the appeal for a public reading room? For years, readers have found it among Elin Ward’s letters. But the catalogue behind that decision lists letters sent to Ward alongside those she wrote. Her name at the top of the list settles very little.¶The surviving papers raise another question. Ward’s secretary, Ellis, wrote out the draft. Ward made the neat copy for the printer, but Ellis appears to have added a sentence in the margin. That sentence contains two of the appeal’s three main proposals. Whoever supplied it may therefore have helped shape the argument.¶Printing the draft alongside the later copy would let readers see where the proposals first appear, without asking them to accept that either person wrote the whole appeal alone.",
+        "Câu hỏi mở đặt trọng tâm cho người phổ thông. Sent to và she wrote giải thích điểm mơ hồ của mục lục. Wrote out, made the neat copy và appears to have added tách thao tác vật lý khỏi sáng tác. Whoever supplied it cố ý giữ độ bất định về người bổ sung.",
+        "Giải thích hai chiều thư từ trong mục lục",
+        "Tách nét chữ và đóng góp lập luận ở câu thêm",
+        "Đề nghị in hai bản trong 120–150 từ và để ngỏ tác giả"
+      ],
+      "speak": [
+        "Thảo luận nâng cao. Sau 20 giây chuẩn bị, nói 60–75 giây cho một nhóm bạn không học lịch sử. If a document’s author is uncertain, should a publisher still put a name on the cover? Nêu cách xử lý khi độc giả cần tìm theo tên cũ.",
+        "I’d keep the familiar name somewhere people could find it, but I’d think twice about printing it in large type above the title. Most of us would take that to mean the question had been settled. Imagine finding a folder with your grandmother’s name on it. It might contain letters she wrote, letters she received, even drafts she copied out for somebody else. You’d want to look inside before putting her name to the lot.¶For a publisher, there’s a fairly practical way round this. Use the title of the document on the cover, explain the uncertainty in a short note and keep the old name in the catalogue as a search term. Readers who know the earlier edition can still find the document, and new readers can see why there’s some doubt.",
+        "Think twice about cho biết sự dè dặt mà không phủ nhận nhu cầu tìm kiếm. Khi nói, ngắt giữa ba loại thư và nhấn wrote, received, copied out. Phần sau phân biệt tên trên bìa với từ khóa tra cứu, giải quyết đồng thời hai mục tiêu.",
+        "Nêu quan điểm về cách ghi tên trên bìa",
+        "Dùng ví dụ dễ hiểu về nhiều vai trò",
+        "Giải quyết nhu cầu tìm theo tên cũ"
+      ],
+      "links": {
+        "R": [
+          [
+            "letters received by Ward as well as those she sent",
+            "Tiêu đề danh mục không xác định tác giả",
+            "",
+            "Ở mục khác, người cháu dùng cùng tiêu đề cho cả thư đến lẫn thư đi. Vì vậy, xếp chung với thư của Ward chưa chứng minh bà viết lời kêu gọi."
+          ],
+          [
+            "two first appear in that marginal sentence",
+            "Dấu hiệu Ellis có thể góp ý chính",
+            "",
+            "Hai trong ba đề xuất chủ chốt xuất hiện lần đầu ở câu ghi bên lề có vẻ do Ellis thêm vào. Vai trò của thư ký có thể vượt quá việc chép bản thảo."
+          ],
+          [
+            "would merely invert the old assumption",
+            "Cảnh báo khi quy hết công cho Ellis",
+            "",
+            "Chuyển từ việc coi Ward là tác giả duy nhất sang trao toàn bộ công cho Ellis vẫn giữ nguyên giả định rằng chỉ một người viết."
+          ]
+        ],
+        "L": [
+          [
+            "the name of the street, which Ward had written on a slip of paper",
+            "Phần chữ của Ward được xác nhận",
+            "",
+            "Chuyên gia nhận ra nét chữ ở tên phố trên mảnh giấy bên trong. Địa chỉ ngoài phong bì lại do người khác viết."
+          ],
+          [
+            "It could have been, though the street was also where Ward bought her paper",
+            "Giữ ngỏ cách giải thích khác",
+            "",
+            "Người nói thừa nhận giả thuyết chỉ đường cho người đưa thư, rồi nhắc đến nơi Ward mua giấy để cho thấy tên phố còn có thể liên quan đến việc khác."
+          ],
+          [
+            "describing the slip and the envelope separately",
+            "Cách bảo tàng sửa nội dung nhãn",
+            "",
+            "Bảo tàng vẫn trưng bày phong bì nhưng mô tả riêng từng hiện vật, tránh suy đoán lý do mảnh giấy nằm bên trong."
+          ]
+        ],
+        "W": [
+          [
+            "Her name at the top of the list settles very little",
+            "Bác sức thuyết phục của tiêu đề",
+            "",
+            "Danh mục có cả thư người khác gửi cho Ward. Vì vậy tên bà ở đầu danh sách chưa giải đáp được câu hỏi mở bài."
+          ],
+          [
+            "Whoever supplied it may therefore have helped shape the argument",
+            "Suy luận dè dặt về đóng góp lập luận",
+            "",
+            "Câu bên lề chứa hai đề xuất chính. “Whoever” để ngỏ người thêm câu ấy, còn “may” giới hạn mức chắc chắn về vai trò của họ."
+          ],
+          [
+            "Printing the draft alongside the later copy",
+            "Đề xuất giúp độc giả tự đối chiếu",
+            "",
+            "Đặt hai bản cạnh nhau giúp người đọc lần ra nơi các đề xuất xuất hiện lần đầu mà chưa cần chọn một tác giả duy nhất."
+          ]
+        ],
+        "S": [
+          [
+            "Most of us would take that to mean the question had been settled",
+            "Nguy cơ khi in tên thật lớn",
+            "",
+            "Tên đặt nổi bật phía trên nhan đề dễ khiến độc giả tưởng nhà xuất bản đã xác định chắc chắn tác giả."
+          ],
+          [
+            "Imagine finding a folder with your grandmother’s name on it",
+            "Dùng ví dụ gia đình để giải thích",
+            "",
+            "Một tập hồ sơ mang tên bà có thể chứa cả thư bà nhận lẫn bản bà chép hộ. Hình ảnh quen thuộc giúp người nghe hiểu vì sao cần xem nội dung."
+          ],
+          [
+            "keep the old name in the catalogue as a search term",
+            "Giữ đường tra cứu cho độc giả cũ",
+            "",
+            "Người quen ấn bản trước vẫn tìm được tài liệu theo tên cũ, còn bìa sách có thể chỉ ghi nhan đề."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "chapter": 8,
+      "id": "EN-16",
+      "title": "C2 · Hai bản dự báo cùng tuyên bố chính xác",
+      "objective": "Đối chiếu hai tiêu chí đánh giá, xử lý câu điều kiện đảo ngữ và bảo vệ một lựa chọn trước phản biện bằng dữ kiện có giới hạn.",
+      "refs": [
+        "EN0454",
+        "EN40",
+        "ENY0501"
+      ],
+      "teach": [
+        [
+          "Hai nguồn có thể cùng đúng",
+          "Trước hai lời khẳng định trái chiều, khoanh ba yếu tố ở mỗi bên. Tác giả quan tâm quyết định nào, tính sai số trên tập nào và một sai sót gây thiệt hại ra sao? Với sai số tuyệt đối trung bình, lấy độ lớn từng chênh lệch rồi mới tính trung bình. Dự báo lệch một ngày 4 đơn vị lên và hôm khác 4 đơn vị xuống vẫn có sai số tuyệt đối trung bình là 4. Sai số có dấu trung bình mới bằng 0."
+        ],
+        [
+          "Phạm vi của only và phần bị lược",
+          "The model improved only on windy days giới hạn hoàn cảnh có cải thiện. Only the model improved giới hạn đối tượng cải thiện. Trong One report values consistency, the other responsiveness, vế sau lược values. Đặt động từ trở lại trước khi dịch để không đọc responsiveness thành một loại báo cáo. Khi ghép đoạn khuyết, kiểm tra cụm trỏ lại phía trước và từ được câu kế tiếp nhắc tới."
+        ],
+        [
+          "Phản thực và điều chưa biết",
+          "Had we used the later warning, we would have cancelled the trip tương đương If we had used… và cho biết kết quả giả định trái với việc đã làm. Were we to adopt the rule, we might miss fewer events hướng đến một lựa chọn còn mở. Trong tranh luận, phân biệt chuyện sẽ xảy ra nếu áp dụng một quy tắc cố định với ước đoán về lợi ích chưa đo được."
+        ]
+      ],
+      "vocab": [
+        [
+          "on average across",
+          "tính trung bình trên toàn bộ một tập",
+          "Errors were smaller on average across all sites.",
+          "Tập sau across quyết định phép lấy trung bình bao phủ những nơi hoặc thời điểm nào."
+        ],
+        [
+          "at the point of",
+          "đúng ở thời điểm hoặc giai đoạn",
+          "The warning must be available at the point of departure.",
+          "Có thể nhấn lúc cần thông tin để ra quyết định."
+        ],
+        [
+          "a false alarm",
+          "một lần báo động nhưng sự việc không xảy ra",
+          "Each unnecessary closure counts as a false alarm.",
+          "Khác với missed event là sự việc có xảy ra nhưng không được cảnh báo."
+        ],
+        [
+          "exceed a threshold",
+          "vượt một ngưỡng",
+          "Pilots receive a warning when winds exceed a threshold.",
+          "Exceed là lớn hơn. Nếu tính cả bằng ngưỡng, dùng reach or exceed."
+        ],
+        [
+          "hinge on",
+          "phụ thuộc có tính quyết định vào",
+          "The choice may hinge on the cost of closing early.",
+          "Theo sau on có thể là cụm danh từ hoặc mệnh đề whether."
+        ],
+        [
+          "by the same token",
+          "theo cùng cách lập luận đó",
+          "A narrow test can flatter one model and, by the same token, penalise another.",
+          "Dẫn sang hệ quả khác dựa trên cùng lý do, không chỉ đơn thuần thêm một ý."
+        ]
+      ],
+      "reading": [
+        "Hai bản đánh giá dự báo gió ở bến phà",
+        "A. The forecasting office recommends Alder. At noon each day for a year, both Alder and Birch predicted the wind speed at the harbour entrance six hours ahead. Taking the absolute difference between each prediction and the speed subsequently recorded, then averaging over all days, the office found an error of three knots for Alder and five for Birch. Days on which the wind barely stirred counted just as much as stormy ones.¶B. The harbour master favours Birch. Under a standing rule, the evening ferry is withdrawn whenever the noon forecast for six o’clock reaches or exceeds thirty knots. On twenty evenings the observed speed met that threshold. Birch had flagged eighteen of them, Alder only twelve. On another nine evenings Birch would have stopped the service unnecessarily, whereas Alder would have done so on just two.¶C. Neither report prices a needless cancellation or an unanticipated crossing in high winds. The better guide to an ordinary evening’s conditions may consequently be the poorer basis for a decision whose cost is concentrated on a handful of exceptional days. Whether it is poorer in this instance depends on a judgement neither set of figures can supply."
+      ],
+      "listening": [
+        "Báo cáo miệng của người kiểm tra mô hình dự báo điện gió",
+        "There’s a small but consequential discrepancy between the two trials. Both teams say their predictions were made an hour before delivery. In the first trial that meant an hour before the power was due to reach the grid. In the second, it meant an hour before the figures were delivered to our audit team, which could be well after the electricity had been generated. I’m not suggesting the second team deliberately used information it shouldn’t have had. What I’m saying is that, without a record of when its input data became available, we can’t reconstruct the decision a grid operator could actually have made. We’ve asked for those time stamps, not for another set of accuracy scores."
+      ],
+      "guide": [],
+      "order": [
+        "A forecast can be close to the recorded wind speed on most days.",
+        "Even so, it may miss the few occasions when a ferry should stay in port.",
+        "Those missed warnings matter more if sailing in high winds carries a heavy penalty.",
+        "Only then does the case for tolerating more false alarms become compelling.",
+        "Even so đối lập độ sát trung bình với những ngày bỏ sót. Those missed warnings cần các lần bỏ sót đã nêu. Only then gắn lập luận chấp nhận báo động thừa với điều kiện hậu quả nghiêm trọng ở câu trước."
+      ],
+      "questions": [
+        [
+          "R",
+          "Which pair correctly compares Birch with Alder over the year?",
+          "Six fewer missed events and seven more false alarms",
+          "Six more missed events and seven fewer false alarms",
+          "Eight fewer missed events and nine more false alarms",
+          "Trong 20 tối gió mạnh, Birch bỏ 2 và Alder bỏ 8, chênh 6. Báo thừa lần lượt là 9 và 2, chênh 7.",
+          "Đảo chiều cả hai phép so. Birch phát hiện nhiều tối gió mạnh hơn nhưng cũng báo thừa nhiều hơn.",
+          "Tám và chín là hai số riêng của hai mô hình, không phải chênh lệch giữa chúng."
+        ],
+        [
+          "R",
+          "Which sentence best bridges the two reports and the qualification in C?",
+          "The two tests attach significance to different kinds of error.",
+          "Neither model produced an estimate at the time a decision was due.",
+          "Both evaluations give calm days greater weight than stormy days.",
+          "A xét độ lệch tuyệt đối mọi ngày, B xét quyết định theo ngưỡng. C cần so hậu quả của hai loại sai đó.",
+          "Cả hai đều dự báo lúc trưa, đúng mốc mà quy tắc dùng để quyết định chuyến tối.",
+          "A cho mỗi ngày trọng số bằng nhau. B còn tách riêng những tối đạt ngưỡng, nên không có quy tắc chung ưu tiên ngày lặng."
+        ],
+        [
+          "L",
+          "What makes the second trial’s claim of “an hour before delivery” problematic?",
+          "Delivery refers to a report reaching the auditors.",
+          "The grid operator received the power an hour early.",
+          "The first team supplied its figures after the deadline.",
+          "Ở thử nghiệm hai, delivery là giao báo cáo cho nhóm kiểm tra. Mốc ấy có thể muộn hơn thời điểm phát điện.",
+          "Người nói không báo điện đến sớm. Vấn đề là hai nghĩa của delivery.",
+          "Không có cáo buộc nhóm đầu giao số liệu trễ, mốc của họ gắn với điện tới lưới."
+        ],
+        [
+          "L",
+          "What does the auditor seek to establish by obtaining time stamps?",
+          "Which inputs were available when a decision was possible",
+          "Whether the second team deliberately altered its forecasts",
+          "How far the second set of scores exceeded the first",
+          "When its input data became available cho biết thông tin thực sự có thể dùng lúc ra quyết định.",
+          "I’m not suggesting… deliberately nói rõ chưa quy kết chủ ý. Câu hỏi hiện tại về thời điểm dữ liệu.",
+          "Người nói đã loại việc xin thêm accuracy scores. Không có so sánh mức trội của điểm."
+        ],
+        [
+          "V",
+          "The rule applies when wind speed “reaches or exceeds thirty knots”. Which reading is exact?",
+          "Thirty knots is sufficient.",
+          "The wind must be above thirty knots.",
+          "Every forecast below thirty triggers a warning.",
+          "Reaches bao gồm trường hợp đúng 30, còn exceeds bao phủ trên 30.",
+          "Above một mình loại mất giá trị đúng bằng ngưỡng.",
+          "Below đảo điều kiện sang phía ngược lại của ngưỡng."
+        ],
+        [
+          "G",
+          "Giả sử phà thực tế đã chạy. Chọn câu phản thực đúng về quyết định hôm qua.",
+          "Had we followed Birch, we would have cancelled.",
+          "Had we followed Birch, we will cancel tomorrow.",
+          "Were we to follow Birch, we cancelled yesterday.",
+          "Had we followed thay cho if we had followed. Would have cancelled nêu kết quả khác trong quá khứ.",
+          "Will cancel tomorrow đưa kết quả về tương lai, không diễn đạt chuyến đã chạy hôm qua.",
+          "Were we to follow là giả định hướng tới lựa chọn hiện tại hoặc tương lai, không hợp với cancelled yesterday."
+        ],
+        [
+          "W",
+          "Báo cáo kỹ thuật cho Alder sai số tuyệt đối trung bình 3 knot. Câu nào giữ nguyên nghĩa thống kê?",
+          "Alder was out by three knots on average in absolute terms.",
+          "Alder understated wind speed by three knots on every day.",
+          "No individual Alder forecast was wrong by more than three knots.",
+          "In absolute terms diễn đạt độ lớn đã bỏ dấu, average giữ phép tính trên nhiều ngày.",
+          "Absolute không cho biết hướng lệch. Trung bình cũng không hàm ý bằng nhau mỗi ngày.",
+          "Một số sai số có thể lớn hơn trung bình. Số 3 chưa phải giới hạn tối đa."
+        ],
+        [
+          "W",
+          "Gọi chi phí mỗi lần bỏ sót là M, mỗi báo thừa là F, đều cố định và dương. Từ số liệu bài đọc, khi nào Birch có tổng chi phí thấp hơn?",
+          "When 6M is greater than 7F",
+          "When 7F is greater than 6M",
+          "Whenever M is slightly greater than F",
+          "Birch giảm 6 lần bỏ sót nhưng tăng 7 báo thừa. Khoản tiết kiệm 6M phải vượt khoản thêm 7F.",
+          "Nếu 7F lớn hơn 6M, chi phí phát sinh vượt tiết kiệm và Alder rẻ hơn.",
+          "M chỉ nhỉnh hơn F vẫn có thể chưa đủ. Chẳng hạn M bằng 1,1F thì 6M mới bằng 6,6F."
+        ],
+        [
+          "S",
+          "“So which forecast is more accurate?” Cách đáp nào làm rõ sự nhập nhằng trước khi khuyến nghị?",
+          "For wind speed, Alder on average. For spotting dangerous evenings, Birch.",
+          "Birch in every respect, since it missed just two dangerous evenings.",
+          "Alder in every respect, since it had the smaller average error.",
+          "Câu tách độ lệch tốc độ khỏi phát hiện ngày nguy hiểm. Mỗi tiêu chí có một mô hình trội.",
+          "Hai lần bỏ sót đúng nhưng in every respect bỏ qua sai số trung bình lớn và báo thừa.",
+          "Sai số trung bình nhỏ hơn chưa bảo đảm phát hiện đủ các tối gió mạnh."
+        ],
+        [
+          "S",
+          "Người nghe nói “The second trial must have cheated.” Câu nào phản hồi đúng giới hạn của bài nghe?",
+          "We need the timing records before drawing that conclusion.",
+          "Yes, the delay proves they used future information deliberately.",
+          "No, the final scores prove all inputs arrived on time.",
+          "Chưa có thời điểm đầu vào nên cần kiểm lại trước khi suy luận về tính hợp lệ hoặc ý định.",
+          "Một mốc báo cáo muộn chỉ mở ra rủi ro. Nó không chứng minh đã dùng dữ liệu tương lai có chủ ý.",
+          "Điểm số không xác nhận thời điểm đầu vào. Người kiểm tra đang xin bản ghi thời gian."
+        ]
+      ],
+      "write": [
+        "Viết bản ghi nhớ 135–165 từ bằng tiếng Anh cho hội đồng phà dựa trên ba đoạn A–C. Đối chiếu kết quả, nêu số lần bỏ sót và báo thừa, rồi nêu điều kiện chọn mô hình nếu mỗi loại sai sót có chi phí cố định riêng. Không gán giá tiền cụ thể.",
+        "Alder produced the smaller average error in wind speed over the year, three knots compared with five for Birch. This makes it attractive for describing conditions across the full range of days. The ferry decision, however, turns on whether the forecast reaches thirty knots.¶Of the twenty evenings when winds reached that speed or higher, Alder missed eight and Birch missed two. Birch would also have prompted nine unnecessary cancellations, compared with two for Alder. Switching to Birch would therefore avert six missed warnings at the cost of seven additional false alarms.¶If each missed warning carries the same cost and each unnecessary cancellation has a separate fixed cost, Birch is preferable only if the losses avoided on those six evenings exceed the expense of the seven extra cancellations. The board needs to agree on those costs before choosing between the forecasts.",
+        "Câu đầu giữ đúng error của tốc độ. Turns on chuyển sang quy tắc quyết định, còn switching to đặt rõ chiều so. Mẫu nêu điều kiện thay vì bịa giá tiền. Nếu hai tổng bằng nhau, hai phương án hòa trên tiêu chí chi phí này.",
+        "So đúng hai sai số và ngưỡng 30",
+        "Có 8 so với 2 lần bỏ sót, 2 so với 9 báo thừa",
+        "Nêu điều kiện so 6 với 7 trong 135–165 từ"
+      ],
+      "speak": [
+        "Tranh luận nâng cao với một thành viên hội đồng. Nói 75–95 giây. “Alder has the lower average error. Why spend another minute discussing Birch?” Trả lời bằng một ví dụ về ngưỡng, phản biện rồi đưa đề xuất có điều kiện.",
+        "Because the decision we have to make is a very particular one. Imagine the wind actually reaches thirty knots. A forecast of twenty-nine is only one knot out, but under our rule the ferry would sail. A forecast of thirty-three is further out and yet it would keep the ferry in port. So the closer forecast can lead to the wrong decision.¶There’s a real argument for Alder, though. If we’d followed Birch last year, we’d have cancelled nine crossings unnecessarily, compared with two under Alder. That’s seven extra evenings when people might have struggled to get home. In return, we’d have missed six fewer warnings of high winds.¶I’d ask the board to spell out what a missed warning could mean for passengers and crew. If the risks are serious enough that we can’t accept eight misses in twenty cases, I’d go for Birch and look at how to support stranded passengers. If both systems meet the safety requirement, then it makes sense to compare the wider costs.",
+        "Ví dụ 29 và 33 quanh ngưỡng 30 tách sai số nhỏ khỏi quyết định đúng. Nhấn only one và yet, rồi ngắt trước There’s a real argument để chuyển sang thiệt hại cho khách. Điều kiện an toàn cuối là đề xuất đánh giá, chưa phải quy định sẵn trong bài đọc.",
+        "Cho ví dụ dự báo gần hơn mà quyết định sai",
+        "Trình bày chi phí phía đối lập bằng số",
+        "Đưa điều kiện ưu tiên an toàn trong 75–95 giây"
+      ],
+      "links": {
+        "R": [
+          [
+            "Days on which the wind barely stirred counted just as much as stormy ones",
+            "Mỗi ngày có trọng số như nhau",
+            "",
+            "Khi tính sai số trung bình năm, cơ quan dự báo cho một ngày lặng gió và một ngày có bão sức nặng ngang nhau."
+          ],
+          [
+            "Birch had flagged eighteen of them, Alder only twelve",
+            "So khả năng phát hiện gió mạnh",
+            "",
+            "“Them” chỉ 20 buổi tối gió thực tế đạt ngưỡng. Các con số 18 và 12 đếm số lần cảnh báo đúng trong nhóm này."
+          ],
+          [
+            "Neither report prices a needless cancellation or an unanticipated crossing in high winds",
+            "Thiếu chi phí của hai loại sai lầm",
+            "",
+            "Muốn chọn hệ thống cho phà, cần cân tổn thất khi hủy nhầm chuyến với rủi ro khi phà vẫn chạy trong gió mạnh. Hai báo cáo đều bỏ ngỏ việc định giá này."
+          ]
+        ],
+        "L": [
+          [
+            "an hour before the power was due to reach the grid",
+            "Mốc giờ của thử nghiệm thứ nhất",
+            "",
+            "Đội đầu lấy giờ điện dự kiến hòa vào lưới làm mốc, rồi lùi một giờ để xác định thời điểm dự báo."
+          ],
+          [
+            "an hour before the figures were delivered to our audit team",
+            "Mốc giờ của thử nghiệm thứ hai",
+            "",
+            "Ở đây “delivered” nói đến lúc nhóm kiểm toán nhận số liệu. Lùi một giờ từ mốc ấy vẫn có thể rơi vào thời điểm sau khi điện đã được sản xuất."
+          ],
+          [
+            "a record of when its input data became available",
+            "Bằng chứng cần để dựng lại quyết định",
+            "",
+            "Cần biết lúc nào dữ liệu đầu vào đã có sẵn mới xác định được người vận hành lưới có thể dùng thông tin gì khi quyết định."
+          ]
+        ],
+        "W": [
+          [
+            "The ferry decision, however, turns on whether the forecast reaches thirty knots",
+            "Chuyển từ sai số sang ngưỡng dừng phà",
+            "",
+            "“However” báo hiệu sự thay đổi tiêu chí. Lợi thế về sai số trung bình cả năm của Alder chưa cho biết hệ thống có cảnh báo đúng lúc gió đạt 30 hải lý mỗi giờ hay không."
+          ],
+          [
+            "avert six missed warnings at the cost of seven additional false alarms",
+            "Tính phần được và mất khi đổi sang Birch",
+            "",
+            "Số lần bỏ sót giảm từ 8 xuống 2 nên bớt 6 lần. Số lần báo động giả tăng từ 2 lên 9 nên tăng thêm 7 lần."
+          ],
+          [
+            "the losses avoided on those six evenings exceed the expense of the seven extra cancellations",
+            "Điều kiện chi phí để chọn Birch",
+            "",
+            "Với chi phí cố định cho từng loại sai lầm, Birch chỉ có lợi khi số tiền tránh mất nhờ sáu cảnh báo kịp thời lớn hơn tổng chi phí của bảy lần hủy thêm."
+          ]
+        ],
+        "S": [
+          [
+            "A forecast of twenty-nine is only one knot out",
+            "Minh họa sai số nhỏ vẫn dẫn đến quyết định sai",
+            "",
+            "Gió thực tế đạt 30 hải lý mỗi giờ. Dự báo 29 chỉ lệch một đơn vị nhưng nằm dưới ngưỡng dừng, nên phà vẫn rời bến."
+          ],
+          [
+            "seven extra evenings when people might have struggled to get home",
+            "Diễn giải cái giá hành khách phải chịu",
+            "",
+            "Lấy 9 lần hủy nhầm của Birch trừ 2 lần của Alder, người nói chuyển chênh lệch đó thành bảy buổi tối hành khách có thể khó về nhà."
+          ],
+          [
+            "If both systems meet the safety requirement",
+            "Điều kiện để xét thêm các chi phí khác",
+            "",
+            "Người nói đặt an toàn lên trước. Chỉ khi cả hai hệ thống đều đạt yêu cầu thì mới cân nhắc những ảnh hưởng rộng hơn."
+          ]
+        ]
+      }
+    }
+  ]
+}

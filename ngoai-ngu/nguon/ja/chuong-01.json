@@ -1,0 +1,584 @@
+{
+  "stage": {
+    "level": "0",
+    "title": "Kana, âm dài và nhịp",
+    "action": "Đọc tên và biển chỉ dẫn. Vỗ nhịp từng mora, chú ý âm dài và âm ngắt trước khi nói một câu hỏi đường mới.",
+    "goal": "Tự ghi và nghe lại năm câu chào hỏi. Đọc tên, địa điểm và nhờ chỉ đường.",
+    "anchor": [
+      "JA0001",
+      "JA0021",
+      "JA0524",
+      "JA0528"
+    ],
+    "start": 1,
+    "end": 6
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "chapter": 1,
+      "id": "JA-01",
+      "title": "Đọc tên trên thẻ và chào bạn mới",
+      "objective": "Đọc hai tên bằng hiragana, gõ đúng nhịp và giới thiệu mình trước một bạn cùng lớp.",
+      "refs": [
+        "JA0021",
+        "JA0023",
+        "JA0679"
+      ],
+      "teach": [
+        [
+          "Đọc ngay hai cái tên",
+          "Hiragana là một trong hai bộ chữ kana. Đọc từ trái sang phải. Thử あ い う え お (a i u e o), giữ môi hơi dẹt ở う. Ghép あ và い thành tên あい (Ai). Hàng m gồm ま み む め も (ma mi mu me mo). Thay あ bằng ま sẽ được まい (Mai). Đọc あい, まい, あい, rồi che mẫu và viết lại hai tên. Mỗi tên có hai nhịp, kể cả khi bạn quen đọc Mai trong một âm tiết tiếng Việt."
+        ],
+        [
+          "Tra những hàng chữ còn lại",
+          "Cứ theo thứ tự nguyên âm a i u e o để tra かきくけこ (ka ki ku ke ko), さしすせそ (sa shi su se so), たちつてと (ta chi tsu te to), なにぬねの (na ni nu ne no), はひふへほ (ha hi fu he ho), らりるれろ (ra ri ru re ro). Còn やゆよ (ya yu yo), わを (wa, o khi làm trợ từ) và ん (n, chiếm một nhịp). Hai nét nhỏ đổi し thành じ (ji), て thành で (de), す thành ず (zu). Tìm み, ず, rồi đọc みず (nước)."
+        ],
+        [
+          "Phân vai bằng は và さん",
+          "Trong わたしは まいです (watashi wa Mai desu), わたし là tôi, は đánh dấu chủ đề và đọc là wa, です kết câu lịch sự. Có thể rút gọn thành まいです. Gọi bạn là あいさん (Ai-san), còn khi xưng tên mình thì bỏ さん. Để hỏi, thêm か vào cuối câu. あいさんですか nghĩa là “Bạn là Ai phải không?”. はい (hai) dùng để xác nhận. Khoảng trắng trong bài giúp bạn nhìn rõ từng cụm. Tên ゆい (Yui) ghép từ ゆ và い."
+        ]
+      ],
+      "vocab": [
+        [
+          "おはようございます",
+          "Chào buổi sáng, cách nói lịch sự",
+          "まいさん、おはようございます。",
+          "Đọc ohayō gozaimasu. Kéo dài âm o trong よう thành hai nhịp."
+        ],
+        [
+          "こんにちは",
+          "Xin chào vào ban ngày",
+          "あいさん、こんにちは。",
+          "Đọc konnichiwa, gõ こ・ん・に・ち・は. Chữ cuối đọc wa."
+        ],
+        [
+          "はじめまして",
+          "Lời mở đầu khi làm quen lần đầu",
+          "はじめまして。ゆいです。",
+          "Đọc hajimemashite. Tìm chữ じ có hai nét nhỏ và chữ し không có dấu."
+        ],
+        [
+          "わたし",
+          "Tôi, người đang nói",
+          "わたしは あいです。",
+          "Đọc watashi. Nếu ngữ cảnh đã rõ, chỉ cần nói あいです."
+        ],
+        [
+          "おなまえ",
+          "Tên của người đối diện khi hỏi lịch sự",
+          "おなまえは？",
+          "Đọc onamae. Cả câu đọc onamae wa, nhấc nhẹ giọng ở cuối để mời trả lời."
+        ],
+        [
+          "よろしく おねがいします",
+          "Câu kết phần tự giới thiệu, mong được giúp đỡ",
+          "まいです。よろしく おねがいします。",
+          "Đọc yoroshiku onegaishimasu. が là âm ga, viết bằng cách thêm hai nét vào か."
+        ]
+      ],
+      "reading": [
+        "Lời chào trên bảng lớp",
+        "あいさん、こんにちは。はじめまして。わたしは まいです。よろしく おねがいします。"
+      ],
+      "listening": [
+        "Tin thoại đầu tiên của bạn cùng lớp",
+        "まいさん、おはようございます。ゆいです。よろしくおねがいします。"
+      ],
+      "guide": [
+        "Ai-san, konnichiwa. Hajimemashite. Watashi wa Mai desu. Yoroshiku onegaishimasu.",
+        "Mai-san, ohayō gozaimasu. Yui desu. Yoroshiku onegaishimasu."
+      ],
+      "order": [
+        "はじめまして。わたしは あいです。",
+        "はじめまして。まいです。",
+        "まいさんですか。",
+        "はい、まいです。",
+        "Ai xưng tên trước. Mai đáp lời làm quen bằng tên mình. Lúc đã nghe tên Mai, Ai mới có thể nhắc lại kèm さん và か để kiểm tra. はい xác nhận tên vừa hỏi."
+      ],
+      "questions": [
+        [
+          "R",
+          "Lời chào trên bảng gửi đến ai?",
+          "あい",
+          "まい",
+          "ゆい",
+          "あいさん đứng trước dấu phẩy, là cách gọi người nhận.",
+          "まい nằm sau わたしは nên đây là người viết.",
+          "Tên ゆい có âm đầu yu và không xuất hiện trên bảng."
+        ],
+        [
+          "R",
+          "Cụm nào trên bảng cho biết đây là lần đầu làm quen?",
+          "はじめまして",
+          "こんにちは",
+          "わたしは まいです",
+          "はじめまして đánh dấu lần đầu hai người được giới thiệu với nhau.",
+          "こんにちは dùng được với cả bạn đã quen.",
+          "わたしは まいです cho biết tên người viết, cũng có thể dùng để nhắc tên."
+        ],
+        [
+          "L",
+          "Tên người để lại tin thoại bắt đầu bằng âm nào?",
+          "ゆ (yu)",
+          "ま (ma)",
+          "あ (a)",
+          "Sau lời chào có ゆいです, tên gồm ゆ rồi い.",
+          "ま là âm đầu của まいさん, người được gọi trong tin.",
+          "あい có cùng âm cuối i nhưng phần tự xưng bắt đầu bằng yu."
+        ],
+        [
+          "L",
+          "Lời chào đầu tin thoại phù hợp nhất với lúc nào?",
+          "Buổi sáng",
+          "Giữa trưa",
+          "Buổi tối",
+          "Người nói dùng おはようございます, lời chào buổi sáng trong sinh hoạt hằng ngày.",
+          "Giữa trưa bạn thường nghe こんにちは như trong bài đọc.",
+          "Chào buổi tối thường là こんばんは (konbanwa), âm đầu khác hẳn."
+        ],
+        [
+          "V",
+          "Bạn muốn hỏi tên người đối diện. Từ nào chỉ tên?",
+          "おなまえ",
+          "わたし",
+          "はじめまして",
+          "おなまえ đi với は để tạo câu hỏi ngắn về tên.",
+          "わたし chỉ người nói, nên わたしは thường mở phần tự giới thiệu.",
+          "はじめまして mở lời làm quen nhưng chưa hỏi thông tin nào."
+        ],
+        [
+          "G",
+          "Chọn chữ nối để nêu chủ đề trong わたし＿ あいです。",
+          "は",
+          "わ",
+          "か",
+          "Trợ từ chủ đề viết は và đọc wa ở vị trí này.",
+          "わ ghi âm wa trong わたし, song không thay được chữ は của trợ từ.",
+          "か ở cuối câu mới giúp biến lời xác nhận thành câu hỏi."
+        ],
+        [
+          "W",
+          "Bạn tên Mai. Dòng nào tự xưng tên đúng cách?",
+          "まいです。",
+          "まいさんです。",
+          "あいです。",
+          "ま và い ghi đúng hai nhịp của Mai. Kết bằng です là đủ lịch sự.",
+          "さん thường dùng để gọi hoặc nhắc đến người khác, không tự thêm sau tên mình.",
+          "あい ghi tên Ai, thiếu âm m ở đầu."
+        ],
+        [
+          "W",
+          "Muốn viết lời chào ban ngày đọc là konnichiwa. Chọn đúng chính tả.",
+          "こんにちは。",
+          "こんにちわ。",
+          "こにちは。",
+          "Dạng chuẩn có ん sau こ và kết bằng は.",
+          "Âm cuối nghe như wa nhưng lời chào này viết bằng は.",
+          "Bỏ ん làm mất một nhịp trước に."
+        ],
+        [
+          "S",
+          "Bạn là Yui. Người mới quen hỏi おなまえは？ Bạn đáp thế nào?",
+          "ゆいです。",
+          "ゆいさんですか。",
+          "おなまえは？",
+          "ゆいです cung cấp đúng tên người đang trả lời.",
+          "さん và か khiến câu nghe như đang hỏi xem đối phương có phải Yui.",
+          "Lặp lại nguyên câu hỏi sẽ chưa cho đối phương biết tên bạn."
+        ],
+        [
+          "S",
+          "Bạn muốn nghe lại tên Mai để xác nhận. Nên nói câu nào?",
+          "まいさんですか。",
+          "まいです。",
+          "あいさんですか。",
+          "まいさん gọi đúng người và か biến câu thành lời kiểm tra.",
+          "まいです là lời khẳng định thường dùng để tự xưng tên.",
+          "あいさんですか hỏi về Ai vì mất âm ma ở đầu."
+        ]
+      ],
+      "write": [
+        "Viết ba câu lên bảng lớp. Chào Mai vào ban ngày, giới thiệu mình là Yui và kết lời lịch sự.",
+        "まいさん、こんにちは。わたしは ゆいです。よろしく おねがいします。",
+        "Tên người nhận đi kèm さん trước dấu phẩy 、. Đứng sau わたしは là tên người viết. Dùng dấu tròn 。 để khép từng câu.",
+        "Gọi まいさん và viết đúng こんにちは.",
+        "Tự xưng ゆい, không thêm さん.",
+        "Khép lời bằng よろしく おねがいします."
+      ],
+      "speak": [
+        "Gặp Ai lần đầu vào buổi sáng. Trong 10–15 giây, hãy gọi bạn, chào, tự xưng là Mai rồi kết lời.",
+        "あいさん、おはようございます。はじめまして。まいです。よろしくおねがいします。",
+        "Ngắt nhẹ sau Ai-san. Gõ hai nhịp cho ま・い, giữ âm o dài trong おはよう. Khi nghe lại, kiểm tra bạn có bỏ quên い cuối tên không.",
+        "Gọi đúng あいさん.",
+        "Dùng lời chào sáng và lời làm quen.",
+        "Đọc tên Mai đủ hai nhịp rồi kết lịch sự."
+      ],
+      "links": {
+        "R": [
+          [
+            "あいさん",
+            "Bạn nhận lời chào",
+            "",
+            "Tên Ai đứng trước さん và dấu phẩy, vị trí thường dùng để gọi người đối diện."
+          ],
+          [
+            "はじめまして",
+            "Báo đây là lần đầu gặp",
+            "",
+            "Cụm này mở cuộc làm quen. こんにちは trong câu trước vẫn dùng được khi đã quen nhau."
+          ],
+          [
+            "わたしは まいです",
+            "Tên của người viết",
+            "",
+            "わたしは đưa “tôi” lên làm chủ đề, nên まい phía sau là tên người đang tự giới thiệu."
+          ]
+        ],
+        "L": [
+          [
+            "まいさん",
+            "Gọi Mai",
+            "",
+            "Tiếng さん ngay sau hai nhịp ま・い hướng lời nói về phía bạn Mai."
+          ],
+          [
+            "おはようございます",
+            "Chào buổi sáng",
+            "",
+            "Nghe âm o dài ở よう rồi đến ございます, phần tạo sắc thái lịch sự cho lời chào."
+          ],
+          [
+            "ゆいです",
+            "Yui tự xưng",
+            "",
+            "Sau lời chào, ゆい đi thẳng với です mà không có さん vì Yui nói tên mình."
+          ]
+        ],
+        "W": [
+          [
+            "まいさん、こんにちは",
+            "Mở lời với Mai vào ban ngày",
+            "",
+            "Dấu 、 ngăn tên người nhận với lời chào có âm cuối wa viết là は."
+          ],
+          [
+            "わたしは ゆいです",
+            "Cho biết người gửi là Yui",
+            "",
+            "Trong わたしは, chữ わ ghi âm đầu từ còn は là trợ từ nêu chủ đề. Cả hai đều đọc wa."
+          ],
+          [
+            "よろしく おねがいします",
+            "Kết phần giới thiệu lịch sự",
+            "",
+            "Sau tên mình, người viết dùng lời mong được giúp đỡ để khép lời làm quen."
+          ]
+        ],
+        "S": [
+          [
+            "あいさん、おはようございます",
+            "Chào Ai vào buổi sáng",
+            "",
+            "Đặt tên người nghe trước lời chào sáng, ngừng ngắn sau さん."
+          ],
+          [
+            "はじめまして",
+            "Mở phần làm quen",
+            "",
+            "Người nói đã chào theo buổi, giờ mới báo hai người lần đầu gặp nhau."
+          ],
+          [
+            "まいです",
+            "Tự xưng tên Mai",
+            "",
+            "Không cần lặp わたしは khi đến lượt mình giới thiệu. Gõ riêng ま và い."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "chapter": 1,
+      "id": "JA-02",
+      "title": "Hỏi đường ở nhà ga",
+      "objective": "Đọc biển katakana, phân biệt âm dài, âm ngắt và hỏi vị trí quầy vé hay nhà vệ sinh.",
+      "refs": [
+        "JA0001",
+        "JA0007",
+        "JA0658"
+      ],
+      "teach": [
+        [
+          "Đổi bộ chữ khi đọc biển",
+          "Katakana thường dùng cho từ vay mượn. Đối chiếu với các hàng hiragana ở bài trước, vẫn theo thứ tự a i u e o. Hàng nguyên âm アイウエオ, hàng k カキクケコ, s サシスセソ, t タチツテト, n ナニヌネノ, h ハヒフヘホ, m マミムメモ, y ヤユヨ, r ラリルレロ, w ワヲ và âm mũi ン. Tìm ト (to), イ (i), レ (re) để đọc トイレ. So シ (shi) với ツ (tsu) bằng hai nét ngắn, xếp dọc ở シ và ngang ở ツ."
+        ],
+        [
+          "Gõ tay theo nhịp mora",
+          "Đơn vị nhịp trong tiếng Nhật gọi là mora. きて (kite, hãy đến) có hai nhịp, きって (kitte, tem) có ba. Ở っ nhỏ, giữ chỗ cho phụ âm kế tiếp một nhịp, đừng bật thành tsu. Dấu ー trong コーヒー (kōhī, cà phê) kéo dài nguyên âm trước nó, nên gõ コ・ー・ヒ・ー. Với ゃ, ゅ, ょ nhỏ, ghép vào chữ trước thành một nhịp. So びょ・う・い・ん (byōin, bệnh viện) với び・よ・う・い・ん (biyōin, tiệm làm tóc)."
+        ],
+        [
+          "Hỏi và xác nhận vị trí",
+          "Mở lời với すみません (sumimasen, xin lỗi cho tôi hỏi). Trong えきは どこですか, thay えき (eki, ga) bằng nơi cần tìm. Khi chỉ chỗ, ここ (koko) gần người nói, そこ (soko) gần người nghe, あそこ (asoko) xa cả hai. みぎ (migi) là bên phải, ひだり (hidari) là bên trái. と nối hai danh từ, の trong トイレの みぎ nghĩa là bên phải nhà vệ sinh. Nếu nghe nhanh quá, nói ゆっくり おねがいします để xin nói chậm."
+        ]
+      ],
+      "vocab": [
+        [
+          "トイレ",
+          "Nhà vệ sinh",
+          "トイレは どこですか。",
+          "Đọc toire, ba nhịp ト・イ・レ. Không bỏ イ ở giữa."
+        ],
+        [
+          "ホーム",
+          "Sân ga nơi lên tàu",
+          "ホームは あそこです。",
+          "Đọc hōmu, ba nhịp ホ・ー・ム. Trong nhà ga, từ này chỉ sân chờ tàu."
+        ],
+        [
+          "きっぷ",
+          "Vé tàu hoặc xe",
+          "これは きっぷです。",
+          "Đọc kippu. Khép môi trong nhịp っ trước khi bật ぷ. Dấu tròn biến ふ thành ぷ."
+        ],
+        [
+          "きっぷうりば",
+          "Quầy bán vé",
+          "きっぷうりばは ここです。",
+          "Đọc kippu uriba. うりば là nơi bán, giữ riêng ぷ và う ở chỗ nối hai từ."
+        ],
+        [
+          "どこ",
+          "Ở đâu",
+          "すみません、ホームは どこですか。",
+          "Đọc doko. Thêm ですか để hỏi lịch sự, dùng tên nơi cần tìm trước は."
+        ],
+        [
+          "ゆっくり",
+          "Chậm rãi",
+          "すみません、ゆっくり おねがいします。",
+          "Đọc yukkuri. Đếm ゆ・っ・く・り và giữ một nhịp trước âm k."
+        ]
+      ],
+      "reading": [
+        "Chú thích trên sơ đồ ga",
+        "ここは えきです。きっぷうりばは ここです。トイレは きっぷうりばの みぎです。ホームは あそこです。"
+      ],
+      "listening": [
+        "Nhân viên chỉ đường tại một ga khác",
+        "トイレですか。あそこです。きっぷうりばのひだりです。ホームは、きっぷうりばのみぎです。"
+      ],
+      "guide": [
+        "Koko wa eki desu. Kippu uriba wa koko desu. Toire wa kippu uriba no migi desu. Hōmu wa asoko desu.",
+        "Toire desu ka. Asoko desu. Kippu uriba no hidari desu. Hōmu wa, kippu uriba no migi desu."
+      ],
+      "order": [
+        "すみません、トイレは どこですか。",
+        "あそこです。ホームの みぎです。",
+        "ホームの みぎですか。",
+        "はい、そうです。",
+        "Câu có どこ nêu nơi cần tìm. Người chỉ đường lấy sân ga làm mốc. Người hỏi mới có thể nhắc đúng mốc đó kèm か. はい、そうです (vâng, đúng rồi) xác nhận lần cuối."
+      ],
+      "questions": [
+        [
+          "R",
+          "Trên sơ đồ, bạn đang ở ngay đâu trong ga?",
+          "きっぷうりば",
+          "トイレ",
+          "ホーム",
+          "きっぷうりばは ここです chỉ quầy vé ở ngay vị trí người đọc.",
+          "トイレ nằm bên phải quầy, được định vị qua quầy vé.",
+          "ホーム đi với あそこ, chỉ chỗ ở xa."
+        ],
+        [
+          "R",
+          "Đứng nhìn sơ đồ, nhà vệ sinh nằm phía nào so với quầy vé?",
+          "Bên phải",
+          "Bên trái",
+          "Ngay tại quầy",
+          "Cụm きっぷうりばの みぎ lấy quầy vé làm mốc và みぎ cho biết phía phải.",
+          "Bên trái phải có từ ひだり, không có trên sơ đồ này.",
+          "ここ ứng với quầy bán vé, còn nhà vệ sinh có một vị trí riêng."
+        ],
+        [
+          "L",
+          "Nhân viên lấy gì làm mốc cho cả hai nơi?",
+          "Quầy bán vé",
+          "Sân chờ tàu",
+          "Nhà vệ sinh",
+          "Cả hai lần trước の đều nghe thấy きっぷうりば, điểm dùng để xác định hướng.",
+          "ホーム là nơi được chỉ ở câu sau, đứng trước は.",
+          "トイレ là nơi khách hỏi, được nhắc ở đầu lời đáp."
+        ],
+        [
+          "L",
+          "Theo nhân viên, từ quầy vé muốn đến sân ga thì tìm ở phía nào?",
+          "みぎ",
+          "ひだり",
+          "ここ",
+          "Sau ホームは, người nói kết bằng みぎです, tức bên phải.",
+          "ひだり đi với トイレ trong câu ngay trước, dễ bị gán nhầm cho sân ga.",
+          "ここ có nghĩa ngay đây, không diễn đạt hướng người nói nêu."
+        ],
+        [
+          "V",
+          "Bạn đã có vé và cần ra sân chờ tàu. Tìm chữ nào?",
+          "ホーム",
+          "きっぷ",
+          "きっぷうりば",
+          "ホーム là khu vực hành khách đứng chờ và lên tàu.",
+          "きっぷ là tấm vé bạn đang cầm.",
+          "きっぷうりば là nơi bán vé, có thể ở xa sân chờ."
+        ],
+        [
+          "G",
+          "Điền để hỏi vị trí nhà vệ sinh trong トイレは ＿ ですか。",
+          "どこ",
+          "ここ",
+          "あそこ",
+          "どこ mời người nghe chỉ ra vị trí bạn chưa biết.",
+          "ここですか hỏi có đúng ngay đây hay không, đã có sẵn phỏng đoán.",
+          "あそこですか kiểm tra một chỗ ở xa đã được chỉ, không phải câu hỏi mở."
+        ],
+        [
+          "W",
+          "Ghi từ kippu bằng hiragana lên thẻ từ. Dạng nào đúng?",
+          "きっぷ",
+          "きつぷ",
+          "きぷ",
+          "っ nhỏ báo cần giữ một nhịp trước âm p trong vé.",
+          "つ lớn được đọc thành tsu, thêm âm không có trong kippu.",
+          "Bỏ っ làm mất nhịp ngắt, chỉ còn hai nhịp."
+        ],
+        [
+          "W",
+          "Biển ghi chữ hōmu có âm o dài. Chép lại bằng katakana.",
+          "ホーム",
+          "ホムー",
+          "ホム",
+          "Dấu ー ngay sau ホ kéo dài đúng âm o.",
+          "Dấu đặt sau ム sẽ kéo dài âm u cuối thay vì o đầu.",
+          "Thiếu ー khiến chữ chỉ còn hai nhịp ho và mu."
+        ],
+        [
+          "S",
+          "Người chỉ đường nói quá nhanh. Bạn đề nghị gì để họ giảm tốc độ?",
+          "ゆっくり おねがいします。",
+          "ホームは どこですか。",
+          "はい、そうです。",
+          "ゆっくり nêu cách bạn muốn họ nói, おねがいします làm lời nhờ mềm hơn.",
+          "Hỏi sân ga ở đâu chưa cho họ biết bạn muốn nghe chậm.",
+          "はい、そうです báo đã xác nhận, dễ khiến họ kết thúc hướng dẫn."
+        ],
+        [
+          "S",
+          "Khách hỏi nơi cách xa cả bạn và khách. Vừa chỉ tay vừa nói gì?",
+          "あそこです。",
+          "そこです。",
+          "ここです。",
+          "あそこ dùng khi địa điểm nằm xa cả hai người trong tình huống chỉ tay.",
+          "そこ thường trỏ phía người nghe, không đúng vị trí đã cho.",
+          "ここ trỏ ngay cạnh bạn, khiến khách dừng quá sớm."
+        ]
+      ],
+      "write": [
+        "Viết hai câu hướng dẫn cho bạn đang đứng cạnh quầy vé. Cho biết quầy ở ngay đây, còn sân ga ở bên trái quầy.",
+        "きっぷうりばは ここです。ホームは きっぷうりばの ひだりです。",
+        "Câu một đặt mốc bằng ここ. Câu hai đưa nơi cần tìm lên trước は và ghép mốc với hướng bằng の. Kiểm lại っ ở きっぷ và ー ở ホーム.",
+        "Đặt quầy vé tại ここ.",
+        "Viết ホーム đủ âm dài.",
+        "Đặt ひだり sau tên mốc và の."
+      ],
+      "speak": [
+        "Bạn đang ở ga. Hỏi nhân viên vị trí quầy vé, đợi một nhịp rồi xin họ nói chậm lại. Nói trong 10–15 giây.",
+        "すみません、きっぷうりばはどこですか。すみません、ゆっくりおねがいします。",
+        "Ngừng sau か như đang đợi đáp. Khi nói きっぷ, giữ môi khép trước p. Ở ゆっくり, chặn hơi ở vị trí phát âm k. Hai âm ngắt dài một nhịp nhưng vị trí chặn khác nhau.",
+        "Mở lời trước khi hỏi nhân viên.",
+        "Hỏi quầy vé bằng どこですか.",
+        "Giữ nhịp ngắt ở cả きっぷ và ゆっくり."
+      ],
+      "links": {
+        "R": [
+          [
+            "きっぷうりばは ここです",
+            "Quầy bán vé ở ngay đây",
+            "",
+            "ここ là vị trí hiện tại, còn うりば đi sau きっぷ để chỉ nơi bán."
+          ],
+          [
+            "きっぷうりばの みぎ",
+            "Bên phải quầy vé",
+            "",
+            "Mốc đứng trước の. Từ みぎ đứng sau cho biết cần tìm nhà vệ sinh ở hướng nào."
+          ],
+          [
+            "ホームは あそこです",
+            "Sân ga ở đằng xa",
+            "",
+            "Âm dài trong ホーム giúp nhận ra sân ga, còn あそこ chỉ nơi xa cả hai bên."
+          ]
+        ],
+        "L": [
+          [
+            "トイレですか",
+            "Nhắc lại nơi khách đang hỏi",
+            "",
+            "Đuôi か dùng để kiểm tra xem khách có đang hỏi nhà vệ sinh hay không."
+          ],
+          [
+            "きっぷうりばのひだり",
+            "Hướng đến nhà vệ sinh",
+            "",
+            "Trước khi đổi chủ đề sang sân ga, nhân viên lấy quầy vé làm mốc và nói ひだり, phía trái."
+          ],
+          [
+            "ホームは、きっぷうりばのみぎ",
+            "Hướng đến sân chờ tàu",
+            "",
+            "ホームは đánh dấu đổi nơi cần tìm. Lần này sau cùng mốc quầy vé là みぎ, phía phải."
+          ]
+        ],
+        "W": [
+          [
+            "きっぷうりばは",
+            "Đưa quầy vé làm chủ đề",
+            "",
+            "Trợ từ は đi sau toàn bộ cụm きっぷうりば, báo sắp nêu vị trí quầy."
+          ],
+          [
+            "ここです",
+            "Xác lập vị trí hiện tại",
+            "",
+            "ここ chỉ ngay nơi người viết hình dung người bạn đang đứng."
+          ],
+          [
+            "ホームは きっぷうりばの ひだり",
+            "Định vị sân ga bên trái",
+            "",
+            "ホーム là nơi cần tìm. Cụm kết thúc bằng の ひだり lấy quầy vé làm mốc xác định bên trái."
+          ]
+        ],
+        "S": [
+          [
+            "すみません",
+            "Xin phép làm phiền",
+            "",
+            "Cụm này giúp bắt đầu câu hỏi với người lạ, có thể nói lại trước khi nhờ thêm."
+          ],
+          [
+            "きっぷうりばはどこですか",
+            "Hỏi vị trí quầy vé",
+            "",
+            "どこ để ngỏ câu trả lời về vị trí. Giữ một nhịp im trước âm p trong きっぷ."
+          ],
+          [
+            "ゆっくりおねがいします",
+            "Nhờ nói chậm hơn",
+            "",
+            "ゆっくり chỉ tốc độ mong muốn. Chặn âm một nhịp trước k và nối với lời nhờ lịch sự."
+          ]
+        ]
+      }
+    }
+  ]
+}

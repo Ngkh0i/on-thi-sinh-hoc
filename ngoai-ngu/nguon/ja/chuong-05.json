@@ -1,0 +1,586 @@
+{
+  "stage": {
+    "level": "N2",
+    "title": "Sắc thái và ngôn ngữ công việc",
+    "action": "Viết hai phiên bản của một lời đề nghị, gửi đồng nghiệp và gửi khách. Kiểm tra điều kiện kèm theo trước khi hứa thực hiện.",
+    "goal": "Thư lịch sự, bản nói lại trong cuộc họp và danh sách 5 cặp từ có ngữ cảnh.",
+    "anchor": [
+      "JA0494",
+      "JA0435",
+      "JA0653",
+      "JA0117"
+    ],
+    "start": 28,
+    "end": 35
+  },
+  "lessons": [
+    {
+      "n": 9,
+      "chapter": 5,
+      "id": "JA-09",
+      "title": "Xin khách duyệt bản in thử",
+      "objective": "Chọn kính ngữ theo người thực hiện, chuyển lời nhờ nội bộ thành thư gửi khách và xác nhận đúng hạn.",
+      "refs": [
+        "JA0706",
+        "JA0709",
+        "JA0661"
+      ],
+      "teach": [
+        [
+          "Ai thực hiện động tác xem?",
+          "Khi khách xem bản in, dùng ご覧になる (ごらんになる), kính ngữ tôn người thực hiện. Khi mình xem tài liệu của khách, dùng 拝見する (はいけんする), cách khiêm nhường. Trước khi chia động từ, thử viết hai cột “người xem” và “người nhận lời”. Trong この資料をご覧いただけますか, người xem vẫn là khách. いただく diễn tả phía mình được hưởng lợi từ việc khách xem giúp."
+        ],
+        [
+          "Đổi cách gọi khi báo việc ra ngoài",
+          "Trong công ty, bạn có thể nói 田中部長が確認します (たなかぶちょうがかくにんします), trưởng phòng Tanaka sẽ kiểm tra. Khi báo với khách về chính người đó, nói 弊社の田中が確認いたします (へいしゃのたなかがかくにんいたします). Có thể nêu chức vụ trước tên như 部長の田中. Đừng chuyển nguyên lối xưng hô nội bộ vào thư đối tác."
+        ],
+        [
+          "Đặt hạn cho đúng việc",
+          "木曜日の正午までに (もくようびのしょうごまでに) nghĩa là chậm nhất trưa thứ Năm, mốc hoàn tất. 木曜日の正午までお待ちします nghĩa là sẽ chờ đến trưa thứ Năm, hành động kéo dài tới đó. Nếu có nhiều bản đính kèm, ghi tên từng bản ngay cạnh việc cần làm và hạn riêng. Dùng 恐れ入りますが (おそれいりますが) để mở lời nhờ, rồi ghi cụ thể người nhận cần trả lời điều gì."
+        ]
+      ],
+      "vocab": [
+        [
+          "校正刷り",
+          "Bản in thử để dò lỗi",
+          "本日、表紙の校正刷りをお送りしました。",
+          "Đọc こうせいずり. 表紙 (ひょうし) là bìa. Chữ 刷り đổi âm đầu khi đứng trong từ ghép này."
+        ],
+        [
+          "差し替え",
+          "Việc thay bằng phiên bản khác",
+          "写真の差し替えは本日中に承ります。",
+          "Đọc さしかえ. 承ります (うけたまわります) là kính ngữ khiêm nhường dùng khi tiếp nhận yêu cầu."
+        ],
+        [
+          "ご覧ください",
+          "Xin vui lòng xem",
+          "添付の見本をご覧ください。",
+          "Đọc ごらんください. 添付 (てんぷ) chỉ việc đính kèm. Dùng khi mời người nghe xem."
+        ],
+        [
+          "拝見しました",
+          "Tôi đã xem, cách nói khiêm nhường",
+          "お送りいただいた原稿を拝見しました。",
+          "Đọc はいけんしました. 原稿 (げんこう) là bản thảo. Chính phía người nói đã xem."
+        ],
+        [
+          "折り返し",
+          "Gọi lại hoặc hồi âm ngay khi có thể",
+          "担当者が戻り次第、折り返しお電話いたします。",
+          "Đọc おりかえし. 戻り次第 (もどりしだい) nghĩa là ngay khi trở về. Cần nói rõ điều kiện nếu chưa thể gọi ngay."
+        ],
+        [
+          "了承",
+          "Sự hiểu và chấp thuận một việc",
+          "印刷前に先方の了承を得ました。",
+          "Đọc りょうしょう. 先方 (せんぽう) là phía bên kia. 了承を得る (りょうしょうをえる) là được bên kia đồng ý."
+        ]
+      ],
+      "reading": [
+        "Thư của xưởng in về hai tệp đính kèm",
+        "森様¶昨日お送りいただいた原稿を拝見しました。ご指定の写真に差し替えた表紙の校正刷りと、本文の見本を添付いたします。¶表紙につきましては、色を含め、このまま印刷してよいかどうか、木曜日の正午までにご返信いただけますか。修正の必要がない場合も、ご一報をお願いいたします。¶本文はページ数をご確認いただくためのもので、文字の大きさはまだ調整中です。こちらはページ数に誤りがある場合に限り、金曜日の午後三時までにお知らせください。なお、印刷は表紙についてご了承をいただいてから開始いたします。¶青葉印刷　林"
+      ],
+      "listening": [
+        "Tin thoại của khách gửi xưởng in",
+        "森です。先ほどお電話で、表紙の写真をもう一度差し替えてほしいと申し上げましたが、社内で相談し直しました。写真は今のままで結構です。ただ、写真の下の店名に一文字、誤りがありました。正しい表記は、たった今メールでお送りしました。そこだけ直したものを、印刷に入る前にもう一度見せていただけますか。午後は外出しますので、携帯のほうにお電話いただけると助かります。"
+      ],
+      "guide": [
+        "もりさま ¶ きのう おおくり いただいた げんこうを はいけんしました。 ごしていの しゃしんに さしかえた ひょうしの こうせいずりと、 ほんぶんの みほんを てんぷいたします。 ¶ ひょうしに つきましては、 いろを ふくめ、 このままいんさつしてよいか どうか、 もくようびの しょうごまでに ごへんしん いただけますか。 しゅうせいの ひつようが ない ばあいも、 ごいっぽうを おねがいいたします。 ¶ ほんぶんは ぺーじすうを ごかくにん いただくためのもので、 もじの おおきさは まだ ちょうせいちゅうです。 こちらは ぺーじすうに あやまりが ある ばあいにかぎり、 きんようびの ごご さんじまでに おしらせください。 なお、 いんさつは ひょうしに ついて ごりょうしょうを いただいてから かいしいたします。 ¶ あおばいんさつ はやし",
+        "もりです。 さきほど おでんわで、 ひょうしの しゃしんを もういちど さしかえてほしいともうしあげましたが、 しゃないで そうだんしなおしました。 しゃしんは いまのままで けっこうです。 ただ、 しゃしんの したの てんめいに ひともじ、 あやまりが ありました。 ただしい ひょうきは、 たったいま めーるで おおくりしました。 そこだけ なおしたものを、 いんさつに はいる まえに もういちど みせて いただけますか。 ごごは がいしゅつしますので、 けいたいのほうに おでんわ いただけると たすかります。"
+      ],
+      "order": [
+        "先ほど、森様から表紙についてお電話がありました。",
+        "その際、店名に誤りがあるとのご指摘を受けました。",
+        "ご指摘の箇所を直し、修正版を森様にお送りしました。",
+        "今は、その修正版についてのお返事を待っているところです。",
+        "その際 chỉ lúc nhận cuộc gọi. ご指摘の箇所 gắn với lỗi tên cửa hàng vừa được báo. Chỉ khi đã gửi bản sửa thì その修正版 mới có đối tượng cụ thể và có thể chờ hồi âm."
+      ],
+      "questions": [
+        [
+          "R",
+          "Bìa không có lỗi và số trang cũng đúng. Khách phải làm gì theo thư?",
+          "Trả lời về bìa trước hoặc đúng trưa thứ Năm",
+          "Đợi đến ba giờ chiều thứ Sáu rồi duyệt cả hai",
+          "Không cần hồi âm vì cả hai đều đúng",
+          "修正の必要がない場合も mở rộng yêu cầu phản hồi về bìa sang cả trường hợp không cần sửa. Hạn là 木曜日の正午までに.",
+          "Ba giờ chiều thứ Sáu chỉ áp dụng khi số trang sai, không thay hạn duyệt bìa.",
+          "Chỉ phần ruột sách cho phép im lặng khi số trang đúng. Bìa vẫn cần xác nhận."
+        ],
+        [
+          "R",
+          "Tại sao chưa thể lấy bản ruột sách này làm chuẩn đánh giá cỡ chữ cuối cùng?",
+          "Cỡ chữ vẫn đang được điều chỉnh",
+          "Khách chỉ được xem ảnh bìa",
+          "Số trang chắc chắn đang bị sai",
+          "文字の大きさはまだ調整中 nêu tình trạng cỡ chữ. Mục đích hiện tại là kiểm tra số trang.",
+          "本文の見本 cũng được đính kèm, nên khách có thể xem phần ruột.",
+          "誤りがある場合 là điều kiện giả định nếu có lỗi, không khẳng định số trang sai."
+        ],
+        [
+          "L",
+          "Theo lời dặn mới nhất, bộ phận chế bản cần sửa gì?",
+          "Một chữ trong tên cửa hàng",
+          "Thay lại ảnh trên trang bìa",
+          "Đổi vị trí toàn bộ dòng chữ",
+          "店名に一文字、誤り nêu một chữ sai trong tên. そこだけ giới hạn chỗ cần sửa.",
+          "Khách nhắc lại đề nghị cũ rồi rút lại bằng 写真は今のままで結構です.",
+          "写真の下 xác định dòng nào có lỗi, không phải yêu cầu chuyển dòng đi chỗ khác."
+        ],
+        [
+          "L",
+          "Gói hành động nào phù hợp sau khi sửa nếu liên hệ vào buổi chiều?",
+          "Cho khách xem trước khi in và gọi vào di động",
+          "In ngay rồi báo vào điện thoại bàn",
+          "Gửi ảnh mới và chờ khách gọi từ văn phòng",
+          "印刷に入る前にもう一度 yêu cầu xem lại trước khi in. 携帯のほうに chỉ số di động cho buổi chiều.",
+          "Thứ tự in trước sai yêu cầu duyệt, còn khách sẽ ra ngoài vào buổi chiều.",
+          "Khách muốn giữ ảnh cũ và nhờ xưởng chủ động gọi, không hứa gọi từ văn phòng."
+        ],
+        [
+          "V",
+          "Muốn báo với khách rằng chính bạn đã xem bản thảo của họ. Chọn cách phù hợp.",
+          "原稿を拝見しました。",
+          "原稿をご覧ください。",
+          "原稿をご覧になりましたか。",
+          "拝見しました hạ mình khi thuật lại việc bản thân đã xem tài liệu của người nhận.",
+          "ご覧ください mời khách xem, làm đổi người thực hiện.",
+          "ご覧になりましたか hỏi khách đã xem chưa, không báo việc của người viết."
+        ],
+        [
+          "G",
+          "Chọn trợ từ trong 金曜日の三時＿お知らせください để đặt hạn chót cho một lần báo tin.",
+          "までに",
+          "から",
+          "ごろ",
+          "までに yêu cầu hoàn tất việc báo chậm nhất lúc ba giờ.",
+          "から đặt mốc bắt đầu, nên có thể báo sau ba giờ.",
+          "ごろ chỉ một thời điểm gần ba giờ, không ấn định hạn cuối."
+        ],
+        [
+          "W",
+          "Viết cho khách rằng trưởng phòng Tanaka bên bạn sẽ kiểm tra. Chọn cách gọi hợp quan hệ hai bên.",
+          "弊社の田中が確認いたします。",
+          "田中部長がご確認なさいます。",
+          "御社の田中様が確認いたします。",
+          "弊社 nêu công ty mình, 田中 không thêm kính xưng và いたします hạ lời phía mình.",
+          "Gọi 田中部長 rồi dùng なさいます tôn người nội bộ trước khách bên ngoài.",
+          "御社 (おんしゃ) chỉ công ty đối phương, đổi sai bên phụ trách."
+        ],
+        [
+          "W",
+          "Câu nào yêu cầu phản hồi kể cả khi bìa không cần sửa?",
+          "修正がなくてもご返信ください。",
+          "修正がある場合のみご返信ください。",
+          "修正がなければ返信は不要です。",
+          "なくても giữ yêu cầu trả lời ngay cả khi không có sửa đổi.",
+          "場合のみ giới hạn phản hồi cho trường hợp có sửa.",
+          "不要 (ふよう) nghĩa là không cần, miễn trả lời đúng trường hợp phải phản hồi."
+        ],
+        [
+          "S",
+          "Khách bảo 写真は今のままで結構です. Nói lại thế nào để xác nhận đúng ý?",
+          "写真は変更なしでよろしいですね。",
+          "写真も差し替えるのですね。",
+          "写真は外してよろしいですか。",
+          "今のまま nghĩa là giữ nguyên hiện trạng. 変更なし xác nhận không thay đổi.",
+          "差し替える là thay bằng ảnh khác, lặp yêu cầu cũ khách vừa rút lại.",
+          "外す (はずす) có nghĩa gỡ bỏ, trong khi khách muốn giữ ảnh này."
+        ],
+        [
+          "S",
+          "Bạn phải hẹn khách sẽ gọi lại ngay khi người phụ trách về. Cách nào rõ chủ động và lịch sự?",
+          "戻り次第、折り返しお電話いたします。",
+          "戻るまで、お電話をお待ちください。",
+          "戻り次第、お電話いただけますか。",
+          "戻り次第 xác định lúc gọi, いたします nhận việc gọi về phía công ty mình.",
+          "Câu yêu cầu khách chờ, chưa cam kết sẽ gọi ngay khi người phụ trách trở lại.",
+          "いただけますか nhờ khách gọi, chuyển phần việc sang người đang chờ."
+        ]
+      ],
+      "write": [
+        "Trả lời thư thoại của ông Mori bằng 4–6 câu. Xác nhận giữ ảnh, sửa đúng một chữ theo email, gửi lại để duyệt rồi mới in và hẹn kênh liên hệ buổi chiều.",
+        "森様¶お電話とメールをありがとうございました。店名の正しい表記を拝見しました。表紙の写真はそのままにし、店名の一文字のみ修正いたします。¶修正後の校正刷りを改めてお送りしますので、ご確認いただけますか。ご了承をいただいてから印刷に入ります。本日午後のご連絡は携帯電話にいたします。¶青葉印刷　林",
+        "拝見しました báo việc của xưởng, ご確認いただけますか dành cho việc của khách. のみ khóa phạm vi chỉnh sửa. てから giữ đúng thứ tự đồng ý rồi mới in.",
+        "Phân biệt ảnh giữ lại và một chữ cần sửa.",
+        "Nêu rõ ai duyệt trước khi in.",
+        "Báo sẽ gọi số di động buổi chiều."
+      ],
+      "speak": [
+        "Trong 35–50 giây, giao cùng một việc hai lần. Trước hết nhờ đồng nghiệp thân xem bìa trước trưa thứ Năm, sau đó gọi cho khách với cùng thời hạn và yêu cầu hồi âm kể cả khi không có lỗi.",
+        "この表紙、木曜のお昼までに見てもらえる？　直すところがなくても、一言返事をくれると助かるよ。　森様、青葉印刷の林です。恐れ入りますが、お送りした表紙を木曜日の正午までにご覧いただけますか。修正の必要がない場合も、その旨をご連絡いただけますと幸いです。",
+        "Giữa hai lượt nên dừng hẳn như chuyển người nghe. 見てもらえる trở thành ご覧いただけますか. その旨 (そのむね) chỉ nội dung vừa nêu, tức xác nhận không cần sửa. Hai lượt giữ nguyên thời hạn.",
+        "Giữ cùng hạn và điều kiện phản hồi.",
+        "Nói tự nhiên với đồng nghiệp thân.",
+        "Xưng danh, dùng kính ngữ đúng vai khi nói với khách."
+      ],
+      "links": {
+        "R": [
+          [
+            "修正の必要がない場合も",
+            "Vẫn phải trả lời về bìa dù không sửa",
+            "",
+            "も mở rộng nhóm cần phản hồi sang cả trường hợp bìa không cần điều chỉnh."
+          ],
+          [
+            "文字の大きさはまだ調整中です",
+            "Lý do chưa duyệt cỡ chữ phần ruột",
+            "",
+            "まだ và 中 báo quá trình chưa xong. Khách mới được đề nghị kiểm tra số trang."
+          ],
+          [
+            "ページ数に誤りがある場合に限り",
+            "Điều kiện phải báo về phần ruột",
+            "",
+            "に限り thu hẹp nghĩa vụ hồi âm vào trường hợp số trang sai, khác yêu cầu với bìa."
+          ]
+        ],
+        "L": [
+          [
+            "写真は今のままで結構です",
+            "Rút lời đề nghị thay ảnh",
+            "",
+            "今のまま giữ nguyên ảnh hiện tại, thay thế ý kiến khách đã đưa ra lần gọi trước."
+          ],
+          [
+            "写真の下の店名に一文字",
+            "Khoanh lỗi trong tên cửa hàng",
+            "",
+            "写真の下 chỉ chỗ tìm dòng chữ. 一文字 thu hẹp lỗi xuống một ký tự."
+          ],
+          [
+            "印刷に入る前にもう一度見せて",
+            "Khách muốn xem lại trước khi in",
+            "",
+            "前に đặt hành động cho xem trước lúc bắt đầu in. もう一度 yêu cầu thêm một vòng duyệt."
+          ]
+        ],
+        "W": [
+          [
+            "店名の正しい表記を拝見しました",
+            "Xưởng xác nhận đã xem cách viết đúng",
+            "",
+            "拝見しました là cách khiêm nhường khi chính phía xưởng xem tài liệu khách gửi."
+          ],
+          [
+            "店名の一文字のみ修正いたします",
+            "Cam kết giới hạn phạm vi sửa",
+            "",
+            "のみ mang nghĩa chỉ, khóa phần việc vào một chữ trong tên tiệm để tránh thay cả ảnh."
+          ],
+          [
+            "ご了承をいただいてから印刷に入ります",
+            "Ràng buộc thời điểm bắt đầu in",
+            "",
+            "Dùng いただいてから cho biết phải nhận được sự đồng ý rồi xưởng mới triển khai."
+          ]
+        ],
+        "S": [
+          [
+            "木曜のお昼までに見てもらえる",
+            "Nhờ đồng nghiệp thân xem bìa",
+            "",
+            "お昼 và câu hỏi gọn もらえる tạo giọng gần gũi. Hạn vẫn là trưa thứ Năm."
+          ],
+          [
+            "木曜日の正午までにご覧いただけますか",
+            "Cùng yêu cầu khi gọi cho khách",
+            "",
+            "正午 nêu mốc giờ trang trọng hơn, ご覧 tôn người xem và いただけますか làm lời nhờ lịch sự."
+          ],
+          [
+            "その旨をご連絡いただけますと幸いです",
+            "Xin báo cả khi bìa đã ổn",
+            "",
+            "その旨 dẫn lại trường hợp không cần sửa. 幸いです giúp kết lời nhờ một cách nhã nhặn."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 10,
+      "chapter": 5,
+      "id": "JA-10",
+      "title": "Đọc kỹ điều kiện mượn dụng cụ",
+      "objective": "Xác định ngoại lệ trong nội quy, phân biệt hai loại thời hạn và tư vấn một trường hợp sát ranh giới.",
+      "refs": [
+        "JA0466",
+        "JA0653",
+        "JAY0207"
+      ],
+      "teach": [
+        [
+          "Vẽ lại phạm vi của quy tắc",
+          "Đọc 会員を除き、予約が必要です (かいいんをのぞき、よやくがひつようです) thành hai nhóm. Hội viên được loại khỏi yêu cầu đặt trước, người khác phải đặt. Đổi sang 会員に限り、予約が必要です (かいいんにかぎり) thì chỉ hội viên phải đặt. に限らず mở rộng ra cả người ngoài nhóm. Gạch dưới danh từ ngay trước mỗi mẫu để tránh áp dụng ngoại lệ cho nhầm việc."
+        ],
+        [
+          "Đọc phần bổ sung sau lời nhượng bộ",
+          "予約はしたものの、まだ利用できない nghĩa là đã đặt nhưng vẫn chưa dùng được. ものの thừa nhận sự việc ở vế trước và giới hạn kết quả kỳ vọng ở vế sau. Trong nội quy, ただし thường đặt điều kiện bổ sung cho quy định vừa nêu. Đọc tiếp xem chủ đề có đổi từ người sang vật hoặc từ đặt chỗ sang nhận đồ không."
+        ],
+        [
+          "Nói được và được phép",
+          "貸し出せる là có thể cho mượn, 借りられる là có thể mượn, hai phía của một giao dịch. 利用できかねます (りようできかねます) thường gượng vì lặp biểu thức khả năng. Khi đứng ở phía cho mượn, dùng お貸しできません hoặc 貸し出しかねます để lịch sự từ chối. Sau câu từ chối, chỉ đưa ra phương án thay thế nếu nội quy cho phép."
+        ]
+      ],
+      "vocab": [
+        [
+          "貸し出し",
+          "Việc cho người khác mượn",
+          "工具の貸し出しは午後五時までです。",
+          "Đọc かしだし. 工具 (こうぐ) là dụng cụ, chẳng hạn cưa và búa. Nhìn từ phía bên cho mượn."
+        ],
+        [
+          "返却期限",
+          "Hạn trả vật đã mượn",
+          "返却期限は貸出票に記載されています。",
+          "Đọc へんきゃくきげん. 貸出票 (かしだしひょう) là phiếu mượn. Phân biệt với hạn đăng ký mượn."
+        ],
+        [
+          "講習",
+          "Buổi tập huấn có hướng dẫn",
+          "初めての方は講習を受けてください。",
+          "Đọc こうしゅう. Dùng 受ける (うける) khi nói về phía người tham gia tập huấn."
+        ],
+        [
+          "当日中",
+          "Trong chính ngày hôm đó",
+          "鍵は当日中に受付へお返しください。",
+          "Đọc とうじつじゅう. Phải đối chiếu thêm giờ đóng quầy nếu nơi trả không hoạt động suốt ngày."
+        ],
+        [
+          "取り置き",
+          "Giữ riêng món đồ cho người sẽ đến nhận",
+          "電話での取り置きは行っておりません。",
+          "Đọc とりおき. Trong câu này, quầy không nhận giữ đồ qua điện thoại."
+        ],
+        [
+          "空き",
+          "Chỗ trống, suất còn lại",
+          "午後の講習にはまだ空きがあります。",
+          "Đọc あき. Cần xem danh từ đi kèm để biết còn suất học hay còn vật cho mượn."
+        ]
+      ],
+      "reading": [
+        "Nội quy xưởng mộc của thị trấn",
+        "当工房では、町内にお住まいの方を対象に工具の貸し出しを行っています。手で使う工具は、一人三点まで、借りた日の翌日の午後五時までご利用いただけます。ただし、翌日が休館日の場合に限り、返却期限は次の開館日の正午となります。¶電動工具については、当工房の講習を修了した方に限り、一人一点を館内でご利用いただけます。閉館の三十分前までに受付へお戻しください。¶工具の取り置きは、種類を問わずお受けしておりません。なお、講習は事前予約制です。予約をしただけでは電動工具はご利用になれません。"
+      ],
+      "listening": [
+        "Nhân viên giải đáp về buổi tập huấn",
+        "土曜日の講習を予約されたんですね。ええ、開始は十時ですが、その前に会員証の確認がありますので、九時四十分には受付にお越しください。お電話でご希望の電動ドリルですが、講習が終わった時点で空いていれば、そのまま館内でお使いいただけます。あいにく、お名前を書いて別にしておくことはできません。確実に使いたいとのことでしたら、少し離れますが、予約のできる駅前の工房もございます。"
+      ],
+      "guide": [
+        "とう こうぼうでは、 ちょうないに おすまいのほうを たいしょうに こうぐの かしだしを いっています。 てで つかう こうぐは、 ひとり さんてんまで、 かりたひの よくじつの ごご ごじまで ごりよう いただけます。 ただし、 よくじつが きゅうかんびの ばあいにかぎり、 へんきゃくきげんは つぎの かいかんびの しょうごと なります。 ¶ でんどうこうぐに ついては、 とう こうぼうの こうしゅうを しゅうりょうしたほうにかぎり、 ひとりいってんを かんないで ごりよう いただけます。 へいかんの さんじゅっぷんまえまでに うけつけへ おもどしください。 ¶ こうぐの とりおきは、 しゅるいを とわず おうけしておりません。 なお、 こうしゅうは じぜんよやくせいです。 よやくをしただけでは でんどうこうぐは ごりように なれません。",
+        "どようびの こうしゅうを よやくされたんですね。 ええ、 かいしは じゅうじですが、 その まえに かいいんしょうの かくにんが ありますので、 くじ よんじゅうふんには うけつけに おこしください。 おでんわで ごきぼうの でんどうどりるですが、 こうしゅうが おわった じてんで あいていれば、 そのまま かんないで おつかい いただけます。 あいにく、 おなまえを かいて べつにしておくことは できません。 かくじつに つかいたいとのことでしたら、 すこし はなれますが、 よやくの できる えきまえの こうぼうも ございます。"
+      ],
+      "order": [
+        "電動ドリルを借りたくて、工房の講習を予約した。",
+        "その講習を終えた後、受付でドリルを借りようとした。",
+        "ところが、最後の一台がたった今貸し出されたと言われた。",
+        "そのため、閉館までに戻ってくるのを待つことにした。",
+        "その講習 cần buổi tập huấn vừa đặt. Sau khi học xong, người kể mới hỏi mượn. ところが đưa ra trở ngại chiếc máy cuối vừa có người lấy. そのため nối trở ngại ấy với quyết định chờ trả máy."
+      ],
+      "questions": [
+        [
+          "R",
+          "Một cư dân mượn búa thứ Bảy. Xưởng đóng Chủ nhật, mở lại thứ Hai. Hạn trả khi nào?",
+          "Trưa thứ Hai",
+          "Năm giờ chiều thứ Hai",
+          "Năm giờ chiều Chủ nhật",
+          "Búa thuộc 手で使う工具. Khi ngày kế tiếp đóng cửa, 次の開館日の正午 chuyển hạn sang trưa ngày mở tiếp theo.",
+          "Ngoại lệ đổi cả ngày lẫn giờ. Giữ năm giờ của quy tắc chung là bỏ sót 正午.",
+          "Chủ nhật là 翌日 nhưng trúng ngày nghỉ nên thỏa điều kiện đổi hạn."
+        ],
+        [
+          "R",
+          "Cư dân đã học xong tại xưởng. Nếu còn máy và xưởng đóng lúc 18 giờ, phương án nào đúng?",
+          "Dùng một máy tại xưởng, trả trước hoặc đúng 17 giờ 30",
+          "Mang một máy về, trả lúc 17 giờ ngày mai",
+          "Dùng ba máy tại xưởng, trả đúng 18 giờ",
+          "一人一点, 館内 và 閉館の三十分前までに lần lượt đặt giới hạn số máy, nơi dùng và hạn trả.",
+          "Hạn ngày mai áp dụng cho dụng cụ thủ công. Máy điện phải dùng tại chỗ.",
+          "Ba là giới hạn của dụng cụ thủ công. Máy điện còn phải trả sớm hơn giờ đóng ba mươi phút."
+        ],
+        [
+          "L",
+          "Khách cần có mặt ở quầy lúc nào và vì sao?",
+          "9 giờ 40 để kiểm tra thẻ",
+          "10 giờ để giữ máy khoan",
+          "9 giờ 40 để bắt đầu học",
+          "会員証の確認 là kiểm tra thẻ hội viên, diễn ra trước giờ học nên có mốc 九時四十分.",
+          "Mười giờ bắt đầu học. Quầy nói không thể giữ riêng máy khoan.",
+          "Giờ có mặt đúng, nhưng 開始は十時 mới là giờ bắt đầu tập huấn."
+        ],
+        [
+          "L",
+          "Nếu nhất thiết muốn có máy để dùng, nhân viên gợi ý gì?",
+          "Tìm xưởng gần ga có nhận đặt trước",
+          "Để tên lại tại quầy sau giờ học",
+          "Đổi suất tập huấn sang buổi chiều",
+          "予約のできる駅前の工房 nêu nơi khác có thể nhận đặt trước. Nhân viên mới đề xuất địa chỉ.",
+          "お名前を書いて別にしておくことはできません từ chối giữ riêng bằng cách ghi tên.",
+          "Không có đề xuất đổi buổi học. Vấn đề là còn máy hay không sau buổi học."
+        ],
+        [
+          "V",
+          "Biểu thức nào chỉ việc giữ riêng chiếc máy cho người đến sau?",
+          "取り置き",
+          "貸し出し",
+          "講習",
+          "取り置き dành riêng món đồ, dù khách chưa thực sự nhận nó.",
+          "貸し出し là hoạt động cho mượn, có thể diễn ra ngay khi khách tới mà không cần giữ trước.",
+          "講習 là buổi hướng dẫn, điều kiện về người dùng máy chứ không phải việc giữ máy."
+        ],
+        [
+          "G",
+          "Chỉ người đã hoàn thành tập huấn được dùng máy. Điền 講習を修了した方＿、ご利用いただけます。",
+          "に限り",
+          "を除き",
+          "に限らず",
+          "に限り thu hẹp quyền sử dụng vào đúng nhóm đã học xong.",
+          "を除き loại người học xong khỏi nhóm được dùng, đảo phạm vi.",
+          "に限らず mở rộng quyền sử dụng ra ngoài nhóm, bỏ mất điều kiện bắt buộc."
+        ],
+        [
+          "W",
+          "Câu nào thông báo chính xác mối quan hệ giữa đặt lớp và giữ dụng cụ?",
+          "講習は予約制ですが、工具の取り置きはできません。",
+          "講習を予約すれば、工具も確保されます。",
+          "工具と同様に、講習も予約できません。",
+          "ですが tách hai quy tắc đối lập, lớp cần đặt nhưng dụng cụ không nhận giữ.",
+          "確保されます hứa đảm bảo có dụng cụ, trái với quy tắc mọi loại đều không giữ trước.",
+          "講習も予約できません phủ nhận chế độ 事前予約制 áp dụng cho lớp."
+        ],
+        [
+          "W",
+          "Bạn đã đăng ký nhưng vẫn chưa đủ điều kiện dùng máy. Nối hai ý bằng cấu trúc nhượng bộ nào?",
+          "予約したものの、まだ使えない。",
+          "予約したおかげで、すぐ使えた。",
+          "予約しなかったため、使えない。",
+          "ものの giữ sự thật đã đăng ký và nêu kết quả khác kỳ vọng.",
+          "おかげで cộng với 使えた chuyển kết quả sang dùng được ngay.",
+          "しなかった phủ nhận việc đặt lớp, thay đổi dữ kiện ban đầu."
+        ],
+        [
+          "S",
+          "Bạn trực quầy. Khách đã hoàn thành tập huấn xin mang máy khoan về nhà. Cách từ chối nào nêu đúng giới hạn và mở ra lựa chọn hợp lệ?",
+          "館外には持ち出せません。館内でお使いください。",
+          "お持ち帰りの際は、五時までにお返しください。",
+          "館内でも一切お使いになれません。",
+          "持ち出せません cấm mang ra ngoài. Câu sau hướng khách đủ điều kiện đến hình thức dùng tại chỗ.",
+          "お持ち帰り ngầm cho phép mang về, điều mà nội quy máy điện không cho phép.",
+          "一切 phủ nhận toàn bộ quyền dùng trong xưởng dù khách đủ điều kiện."
+        ],
+        [
+          "S",
+          "Khách hỏi học xong có chắc được dùng máy ngay không. Trả lời nào tránh hứa quá mức?",
+          "終了時に空きがあれば、お使いいただけます。",
+          "修了証があれば、必ず一台ご用意します。",
+          "空きがなくても、お名前で確保いたします。",
+          "空きがあれば đặt đúng điều kiện còn máy vào lúc kết thúc lớp.",
+          "必ず cam kết sẽ có một máy riêng bất kể số còn lại, vượt quyền quầy.",
+          "確保いたします nhận giữ máy theo tên ngay cả khi hết, trái cả quy định lẫn tình trạng thực."
+        ]
+      ],
+      "write": [
+        "Viết 4–5 câu hướng dẫn một cư dân mới về máy điện. Nêu việc cần đặt, điều kiện hoàn tất, giới hạn số lượng và nơi dùng, thời điểm trả và khả năng giữ máy.",
+        "電動工具をご希望の方は、事前に当工房の講習をご予約ください。ご予約だけではご利用いただけません。講習を修了した方に限り、館内でお一人一点までお使いいただけます。閉館の三十分前までにご返却ください。なお、工具の取り置きは承っておりません。",
+        "Hai câu đầu tách điều kiện đặt lớp và quyền sử dụng máy. に限り giới hạn người dùng, 館内で giới hạn nơi, 一点まで giới hạn số lượng. Cuối thư phủ định dịch vụ giữ máy.",
+        "Phân biệt đặt lớp và học xong.",
+        "Đủ số lượng, nơi dùng, thời hạn trả.",
+        "Không hứa giữ máy cho người đã học."
+      ],
+      "speak": [
+        "Trong 45–60 giây, đóng vai nhân viên gọi cho khách đã đăng ký sáng thứ Bảy. Xác nhận hai giờ, giải thích vì sao chưa hứa có máy và đề xuất nơi khác nếu khách cần chắc chắn.",
+        "土曜日の講習にお申し込みいただき、ありがとうございます。開始は十時ですが、会員証を確認いたしますので、九時四十分までに受付にお越しください。電動ドリルは講習を修了した時点で空きがあれば、館内でお使いいただけます。申し訳ございませんが、お取り置きは承っておりません。確実にご利用になりたい場合は、駅前の工房に予約についてお問い合わせになってはいかがでしょうか。",
+        "Tách giờ bắt đầu khỏi giờ cần có mặt bằng が. Phần điều kiện dùng 空きがあれば để tránh cam kết. Câu cuối đề nghị hỏi nơi khác, không tuyên bố nơi ấy đã xác nhận chỗ.",
+        "Phân biệt 9 giờ 40 và 10 giờ.",
+        "Nhắc điều kiện học xong và còn máy.",
+        "Giới thiệu nơi khác như một gợi ý."
+      ],
+      "links": {
+        "R": [
+          [
+            "翌日が休館日の場合に限り",
+            "Điều kiện đổi hạn trả dụng cụ cầm tay",
+            "",
+            "に限り chỉ kích hoạt ngoại lệ khi xưởng nghỉ đúng ngày sau ngày mượn."
+          ],
+          [
+            "一人一点を館内で",
+            "Giới hạn số lượng và nơi dùng máy điện",
+            "",
+            "一点 nêu một món cho mỗi người, 館内で giới hạn việc sử dụng bên trong xưởng."
+          ],
+          [
+            "種類を問わずお受けしておりません",
+            "Từ chối giữ trước mọi loại dụng cụ",
+            "",
+            "を問わず bỏ phân biệt chủng loại. Phủ định cuối câu áp dụng cho cả hai nhóm dụng cụ."
+          ]
+        ],
+        "L": [
+          [
+            "その前に会員証の確認",
+            "Lý do khách cần tới sớm",
+            "",
+            "その前に chỉ trước giờ học lúc mười giờ. Quầy phải kiểm tra thẻ hội viên trước buổi học."
+          ],
+          [
+            "講習が終わった時点で空いていれば",
+            "Điều kiện để dùng máy ngay sau lớp",
+            "",
+            "時点で cố định lúc xem còn máy hay không. いれば để ngỏ trường hợp máy đã có người dùng."
+          ],
+          [
+            "予約のできる駅前の工房",
+            "Phương án khác cho khách muốn chắc chỗ",
+            "",
+            "Cụm 予約のできる bổ nghĩa cho xưởng ở ga. Khách vẫn cần tự liên hệ nơi đó."
+          ]
+        ],
+        "W": [
+          [
+            "ご予約だけではご利用いただけません",
+            "Ngăn nhầm giữa đặt lớp và được dùng máy",
+            "",
+            "だけでは cho biết chỉ riêng việc đặt lớp chưa đáp ứng điều kiện."
+          ],
+          [
+            "講習を修了した方に限り",
+            "Xác định nhóm đủ điều kiện",
+            "",
+            "修了した đòi đã hoàn thành buổi tập huấn. に限り dành quyền cho nhóm vừa nêu."
+          ],
+          [
+            "閉館の三十分前までに",
+            "Hạn trả tính lùi từ lúc đóng cửa",
+            "",
+            "三十分前 yêu cầu bớt ba mươi phút từ giờ đóng rồi lấy までに làm hạn cuối."
+          ]
+        ],
+        "S": [
+          [
+            "九時四十分までに受付にお越しください",
+            "Mời khách đến quầy đúng mốc",
+            "",
+            "お越しください là cách lịch sự mời đến. Mốc chín giờ bốn mươi dành cho việc làm thủ tục."
+          ],
+          [
+            "申し訳ございませんが、お取り置きは承っておりません",
+            "Từ chối nhẹ nhàng việc giữ riêng",
+            "",
+            "Người nói xin lỗi trước khi dùng khiêm nhường ngữ 承る ở thể phủ định để báo giới hạn dịch vụ."
+          ],
+          [
+            "お問い合わせになってはいかがでしょうか",
+            "Gợi ý khách hỏi nơi khác",
+            "",
+            "てはいかがでしょうか chuyển lời từ chối thành đề xuất hành động, không hứa đặt thay khách."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

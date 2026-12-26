@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "A2",
+    "title": "Kể việc hằng ngày",
+    "action": "Phân biệt việc đang diễn ra với sự kiện chen vào. Khi đổi lịch, nói rõ giờ cũ, giờ mới và người cần xác nhận.",
+    "goal": "Hội thoại sáu lượt và một lời mời kèm thay đổi kế hoạch.",
+    "anchor": [
+      "FR1661",
+      "FR1662",
+      "FR0006",
+      "FR0008"
+    ],
+    "start": 7,
+    "end": 13
+  },
+  "lessons": [
+    {
+      "n": 3,
+      "chapter": 2,
+      "id": "FR-03",
+      "title": "Một buổi tối mất điện",
+      "objective": "Kể một sự cố trong gia đình bằng imparfait và passé composé, chọn trợ động từ và viết đúng đuôi giống, số.",
+      "refs": [
+        "FR0115",
+        "FR0116",
+        "FRY0602"
+      ],
+      "teach": [
+        [
+          "Dựng cảnh rồi kể biến cố",
+          "Trong Je préparais le dîner quand la lumière s’est éteinte, việc chuẩn bị bữa tối đang diễn ra là nền, còn đèn tắt làm câu chuyện đổi hướng. Chia imparfait từ dạng nous bỏ ons rồi thêm ais cho je. Nous préparons cho je préparais. Riêng être có gốc ét như trong il était tard."
+        ],
+        [
+          "Chọn trợ động từ và kiểm tra đuôi",
+          "Ở passé composé, partir, rentrer theo nghĩa về nhà và arriver đi với être. Éva est rentrée, Éva et Zoé sont rentrées. Động từ appeler dùng avoir trong elles ont appelé un voisin. Tân ngữ đứng sau nên appelé ở đây không thêm es. Hãy gạch chân trợ động từ trước khi dò đuôi."
+        ],
+        [
+          "Nghe quá khứ qua nhịp",
+          "Với giọng phân biệt hai nguyên âm, je préparais kết bằng /ɛ/ như lait, còn préparé kết bằng /e/ như été. Nhiều giọng nói làm hai âm gần nhau. Hãy nghe cả j’ai trong j’ai préparé. Trong elles ont, âm /z/ nối hai từ giúp nhận ra đại từ số nhiều."
+        ]
+      ],
+      "vocab": [
+        [
+          "une panne de courant",
+          "một sự cố mất điện",
+          "Une panne de courant a interrompu le film.",
+          "Có thể dùng une panne d’ascenseur nếu thiết bị gặp sự cố là thang máy."
+        ],
+        [
+          "tout à coup",
+          "đột nhiên",
+          "Tout à coup, le téléphone a sonné.",
+          "Cụm này thường mở sự việc làm thay đổi tình huống."
+        ],
+        [
+          "une bougie",
+          "một cây nến",
+          "J’ai allumé une bougie.",
+          "Động từ allumer là thắp, éteindre là tắt."
+        ],
+        [
+          "le voisin du dessus",
+          "người hàng xóm ở tầng trên",
+          "Le voisin du dessus a frappé à la porte.",
+          "Du dessous đổi vị trí thành tầng dưới."
+        ],
+        [
+          "au bout de",
+          "sau một khoảng thời gian",
+          "Au bout de dix minutes, le calme est revenu.",
+          "Tính từ lúc sự việc bắt đầu đến mốc vừa nêu."
+        ],
+        [
+          "rentrer chez soi",
+          "về nhà mình",
+          "Après le travail, chacun aime rentrer chez soi.",
+          "Đổi soi theo người nói như je rentre chez moi."
+        ]
+      ],
+      "reading": [
+        "Nhật ký của Éva",
+        "Hier soir, ma sœur et moi, nous préparions une soupe. Il pleuvait et la cuisine était froide. Tout à coup, la lumière s’est éteinte. Nous avons regardé par la fenêtre. Dans la rue, toutes les maisons étaient dans le noir. Notre voisin du dessus a apporté deux lampes. Au bout de vingt minutes, le courant est revenu. Enfin, nous avons terminé la soupe ensemble."
+      ],
+      "listening": [
+        "Lời kể của người ở tầng trệt",
+        "Je regardais un film quand la télé s’est arrêtée. Au début, je pensais que ma télé était en panne. Puis ma fille a essayé la lampe du salon. Elle ne marchait pas non plus. Alors nous sommes sorties dans la cour avec notre chien. Une voisine nous a prêté une lampe."
+      ],
+      "guide": [],
+      "order": [
+        "Nous dînions tranquillement dans la cuisine.",
+        "Soudain, toutes les lampes se sont éteintes.",
+        "Dans le noir, j’ai cherché mon téléphone.",
+        "Avec sa lumière, j’ai retrouvé la porte.",
+        "Dînions dựng cảnh trước khi soudain báo đèn tắt. Dans le noir là kết quả của sự cố, còn sa lumière cần chiếc điện thoại đã tìm ở mảnh ngay trước."
+      ],
+      "questions": [
+        [
+          "R",
+          "Chi tiết nào cho Éva biết sự cố vượt ra ngoài căn bếp?",
+          "Cả phố đều tối.",
+          "Trời mưa rất to.",
+          "Người hàng xóm có hai đèn.",
+          "Toutes les maisons étaient dans le noir cho thấy các nhà khác cũng mất sáng.",
+          "Il pleuvait chỉ dựng cảnh mưa và chưa nêu mức độ.",
+          "Có đèn dự phòng không cho biết nhà nào mất điện."
+        ],
+        [
+          "R",
+          "Điều gì xảy ra sau khoảng hai mươi phút?",
+          "Điện có trở lại.",
+          "Hai chị em bắt đầu nấu.",
+          "Hàng xóm mang hai đèn.",
+          "Au bout de vingt minutes đi ngay với le courant est revenu.",
+          "Préparions cho thấy họ đã nấu từ trước sự cố.",
+          "Người hàng xóm mang đèn trước mốc điện trở lại. Bài không ghi thời gian ông đến."
+        ],
+        [
+          "L",
+          "Ban đầu người kể nghĩ gì?",
+          "Ti vi bị hỏng.",
+          "Đèn phòng khách bị hỏng.",
+          "Mất điện trong cả khu.",
+          "Au début, je pensais que ma télé était en panne nêu phỏng đoán đầu tiên.",
+          "Con gái thử đèn sau khi người kể đã nghĩ đến ti vi.",
+          "Đoạn nghe chưa xác nhận phạm vi toàn khu."
+        ],
+        [
+          "L",
+          "Khi ra sân, hai mẹ con mang theo gì?",
+          "Con chó của gia đình.",
+          "Đèn của người hàng xóm.",
+          "Một chiếc ti vi nhỏ.",
+          "Avec notre chien bổ sung trực tiếp cho việc ra sân.",
+          "Một người hàng xóm cho mượn đèn ở câu tiếp theo.",
+          "Ti vi là vật ngừng hoạt động khi họ còn ở trong nhà."
+        ],
+        [
+          "V",
+          "“Au bout d’une heure, il est rentré.” cho biết điều gì?",
+          "Anh ấy về sau một giờ.",
+          "Anh ấy ở nhà suốt một giờ.",
+          "Anh ấy về lúc một giờ.",
+          "Au bout de đặt sự trở về tại cuối khoảng thời gian.",
+          "Pendant une heure mới diễn đạt thời lượng ở nhà.",
+          "À une heure mới có nghĩa lúc một giờ."
+        ],
+        [
+          "G",
+          "Éva và Zoé cùng về nhà. Hoàn thành “Elles ... chez elles.” ở passé composé.",
+          "sont rentrées",
+          "ont rentré",
+          "sont rentrés",
+          "Rentrer theo nghĩa về nhà dùng être, chủ ngữ nữ số nhiều cần đuôi ées.",
+          "Avoir có thể dùng khi rentrer có tân ngữ như rentrer les chaises, không đúng ở đây.",
+          "Đuôi és chưa đánh dấu giống cái của elles."
+        ],
+        [
+          "W",
+          "Mở nhật ký bằng cảnh trời đang mưa khi chuông reo. Câu nào thể hiện rõ nhất?",
+          "Il pleuvait quand on a sonné.",
+          "Il a plu après le coup de sonnette.",
+          "On sonnait quand la pluie a commencé.",
+          "Pleuvait tạo cảnh kéo dài, a sonné là tiếng chuông xen vào.",
+          "Après đặt mưa sau chuông.",
+          "Câu này đảo vai hai sự việc, trời bắt đầu mưa giữa lúc có người bấm chuông."
+        ],
+        [
+          "W",
+          "Sau câu “Le courant est revenu”, kết đoạn thế nào để cho biết đã xem hết bộ phim bị gián đoạn?",
+          "Nous avons fini le film.",
+          "Le film venait de commencer.",
+          "La télévision ne marchait toujours pas.",
+          "Avons fini xác nhận đã hoàn tất việc xem phim.",
+          "Venait de commencer chỉ bộ phim vừa bắt đầu.",
+          "Ti vi vẫn hỏng nên câu này chưa cho biết họ xem hết phim."
+        ],
+        [
+          "S",
+          "Bị hỏi “Qu’est-ce que tu faisais à ce moment-là ?”, bạn muốn nói đang đọc. Đáp sao?",
+          "Je lisais dans ma chambre.",
+          "J’ai fermé mon livre.",
+          "Je vais lire dans ma chambre.",
+          "Lisais cùng thì với faisais và nêu hoạt động đang diễn ra.",
+          "Ai fermé nêu hành động khép sách đã hoàn tất.",
+          "Vais lire chỉ dự định đọc sắp tới."
+        ],
+        [
+          "S",
+          "Cần đọc liền elles ont appelé. Âm nào xuất hiện giữa elles và ont?",
+          "/z/",
+          "/l/",
+          "/ʁ/",
+          "Chữ s cuối elles nối sang ont thành /z/.",
+          "Âm /l/ thuộc bản thân elles, sau đó còn có âm nối.",
+          "Cả hai từ đều không có r để tạo âm /ʁ/."
+        ]
+      ],
+      "write": [
+        "Đóng vai Éva viết 60–80 từ cho bạn kể lại tối qua theo bài đọc. Nêu việc đang làm, biến cố, một dấu hiệu bên ngoài, người giúp và kết thúc.",
+        "Salut Nina ! Hier soir, je préparais une soupe avec ma sœur. Il pleuvait et il faisait froid dans la cuisine. Tout à coup, toutes les lumières se sont éteintes. Par la fenêtre, nous avons vu que toute la rue était dans le noir. Le voisin du dessus nous a apporté deux lampes. Vingt minutes plus tard, le courant est revenu et nous avons fini de préparer la soupe. Bisous !",
+        "Préparais, pleuvait và faisait tạo nền. Avons vu giới thiệu điều quan sát, còn était giữ trạng thái kéo dài của cả phố. Est revenu đánh dấu lúc sự cố kết thúc.",
+        "Dùng imparfait cho ít nhất hai chi tiết nền.",
+        "Dùng đúng trợ động từ cho các sự việc.",
+        "Có dấu hiệu ngoài phố, người giúp và kết thúc."
+      ],
+      "speak": [
+        "Trong 30–40 giây, nhập vai người mẹ trong bài nghe, kể cho một người hàng xóm từ lúc xem phim đến lúc được giúp. Nêu rõ điều gì làm bạn đổi ý.",
+        "Hier, je regardais un film. D’un coup, la télé s’est arrêtée. Moi, je pensais que c’était la télé. Mais ma fille a essayé la lampe du salon et là, rien ! On a compris que le problème était plus large. On est sorties dans la cour avec le chien. Heureusement, une voisine nous a prêté une lampe.",
+        "Moi, je pensais là cách nhấn suy nghĩ ban đầu khi kể miệng. Ngừng sau et là để làm nổi bật rien. On chỉ hai mẹ con nên động từ chia số ít, còn sorties có thể hòa hợp theo nhóm nữ.",
+        "Kể theo ngôi người mẹ.",
+        "Nêu bằng chứng từ chiếc đèn.",
+        "Có chỗ dừng trước phát hiện và kết rõ."
+      ],
+      "links": {
+        "R": [
+          [
+            "nous préparions une soupe",
+            "Việc đang diễn ra",
+            "",
+            "Đuôi ions ở préparions cho biết đây là cảnh nền trước lúc đèn tắt."
+          ],
+          [
+            "toutes les maisons étaient dans le noir",
+            "Dấu hiệu sự cố lan rộng",
+            "",
+            "Toutes les maisons mở phạm vi quan sát ra các nhà khác thay vì riêng bếp của Éva."
+          ],
+          [
+            "le courant est revenu",
+            "Điện được khôi phục",
+            "",
+            "Le courant chỉ dòng điện. Revenu nêu thay đổi khiến hai chị em có thể nấu tiếp."
+          ]
+        ],
+        "L": [
+          [
+            "je pensais que ma télé était en panne",
+            "Phỏng đoán ban đầu",
+            "",
+            "Pensais giới thiệu điều người kể nghĩ lúc đó, trước khi có phép thử với đèn."
+          ],
+          [
+            "Elle ne marchait pas non plus",
+            "Thêm một thiết bị không hoạt động",
+            "",
+            "Elle trỏ về la lampe. Non plus thêm một kết quả phủ định giống trường hợp ti vi."
+          ],
+          [
+            "Une voisine nous a prêté une lampe",
+            "Sự giúp đỡ ngoài sân",
+            "",
+            "Une voisine là người cho mượn, nous là hai mẹ con nhận đèn."
+          ]
+        ],
+        "W": [
+          [
+            "il faisait froid dans la cuisine",
+            "Miêu tả hoàn cảnh",
+            "",
+            "Il faisait froid ở imparfait diễn tả nhiệt độ trong khoảng thời gian nấu ăn."
+          ],
+          [
+            "toutes les lumières se sont éteintes",
+            "Biến cố giữa lúc nấu",
+            "",
+            "Passé composé đánh dấu đèn vụt tắt. Đuôi es ở éteintes khớp lumières giống cái số nhiều."
+          ],
+          [
+            "Vingt minutes plus tard",
+            "Chuyển tới mốc sự cố kết thúc",
+            "",
+            "Plus tard tính khoảng cách từ sự việc trước tới lúc điện trở lại, không phải giờ đồng hồ."
+          ]
+        ],
+        "S": [
+          [
+            "Moi, je pensais que c’était la télé",
+            "Nhấn suy nghĩ của người mẹ",
+            "",
+            "Moi được tách ra trước je để làm nổi bật điều chính người nói từng nghĩ."
+          ],
+          [
+            "et là, rien !",
+            "Khựng lại khi thử đèn",
+            "",
+            "Sau et là, một nhịp nghỉ và rien thay cho cả câu nói đèn không sáng."
+          ],
+          [
+            "On est sorties dans la cour",
+            "Hai mẹ con ra sân",
+            "",
+            "On thay nous trong lời nói. Đuôi ies của sorties cho thấy nhóm người kể gồm hai nữ."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "chapter": 2,
+      "id": "FR-04",
+      "title": "Đổi lịch bữa trưa cùng bạn",
+      "objective": "Mời một người bạn, giải thích thay đổi và thống nhất thời gian, địa điểm cùng phần việc của mỗi người.",
+      "refs": [
+        "FR0049",
+        "FR0008",
+        "FRY0108"
+      ],
+      "teach": [
+        [
+          "Mời, từ chối, đề xuất",
+          "Tu veux venir déjeuner ? là lời mời bạn bè. J’aimerais bien, mais je travaille cho thấy vẫn muốn tham dự dù bận. Ngỏ phương án bằng Ça te va dimanche ? rồi chờ xác nhận. Khi nói với người chưa quen, đổi te thành vous trong Ça vous va ?"
+        ],
+        [
+          "Nối nguyên nhân và kết quả",
+          "Je change la date parce que je travaille samedi đưa ra lý do sau parce que. Đảo cách trình bày thành Je travaille samedi, donc je change la date thì sau donc là kết quả. Để báo việc sắp làm, chia aller theo chủ ngữ rồi giữ nguyên động từ sau như je vais apporter un gâteau."
+        ],
+        [
+          "Nghe để chốt lịch",
+          "Ghi hai cột dự kiến và đã chốt. Plutôt gợi ý phương án thay thế, d’accord đánh dấu sự đồng ý. Phân biệt samedi /sam.di/ và dimanche /di.mɑ̃ʃ/ bằng âm cuối. Với midi et demi, từ demi chỉ nửa giờ và không thêm e vì midi là danh từ giống đực."
+        ]
+      ],
+      "vocab": [
+        [
+          "Ça te dit",
+          "Bạn có hứng không",
+          "Ça te dit de pique-niquer ?",
+          "Theo sau bằng de và động từ nguyên mẫu. Dùng trong trò chuyện thân mật."
+        ],
+        [
+          "reporter",
+          "dời lại sang lúc muộn hơn",
+          "Il faut reporter le repas à lundi.",
+          "Nêu mốc mới bằng à, khác với annuler là hủy."
+        ],
+        [
+          "chez moi",
+          "ở nhà tôi",
+          "On déjeune chez moi dimanche.",
+          "Chez đi với người hoặc đại từ, à la maison nhấn nơi chốn."
+        ],
+        [
+          "à la place",
+          "thay vào đó",
+          "On peut préparer du riz à la place.",
+          "Khi gọi rõ món bị thay, thêm de như à la place des pâtes."
+        ],
+        [
+          "s’occuper de",
+          "đảm nhận việc gì",
+          "Mon frère va s’occuper de la salade.",
+          "Ở ngôi tu, nói tu t’occupes de. De và le gộp thành du."
+        ],
+        [
+          "tenir au courant",
+          "báo cho biết diễn biến mới",
+          "Je vais te tenir au courant.",
+          "Người nhận tin đứng trước tenir dưới dạng te hoặc vous."
+        ]
+      ],
+      "reading": [
+        "Tin nhắn của người mời",
+        "Coucou Ana ! Je voulais t’inviter à déjeuner samedi dans mon jardin, mais je dois travailler ce jour-là. On peut reporter le repas à dimanche, vers midi ? S’il pleut, on va manger dans la cuisine. Je vais préparer une tarte aux tomates. Tu peux apporter du pain ? Mon frère s’occupe déjà des boissons. Dis-moi ce soir si tu es libre. Bises, Rose"
+      ],
+      "listening": [
+        "Câu trả lời bằng tin thoại",
+        "Salut Rose, c’est Ana. Dimanche, d’accord ! À midi, je suis encore chez le dentiste. Je peux arriver à midi et demi. La boulangerie de ma rue est fermée, donc je vais prendre le pain près de chez toi. Tu peux m’envoyer l’adresse de la boulangerie ? Merci, à dimanche !"
+      ],
+      "guide": [],
+      "order": [
+        "Ça te dit de venir dîner vendredi ?",
+        "Vendredi, je travaille tard. Samedi, ça te va ?",
+        "Oui, samedi, c’est parfait. Tu apportes le dessert ?",
+        "Avec plaisir, je vais faire une tarte.",
+        "Lời mời thứ Sáu dẫn tới lý do bận và đề xuất thứ Bảy. Sau khi chốt samedi, người mời giao phần tráng miệng, nên tarte là lời đáp cuối."
+      ],
+      "questions": [
+        [
+          "R",
+          "Vì sao Rose muốn dời bữa trưa sang Chủ nhật?",
+          "Thứ Bảy cô phải làm việc.",
+          "Dự báo chắc chắn có mưa.",
+          "Anh trai cô bận mua đồ uống.",
+          "Je dois travailler ce jour-là quay về samedi ở đầu câu.",
+          "S’il pleut chỉ tình huống dự phòng đổi chỗ ăn.",
+          "Anh trai đã nhận phần đồ uống, không được nêu là nguyên nhân đổi ngày."
+        ],
+        [
+          "R",
+          "Nếu trời mưa, theo Rose mọi người sẽ làm gì?",
+          "Ăn trong bếp.",
+          "Hẹn lại vào buổi tối.",
+          "Chuyển sang vườn nhà Ana.",
+          "On va manger dans la cuisine là kết quả trực tiếp của điều kiện mưa.",
+          "Ce soir là hạn Ana cần trả lời.",
+          "Mon jardin thuộc nhà Rose và được tính đến khi ăn ngoài trời."
+        ],
+        [
+          "L",
+          "Ana có thể đến lúc nào?",
+          "12 h 30.",
+          "12 h 00.",
+          "13 h 30.",
+          "Midi et demi tương ứng mười hai giờ rưỡi.",
+          "À midi, Ana vẫn đang ở chỗ nha sĩ.",
+          "Une heure et demie mới là một giờ rưỡi."
+        ],
+        [
+          "L",
+          "Ana muốn Rose gửi gì?",
+          "Địa chỉ tiệm bánh gần nhà Rose.",
+          "Địa chỉ nhà riêng của nha sĩ.",
+          "Danh sách các loại đồ uống.",
+          "Câu cuối hỏi l’adresse de la boulangerie sau khi xác định près de chez toi.",
+          "Dentiste giải thích giờ đến trễ, không gắn với lời nhờ gửi địa chỉ.",
+          "Ana vẫn nhận mang bánh mì, không hỏi về đồ uống."
+        ],
+        [
+          "V",
+          "Bạn muốn giữ bữa ăn nhưng chuyển từ trưa sang chiều. Chọn động từ nào?",
+          "reporter",
+          "annuler",
+          "préparer",
+          "Reporter giữ hoạt động và dời nó sang mốc muộn hơn.",
+          "Annuler hủy hoạt động đã định.",
+          "Préparer nói về chuẩn bị bữa ăn, không nêu đổi giờ."
+        ],
+        [
+          "G",
+          "Cần nối “La boulangerie est fermée, ... je vais ailleurs.” để vế sau là kết quả.",
+          "donc",
+          "parce que",
+          "mais",
+          "Cửa hàng đóng cửa dẫn đến quyết định đi chỗ khác, đúng chức năng của donc.",
+          "Parce que đảo quan hệ thành cửa hàng đóng vì tôi đi chỗ khác.",
+          "Mais đặt hai ý tương phản, trong khi đi chỗ khác là hệ quả được chờ đợi."
+        ],
+        [
+          "W",
+          "Nhắn cho Ana để đồng ý giờ mới và nhắc lại chính xác. Chọn dòng nào?",
+          "Parfait pour midi et demi !",
+          "D’accord pour midi pile !",
+          "Tu préfères venir demain soir ?",
+          "Parfait xác nhận, midi et demi nhắc đúng mốc Ana vừa đề xuất.",
+          "Midi pile nghĩa là đúng mười hai giờ, lúc Ana còn ở nha sĩ.",
+          "Câu này đưa ra một buổi khác và chưa xác nhận."
+        ],
+        [
+          "W",
+          "Bạn định đảm nhận đồ uống. Viết câu nào đúng cả cấu trúc và ý?",
+          "Je vais apporter les boissons.",
+          "Je vais apporte les boissons.",
+          "Tu vas apporter les boissons.",
+          "Je vais đi với nguyên mẫu apporter và người viết nhận việc.",
+          "Apporte đã chia, không đứng sau vais trong cấu trúc tương lai gần.",
+          "Tu chuyển việc mang đồ uống sang người nhận."
+        ],
+        [
+          "S",
+          "Bạn rất muốn đi nhưng bận đúng hôm đó. Câu nào có cả thiện ý lẫn lý do?",
+          "J’aimerais bien, mais je travaille.",
+          "Non, je ne veux pas venir.",
+          "Super, je suis libre ce jour-là.",
+          "J’aimerais bien bày tỏ mong muốn, mais đưa ra trở ngại cụ thể.",
+          "Ne veux pas phủ nhận chính mong muốn tham dự.",
+          "Je suis libre có nghĩa rảnh, trái với tình huống đã cho."
+        ],
+        [
+          "S",
+          "Bạn muốn đề nghị Chủ nhật và hỏi xem bạn mình có đồng ý không. Nói gì?",
+          "Dimanche, ça te va ?",
+          "Dimanche, c’est décidé.",
+          "Tu fais quoi samedi ?",
+          "Ça te va ? mời đối phương xác nhận mốc dimanche.",
+          "C’est décidé coi ngày đã được chốt mà chưa hỏi.",
+          "Câu này hỏi kế hoạch thứ Bảy, không đề nghị Chủ nhật."
+        ]
+      ],
+      "write": [
+        "Viết 60–80 từ mời một người bạn ăn trưa. Đổi ngày đã hẹn vì một lý do mới, đề xuất giờ và chỗ, chia việc mang đồ và xin trả lời.",
+        "Coucou Sami ! Pour notre déjeuner, il y a un petit changement. Ma mère arrive samedi et je vais la chercher à la gare. On peut donc reporter notre pique-nique à dimanche ? Rendez-vous à midi et demi au parc des Lilas, devant le lac. Je m’occupe des sandwichs. Tu peux apporter des fruits et de l’eau ? Dis-moi avant vendredi si ça te va. À bientôt !",
+        "Pour notre déjeuner nhắc kế hoạch chung. Lý do đến trước donc nên đề xuất đổi lịch có căn cứ. Hai câu Je m’occupe và Tu peux chia việc, cuối cùng avant vendredi đặt hạn trả lời.",
+        "Có ngày cũ, lý do và ngày thay thế.",
+        "Có giờ, địa điểm và phần việc hai bên.",
+        "Kết bằng yêu cầu phản hồi thân mật."
+      ],
+      "speak": [
+        "Trong 30–45 giây, diễn cả sáu lượt điện thoại giữa hai bạn. Mời, xin đổi ngày, chốt giờ và chỗ, phân công, xác nhận rồi chào.",
+        "Allô, Lisa ? Ça te dit de venir déjeuner chez moi samedi ? ¶ J’aimerais bien, mais je travaille. Et dimanche ? ¶ D’accord pour dimanche, chez moi à midi et demi. ¶ Parfait ! Je peux apporter une salade. Tu fais le dessert ? ¶ Oui, une tarte aux pommes. Alors, dimanche à midi et demi ! ¶ C’est bon pour moi. À dimanche, merci !",
+        "Đổi giọng nhẹ khi sang lượt. Et dimanche ? đề xuất ngày, d’accord nhận lời, rồi người mời lặp lại ngày và giờ sau khi chia việc. Giữ âm /ʃ/ cuối dimanche.",
+        "Đủ sáu lượt, mỗi lượt có chức năng.",
+        "Từ chối kèm phương án mới.",
+        "Nhắc đúng giờ và chia món rõ ràng."
+      ],
+      "links": {
+        "R": [
+          [
+            "je dois travailler ce jour-là",
+            "Lý do không giữ được lịch cũ",
+            "",
+            "Ce jour-là nhắc thứ Bảy vừa nêu, còn dois diễn tả việc bắt buộc phải làm."
+          ],
+          [
+            "reporter le repas à dimanche",
+            "Đề xuất lùi ngày",
+            "",
+            "Sau reporter, à đưa ra mốc mới cho bữa trưa."
+          ],
+          [
+            "S’il pleut, on va manger dans la cuisine",
+            "Nơi ăn khi thời tiết xấu",
+            "",
+            "S’il pleut đặt điều kiện. Kế hoạch ăn trong bếp chỉ áp dụng nếu trời mưa."
+          ]
+        ],
+        "L": [
+          [
+            "Dimanche, d’accord !",
+            "Đồng ý ngày mới",
+            "",
+            "Ana chấp thuận Chủ nhật ngay đầu lời đáp, nhưng vẫn cần điều chỉnh giờ."
+          ],
+          [
+            "À midi, je suis encore chez le dentiste",
+            "Trở ngại lúc mười hai giờ",
+            "",
+            "Encore chỉ Ana vẫn ở chỗ nha sĩ lúc Rose muốn bắt đầu ăn."
+          ],
+          [
+            "je vais prendre le pain près de chez toi",
+            "Đổi nơi mua bánh mì",
+            "",
+            "Près de chez toi chuyển nơi mua sang gần nhà Rose vì tiệm ở phố Ana đóng cửa."
+          ]
+        ],
+        "W": [
+          [
+            "je vais la chercher à la gare",
+            "Việc riêng khiến phải đổi lịch",
+            "",
+            "La thay ma mère ở vế trước. Người viết phải ra ga đón mẹ thứ Bảy."
+          ],
+          [
+            "Je m’occupe des sandwichs",
+            "Nhận phần chuẩn bị món ăn",
+            "",
+            "M’occupe de diễn tả nhận trách nhiệm. De và les thành des trước sandwichs."
+          ],
+          [
+            "Dis-moi avant vendredi",
+            "Xin phản hồi trước hạn",
+            "",
+            "Dis-moi yêu cầu người nhận báo lại. Avant đặt hạn trước thứ Sáu."
+          ]
+        ],
+        "S": [
+          [
+            "Ça te dit de venir déjeuner",
+            "Ngỏ lời mời thân mật",
+            "",
+            "Te chỉ bạn được mời, de dẫn hoạt động ăn trưa cùng nhau."
+          ],
+          [
+            "J’aimerais bien, mais je travaille",
+            "Từ chối mà vẫn bày tỏ thiện ý",
+            "",
+            "Aimerais bien diễn tả mong muốn rồi mais dẫn lý do không thể đến đúng ngày cũ."
+          ],
+          [
+            "Alors, dimanche à midi et demi !",
+            "Nhắc lại lịch đã thống nhất",
+            "",
+            "Alors gom ngày và giờ vừa thương lượng vào một câu chốt trước khi kết thúc cuộc gọi."
+          ]
+        ]
+      }
+    }
+  ]
+}

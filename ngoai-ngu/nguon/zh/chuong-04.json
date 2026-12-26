@@ -1,0 +1,584 @@
+{
+  "stage": {
+    "level": "HSK 3",
+    "title": "Nối hai vế và kể lại",
+    "action": "Kể lại hai sự việc theo trình tự. Dùng một câu nêu nguyên nhân và một câu nói rõ kết quả thực tế.",
+    "goal": "Bản kể có mở đầu, trở ngại, cách xử lý. Ghi âm thêm một lượt trả lời ngoài kịch bản.",
+    "anchor": [
+      "ZH0152",
+      "ZH0073",
+      "ZH0005",
+      "ZH04"
+    ],
+    "start": 21,
+    "end": 27
+  },
+  "lessons": [
+    {
+      "n": 7,
+      "chapter": 4,
+      "id": "ZH-07",
+      "title": "Chiếc ba lô bị cầm nhầm",
+      "objective": "Kể một sự cố theo nguyên nhân và kết quả, miêu tả đồ thất lạc và xin người khác giúp tìm.",
+      "refs": [
+        "ZH0152",
+        "ZHS0089",
+        "ZHY0104"
+      ],
+      "teach": [
+        [
+          "Đi tìm, tìm được, tìm không ra",
+          "找 zhǎo mới nêu hành động tìm. 我找了十分钟 chỉ cho biết tôi đã tìm mười phút. 找到 zhǎodào thêm kết quả, như 我终于找到了钥匙, cuối cùng tôi đã tìm thấy chìa khóa. 没找到 báo một lần tìm chưa có kết quả. 找不到 nêu khó khăn, như 屋里太黑，我找不到钥匙, trong phòng tối quá nên không tài nào tìm thấy chìa. Áp dụng cùng cách tách cho 看见, nhìn thấy, và 看不见, không thể nhìn thấy."
+        ],
+        [
+          "Theo dấu vật đi đâu",
+          "Muốn kể tác động lên một món đã rõ, dùng chủ ngữ, 把 bǎ, món đồ, rồi hành động có kết quả hoặc nơi đến. 我把书包放在椅子上 nghĩa là tôi đặt ba lô lên ghế. 他把我的书包拿走了 cho biết anh ấy mang ba lô của tôi đi. Chỉ viết 他把书包拿 sẽ thiếu kết quả trong ngữ cảnh này. Khi vật đã bị lấy nhầm, 拿错了 nêu sai sót mà không suy đoán người kia cố ý."
+        ],
+        [
+          "Kể sự thật sau lời phỏng đoán",
+          "我以为… đánh dấu điều tôi tưởng. 后来才发现… dẫn điều mãi sau mới phát hiện. Để giải thích vì sao dễ nhầm, có thể nói 因为两个包一样，所以我拿错了, vì hai chiếc giống nhau nên tôi cầm nhầm. Khi luyện nói cấp 3, thử nghe và nhắc lại nguyên câu này một lần. Kể bằng lời riêng là bài tập bổ sung khác với phần nhắc nguyên văn. Mẫu nói HSK 3.0 tách từng cấp từ 3 đến 6, còn các đề HSKK sơ, trung, cao cấp cũ hữu ích để luyện thêm."
+        ]
+      ],
+      "vocab": [
+        [
+          "书包",
+          "cặp sách, ba lô đi học",
+          "我的书包里有两本词典。",
+          "Wǒ de shūbāo li yǒu liǎng běn cídiǎn. Shūbāo đi với 个. Dùng 书包里 để nói bên trong, 书包上 để nói dấu hiệu bên ngoài."
+        ],
+        [
+          "拿错",
+          "cầm nhầm",
+          "两把伞都是黑的，我拿错了。",
+          "Liǎng bǎ sǎn dōu shì hēi de, wǒ ná cuò le. Ná cuò có 错 làm bổ ngữ chỉ kết quả sai. Tương tự có 写错, viết nhầm."
+        ],
+        [
+          "找不到",
+          "tìm mãi không ra, không tìm được",
+          "没有地址，我找不到那家店。",
+          "Méiyǒu dìzhǐ, wǒ zhǎo bu dào nà jiā diàn. Zhǎo bu dào có 不 chen giữa động từ và kết quả, nêu điều cản trở việc tìm ra."
+        ],
+        [
+          "以为",
+          "cứ tưởng, đã nghĩ là",
+          "我以为今天不用上课。",
+          "Wǒ yǐwéi jīntiān bù yòng shàngkè. Yǐwéi dẫn nhận định của người kể lúc đó. Câu sau thường cho thấy nhận định này cần sửa."
+        ],
+        [
+          "发现",
+          "phát hiện, nhận ra",
+          "我打开书才发现里面有一张照片。",
+          "Wǒ dǎkāi shū cái fāxiàn lǐmiàn yǒu yī zhāng zhàopiàn. Fāxiàn kết hợp với 才 cái để nhấn phải tới lúc đó mới nhận ra."
+        ],
+        [
+          "还给",
+          "trả lại cho",
+          "我把这本书还给老师了。",
+          "Wǒ bǎ zhè běn shū huán gěi lǎoshī le. Huán gěi dẫn người nhận. 还 đọc huán khi mang nghĩa trả lại, khác hái trong 还没, vẫn chưa."
+        ]
+      ],
+      "reading": [
+        "Hai chiếc ba lô ở thư viện",
+        "星期六，我在图书馆看书。走的时候，我把椅子上的蓝书包带回了家。我以为那是我的书包，可是打开以后，才发现里面有一本写着“小林”的书。我的书包上有一只小白猫，这个没有。我马上给图书馆打电话。老师说，小林也拿错了书包，正在门口等我。因为两个书包的颜色一样，所以我们都没看出来。"
+      ],
+      "listening": [
+        "Nhờ quầy trực tìm ô",
+        "您好，我刚才在二楼看书，把一把黑伞放在了窗户旁边。下楼以后才想起来，回去找了两次都没找到。朋友说一楼门口有一把黑伞，可是那把很长，我的很短，上面还写着我的名字。您能帮我问问吗？"
+      ],
+      "guide": [
+        "Xīngqīliù, wǒ zài túshūguǎn kàn shū. Zǒu de shíhou, wǒ bǎ yǐzi shang de lán shūbāo dài huí le jiā. Wǒ yǐwéi nà shì wǒ de shūbāo, kěshì dǎkāi yǐhòu, cái fāxiàn lǐmiàn yǒu yī běn xiězhe “Xiǎo Lín” de shū. Wǒ de shūbāo shang yǒu yī zhī xiǎo bái māo, zhège méiyǒu. Wǒ mǎshàng gěi túshūguǎn dǎ diànhuà. Lǎoshī shuō, Xiǎo Lín yě ná cuò le shūbāo, zhèngzài ménkǒu děng wǒ. Yīnwèi liǎng ge shūbāo de yánsè yīyàng, suǒyǐ wǒmen dōu méi kàn chūlai.",
+        "Nín hǎo, wǒ gāngcái zài èr lóu kàn shū, bǎ yī bǎ hēi sǎn fàng zài le chuānghu pángbiān. Xià lóu yǐhòu cái xiǎng qǐlai, huíqu zhǎo le liǎng cì dōu méi zhǎodào. Péngyou shuō yī lóu ménkǒu yǒu yī bǎ hēi sǎn, kěshì nà bǎ hěn cháng, wǒ de hěn duǎn, shàngmian hái xiězhe wǒ de míngzi. Nín néng bāng wǒ wènwen ma?"
+      ],
+      "order": [
+        "下课后，我发现自己的书包不见了。",
+        "我找了半天，最后只看到一个上面写着“小王”的书包。",
+        "看见这个名字，我就给小王打了电话。",
+        "他在电话里说拿错了，马上给我送回来。",
+        "Phát hiện mất đồ khiến người kể đi tìm. 这个名字 cần tên 小王 xuất hiện trước. Cuộc gọi được thực hiện ở câu thứ ba thì câu cuối mới có 他在电话里说, anh ấy nói trong điện thoại."
+      ],
+      "questions": [
+        [
+          "R",
+          "Dấu hiệu nào trên chính chiếc ba lô mang về khiến người kể nghi ngờ?",
+          "Không có hình mèo trắng",
+          "Có tên Tiểu Lâm ở quai",
+          "Có màu khác ba lô của mình",
+          "我的书包上有一只小白猫，这个没有 cho biết chiếc mang về thiếu hình mèo có trên chiếc của người kể.",
+          "Tên 小林 được viết trên quyển sách bên trong. Bài không nói đến quai ba lô.",
+          "Hai chiếc đều màu xanh. Màu giống nhau mới là lý do cầm nhầm."
+        ],
+        [
+          "R",
+          "Khi người kể gọi điện, Tiểu Lâm đang làm gì?",
+          "Đợi người kể ở cửa thư viện",
+          "Đến nhà người kể trả ba lô",
+          "Ngồi đọc sách ở ghế cũ",
+          "Người trực báo 小林…正在门口等我. 正在 cho biết hành động đang diễn ra lúc gọi.",
+          "带回了家 là hành động của người kể trước khi phát hiện sự cố.",
+          "看书 là việc người kể làm khi mới ở thư viện. Không có thông tin Tiểu Lâm đang đọc lúc gọi."
+        ],
+        [
+          "L",
+          "Người nói nhớ lần cuối mình đặt ô ở đâu?",
+          "Cạnh cửa sổ trên tầng hai",
+          "Gần cửa ra vào tầng một",
+          "Cạnh cầu thang tầng hai",
+          "二楼 nêu tầng, còn 放在了窗户旁边 chỉ chỗ ngay cạnh cửa sổ.",
+          "一楼门口 là nơi bạn báo có một chiếc ô khác.",
+          "下楼 chỉ việc đi xuống. Đoạn nghe không nói người này đặt ô ở cầu thang."
+        ],
+        [
+          "L",
+          "Chỉ căn cứ vào điều đã nghe, vì sao có thể loại chiếc ô người bạn chỉ?",
+          "Chiều dài không khớp",
+          "Trên ô có tên người khác",
+          "Màu ô không giống nhau",
+          "Cặp 那把很长，我的很短 đối lập chiếc dài ở cửa với chiếc ngắn cần tìm.",
+          "Người nói chỉ xác nhận ô mình có tên. Chưa biết ô ở cửa có ghi gì.",
+          "Cả hai đều là 黑伞, ô đen, nên màu không giúp loại."
+        ],
+        [
+          "V",
+          "Trong câu 我把伞还给他了, 还 đọc thế nào và mang nghĩa gì?",
+          "huán, trả lại",
+          "hái, vẫn còn",
+          "hái, cũng còn",
+          "还给 dẫn người nhận 他 và vật được trả là 伞, do đó đọc huán.",
+          "Hái chỉ trạng thái tiếp tục trong 还在找, vẫn đang tìm. Ở đây cần hành động tác động lên chiếc ô.",
+          "Hái với nghĩa thêm nữa có thể gặp trong 还买了书, còn mua cả sách. 还给 ở đây là động từ trả lại."
+        ],
+        [
+          "G",
+          "Muốn nói “Tôi đã đặt ô cạnh cửa”, câu 把 nào diễn đạt trọn vẹn?",
+          "我把伞放在门旁边了。",
+          "我把门放在伞旁边了。",
+          "我把伞在门旁边。",
+          "Sau 把 là vật di chuyển 伞, tiếp theo là 放 và cụm nơi đến 在门旁边.",
+          "门 bị biến thành vật đem đặt bên cạnh chiếc ô.",
+          "Thiếu động từ 放 để nói hành động làm chiếc ô chuyển đến vị trí ấy."
+        ],
+        [
+          "W",
+          "Bạn đã viết 我以为这个书包是我的. Câu nào tiếp nối bằng một phát hiện bác bỏ nhận định đó?",
+          "打开一看，才发现是妹妹的。",
+          "我一直都知道是我的。",
+          "因为这个书包是我的。",
+          "打开一看 nêu cách kiểm tra, 才发现是妹妹的 cho thấy nhận định ban đầu sai.",
+          "一直都知道 khẳng định đã biết suốt từ đầu, không có bước phát hiện mới.",
+          "因为 chỉ dẫn lý do và lặp lại nhận định cũ, chưa tạo sự đính chính."
+        ],
+        [
+          "W",
+          "Chọn lời báo mất đồ chỉ nêu điều đã kiểm tra sau hai lượt tìm không có kết quả.",
+          "我回去找了两次，都没找到。",
+          "我第一次回去就找到了。",
+          "一定有人把它拿走了。",
+          "找了两次 ghi số lượt còn 都没找到 ghi kết quả cả hai lần, không đoán nguyên nhân.",
+          "第一次…就找到了 báo tìm thấy ngay lần đầu.",
+          "一定有人… quy việc mất cho một người khác dù chưa có bằng chứng."
+        ],
+        [
+          "S",
+          "Bài tập yêu cầu nhắc lại nguyên câu 听说你把书还给他了. Nên thu câu nào?",
+          "听说你把书还给他了。",
+          "听说他把书还给你了。",
+          "我知道你把书还给他了。",
+          "Câu giữ nguồn tin 听说, người trả 你, vật 书 và người nhận 他. Đọc 还 là huán.",
+          "Đổi 你 và 他 khiến người trả và người nhận tráo vai.",
+          "我知道 nói tôi biết, thay mất hai tiếng 听说 cần nhắc đúng."
+        ],
+        [
+          "S",
+          "Nhân viên đang cầm hai chiếc ô đều màu đen. Câu nào giúp họ nhận đúng ô ngắn có tên bạn?",
+          "我的很短，上面有我的名字。",
+          "我的也是黑的，谢谢您。",
+          "我找了很久，还没找到。",
+          "短 và 名字 là hai dấu hiệu để người trực đối chiếu ngay trên đồ vật.",
+          "Màu đen là đặc điểm chung của cả hai chiếc nên chưa đủ chọn.",
+          "Thời gian tìm lâu cho biết hoàn cảnh, không giúp phân biệt hai vật."
+        ]
+      ],
+      "write": [
+        "Viết bốn đến năm câu về lần cầm nhầm ô sau giờ học. Cho biết vì sao nhầm, lúc phát hiện, cách liên hệ và kết quả trả ô. Dùng 把 ít nhất một lần.",
+        "下课以后，我带了一把黑伞回家。因为我的伞也是黑的，所以我拿错了。到家以后，我才发现伞上有小雨的名字。我马上给她打了电话。第二天，我把伞还给了她。",
+        "Hai chiếc cùng màu giải thích việc lấy nhầm. 才发现 gắn nhận ra với mốc về tới nhà. Câu cuối dùng 把 để theo dõi chiếc ô và chỉ rõ ai nhận lại. Đọc 还给了她 là huán gěi le tā.",
+        "Nêu được nguyên nhân",
+        "Đặt phát hiện trước cuộc gọi",
+        "Dùng 把 và người nhận ở kết quả"
+      ],
+      "speak": [
+        "Bạn đang ở quầy tìm đồ. Trong 25 đến 35 giây, tả ba lô xanh, nêu chỗ để và dấu hiệu con mèo, rồi nhờ người trực giúp. Nói thêm cách liên hệ khi họ tìm thấy.",
+        "您好，我找不到我的书包了。今天上午我在二楼看书，把书包放在椅子上了。是个蓝书包，上面有一只小白猫。您能帮我找一下吗？要是找到了，请给我打电话。这是我的电话号码。",
+        "Mở bằng 找不到 để nêu việc cần hỗ trợ. Khi nói 蓝书包 và 小白猫, chậm lại để người nghe ghi dấu hiệu. 您能…吗 và 请 là hai cách nhờ lịch sự. Có thể đọc thêm số điện thoại giả để luyện từng chữ số.",
+        "Nêu tầng và chỗ để",
+        "Tả màu cùng dấu hiệu riêng",
+        "Nhờ tìm và nêu cách báo lại"
+      ],
+      "links": {
+        "R": [
+          [
+            "我以为那是我的书包",
+            "Suy đoán trước khi mở ba lô",
+            "",
+            "以为 cho thấy người kể từng tin như vậy. Câu sau sẽ kiểm tra lại nhận định bằng đồ đạc bên trong."
+          ],
+          [
+            "有一本写着“小林”的书",
+            "Manh mối ở quyển sách",
+            "",
+            "写着 bổ nghĩa cho 书. Tên Tiểu Lâm nằm trên quyển sách, khác hình mèo trên ba lô của người kể."
+          ],
+          [
+            "因为两个书包的颜色一样",
+            "Nguyên nhân cả hai cùng nhầm",
+            "",
+            "因为 mở lời giải thích. Hai ba lô trùng màu nên lúc lấy, cả hai đều bỏ qua dấu hiệu riêng."
+          ]
+        ],
+        "L": [
+          [
+            "把一把黑伞放在了窗户旁边",
+            "Nhớ lại nơi đặt ô đen",
+            "",
+            "把 đầu đưa vật lên trước động từ. Trong 一把黑伞, 把 thứ hai đếm chiếc ô được đặt bên cửa sổ."
+          ],
+          [
+            "回去找了两次都没找到",
+            "Hai lượt quay lại đều không thành",
+            "",
+            "找了两次 ghi nỗ lực đã bỏ ra. 都没找到 cho biết kết quả chung của cả hai lượt."
+          ],
+          [
+            "那把很长，我的很短",
+            "Loại chiếc ô ở cửa nhờ chiều dài",
+            "",
+            "那把 chỉ chiếc bạn vừa báo thấy. Đối lập cháng và duǎn giúp loại nó dù màu đen trùng khớp."
+          ]
+        ],
+        "W": [
+          [
+            "因为我的伞也是黑的",
+            "Giải thích vì sao lấy nhầm",
+            "",
+            "也 cho biết cả ô của người kể lẫn ô mang về đều đen, tạo nguyên nhân cho 所以 ở vế sau."
+          ],
+          [
+            "我才发现伞上有小雨的名字",
+            "Bước ngoặt khi nhìn thấy tên chủ ô",
+            "",
+            "才 nối với mốc 到家以后. Mãi tới khi về nhà, người kể mới thấy tên Tiểu Vũ."
+          ],
+          [
+            "我把伞还给了她",
+            "Khép lại bằng việc hoàn trả",
+            "",
+            "还 đọc huán. 她 chỉ Tiểu Vũ vừa được gọi điện, người nhận lại đúng vật đã theo suốt chuyện."
+          ]
+        ],
+        "S": [
+          [
+            "我找不到我的书包了",
+            "Nêu vấn đề cần trợ giúp",
+            "",
+            "找不到 cho biết tình trạng khó khăn hiện tại. Người trực có lý do để nghe các dấu hiệu tiếp theo."
+          ],
+          [
+            "上面有一只小白猫",
+            "Bổ sung dấu hiệu dễ nhận diện",
+            "",
+            "上面 quy chiếu về bề mặt chiếc ba lô màu xanh. Hình mèo trắng giúp phân biệt nhiều chiếc cùng màu."
+          ],
+          [
+            "要是找到了，请给我打电话",
+            "Dặn cách báo khi tìm thấy",
+            "",
+            "要是 mở điều kiện. 请 đặt trước hành động gọi để lời đề nghị với nhân viên lịch sự hơn."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "chapter": 4,
+      "id": "ZH-08",
+      "title": "Ngày chạy đầu tiên",
+      "objective": "Xâu chuỗi trở ngại và cách xử lý, kể lại một thay đổi bất ngờ và trả lời câu hỏi ngoài kịch bản.",
+      "refs": [
+        "ZH0232",
+        "ZHS0115",
+        "ZH0626"
+      ],
+      "teach": [
+        [
+          "Ba cách nói “sau đó”",
+          "吃完早饭以后 gắn 以后 yǐhòu với mốc ăn xong. Trong 先走五分钟，然后慢慢跑, 然后 ránhòu nối hai bước dự tính, đi bộ trước rồi chạy chậm. Khi kể chuyện đã qua, 后来 hòulái báo một diễn biến sau đó, như 开始我跑不远，后来能跑三公里了, lúc đầu tôi không chạy xa được, dần về sau đã chạy được ba cây số. Một lời dặn cho ngày mai hợp với 先…然后… hơn 后来."
+        ],
+        [
+          "Từng làm và lần này làm được",
+          "我以前参加过比赛 nghĩa là tôi từng tham gia thi đấu. 过 guo sau động từ ghi trải nghiệm, phủ định bằng 没参加过. Để kể riêng hôm Chủ nhật, nói 星期天我参加了比赛. Trong 我跑完了三公里, 完 wán chỉ hoàn thành quãng đường. Ngược lại, 我跑了三公里 chỉ nêu độ dài đã chạy, chưa biết cả đường đua dài bao nhiêu."
+        ],
+        [
+          "Từ trở ngại đến lựa chọn",
+          "虽然下雨了，但是大家还是来了 nối trời mưa với kết quả trái dự đoán là mọi người vẫn tới. Còn 因为下雨了，所以比赛晚了十分钟 nối mưa với hệ quả trực tiếp là cuộc thi muộn mười phút. Kể lại một biến cố bằng cách giữ mốc, đổi liên từ và kiểm tra xem mối quan hệ còn đúng không. Khi có câu hỏi 如果下次还下雨呢, hãy chuyển sang kế hoạch giả định bằng 如果…就…."
+        ]
+      ],
+      "vocab": [
+        [
+          "参加",
+          "tham gia một hoạt động",
+          "我们班有十个人参加比赛。",
+          "Wǒmen bān yǒu shí ge rén cānjiā bǐsài. Cānjiā đi với 比赛 bǐsài, cuộc thi, hoặc 活动 huódòng, hoạt động. Có thể thêm 过 sau 参加."
+        ],
+        [
+          "公里",
+          "ki-lô-mét",
+          "从家到公园有两公里。",
+          "Cóng jiā dào gōngyuán yǒu liǎng gōnglǐ. Gōnglǐ là đơn vị quãng đường. 两公里 là hai ki-lô-mét, không chen 个."
+        ],
+        [
+          "一开始",
+          "ngay lúc bắt đầu",
+          "一开始，我跟在哥哥后面。",
+          "Yī kāishǐ, wǒ gēn zài gēge hòumian. Yī kāishǐ đặt bối cảnh ban đầu. Khi nói liền, 一 ở đây đọc yì."
+        ],
+        [
+          "停下来",
+          "dừng lại",
+          "看到红灯，我们马上停下来。",
+          "Kànjiàn hóngdēng, wǒmen mǎshàng tíng xiàlai. Tíng xiàlai nhấn vào chuyển động chấm dứt. Muốn nói dừng để nghỉ, thêm 休息一下."
+        ],
+        [
+          "陪",
+          "ở bên, cùng làm để bạn có người đồng hành",
+          "姐姐每天陪我走一会儿。",
+          "Jiějie měitiān péi wǒ zǒu yīhuìr. Péi đi trước người được đồng hành, sau đó mới đến hoạt động. 陪我走 là đi cùng tôi."
+        ],
+        [
+          "终于",
+          "cuối cùng cũng, sau nỗ lực hoặc chờ đợi",
+          "练了一个月，我终于跑完了三公里。",
+          "Liàn le yī ge yuè, wǒ zhōngyú pǎowán le sān gōnglǐ. Zhōngyú thường đứng trước động từ chỉ kết quả được mong đợi. Nêu trở ngại trước để từ này có sức nặng."
+        ]
+      ],
+      "reading": [
+        "Về đích cùng bố",
+        "爸爸每天早上都去公园跑步，我以前从来没跟他一起跑过。上个月，他问我要不要参加学校的三公里比赛。我答应了，可是第一次练习，跑了一公里就想回家。爸爸没有让我跑快一点儿，只是每天陪我练二十分钟。比赛那天，一开始我跑得太快，后来累得走了一会儿。看见爸爸在前面等我，我又跑了起来。虽然我们是最后到的，但是我终于跑完了三公里。"
+      ],
+      "listening": [
+        "Lời cảm ơn của người phụ trách phát nước",
+        "今天的比赛本来九点开始。八点半，送水的车还没来。小王马上骑车去附近的商店买水，小李留在学校门口等车。九点以前，水就够了，比赛没有晚。后来车到了，我们把多出来的水送给了下午来踢足球的同学。谢谢大家帮忙！"
+      ],
+      "guide": [
+        "Bàba měitiān zǎoshang dōu qù gōngyuán pǎobù, wǒ yǐqián cónglái méi gēn tā yīqǐ pǎo guo. Shàng ge yuè, tā wèn wǒ yào bu yào cānjiā xuéxiào de sān gōnglǐ bǐsài. Wǒ dāying le, kěshì dì yī cì liànxí, pǎo le yī gōnglǐ jiù xiǎng huí jiā. Bàba méiyǒu ràng wǒ pǎo kuài yīdiǎnr, zhǐshì měitiān péi wǒ liàn èrshí fēnzhōng. Bǐsài nà tiān, yī kāishǐ wǒ pǎo de tài kuài, hòulái lèi de zǒu le yīhuìr. Kànjiàn bàba zài qiánmian děng wǒ, wǒ yòu pǎo le qǐlai. Suīrán wǒmen shì zuìhòu dào de, dànshì wǒ zhōngyú pǎowán le sān gōnglǐ.",
+        "Jīntiān de bǐsài běnlái jiǔ diǎn kāishǐ. Bā diǎn bàn, sòng shuǐ de chē hái méi lái. Xiǎo Wáng mǎshàng qí chē qù fùjìn de shāngdiàn mǎi shuǐ, Xiǎo Lǐ liú zài xuéxiào ménkǒu děng chē. Jiǔ diǎn yǐqián, shuǐ jiù gòu le, bǐsài méiyǒu wǎn. Hòulái chē dào le, wǒmen bǎ duō chūlai de shuǐ sònggěi le xiàwǔ lái tī zúqiú de tóngxué. Xièxie dàjiā bāngmáng!"
+      ],
+      "order": [
+        "上星期，朋友第一次请我参加跑步比赛。",
+        "听了他的邀请，我有点儿担心，怕自己跑不完。",
+        "为了能跑完，我从那天起每天都去公园练习。",
+        "练了七天，今天我终于和他一起跑到了终点。",
+        "Lời mời phải có trước 听了他的邀请. Nỗi lo 跑不完 tạo động cơ cho 为了能跑完. Cụm 练了七天 nhìn lại quá trình tập trước khi kết ở đích hôm nay."
+      ],
+      "questions": [
+        [
+          "R",
+          "Bố đã giúp người kể chuẩn bị bằng cách nào?",
+          "Cùng tập hai mươi phút mỗi ngày",
+          "Bắt chạy nhanh thêm từng ngày",
+          "Yêu cầu chạy đủ ba cây số buổi đầu",
+          "每天陪我练二十分钟 nêu cách bố đồng hành, có cả tần suất và thời gian.",
+          "没有让我跑快一点儿 phủ nhận việc bố yêu cầu chạy nhanh hơn.",
+          "Ba cây số là cự ly cuộc thi. Lần tập đầu người kể mới chạy một cây đã muốn về, không có lời ép chạy đủ."
+        ],
+        [
+          "R",
+          "Thành công mà 终于 nhấn mạnh ở câu cuối là gì?",
+          "Hoàn thành cự ly dù về cuối",
+          "Chạy liên tục không nghỉ bước nào",
+          "Vượt bố để về trước mọi người",
+          "最后到的 nói về thứ hạng, còn 终于跑完了三公里 nói về việc đạt mục tiêu cá nhân sau khó khăn.",
+          "累得走了一会儿 cho biết đã đi bộ một đoạn vì mệt.",
+          "我们是最后到的 ghi cả hai về cuối, không có việc dẫn đầu."
+        ],
+        [
+          "L",
+          "Lúc xe giao nước chưa tới, Tiểu Vương và Tiểu Lý chia việc ra sao?",
+          "Vương mua nước, Lý chờ xe",
+          "Lý mua nước, Vương chờ xe",
+          "Cả hai đạp xe đi tìm cửa hàng",
+          "小王 nối với 骑车…买水. 小李 nối với 留在学校门口等车, ở lại cổng trường đợi.",
+          "Phương án đảo chủ thể của hai hành động liền nhau.",
+          "Chỉ Tiểu Vương đạp xe. 留在 cho biết Tiểu Lý không rời cổng."
+        ],
+        [
+          "L",
+          "Điều gì xảy ra sau khi xe đến?",
+          "Nước dư được đưa cho nhóm đá bóng",
+          "Cuộc thi buộc phải lùi sang chiều",
+          "Mọi người mới bắt đầu có nước",
+          "后来车到了 dẫn tới 把多出来的水送给了…踢足球的同学. Người nhận là nhóm đến đá bóng buổi chiều.",
+          "Buổi chiều gắn với nhóm đá bóng. 比赛没有晚 đã xác nhận cuộc thi không bị muộn.",
+          "九点以前，水就够了 cho biết trước chín giờ đã đủ nước từ phương án tạm."
+        ],
+        [
+          "V",
+          "Sau nhiều buổi tập mới đạt mục tiêu. Từ nào nên điền vào 我…跑完了三公里 để nhấn sự chờ đợi ấy?",
+          "终于",
+          "一开始",
+          "每天",
+          "终于 đứng trước 跑完了 để làm nổi kết quả sau nỗ lực kéo dài.",
+          "一开始 đưa sự kiện về ngay lúc bắt đầu, trái quá trình đã nêu.",
+          "每天 chỉ tính lặp lại, không biểu đạt lần đạt mục tiêu sau nhiều lần cố gắng."
+        ],
+        [
+          "G",
+          "Bạn muốn nói trước đây chưa từng thi chạy. Câu nào đánh dấu rõ trải nghiệm chưa từng có?",
+          "我以前没参加过跑步比赛。",
+          "我明天不参加跑步比赛。",
+          "我以前参加过跑步比赛。",
+          "以前 đi với 没…过 để phủ định một trải nghiệm tính đến mốc đang kể.",
+          "明天 và 不参加 nói về dự định ngày mai, bỏ trống trải nghiệm quá khứ.",
+          "Còn 过 mà mất 没 sẽ thành đã từng tham gia."
+        ],
+        [
+          "W",
+          "Chọn cách nối “Trời mưa nhưng mọi người vẫn đến” để giữ quan hệ trái dự đoán.",
+          "虽然下雨了，但是大家还是来了。",
+          "因为下雨了，所以大家都来了。",
+          "如果下雨，大家就不来了。",
+          "虽然 và 但是 tạo quan hệ nhượng bộ. 还是 củng cố ý vẫn tới.",
+          "因为 và 所以 biến mưa thành lý do khiến mọi người tới.",
+          "如果 nêu giả định còn 不来了 đổi kết quả thành không tới."
+        ],
+        [
+          "W",
+          "Viết hướng dẫn cho sáng mai. Từ nào khớp chỗ trống trong 明天先走五分钟，…慢慢跑？",
+          "然后",
+          "后来",
+          "以前",
+          "先 đặt bước đầu, 然后 đưa bước kế tiếp trong kế hoạch chưa diễn ra.",
+          "后来 dùng để kể sự tiến triển nhìn lại trong quá khứ, không hợp lời dặn 明天先….",
+          "以前 gợi thời gian trước một mốc, không nối được bước thứ hai của chỉ dẫn này."
+        ],
+        [
+          "S",
+          "Bạn được hỏi 你为什么停下来了？ Câu nào nêu nguyên nhân trực tiếp?",
+          "因为我跑得太快，累了。",
+          "我在公园门口停的。",
+          "我停了五分钟。",
+          "为什么 hỏi vì sao. 跑得太快 giải thích cảm giác mệt dẫn đến dừng.",
+          "在公园门口 trả lời dừng ở đâu.",
+          "五分钟 chỉ dừng bao lâu, không nêu lý do."
+        ],
+        [
+          "S",
+          "Người nghe hỏi tiếp 如果下次还下雨呢？ Đáp sao để đề xuất một kế hoạch dự phòng?",
+          "如果下雨，我们就在室内练。",
+          "上次下雨，我没去。",
+          "我以前也见过下雨天。",
+          "Nếu còn mưa thì tập trong nhà. 就 dẫn hành động có thể thực hiện cho lần sau.",
+          "上次 là lần trước. Câu kể vắng mặt lần ấy chưa đưa kế hoạch mới.",
+          "见过 nói về trải nghiệm gặp ngày mưa, không đưa ra hành động."
+        ]
+      ],
+      "write": [
+        "Viết khoảng 60 đến 90 chữ Hán kể lần đầu giúp ở một hoạt động. Nêu kế hoạch, một việc bất ngờ, cách giải quyết và kết quả. Dùng một cặp liên từ.",
+        "星期天我第一次去学校帮忙，准备给大家送水。因为送水的车还没来，所以我和朋友去商店买了两箱水。九点以前，我们把水放在了门口。比赛按时开始了。",
+        "Câu đầu cho biết vai trò. Vì xe chưa tới nên phải mua nước, được nối bằng 因为…所以…. Hai động tác mua và đặt nước đưa câu chuyện tới kết quả 按时开始, bắt đầu đúng giờ. Có thể thay hai thùng nước bằng đồ dùng của một hoạt động khác.",
+        "Có vai và kế hoạch đầu",
+        "Nối đúng sự cố với cách làm",
+        "Cho biết hoạt động kết thúc ra sao hoặc bắt đầu khi nào"
+      ],
+      "speak": [
+        "Kể cho bạn học nghe trong 35 đến 45 giây về lần đầu tập chạy. Nêu khó khăn và một thay đổi có ích, rồi tự trả lời câu hỏi 如果明天下雨，你还练吗？",
+        "我以前没参加过跑步比赛。第一次练习的时候，我跑得太快，一会儿就累了。后来我请哥哥陪我练。我们先走五分钟，然后慢慢跑。现在我能跑三公里了。要是明天下雨，我还会练，不过我会去学校的体育馆。",
+        "过 đánh dấu trải nghiệm trước đây. 后来 mở bước ngoặt, 先…然后… mô tả cách tập. Ở lượt bất ngờ, 要是 cũng có nghĩa là nếu. Nói rõ 还会练 rồi đưa nơi thay thế để trả lời cả quyết định lẫn cách thực hiện.",
+        "Nêu lần đầu và khó khăn",
+        "Kể thay đổi có kết quả",
+        "Trả lời trực tiếp tình huống trời mưa"
+      ],
+      "links": {
+        "R": [
+          [
+            "跑了一公里就想回家",
+            "Ý định bỏ cuộc ở buổi tập đầu",
+            "",
+            "就 cho thấy cảm giác muốn về xuất hiện sớm, khi mới chạy một phần ba cự ly thi."
+          ],
+          [
+            "只是每天陪我练二十分钟",
+            "Cách bố giúp con bền bỉ tập",
+            "",
+            "只是 đối lại với việc thúc chạy nhanh. 陪 gắn bố với hoạt động tập hai mươi phút mỗi ngày."
+          ],
+          [
+            "但是我终于跑完了三公里",
+            "Mục tiêu cá nhân đã đạt",
+            "",
+            "但是 đổi hướng sau kết quả về cuối. 终于 và 完 làm nổi việc vượt khó để hoàn thành đủ ba cây số."
+          ]
+        ],
+        "L": [
+          [
+            "送水的车还没来",
+            "Trục trặc trước giờ xuất phát",
+            "",
+            "Hái méi lái chỉ xe vẫn chưa tới lúc tám rưỡi. Cuộc thi còn nửa giờ nữa mới bắt đầu."
+          ],
+          [
+            "小李留在学校门口等车",
+            "Người ở lại giữ đầu mối nhận hàng",
+            "",
+            "留在 cho biết Tiểu Lý không đạp xe đi mua nước như Tiểu Vương. Việc được giao là chờ xe ở cổng."
+          ],
+          [
+            "水就够了，比赛没有晚",
+            "Kết quả xử lý kịp giờ",
+            "",
+            "够 cho biết đã đủ nước trước chín giờ. 没有晚 bác khả năng cuộc thi phải lùi giờ vì xe đến trễ."
+          ]
+        ],
+        "W": [
+          [
+            "第一次去学校帮忙",
+            "Giới thiệu vai trò mới",
+            "",
+            "第一次 đặt việc hỗ trợ nhà trường vào trải nghiệm lần đầu, trước khi kể vấn đề cần giải quyết."
+          ],
+          [
+            "所以我和朋友去商店买了两箱水",
+            "Hành động khắc phục thiếu nước",
+            "",
+            "所以 đưa giải pháp sau nguyên nhân xe giao chậm. 两箱 ghi cụ thể số nước hai người mua thêm."
+          ],
+          [
+            "比赛按时开始了",
+            "Dùng lịch thi làm thước đo kết quả",
+            "",
+            "按时 đánh giá việc bắt đầu so với giờ đã định. Việc có nước tại cổng trước chín giờ vì thế có ý nghĩa."
+          ]
+        ],
+        "S": [
+          [
+            "跑得太快，一会儿就累了",
+            "Tự nhận ra lỗi về tốc độ",
+            "",
+            "得 nối động từ 跑 với 太快. 一会儿就 cho thấy hệ quả mệt đến rất nhanh."
+          ],
+          [
+            "先走五分钟，然后慢慢跑",
+            "Trình bày thứ tự cách tập mới",
+            "",
+            "先 đặt phần đi bộ làm bước chuẩn bị, 然后 mới chuyển sang chạy với tốc độ chậm."
+          ],
+          [
+            "要是明天下雨，我还会练",
+            "Trả lời tình huống ngoài dự kiến",
+            "",
+            "要是 nêu giả định, 还会练 khẳng định vẫn tập. Câu tiếp theo mới cho biết sẽ đổi chỗ."
+          ]
+        ]
+      }
+    }
+  ]
+}

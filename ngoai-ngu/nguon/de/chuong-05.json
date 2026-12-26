@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "B2",
+    "title": "Cụm từ và đối thoại",
+    "action": "Chọn động từ và giới từ đi cùng danh từ. Đối chiếu lịch trực và biên bản để nêu rõ trách nhiệm từng người.",
+    "goal": "5 cụm đã dùng đúng, một câu hỏi phản biện và hai cách trả lời lịch sự.",
+    "anchor": [
+      "DE1550",
+      "DE1551",
+      "DE1549",
+      "DEX0116"
+    ],
+    "start": 28,
+    "end": 35
+  },
+  "lessons": [
+    {
+      "n": 9,
+      "chapter": 5,
+      "id": "DE-09",
+      "title": "Chia lịch trực cuối tuần",
+      "objective": "Dùng năm cụm danh từ và động từ để nêu khó khăn, thương lượng lịch và chuyển lời bàn thành kiến nghị trang trọng.",
+      "refs": [
+        "DE1105",
+        "DE1099",
+        "DEY0204"
+      ],
+      "teach": [
+        [
+          "Học cụm có chỗ dành cho người và việc",
+          "Viết danh từ ở một mặt thẻ, động từ và giới từ ở mặt kia. Từ Rücksicht, khôi phục Rücksicht auf jemanden nehmen. Từ Frage, so sánh eine Frage stellen là đặt câu hỏi với für den Dienst infrage kommen là phù hợp để được cân nhắc. Khi muốn nói tự nhiên, đổi eine Entscheidung treffen thành entscheiden. Trong biên bản, giữ cụm danh từ nếu cần xác định loại quyết định như eine vorläufige Entscheidung treffen."
+        ],
+        [
+          "Konjunktiv II cho phương án còn mở",
+          "Wenn sich zwei Personen den Dienst teilen würden, könnte jede früher gehen nêu tình huống giả định hiện tại. Cấu trúc würde + nguyên mẫu hữu ích khi dạng đơn trùng với quá khứ. Với sein, haben, können, ưu tiên wäre, hätte, könnte trong lời đề nghị. Đừng biến Wir könnten uns abwechseln thành Wir werden uns abwechseln nếu nhóm mới bàn, chưa hứa."
+        ],
+        [
+          "Phân biệt nhận việc và chịu trách nhiệm",
+          "Wer übernimmt den ersten Dienst? hỏi người nhận ca đầu. Wer trägt die Verantwortung für den Schlüssel? hỏi ai chịu trách nhiệm về chìa khóa. Hai vai có thể tách nhau. Khi chất vấn một phương án, dùng Wie ließe sich verhindern, dass …? rồi nhắc đúng rủi ro. Khi trả lời, thử một cách đồng ý có điều kiện và một cách hoãn quyết định để xác minh."
+        ]
+      ],
+      "vocab": [
+        [
+          "einen Vorschlag machen",
+          "đưa ra một đề xuất",
+          "Darf ich einen Vorschlag machen?",
+          "Có thể thêm người nhận ở Dativ như dem Vorstand einen Vorschlag machen."
+        ],
+        [
+          "infrage kommen",
+          "là phương án có thể cân nhắc",
+          "Für den Spätdienst würde nur der Samstag infrage kommen.",
+          "Học cả für wen hoặc wofür. Dạng câu chính là Der Samstag kommt infrage."
+        ],
+        [
+          "Rücksicht nehmen",
+          "lưu tâm đến hoàn cảnh người khác",
+          "Wir müssen auf Eltern Rücksicht nehmen.",
+          "Đặt auf với Akkusativ trước hoặc sau cụm tùy điểm nhấn."
+        ],
+        [
+          "Verantwortung übernehmen",
+          "nhận trách nhiệm",
+          "Wer kann für die Kasse Verantwortung übernehmen?",
+          "Übernehmen nhấn việc nhận, còn tragen diễn tả đang mang trách nhiệm."
+        ],
+        [
+          "eine Entscheidung treffen",
+          "đưa ra quyết định",
+          "Wir sollten heute eine Entscheidung treffen.",
+          "Đi với über và Akkusativ khi nêu vấn đề cần quyết."
+        ],
+        [
+          "zur Sprache bringen",
+          "đưa một vấn đề ra bàn",
+          "Ich möchte die Übergabe zur Sprache bringen.",
+          "Chủ thể nêu vấn đề dùng bringen. Vấn đề tự được nhắc tới dùng zur Sprache kommen."
+        ]
+      ],
+      "reading": [
+        "Đề xuất của nhóm cho mượn dụng cụ",
+        "In unserer Werkzeugausleihe übernimmt bisher jeden Samstag eine Person den gesamten Dienst von neun bis fünfzehn Uhr. Wer den Schlüssel hat, nimmt die Geräte zurück, prüft sie und führt die Kasse. Wegen der langen Schicht melden sich immer weniger Freiwillige. Der Vorstand erwägt nun zwei gleich lange Dienste. Eine Übergabe wäre um zwölf Uhr vorgesehen.¶Für Mitglieder mit kleinen Kindern käme ein kürzerer Einsatz durchaus infrage, schreibt ein Vater. Er gibt aber zu bedenken, dass bei einer Rückgabe kurz vor zwölf oft keine Zeit mehr bleibe, ein Gerät zu prüfen. Werde zum Beispiel ein beschädigter Bohrer erst am Nachmittag entdeckt, könne die zweite Person kaum feststellen, wer ihn zurückgebracht habe. Er empfiehlt eine gemeinsame Viertelstunde am Schichtwechsel."
+      ],
+      "listening": [
+        "Thủ quỹ trả lời trong cuộc họp",
+        "Eine gemeinsame Viertelstunde finde ich sinnvoll. Ich würde sie aber nicht einfach an die erste Schicht anhängen. Der Bus zum Bahnhof fährt nämlich um fünf nach zwölf und dann erst wieder eine Stunde später. Könnte die zweite Person schon um Viertel vor zwölf kommen? In dieser Zeit zählen wir gemeinsam das Geld. Falls noch eine Maschine geprüft werden muss, trage ich als Kassenwart die Summe ein, und die beiden anderen kümmern sich um die Maschine. Das geht allerdings nur, wenn ich selbst vor Ort bin."
+      ],
+      "guide": [],
+      "order": [
+        "Für den Samstag hat sich bisher nur eine Helferin gemeldet.",
+        "Sie könnte die Ausleihe bis zwölf betreuen, müsste dann aber gehen.",
+        "Für die Zeit danach käme Paul infrage, wenn er den Schlüssel rechtzeitig bekäme.",
+        "Diese Übergabe könnten die beiden um Viertel vor zwölf gemeinsam vorbereiten.",
+        "Sie chỉ người tình nguyện trước đó. Danach quy về mười hai giờ, khi cô phải đi. Der Schlüssel tạo nhu cầu bàn giao cho Paul và diese Übergabe gom hai người về cùng một thời điểm."
+      ],
+      "questions": [
+        [
+          "R",
+          "Điều gì khiến ban quản lý cân nhắc chia ca?",
+          "Ít người muốn nhận trọn sáu giờ.",
+          "Số máy hỏng tăng đều mỗi tuần.",
+          "Quầy không còn đủ chìa khóa.",
+          "Wegen der langen Schicht gắn độ dài từ chín tới mười lăm giờ với số tình nguyện viên giảm.",
+          "Chiếc máy hỏng là ví dụ về rủi ro bàn giao. Văn bản không đưa xu thế hư hỏng.",
+          "Khóa được nhắc tới như dấu hiệu trách nhiệm, không có thông tin thiếu chìa."
+        ],
+        [
+          "R",
+          "Người cha lo mất thông tin gì nếu phát hiện hỏng muộn?",
+          "Ai đã đem trả dụng cụ",
+          "Ai có lịch trực buổi chiều",
+          "Ai đã cầm chìa khóa lúc mở",
+          "Wer ihn zurückgebracht habe là danh tính người trả máy có thể khó truy lại sau đổi ca.",
+          "Bản đề xuất quy định có người trực thứ hai. Lo ngại tập trung vào khách giao trả.",
+          "Việc cầm chìa được mô tả trong quy trình hiện tại, chưa phải vấn đề nêu trong ví dụ."
+        ],
+        [
+          "L",
+          "Theo thủ quỹ, khoảng bàn giao chung nên diễn ra khi nào?",
+          "11 giờ 45 đến 12 giờ",
+          "12 giờ đến 12 giờ 15",
+          "12 giờ 05 đến 12 giờ 20",
+          "Viertel vor zwölf là 11 giờ 45. Ca đầu vẫn kết thúc lúc 12 giờ để kịp xe.",
+          "Kéo ca đầu qua trưa mười lăm phút là điều thủ quỹ muốn tránh.",
+          "Năm phút sau mười hai là lúc xe chạy, không phải lúc bắt đầu bàn giao."
+        ],
+        [
+          "L",
+          "Nếu còn máy cần kiểm tra, thủ quỹ có thể làm thay việc nào khi có mặt?",
+          "Ghi lại số tiền",
+          "Tự kiểm tra máy",
+          "Đưa người trực ra ga",
+          "Trage ich … die Summe ein nêu phần việc người thủ quỹ nhận với điều kiện selbst vor Ort.",
+          "Die beiden anderen mới là những người cùng xem xét máy.",
+          "Tuyến xe giải thích giờ giấc, không có lời nhận chở ai ra ga."
+        ],
+        [
+          "V",
+          "Bạn muốn đưa việc bàn giao ra thảo luận, chưa yêu cầu biểu quyết. Cụm nào đúng ý?",
+          "die Übergabe zur Sprache bringen",
+          "über die Übergabe entscheiden",
+          "für die Übergabe Verantwortung übernehmen",
+          "Zur Sprache bringen đưa chủ đề vào cuộc họp mà vẫn để ngỏ kết quả.",
+          "Entscheiden chuyển từ thảo luận sang quyết định.",
+          "Verantwortung übernehmen đặt chính bạn vào vai nhận trách nhiệm thực hiện."
+        ],
+        [
+          "G",
+          "Chọn cặp đúng cho giả định chưa chốt Wenn ich samstags Zeit …, … ich die Kasse übernehmen.",
+          "hätte – könnte",
+          "haben – kann",
+          "hätte – könnten",
+          "Ich đi với hätte ở cuối vế wenn và könnte ở đầu vế chính. Hai dạng đều biểu thị giả định.",
+          "Haben là nguyên mẫu không chia theo ich. Kann cũng chuyển sang lối trần thuật.",
+          "Könnten phù hợp với wir hoặc Sie, còn chủ ngữ thứ hai là ich."
+        ],
+        [
+          "W",
+          "Trong biên bản, làm sao ghi Wir könnten den Dienst teilen mà vẫn giữ trạng thái đề nghị?",
+          "Eine Teilung des Dienstes kommt infrage.",
+          "Die Teilung des Dienstes ist beschlossen.",
+          "Der Dienst wurde bereits geteilt.",
+          "Kommt infrage ghi nhận khả năng đang được cân nhắc.",
+          "Ist beschlossen báo quyết định đã được thông qua.",
+          "Wurde bereits geteilt còn khẳng định việc chia ca đã thực hiện."
+        ],
+        [
+          "W",
+          "Chọn câu dùng đúng giới từ và cách để nêu cần lưu ý tới chuyến xe cuối.",
+          "Wir müssen Rücksicht auf den letzten Bus nehmen.",
+          "Wir müssen Rücksicht auf dem letzten Bus nehmen.",
+          "Wir müssen Rücksicht mit dem letzten Bus nehmen.",
+          "Cụm cố định Rücksicht auf yêu cầu Akkusativ nên der letzte Bus thành den letzten Bus.",
+          "Dem là Dativ. Ở đây auf do cụm cố định quyết định, không áp dụng mẹo hỏi wo.",
+          "Mit không phải giới từ đi với Rücksicht nehmen để nêu yếu tố cần lưu tâm."
+        ],
+        [
+          "S",
+          "Bạn muốn kiểm tra rủi ro của phương án khi thủ quỹ vắng mặt. Hỏi thế nào?",
+          "Wer trägt die Summe ein, falls Sie nicht da sind?",
+          "Wie lange brauchen Sie normalerweise für den Eintrag ins Kassenbuch?",
+          "Wann fährt eigentlich Ihr Bus zum Bahnhof?",
+          "Falls Sie nicht da sind thử đúng điều kiện mà thủ quỹ vừa nêu và yêu cầu bố trí người thay.",
+          "Thời gian ghi sổ cho biết khối lượng việc khi thủ quỹ có mặt, chưa nêu người thay khi vắng.",
+          "Giờ xe liên quan ca trực, còn người ghi tiền thay vẫn chưa được xác định."
+        ],
+        [
+          "S",
+          "Bạn chưa biết lịch xe. Chọn cách trì hoãn lịch sự để kiểm tra trước khi hứa.",
+          "Darf ich erst den Fahrplan prüfen und morgen Bescheid geben?",
+          "Natürlich übernehme ich den Dienst ab sofort jeden Samstag.",
+          "Das geht auf keinen Fall, den Fahrplan kenne ich nicht.",
+          "Erst … prüfen nêu việc cần xem lại và morgen ấn định lúc trả lời.",
+          "Ab sofort jeden Samstag tạo cam kết lâu dài khi chưa kiểm tra lịch.",
+          "Auf keinen Fall từ chối dứt khoát thay vì để ngỏ sau khi kiểm tra."
+        ]
+      ],
+      "write": [
+        "Viết kiến nghị 115–150 từ cho ban quản lý. Dùng ít nhất năm trong sáu cụm của bài. Đề xuất khung bàn giao, cách xử lý khi thủ quỹ vắng và thời điểm quyết định.",
+        "Sehr geehrte Vorstandsmitglieder,¶ich möchte die Übergabe am Samstag zur Sprache bringen und dazu einen Vorschlag machen. Für viele Eltern käme ein kürzerer Dienst infrage. Wir sollten allerdings auch auf diejenigen Rücksicht nehmen, die um fünf nach zwölf den Bus erreichen müssen.¶Deshalb schlage ich vor, dass die zweite Person bereits um Viertel vor zwölf kommt. Beide zählen zuerst das Geld und prüfen anschließend gemeinsam die zuletzt abgegebenen Geräte. Ist der Kassenwart nicht da, übernimmt die zweite Person die Verantwortung für den Eintrag ins Kassenbuch. Ein kurzer Vermerk mit der Gerätenummer und der Nummer des Leihscheins würde bei späteren Rückfragen helfen. Wir könnten dafür ein gemeinsames Heft führen.¶Könnten wir diese Regelung vier Wochen erproben und bei der nächsten Monatssitzung eine Entscheidung treffen?¶Mit freundlichen Grüßen¶Nora Yilmaz",
+        "Bài dùng đủ sáu cụm, trong đó käme … infrage trình bày lựa chọn. Cấu trúc Ist der Kassenwart nicht da thay cho Wenn der Kassenwart nicht da ist. Kết thư gắn quyết định với cuộc họp sau thử nghiệm.",
+        "Có ít nhất năm cụm đúng động từ và giới từ",
+        "Bàn giao không làm người ca đầu lỡ xe",
+        "Có người thay thủ quỹ và mốc quyết định"
+      ],
+      "speak": [
+        "Nói 70–90 giây với nhóm tình nguyện. Nêu một câu chất vấn về bàn giao, trả lời theo hướng đồng ý có điều kiện rồi đưa một cách lịch sự để hoãn cam kết cá nhân.",
+        "Ich finde es gut, dass wir den Dienst zu zweit machen wollen. Eine Frage hätte ich allerdings noch. Wie ließe sich verhindern, dass nach dem Wechsel niemand mehr weiß, wer das letzte Gerät zurückgebracht hat?¶Mit einer gemeinsamen Viertelstunde wäre ich einverstanden, sofern wir die Rückgaben gleich ins Heft eintragen. Wir könnten die Nummer der Ausleihe neben die Gerätenummer schreiben. Dann hätten wir auch am Nachmittag noch einen Hinweis, falls etwas kaputt ist.¶Ob ich selbst schon um Viertel vor zwölf hier sein kann, weiß ich heute noch nicht. Darf ich das erst mit meiner Familie besprechen? Ich gebe euch morgen bis sechs Bescheid. Wäre das früh genug für den neuen Plan?",
+        "Hätte ich allerdings báo trước câu hỏi nhạy cảm. Sofern nêu điều kiện cho việc đồng ý với quy trình. Ob ich selbst tách khả năng cá nhân khỏi quan điểm chung. Nhấn morgen bis sechs để lời hoãn có điểm kết.",
+        "Có câu hỏi kiểm tra rủi ro cụ thể",
+        "Đồng ý có điều kiện với cách ghi nhận",
+        "Hoãn nhận ca kèm hạn trả lời"
+      ],
+      "links": {
+        "R": [
+          [
+            "Wegen der langen Schicht melden sich immer weniger Freiwillige.",
+            "Nguyên nhân phải xét lại lịch trực",
+            "",
+            "Wegen liên hệ độ dài của ca với xu hướng giảm người tình nguyện, tạo lý do cho phương án chia ca."
+          ],
+          [
+            "Eine Übergabe wäre um zwölf Uhr vorgesehen.",
+            "Giờ bàn giao mới dự kiến",
+            "",
+            "Wäre và vorgesehen cùng báo kế hoạch chưa chốt. Mười hai giờ là ranh giới giữa hai ca được đề xuất."
+          ],
+          [
+            "wer ihn zurückgebracht habe",
+            "Thông tin có thể mất sau khi đổi ca",
+            "",
+            "Ihn quy về chiếc máy khoan hỏng. Phát hiện muộn làm người đến sau khó biết ai đã trả máy."
+          ]
+        ],
+        "L": [
+          [
+            "um fünf nach zwölf und dann erst wieder eine Stunde später",
+            "Ràng buộc giờ xe của người ca đầu",
+            "",
+            "Lỡ chuyến 12 giờ 05 sẽ phải chờ thêm một giờ, nên nối mười lăm phút vào cuối ca đầu gây bất lợi."
+          ],
+          [
+            "Könnte die zweite Person schon um Viertel vor zwölf kommen?",
+            "Đề nghị tạo khoảng giao ca từ 11 giờ 45",
+            "",
+            "Schon yêu cầu người sau đến sớm. Khoảng mười lăm phút chung vẫn kết thúc đúng trưa."
+          ],
+          [
+            "wenn ich selbst vor Ort bin",
+            "Điều kiện thủ quỹ có thể hỗ trợ",
+            "",
+            "Ich selbst nhấn sự có mặt của chính người nói để ghi tiền trong lúc hai người kia kiểm tra máy."
+          ]
+        ],
+        "W": [
+          [
+            "die Übergabe am Samstag zur Sprache bringen",
+            "Mở thư bằng vấn đề cần bàn",
+            "",
+            "Zur Sprache bringen giới thiệu hạng mục bàn giao thứ Bảy trước khi tác giả đề xuất cách giải quyết."
+          ],
+          [
+            "Ist der Kassenwart nicht da",
+            "Mở tình huống thiếu thủ quỹ",
+            "",
+            "Ist đảo lên đầu tạo điều kiện không dùng wenn, vế sau mới phân công người ghi sổ thay."
+          ],
+          [
+            "bei der nächsten Monatssitzung eine Entscheidung treffen",
+            "Hẹn mốc chốt sau giai đoạn thử",
+            "",
+            "Nächste Monatssitzung đặt việc quyết định sau bốn tuần áp dụng thử, tránh biến phương án thành quy định ngay."
+          ]
+        ],
+        "S": [
+          [
+            "Eine Frage hätte ich allerdings noch.",
+            "Báo trước một chất vấn",
+            "",
+            "Hätte làm lời chuyển nhẹ hơn. Allerdings báo phần chưa ổn dù người nói vừa ủng hộ chia ca."
+          ],
+          [
+            "sofern wir die Rückgaben gleich ins Heft eintragen",
+            "Điều kiện để đồng ý với thời gian chung",
+            "",
+            "Sofern thu hẹp lời đồng ý. Gleich yêu cầu ghi ngay lúc nhận đồ để còn tra được sau đổi ca."
+          ],
+          [
+            "Ich gebe euch morgen bis sechs Bescheid.",
+            "Cam kết trả lời sau khi kiểm tra",
+            "",
+            "Morgen bis sechs đặt hạn cho phản hồi của người nói, chưa biến nó thành lời nhận ca."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "chapter": 5,
+      "id": "DE-10",
+      "title": "Ghi biên bản cuộc họp về vườn mái",
+      "objective": "Phân biệt phát biểu của khách mời, cam kết của ban quản lý và suy luận của người ghi bằng Konjunktiv I.",
+      "refs": [
+        "DE1106",
+        "DEX0116",
+        "DEY0505"
+      ],
+      "teach": [
+        [
+          "Tách lời dẫn và lời thuật",
+          "Kỹ sư nói Die Fläche ist geeignet. Viết Die Ingenieurin erklärt, die Fläche sei geeignet. Sein có dạng sei ở ngôi thứ ba số ít. Tương tự, er hat thành er habe, sie kann thành sie könne. Trong Die Firma habe die Fläche geprüft, habe cùng phân từ giữ việc kiểm tra ở quá khứ. Konjunktiv I đánh dấu thông tin được thuật lại, tự nó không chứng minh lời ấy sai."
+        ],
+        [
+          "Khi hai dạng trùng nhau",
+          "Với Die Mieter sagen, sie haben Zeit, haben số nhiều trùng dạng trần thuật. Trong biên bản trang trọng muốn đánh dấu gián tiếp rõ hơn, có thể dùng sie hätten Zeit. Nếu dạng Konjunktiv II cũng dễ nhầm, viết laut den Mietern hoặc nach Angaben der Mieter rồi dùng lối trần thuật. Trước khi đổi đại từ wir, xác định người phát ngôn có đại diện tập thể hay chỉ nói về nhóm riêng."
+        ],
+        [
+          "Dùng cụm từ để kiểm tra độ cam kết",
+          "In Aussicht stellen mở ra khả năng, còn verbindlich zusagen tạo lời hứa rõ. Etwas in Auftrag geben là giao việc, chưa đồng nghĩa việc đã xong. Khi hỏi lại trong cuộc họp, nói Verstehe ich Sie richtig, dass …? rồi chốt điều kiện bằng Gilt das auch, wenn …? Ghi riêng những gì đã beschlossen và những gì noch offen."
+        ]
+      ],
+      "vocab": [
+        [
+          "in Aussicht stellen",
+          "nêu khả năng sẽ cấp hoặc hỗ trợ",
+          "Der Bezirk kann eine Förderung in Aussicht stellen.",
+          "Khoản được nhắc tới chưa nhất thiết đã duyệt."
+        ],
+        [
+          "in Auftrag geben",
+          "đặt làm hoặc giao thực hiện",
+          "Wir möchten ein Gutachten in Auftrag geben.",
+          "Das Gutachten là bản đánh giá chuyên môn, còn der Auftrag là nhiệm vụ được giao."
+        ],
+        [
+          "eine Zusage erteilen",
+          "chính thức chấp thuận",
+          "Die Verwaltung kann heute keine Zusage erteilen.",
+          "Trong hội thoại có thể rút thành zusagen. Tìm người có thẩm quyền trước khi ghi lời hứa."
+        ],
+        [
+          "Bedenken äußern",
+          "bày tỏ e ngại",
+          "Darf ich Bedenken äußern?",
+          "Thường nối với gegen và Akkusativ như Bedenken gegen den Plan äußern."
+        ],
+        [
+          "zur Abstimmung stellen",
+          "đưa ra biểu quyết",
+          "Der Vorsitzende will den Antrag zur Abstimmung stellen.",
+          "Đưa ra bỏ phiếu và thông qua là hai bước khác nhau."
+        ],
+        [
+          "offenbleiben",
+          "vẫn chưa được giải quyết",
+          "Eine Kostenfrage dürfte offenbleiben.",
+          "Trong câu chính tách thành Die Frage bleibt offen. Phân từ là offengeblieben."
+        ]
+      ],
+      "reading": [
+        "Trích biên bản cuộc họp cư dân",
+        "Der Hausverein berät über einen Gemeinschaftsgarten auf dem Flachdach. Die Ingenieurin erklärt, die Decke könne das Gewicht kleiner Pflanzkästen tragen. Für größere Bäume liege noch keine Berechnung vor. Der Verwalter berichtet, der Bezirk habe einen Zuschuss zu den Planungskosten in Aussicht gestellt. Voraussetzung sei ein Gutachten zur Sicherheit des Zugangs.¶Zwei Bewohnerinnen äußern Bedenken gegen eine Öffnung am Abend. Ihre Wohnungen lägen direkt unter der Dachterrasse. Die Versammlung beschließt daraufhin mit zwölf Stimmen bei drei Enthaltungen, zunächst nur das Gutachten in Auftrag zu geben. Über die Öffnungszeiten und die Anschaffung der Kästen soll erst nach Vorlage des Berichts abgestimmt werden. Ob der Bezirk auch die Pflanzen bezahlen würde, wurde in der Sitzung nicht erörtert."
+      ],
+      "listening": [
+        "Thư thoại từ chuyên viên quận sau cuộc họp",
+        "Sie hatten um eine schriftliche Bestätigung gebeten. Ich kann Ihnen heute bestätigen, dass Ihr Antrag gestern bei uns eingegangen ist. Mehr leider noch nicht. Über die Förderung entscheidet der Ausschuss erst im Juni. Das Gutachten dürfen Sie nachreichen, spätestens zwei Wochen vor der Sitzung. Bitte schicken Sie uns vorerst nur den Kostenvoranschlag für die Planung. Die Rechnung für bereits gekaufte Pflanzen gehört nicht dazu. Bei Rückfragen bin ich morgen ab zehn Uhr erreichbar."
+      ],
+      "guide": [],
+      "order": [
+        "Die Ingenieurin hat gestern den Zugang zum Dach besichtigt.",
+        "Über diesen Zugang müsse man bei Dunkelheit stolperfrei gehen können, erklärte sie danach.",
+        "Dafür sei am oberen Treppenabsatz eine zusätzliche Leuchte erforderlich.",
+        "Ob diese Leuchte noch vor dem Winter eingebaut wird, entscheidet der Vorstand nächste Woche.",
+        "Diesen Zugang dựa vào lối lên mái đã nêu. Danach đặt phát biểu sau chuyến khảo sát. Dafür dẫn sang biện pháp để đi an toàn. Diese Leuchte chỉ đúng chiếc đèn vừa được đề xuất trước khi nêu người quyết định."
+      ],
+      "questions": [
+        [
+          "R",
+          "Cư dân đã bỏ phiếu thông qua việc nào?",
+          "Đặt làm báo cáo đánh giá an toàn",
+          "Mua ngay các hộp trồng cây nhỏ",
+          "Mở sân mái cho cư dân buổi tối",
+          "Beschließt … zunächst nur das Gutachten in Auftrag zu geben giới hạn quyết định ở việc thuê đánh giá.",
+          "Khả năng chịu tải của mái chưa phải quyết định mua. Anschaffung sẽ được biểu quyết sau.",
+          "Öffnungszeiten cũng được để sau khi có báo cáo và hai cư dân đang nêu e ngại."
+        ],
+        [
+          "R",
+          "Kỹ sư thực sự xác nhận điều nào về tải trọng?",
+          "Kết cấu chịu được hộp cây nhỏ.",
+          "Mái không thể chịu bất kỳ cây lớn nào.",
+          "Mọi hạng mục vườn đã được tính tải.",
+          "Die Decke könne das Gewicht kleiner Pflanzkästen tragen là đánh giá tích cực nhưng có phạm vi xác định.",
+          "Noch keine Berechnung nói chưa có phép tính cho cây lớn, chưa đủ để kết luận không thể.",
+          "Việc thiếu tính toán cho cây lớn bác bỏ nhận định đã tính toàn bộ."
+        ],
+        [
+          "L",
+          "Văn bản mà chuyên viên hiện có thể xác nhận có nội dung gì?",
+          "Đơn đã tới cơ quan hôm qua.",
+          "Khoản hỗ trợ đã được phê duyệt.",
+          "Báo cáo kỹ thuật đã tới đúng hạn.",
+          "Gestern bei uns eingegangen ist xác định việc nhận đơn. Mehr leider noch nicht giới hạn xác nhận.",
+          "Hội đồng chỉ quyết định về hỗ trợ vào tháng Sáu.",
+          "Gutachten được phép nộp bổ sung nên chưa có lời xác nhận đã nhận tài liệu này."
+        ],
+        [
+          "L",
+          "Trong bước gửi hồ sơ ngay bây giờ, người gọi yêu cầu gì?",
+          "Dự toán chi phí lập kế hoạch",
+          "Hóa đơn cây đã mua",
+          "Bản đánh giá kèm đơn mới",
+          "Vorerst nur đặt giới hạn vào Kostenvoranschlag für die Planung.",
+          "Hóa đơn cây được nhắc đến kèm gehört nicht dazu để loại hẳn khỏi lần gửi này.",
+          "Bản đánh giá có thời hạn nộp sau. Đơn đã tới và không có yêu cầu nộp lại."
+        ],
+        [
+          "V",
+          "Cụm nào trong biên bản cho thấy quận mới nêu triển vọng tài trợ?",
+          "einen Zuschuss in Aussicht stellen",
+          "eine verbindliche Zusage erteilen",
+          "einen Zuschuss bereits auszahlen",
+          "In Aussicht stellen nêu khả năng hỗ trợ, việc phê duyệt còn phụ thuộc xét hồ sơ.",
+          "Verbindliche Zusage nâng thông tin thành cam kết đã có hiệu lực.",
+          "Auszahlen còn đi xa hơn, khẳng định đã chuyển tiền."
+        ],
+        [
+          "G",
+          "Kỹ sư nói Ich habe das Dach geprüft. Đổi sang lời gián tiếp Konjunktiv I và giữ thời quá khứ.",
+          "Sie erklärt, sie habe das Dach geprüft.",
+          "Sie erklärt, sie prüfe das Dach.",
+          "Sie erklärt, sie würde das Dach prüfen.",
+          "Habe là Konjunktiv I của haben đi với geprüft, giữ việc kiểm tra đã hoàn tất.",
+          "Prüfe là Konjunktiv I hiện tại nên mất quan hệ trước thời điểm phát biểu.",
+          "Würde prüfen chuyển việc đã làm thành dự kiến hoặc giả định."
+        ],
+        [
+          "W",
+          "Hai cư dân phát biểu Wir haben Bedenken. Cách ghi nào dùng dạng thay thế khi haben số nhiều trùng trần thuật?",
+          "Die Bewohnerinnen erklärten, sie hätten Bedenken.",
+          "Die Bewohnerinnen erklärten, sie habe Bedenken.",
+          "Die Bewohnerinnen erklärten, wir hätten Bedenken.",
+          "Sie hätten giữ hai người ở ngôi ba số nhiều và đánh dấu lời gián tiếp bằng Konjunktiv II.",
+          "Habe ở ngôi ba số ít, không khớp với hai cư dân.",
+          "Wir khiến người ghi có thể bị hiểu là thành viên của nhóm phát biểu, trái yêu cầu tách nguồn."
+        ],
+        [
+          "W",
+          "Ghi kết quả bỏ phiếu thế nào để tránh biến phiếu trắng thành phiếu chống?",
+          "Zwölf stimmten dafür, drei enthielten sich.",
+          "Zwölf stimmten dafür, drei stimmten dagegen.",
+          "Fünfzehn stimmten für das Gutachten.",
+          "Sich enthalten là không chọn tán thành hoặc phản đối, khớp drei Enthaltungen.",
+          "Dagegen gán cho ba người một lập trường phản đối họ chưa biểu thị.",
+          "Cộng cả ba phiếu trắng vào số thuận làm sai kết quả."
+        ],
+        [
+          "S",
+          "Bạn muốn xác minh điều kiện nộp bổ sung với chuyên viên. Hỏi ra sao?",
+          "Verstehe ich Sie richtig, dass das Gutachten zwei Wochen vor der Sitzung vorliegen muss?",
+          "Verstehe ich Sie richtig, dass wir das Gutachten erst nach der Sitzung schicken sollen?",
+          "Verstehe ich Sie richtig, dass wir den Antrag morgen noch einmal stellen müssen?",
+          "Câu hỏi nhắc đúng mốc hạn trước phiên họp để người có thẩm quyền xác nhận.",
+          "Erst nach đảo thứ tự thời gian và có thể làm lỡ hạn.",
+          "Người gọi đã xác nhận nhận đơn. Xin nộp lại không kiểm tra thời hạn báo cáo."
+        ],
+        [
+          "S",
+          "Một cư dân nói Vậy là quận trả cả tiền cây rồi. Bạn muốn đính chính ôn hòa và ghi rõ phần còn mở.",
+          "Dazu haben wir noch keine Zusage. Ich frage gern beim Bezirk nach.",
+          "Natürlich, die Auszahlung ist ja schon im Juni vorgesehen.",
+          "Nein, der Bezirk zahlt für solche Gärten grundsätzlich nie.",
+          "Noch keine Zusage giới hạn vào hiện trạng, câu sau nhận phần xác minh thay cho suy đoán.",
+          "Tháng Sáu là lúc xét duyệt, chưa phải lịch chi trả.",
+          "Grundsätzlich nie khái quát thành chính sách cấm mọi hỗ trợ mà nguồn không nêu."
+        ]
+      ],
+      "write": [
+        "Viết bản tin 120–155 từ cho cư dân vắng họp. Thuật lời kỹ sư và quản lý, nêu đúng kết quả bỏ phiếu, bổ sung cuộc gọi của quận và phân biệt việc đã chốt với việc còn chờ.",
+        "Liebe Hausgemeinschaft,¶auf der gestrigen Sitzung erklärte die Ingenieurin, die Decke könne kleine Pflanzkästen tragen. Für größere Bäume liege noch keine Berechnung vor. Der Verwalter berichtete, der Bezirk habe einen Zuschuss zu den Planungskosten in Aussicht gestellt.¶Mit zwölf Stimmen bei drei Enthaltungen haben wir beschlossen, ein Gutachten zur Sicherheit des Dachzugangs in Auftrag zu geben. Erst wenn es vorliegt, stimmen wir über die Kästen und die Öffnungszeiten ab.¶Heute hat die zuständige Mitarbeiterin des Bezirks telefonisch den Eingang unseres Antrags bestätigt. Über den Zuschuss entscheide der Ausschuss erst im Juni. Wir schicken zunächst den Kostenvoranschlag für die Planung. Das Gutachten muss spätestens zwei Wochen vor der Sitzung beim Bezirk sein. Eine Zusage zur Finanzierung der Pflanzen haben wir bisher nicht. Wir informieren Sie, sobald das Gutachten vorliegt.¶Viele Grüße¶Der Vorstand",
+        "Könne, liege và habe gắn nhận định với từng người. Haben wir beschlossen trở về lời trực tiếp của ban quản lý khi ghi quyết định đã thông qua. Đoạn cuối có heute để tách tin đến sau buổi họp.",
+        "Gắn phát biểu với đúng người và dạng gián tiếp",
+        "Ghi đủ số phiếu thuận và phiếu trắng",
+        "Tách nhận đơn, hạn nộp và quyết định tài trợ"
+      ],
+      "speak": [
+        "Điều hành khoảng 80–100 giây thảo luận với cư dân. Tóm tắt điều còn mở, phản hồi người muốn mua cây ngay và đặt hai câu hỏi cụ thể cho đại diện quận.",
+        "Bevor wir über den Einkauf sprechen, würde ich gern zwei Dinge auseinanderhalten. Wir haben beschlossen, den Zugang prüfen zu lassen. Ob wir den Garten tatsächlich einrichten, entscheiden wir später. Bisher hat der Bezirk nur bestätigt, dass unser Antrag angekommen ist.¶Ich verstehe den Wunsch, die Pflanzen jetzt zu bestellen. Im Frühjahr ist die Auswahl sicher größer. Wenn wir heute schon Geld ausgeben, könnten wir allerdings auf den Kosten sitzen bleiben. Für große Bäume fehlt uns außerdem noch die Berechnung der Ingenieurin.¶An die Vertreterin des Bezirks hätte ich daher zwei Fragen. Bezieht sich die mögliche Förderung ausschließlich auf die Planung, oder kämen später auch Pflanzkästen infrage? Und gilt für das Gutachten das Datum, an dem wir es abschicken, oder muss es zwei Wochen vor der Sitzung bei Ihnen eingegangen sein? Vielen Dank für die Klärung.",
+        "Auseinanderhalten báo hai việc dễ lẫn. Auf den Kosten sitzen bleiben là cách nói tự nhiên về nguy cơ phải tự gánh chi phí. Khi chuyển sang đại diện quận, câu hỏi nêu từng cặp khả năng để nhận câu trả lời chính xác.",
+        "Nói rõ giới hạn của quyết định đã có",
+        "Phản hồi mong muốn mua sớm bằng một rủi ro",
+        "Đặt hai câu hỏi có đối tượng và phạm vi riêng"
+      ],
+      "links": {
+        "R": [
+          [
+            "Für größere Bäume liege noch keine Berechnung vor.",
+            "Giới hạn đánh giá tải trọng",
+            "",
+            "Noch keine Berechnung báo chưa có phép tính với cây lớn. Kỹ sư mới xác nhận khả năng chịu hộp cây nhỏ."
+          ],
+          [
+            "Voraussetzung sei ein Gutachten zur Sicherheit des Zugangs.",
+            "Điều kiện để được xem xét hỗ trợ",
+            "",
+            "Voraussetzung đặt báo cáo an toàn lối lên vào vị trí điều kiện. Sei giữ giọng thuật lời của quản lý."
+          ],
+          [
+            "mit zwölf Stimmen bei drei Enthaltungen",
+            "Cơ cấu phiếu cho quyết định thuê đánh giá",
+            "",
+            "Zwölf Stimmen chỉ số tán thành. Drei Enthaltungen là ba người không biểu quyết thuận hay chống."
+          ]
+        ],
+        "L": [
+          [
+            "dass Ihr Antrag gestern bei uns eingegangen ist",
+            "Phạm vi xác nhận hiện tại",
+            "",
+            "Eingegangen chỉ việc cơ quan nhận được hồ sơ hôm qua, chưa hàm ý duyệt chi."
+          ],
+          [
+            "spätestens zwei Wochen vor der Sitzung",
+            "Hạn cuối bổ sung báo cáo",
+            "",
+            "Spätestens xác định mốc muộn nhất. Phải tính lùi hai tuần từ phiên họp xét tài trợ."
+          ],
+          [
+            "vorerst nur den Kostenvoranschlag für die Planung",
+            "Giấy tờ cần gửi ngay",
+            "",
+            "Vorerst nur giới hạn bước hiện tại ở dự toán lập kế hoạch, loại hóa đơn tiền cây ra khỏi yêu cầu."
+          ]
+        ],
+        "W": [
+          [
+            "der Bezirk habe einen Zuschuss zu den Planungskosten in Aussicht gestellt",
+            "Thuật triển vọng hỗ trợ mà quản lý nêu",
+            "",
+            "Habe … gestellt đánh dấu lời thuật quá khứ, còn in Aussicht chưa nâng triển vọng thành cam kết."
+          ],
+          [
+            "haben wir beschlossen, ein Gutachten zur Sicherheit des Dachzugangs in Auftrag zu geben",
+            "Việc cuộc họp đã thông qua",
+            "",
+            "Haben wir beschlossen trở lại tiếng nói của ban quản lý. Trách nhiệm hiện tại là đặt báo cáo về lối lên."
+          ],
+          [
+            "Über den Zuschuss entscheide der Ausschuss erst im Juni.",
+            "Thông tin mới từ cuộc gọi sau cuộc họp",
+            "",
+            "Entscheide gắn lời với chuyên viên quận, erst im Juni dời quyết định trợ cấp sang tháng Sáu."
+          ]
+        ],
+        "S": [
+          [
+            "würde ich gern zwei Dinge auseinanderhalten",
+            "Báo trước cần tách hai quyết định",
+            "",
+            "Auseinanderhalten chuẩn bị phân biệt thuê kiểm tra lối lên với quyết định làm vườn thật sự."
+          ],
+          [
+            "könnten wir allerdings auf den Kosten sitzen bleiben",
+            "Nêu rủi ro mua trước khi được duyệt",
+            "",
+            "Auf den Kosten sitzen bleiben là cách nói về việc phải tự gánh chi phí, còn könnten cho biết đây là nguy cơ."
+          ],
+          [
+            "oder kämen später auch Pflanzkästen infrage?",
+            "Hỏi riêng về phạm vi chi cho vật dụng",
+            "",
+            "Oder mở khả năng hỗ trợ cả hộp trồng cây, rộng hơn khoản lập kế hoạch đã nhắc trong thư."
+          ]
+        ]
+      }
+    }
+  ]
+}

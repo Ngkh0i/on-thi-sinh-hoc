@@ -1,0 +1,584 @@
+{
+  "stage": {
+    "level": "HSK 1",
+    "title": "Chữ và câu sinh hoạt",
+    "action": "Chỉ người thân trong ảnh, nói quan hệ và hẹn một giờ học. Đọc lại lịch sau khi đã che pinyin.",
+    "goal": "Một đoạn giới thiệu bản thân và gia đình bằng 5 câu. Thay đổi được ngày, giờ, địa điểm.",
+    "anchor": [
+      "ZH0122",
+      "ZH0206",
+      "ZH0071",
+      "ZH02"
+    ],
+    "start": 7,
+    "end": 13
+  },
+  "lessons": [
+    {
+      "n": 3,
+      "chapter": 2,
+      "id": "ZH-03",
+      "title": "Tấm ảnh gia đình",
+      "objective": "Đếm thành viên, phân biệt quan hệ và giới thiệu gia đình bằng năm câu.",
+      "refs": [
+        "ZH0206",
+        "ZHY0108",
+        "ZH0124"
+      ],
+      "teach": [
+        [
+          "Đếm người trong nhà",
+          "Đọc 一 yī, 二 èr, 三 sān, 四 sì, 五 wǔ, 六 liù, 七 qī, 八 bā, 九 jiǔ, 十 shí. Khi đếm hai người trước lượng từ, thường dùng 两 liǎng. Hỏi 你家有几口人？Nǐ jiā yǒu jǐ kǒu rén? nghĩa là nhà bạn có mấy người. Đổi 几 thành số để đáp 我家有四口人 Wǒ jiā yǒu sì kǒu rén. 口 vốn có nghĩa là miệng, ở đây dùng để đếm thành viên gia đình. Hãy tính cả người đang giới thiệu."
+        ],
+        [
+          "Có, không có và thuộc về ai",
+          "我有一个妹妹 Wǒ yǒu yī ge mèimei nghĩa là tôi có một em gái. Phủ định 有 bằng 没有 méiyǒu. Tách 我没有哥哥, tôi không có anh trai, khỏi 他不是我哥哥, anh ấy không phải anh tôi. Chỉ người thân gần gũi, 我哥哥 có thể lược 的 trong 我的哥哥. Với ảnh, dùng 我的照片 wǒ de zhàopiàn, ảnh của tôi. Tiếng de đọc nhẹ. Trong 照片, zh của zhào và ch của chē 车, xe, cùng có đầu lưỡi nâng về sau lợi trên, nhưng ch bật hơi rõ hơn."
+        ],
+        [
+          "Đọc và nghe đại từ",
+          "他 tā chỉ anh ấy, 她 tā chỉ cô ấy. Nghe riêng tā chưa đủ để chọn chữ. Hãy tìm tên hay quan hệ ở câu trước. Với s trong sān 三, giữ đầu lưỡi gần răng dưới và cho hơi xát qua khe hẹp. Thử đổi sang sh trong shí 十 bằng cách nâng đầu lưỡi về sau lợi trên. Trong 爸爸 bàba, bố, và 妈妈 māma, mẹ, tiếng lặp sau thường ngắn và nhẹ. Đọc mẫu 这是我妈妈 Zhè shì wǒ māma, đây là mẹ tôi, rồi thay 妈妈 bằng 爸爸. Câu 我们住在一起 Wǒmen zhù zài yīqǐ nghĩa là chúng tôi sống cùng nhau. Muốn nói hai người cùng làm một việc, đặt 都 dōu sau nhóm người như 我们都学中文, chúng tôi đều học tiếng Trung."
+        ]
+      ],
+      "vocab": [
+        [
+          "我家",
+          "nhà tôi, gia đình tôi",
+          "我家有三口人。",
+          "Wǒ jiā yǒu sān kǒu rén. Khi nói về gia đình mình, 我家 rất tự nhiên."
+        ],
+        [
+          "几口人",
+          "mấy người trong gia đình",
+          "你家有几口人？",
+          "Nǐ jiā yǒu jǐ kǒu rén? 几 thay cho số, 口 vẫn đứng trước 人."
+        ],
+        [
+          "哥哥",
+          "anh trai",
+          "我哥哥叫小东。",
+          "Wǒ gēge jiào Xiǎodōng. Gē giữ thanh ngang, ge thứ hai đọc nhẹ."
+        ],
+        [
+          "妹妹",
+          "em gái",
+          "我妹妹是学生。",
+          "Wǒ mèimei shì xuésheng. Mèi đầu mang thanh bốn, mei sau đọc nhẹ."
+        ],
+        [
+          "没有",
+          "không có",
+          "我没有妹妹。",
+          "Wǒ méiyǒu mèimei. 没 đọc là méi, đặt ngay trước 有."
+        ],
+        [
+          "和",
+          "và, nối các thành viên",
+          "爸爸和妈妈都是老师。",
+          "Bàba hé māma dōu shì lǎoshī. 和 hé nối hai danh từ. 都 bao quát cả bố lẫn mẹ."
+        ]
+      ],
+      "reading": [
+        "Lời giới thiệu dưới ảnh",
+        "我叫小东。我家有四口人，爸爸、妈妈、妹妹和我。爸爸是老师。妈妈不是老师。我和妹妹都是学生。"
+      ],
+      "listening": [
+        "Bạn cùng bàn giới thiệu người trong ảnh",
+        "我叫小雨。这是我哥哥，他叫小林。他是老师。我没有妹妹。我和爸爸、妈妈、哥哥住在一起。"
+      ],
+      "guide": [
+        "Wǒ jiào Xiǎodōng. Wǒ jiā yǒu sì kǒu rén, bàba, māma, mèimei hé wǒ. Bàba shì lǎoshī. Māma bù shì lǎoshī. Wǒ hé mèimei dōu shì xuésheng.",
+        "Wǒ jiào Xiǎoyǔ. Zhè shì wǒ gēge, tā jiào Xiǎo Lín. Tā shì lǎoshī. Wǒ méiyǒu mèimei. Wǒ hé bàba, māma, gēge zhù zài yīqǐ."
+      ],
+      "order": [
+        "你家有几口人？",
+        "我家有四口人，爸爸、妈妈、妹妹和我。",
+        "你妹妹也是学生吗？",
+        "是，我们都是学生。",
+        "几口人 đòi một số và danh sách. Chỉ sau khi em gái xuất hiện, người hỏi mới hỏi tiếp 妹妹 có cũng là học sinh không. 是 rồi 都 xác nhận cho cả hai."
+      ],
+      "questions": [
+        [
+          "R",
+          "Ngoài bố mẹ và Tiểu Đông, người thứ tư trong danh sách là ai?",
+          "Em gái của Tiểu Đông",
+          "Anh trai của Tiểu Đông",
+          "Một giáo viên ở cùng nhà",
+          "Các thành viên được liệt kê là 爸爸、妈妈、妹妹和我. 妹妹 là người còn lại sau khi đã tính ba người kia.",
+          "哥哥 không có trong danh sách bốn thành viên.",
+          "老师 là nghề của 爸爸 đã được tính, không thêm người thứ năm."
+        ],
+        [
+          "R",
+          "Những ai được gộp chung bằng chữ 都 ở cuối đoạn?",
+          "Tiểu Đông và em gái",
+          "Bố và mẹ của Tiểu Đông",
+          "Bố và em gái Tiểu Đông",
+          "Cụm ngay trước 都 là 我和妹妹. Người xưng 我 đã nêu tên 小东 ở đầu.",
+          "Bố và mẹ được giới thiệu ở hai câu riêng với vai trò khác nhau.",
+          "Bố được xác định là 老师. Chữ 我 trong nhóm cuối là Tiểu Đông."
+        ],
+        [
+          "L",
+          "Hai tiếng tā và lǎoshī trong câu 他是老师 đang nói về ai?",
+          "Anh trai Tiểu Vũ",
+          "Bố của Tiểu Vũ",
+          "Bản thân Tiểu Vũ",
+          "Ngay trước đó có 我哥哥，他叫小林. Đại từ tā tiếp tục chỉ Tiểu Lâm, người anh.",
+          "爸爸 chỉ xuất hiện sau đó trong nhóm người cùng sống, chưa được giới thiệu nghề.",
+          "Tiểu Vũ xưng 我. Tiếng tā chuyển sang người được giới thiệu trong ảnh."
+        ],
+        [
+          "L",
+          "Ai được nhắc đến sau 没有 và vì vậy phải loại khỏi danh sách gia đình?",
+          "Em gái",
+          "Anh trai",
+          "Mẹ",
+          "Nghe wǒ méiyǒu mèimei là biết người nói không có em gái.",
+          "哥哥 được nêu tên và còn xuất hiện trong câu kể những người sống cùng.",
+          "妈妈 có mặt trong nhóm sau 我和, không nằm sau 没有."
+        ],
+        [
+          "V",
+          "Hỏi số thành viên gia đình. Điền vào 你家有几…人？",
+          "口 kǒu",
+          "家 jiā",
+          "和 hé",
+          "Trong khung 几口人, 口 đếm thành viên cùng một nhà.",
+          "家 có thể đếm các cơ sở hoặc gia đình, không đếm từng thành viên ở đây.",
+          "和 nối các tên người, không đứng giữa số hỏi 几 và 人 để đếm."
+        ],
+        [
+          "G",
+          "Chọn câu đúng với ý “Tôi không có anh trai”.",
+          "我没有哥哥。",
+          "我不是哥哥。",
+          "我不有哥哥。",
+          "Phủ định sở hữu dùng 没有 rồi đến người hoặc vật.",
+          "不是 phủ định vai trò. Câu này nói tôi không phải anh trai.",
+          "Trong lời nói phổ thông với nghĩa sở hữu, phải dùng 没有 thay cho 不有."
+        ],
+        [
+          "W",
+          "Đoạn của bạn mở bằng 这是我妹妹. Viết tiếp thế nào để cho biết em ấy tên Tiểu Vũ?",
+          "她叫小雨。",
+          "他叫小雨。",
+          "我叫小雨。",
+          "妹妹 là em gái nên chọn chữ 她 khi viết tiếp về cùng người.",
+          "他 cũng đọc tā nhưng dùng cho nam trong ngữ cảnh cá nhân này.",
+          "我 chuyển sang tên người kể, làm đứt mạch giới thiệu em gái."
+        ],
+        [
+          "W",
+          "Dòng nào nói rõ cả bố lẫn mẹ đều làm giáo viên?",
+          "爸爸和妈妈都是老师。",
+          "爸爸是老师，妈妈不是。",
+          "爸爸和妈妈都不是老师。",
+          "爸爸和妈妈 tạo một nhóm, 都是 gắn cùng nghề cho cả hai.",
+          "Vế sau có 不是 nên mẹ không phải giáo viên.",
+          "都不是 phủ định vai trò giáo viên với cả hai người."
+        ],
+        [
+          "S",
+          "Được hỏi 你家有几口人？ Bạn chỉ sống với bố mẹ và tính cả mình. Đáp sao?",
+          "我家有三口人。",
+          "我家有两口人。",
+          "我家有四口人。",
+          "Hai người là bố mẹ cộng người đang nói thành ba, cần đọc sān kǒu rén.",
+          "两 chỉ hai người, đã bỏ sót chính người trả lời.",
+          "四 là bốn, vô tình thêm một thành viên vào gia đình đã mô tả."
+        ],
+        [
+          "S",
+          "Đọc 爸爸 bàba trong 这是我爸爸. Chọn nhịp gần lời nói tự nhiên nhất.",
+          "Tiếng đầu rơi, tiếng sau nhẹ",
+          "Hai tiếng đều ngang cao",
+          "Tiếng đầu nhẹ, tiếng sau rơi",
+          "爸 ở vị trí đầu giữ thanh bốn, âm lặp phía sau thường ngắn và nhẹ.",
+          "Đọc ngang cao cả hai sẽ mất đường rơi của bà.",
+          "Đảo trọng âm sang âm tiết thứ hai làm mất nhịp bình thường của từ thân thuộc này."
+        ]
+      ],
+      "write": [
+        "Viết năm câu dưới ảnh gia đình Tiểu Lâm. Nhà có bố, mẹ, Tiểu Lâm và một anh trai. Mẹ là giáo viên, hai anh em là học sinh.",
+        "我叫小林。我家有四口人。爸爸、妈妈、哥哥和我住在一起。妈妈是老师。我和哥哥都是学生。",
+        "Đọc Wǒ jiào Xiǎo Lín. Wǒ jiā yǒu sì kǒu rén. Bàba, māma, gēge hé wǒ zhù zài yīqǐ. Māma shì lǎoshī. Wǒ hé gēge dōu shì xuésheng. 住在一起 nghĩa là sống cùng nhau. Đối chiếu số người với danh sách trước khi nộp.",
+        "Viết đúng năm câu",
+        "Kể đủ bốn người",
+        "Dùng 都 cho hai anh em"
+      ],
+      "speak": [
+        "Trong khoảng 20 giây, giới thiệu với bạn học một gia đình ba người. Chào, nói tên, kể thành viên và nói mình không có em gái.",
+        "你好！我叫小雨。我家有三口人，爸爸、妈妈和我。我没有妹妹。",
+        "Đọc Nǐ hǎo! Wǒ jiào Xiǎoyǔ. Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ. Wǒ méiyǒu mèimei. Dừng sau 三口人 để người nghe chuẩn bị đếm và đọc nhẹ tiếng lặp của ba từ thân thuộc.",
+        "Chào và nêu tên",
+        "Nói đủ ba thành viên",
+        "Phủ định bằng 没有"
+      ],
+      "links": {
+        "R": [
+          [
+            "我家有四口人",
+            "Gia đình có bốn người",
+            "",
+            "四 là bốn. 口 đếm thành viên trong nhà, có cả người xưng 我."
+          ],
+          [
+            "妈妈不是老师",
+            "Mẹ không làm giáo viên",
+            "",
+            "Ngay trước 老师 có 不是. Đây là điểm khác với câu nói về bố."
+          ],
+          [
+            "我和妹妹都是学生",
+            "Người kể và em gái đều là học sinh",
+            "",
+            "和 ghép người kể với em gái. 都 gắn tư cách học sinh cho cả hai."
+          ]
+        ],
+        "L": [
+          [
+            "这是我哥哥",
+            "Chỉ người anh trong ảnh",
+            "",
+            "Zhè shì giới thiệu người đang được chỉ, gēge cho biết quan hệ với người kể."
+          ],
+          [
+            "他是老师",
+            "Nêu nghề của Tiểu Lâm",
+            "",
+            "Tā nối tiếp người anh vừa được nêu tên. Vai giáo viên thuộc về anh ấy."
+          ],
+          [
+            "我没有妹妹",
+            "Phủ định có em gái",
+            "",
+            "Méiyǒu đứng trước mèimei. Em gái được nhắc tới nhưng không có trong gia đình này."
+          ]
+        ],
+        "W": [
+          [
+            "我家有四口人",
+            "Đặt số để so với danh sách",
+            "",
+            "Câu tổng dùng 四口人. Khi rà bài, hãy đếm từng người ở câu sau kể cả 我."
+          ],
+          [
+            "爸爸、妈妈、哥哥和我",
+            "Kể bố mẹ, anh trai và bản thân",
+            "",
+            "Dấu ngắt tách ba người đầu và 和 nối người kể vào cuối danh sách."
+          ],
+          [
+            "我和哥哥都是学生",
+            "Gộp hai người có cùng vai trò",
+            "",
+            "都 đứng sau toàn bộ nhóm 我和哥哥, nên học sinh ở đây gồm cả người kể lẫn người anh."
+          ]
+        ],
+        "S": [
+          [
+            "我叫小雨",
+            "Xưng tên Tiểu Vũ",
+            "",
+            "Nghe cụm wǒ jiào trước Xiǎoyǔ để biết đây là người thuyết minh ảnh."
+          ],
+          [
+            "爸爸、妈妈和我",
+            "Kể đủ ba người trong nhà",
+            "",
+            "Bàba và māma là bố mẹ. 和 nối thêm 我 ở cuối để tính cả người đang nói."
+          ],
+          [
+            "我没有妹妹",
+            "Nói rõ không có em gái",
+            "",
+            "Nhấn nhẹ méi trong méiyǒu để tránh người nghe tưởng mèimei là một thành viên nữa."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "chapter": 2,
+      "id": "ZH-04",
+      "title": "Đọc lịch lớp và hẹn đúng giờ",
+      "objective": "Đọc thứ, buổi, giờ và nơi học, viết lịch hai ngày rồi xác nhận buổi gặp.",
+      "refs": [
+        "ZHS0022",
+        "ZH0129",
+        "ZHY0101"
+      ],
+      "teach": [
+        [
+          "Mốc lớn trước, mốc nhỏ sau",
+          "Ghép 星期 xīngqī với 一 đến 六 để chỉ thứ Hai đến thứ Bảy. Chủ nhật là 星期天 xīngqītiān hoặc 星期日 xīngqīrì. Tháng dùng 月 yuè và ngày trong lời nói dùng 号 hào. Ví dụ 三月五号上午九点 sān yuè wǔ hào shàngwǔ jiǔ diǎn là chín giờ sáng ngày 5 tháng 3. 上午 là buổi sáng, 下午 xiàwǔ là buổi chiều. Nói 两点 liǎng diǎn cho hai giờ và 两点半 liǎng diǎn bàn cho hai giờ rưỡi."
+        ],
+        [
+          "Tìm đúng chỗ cho 在",
+          "我在学校 Wǒ zài xuéxiào trả lời câu hỏi đang ở đâu. Khi có hoạt động, đặt 在 và nơi chốn trước động từ như 我上午在学校上课, sáng tôi học ở trường. Đổi nơi gặp trong 我们在学校门口见, chúng mình gặp ở cổng trường, bằng cách thay 学校门口 xuéxiào ménkǒu bằng 书店 shūdiàn, hiệu sách. Đừng nhầm 上课 shàngkè, vào học, với 下课 xiàkè, tan học."
+        ],
+        [
+          "Lời hẹn và lịch học",
+          "Hỏi 几点见？Jǐ diǎn jiàn? để biết giờ gặp và 在哪儿见？Zài nǎr jiàn? để biết chỗ gặp. Nếu lịch có 八点半见，九点上课, đánh dấu hai cặp thời gian và hoạt động riêng. Khi nghe lại, kiểm tra 半 bàn, nửa giờ, thuộc về mốc nào. Muốn nói ngày nào không có tiết, dùng 星期三没有课, thứ Tư không có tiết."
+        ]
+      ],
+      "vocab": [
+        [
+          "星期一",
+          "thứ Hai",
+          "星期一我有课。",
+          "Xīngqīyī wǒ yǒu kè. Số 一 gắn với 星期 chỉ ngày đầu tuần làm việc."
+        ],
+        [
+          "上午",
+          "buổi sáng, trước trưa",
+          "我上午学中文。",
+          "Wǒ shàngwǔ xué Zhōngwén. Mốc buổi đi trước giờ nếu có cả hai."
+        ],
+        [
+          "下午",
+          "buổi chiều",
+          "下午三点见！",
+          "Xiàwǔ sān diǎn jiàn! Cùng 三点 nhưng đổi buổi sẽ khác thời gian gặp."
+        ],
+        [
+          "点半",
+          "giờ rưỡi, sau số chỉ giờ",
+          "我们八点半上课。",
+          "Wǒmen bā diǎn bàn shàngkè. 半 sau 点 thêm ba mươi phút."
+        ],
+        [
+          "学校门口",
+          "cổng trường",
+          "我在学校门口。",
+          "Wǒ zài xuéxiào ménkǒu. Nói địa điểm lớn 学校 rồi thu hẹp đến 门口."
+        ],
+        [
+          "上课",
+          "vào tiết, học trên lớp",
+          "你几点上课？",
+          "Nǐ jǐ diǎn shàngkè? Câu này hỏi giờ học. Hỏi giờ gặp thì thay 上课 bằng 见."
+        ]
+      ],
+      "reading": [
+        "Hai buổi học trong tuần",
+        "星期一上午八点半，我和小文在学校门口见。我们九点上中文课，十点下课。星期三上午没有课。星期三下午两点，我们在书店见。"
+      ],
+      "listening": [
+        "Nhắc lịch qua điện thoại",
+        "小林，明天是星期五。我们下午三点半在书店见，四点去学校。四点半上课。明天上午我在家，不去书店。"
+      ],
+      "guide": [
+        "Xīngqīyī shàngwǔ bā diǎn bàn, wǒ hé Xiǎowén zài xuéxiào ménkǒu jiàn. Wǒmen jiǔ diǎn shàng Zhōngwén kè, shí diǎn xiàkè. Xīngqīsān shàngwǔ méiyǒu kè. Xīngqīsān xiàwǔ liǎng diǎn, wǒmen zài shūdiàn jiàn.",
+        "Xiǎo Lín, míngtiān shì xīngqīwǔ. Wǒmen xiàwǔ sān diǎn bàn zài shūdiàn jiàn, sì diǎn qù xuéxiào. Sì diǎn bàn shàngkè. Míngtiān shàngwǔ wǒ zài jiā, bù qù shūdiàn."
+      ],
+      "order": [
+        "明天是星期几？",
+        "明天是星期一。",
+        "那我们明天几点在哪儿见？",
+        "上午八点半在学校门口见。",
+        "星期几 hỏi thứ nên đáp bằng 星期一. 那, vậy thì, nối sang câu hỏi thứ hai có cả 几点 và 哪儿. Lời cuối cung cấp giờ và cổng trường để chốt cả hai."
+      ],
+      "questions": [
+        [
+          "R",
+          "Sáng thứ Hai, từ khi hai bạn gặp đến khi vào học có bao nhiêu phút?",
+          "30 phút",
+          "60 phút",
+          "90 phút",
+          "Hai bạn gặp lúc 八点半, tám rưỡi, và vào học lúc 九点, chín giờ. Khoảng cách là nửa giờ.",
+          "Một giờ là thời lượng từ 九点上课 đến 十点下课, không tính từ lúc gặp.",
+          "Chín mươi phút tính từ lúc gặp tới lúc tan học, muộn hơn mốc được hỏi."
+        ],
+        [
+          "R",
+          "Chọn đúng cuộc hẹn ở hiệu sách.",
+          "Chiều thứ Tư lúc hai giờ",
+          "Sáng thứ Tư lúc hai giờ",
+          "Chiều thứ Hai lúc hai rưỡi",
+          "星期三下午两点 đi ngay trước 在书店见. 星期三 là thứ Tư.",
+          "Sáng thứ Tư chỉ có thông tin 没有课. Hiệu sách được nhắc trong câu về buổi chiều.",
+          "Thứ Hai hẹn ở cổng trường buổi sáng. 两点 ở cuối cũng không có 半."
+        ],
+        [
+          "L",
+          "Việc gì sẽ diễn ra đúng bốn giờ chiều mai?",
+          "Đi đến trường",
+          "Gặp ở hiệu sách",
+          "Bắt đầu vào tiết",
+          "Cụm sì diǎn qù xuéxiào gắn bốn giờ với việc đến trường.",
+          "Hai bạn gặp ở hiệu sách lúc 三点半, sớm hơn nửa giờ.",
+          "Giờ vào tiết có thêm 半 sau 四点, tức bốn rưỡi."
+        ],
+        [
+          "L",
+          "Sáng mai người gọi sẽ ở đâu?",
+          "Ở nhà",
+          "Ở hiệu sách",
+          "Ở trường",
+          "Câu cuối có 上午我在家. 在家 zài jiā là ở nhà.",
+          "不去书店 phủ định việc đến hiệu sách buổi sáng, dù buổi chiều có hẹn tại đó.",
+          "去学校 đứng sau mốc bốn giờ trong lịch chiều."
+        ],
+        [
+          "V",
+          "Bạn đã nghe xong tiết học. Cụm nào nói lớp vừa tan?",
+          "下课 xiàkè",
+          "上课 shàngkè",
+          "有课 yǒu kè",
+          "下课 là kết thúc tiết. Chữ 下 giúp tách mốc này khỏi lúc bắt đầu.",
+          "上课 chỉ vào tiết hoặc học trên lớp.",
+          "有课 thông báo có tiết trong lịch, chưa cho biết đã kết thúc chưa."
+        ],
+        [
+          "G",
+          "Chọn câu có địa điểm đứng trước hoạt động theo mẫu thông thường.",
+          "我在学校学中文。",
+          "我学在学校中文。",
+          "我在学中文学校。",
+          "Khung là 我 cộng 在学校 chỉ nơi chốn rồi 学中文 nêu hoạt động.",
+          "在学校 bị chen giữa 学 và đối tượng 中文, làm cụm động từ sai vị trí.",
+          "Sau 在学中文 đã có cụm đang học tiếng Trung. 学校 đặt phía sau không còn là nơi chốn rõ ràng."
+        ],
+        [
+          "W",
+          "Bạn ghi lịch 5 tháng 3, hai rưỡi chiều. Cách viết nào đúng?",
+          "三月五号下午两点半",
+          "五月三号下午两点半",
+          "三月五号上午两点半",
+          "Tháng 三 trước ngày 五. 下午 và 两点半 đánh dấu đúng buổi và giờ.",
+          "五月三号 đổi thành mồng 3 tháng 5.",
+          "上午 chuyển mốc sang trước trưa, làm sai buổi."
+        ],
+        [
+          "W",
+          "Chọn dòng đáp đủ hai ý của 几点在哪儿见？ nếu hẹn lúc chín giờ tại cổng trường.",
+          "九点在学校门口见。",
+          "九点在学校上课。",
+          "九点半在学校门口见。",
+          "九点 nêu giờ, 在学校门口 nêu chỗ và 见 đặt đúng hành động gặp.",
+          "Dòng này ghi giờ vào học ở trường, không chỉ rõ hẹn gặp tại cổng.",
+          "半 thêm nửa giờ ngoài thời gian đã chốt."
+        ],
+        [
+          "S",
+          "Bạn vừa nghe 星期五下午三点半. Nên nhắc lại mốc nào bằng lời để xác nhận?",
+          "Ba rưỡi chiều thứ Sáu",
+          "Ba rưỡi chiều thứ Năm",
+          "Ba giờ chiều thứ Sáu",
+          "星期五 là thứ Sáu, 下午 là chiều và 半 thêm ba mươi phút.",
+          "Thứ Năm là 星期四. Với 星期一 đến 星期六, số thứ trong tiếng Việt lớn hơn một đơn vị.",
+          "Bỏ 半 sẽ nói giờ sớm hơn nửa tiếng."
+        ],
+        [
+          "S",
+          "Đã nghe rõ giờ gặp nhưng chưa nghe được địa điểm. Hỏi lại ngắn nhất bằng câu nào?",
+          "在哪儿见？",
+          "几点见？",
+          "星期几见？",
+          "哪儿 nǎr đặt vào chỗ của địa điểm. Người kia có thể đáp 在书店.",
+          "几点 yêu cầu nói lại giờ, thông tin bạn đã có.",
+          "星期几 hỏi ngày trong tuần, chưa giúp tìm chỗ hẹn."
+        ]
+      ],
+      "write": [
+        "Viết ba câu nhắn bạn. Hẹn sáng thứ Ba lúc tám rưỡi ở cổng trường, báo chín giờ vào tiết và thứ Năm không có tiết.",
+        "星期二上午八点半，我们在学校门口见。九点上课。星期四没有课。",
+        "Đọc Xīngqī'èr shàngwǔ bā diǎn bàn, wǒmen zài xuéxiào ménkǒu jiàn. Jiǔ diǎn shàngkè. Xīngqīsì méiyǒu kè. Dấu nháy trong xīngqī'èr giúp tách âm tiết bắt đầu bằng e. Khi viết chữ Hán, chỉ cần 星期二.",
+        "Phân biệt 星期二 và 星期四",
+        "Ghi đủ cổng trường và giờ rưỡi",
+        "Tách giờ vào học khỏi giờ hẹn"
+      ],
+      "speak": [
+        "Gọi Tiểu Vũ trong khoảng 15 giây. Nhắc ngày mai là thứ Sáu, đề nghị gặp tại hiệu sách lúc ba giờ chiều và hỏi có được không.",
+        "小雨，明天是星期五。我们下午三点在书店见，好吗？",
+        "Đọc Xiǎoyǔ, míngtiān shì xīngqīwǔ. Wǒmen xiàwǔ sān diǎn zài shūdiàn jiàn, hǎo ma? 好吗 ở cuối lời đề nghị để người kia xác nhận. Ngắt nhẹ trước cụm ấy.",
+        "Gọi đúng người và nói thứ",
+        "Giữ trọn cụm 下午三点",
+        "Chốt địa điểm rồi mời xác nhận"
+      ],
+      "links": {
+        "R": [
+          [
+            "星期一上午八点半",
+            "Thứ Hai, tám rưỡi sáng",
+            "",
+            "星期一 là thứ Hai. 半 sau 八点 thêm nửa giờ cho mốc gặp ở cổng."
+          ],
+          [
+            "我们九点上中文课",
+            "Chín giờ bắt đầu học tiếng Trung",
+            "",
+            "上课 là vào tiết. Giữa 上 và 课 có 中文 để nêu môn học."
+          ],
+          [
+            "星期三下午两点",
+            "Thứ Tư, hai giờ chiều",
+            "",
+            "Buổi sáng thứ Tư không có tiết. 下午 chuyển lịch sang cuộc hẹn buổi chiều."
+          ]
+        ],
+        "L": [
+          [
+            "三点半在书店见",
+            "Ba rưỡi gặp tại hiệu sách",
+            "",
+            "Bàn ở sau sān diǎn. Shūdiàn là nơi gặp, chưa phải nơi học."
+          ],
+          [
+            "四点去学校",
+            "Bốn giờ đi đến trường",
+            "",
+            "Qù chỉ di chuyển. Mốc sì diǎn này không có bàn phía sau."
+          ],
+          [
+            "四点半上课",
+            "Bốn rưỡi vào tiết",
+            "",
+            "Có thêm bàn và động từ shàngkè nên phải tách mốc này khỏi giờ lên đường."
+          ]
+        ],
+        "W": [
+          [
+            "星期二上午八点半",
+            "Ghi đúng buổi hẹn thứ Ba",
+            "",
+            "星期二 ứng với thứ Ba, rồi lần lượt thu hẹp tới buổi sáng, tám giờ và nửa giờ."
+          ],
+          [
+            "在学校门口见",
+            "Chỉ đúng chỗ chờ nhau",
+            "",
+            "在 dẫn nơi gặp. 门口 thu hẹp cả ngôi trường vào vị trí cổng."
+          ],
+          [
+            "星期四没有课",
+            "Báo thứ Năm không có tiết",
+            "",
+            "没有 đứng trước danh từ 课. Đổi 星期二 thành 星期四 cũng đổi luôn ngày đang xét."
+          ]
+        ],
+        "S": [
+          [
+            "小雨，明天是星期五",
+            "Gọi Tiểu Vũ và nhắc ngày mai",
+            "",
+            "Tên người nghe đứng riêng trước một nhịp ngắt. Xīngqīwǔ là thứ Sáu."
+          ],
+          [
+            "下午三点在书店见",
+            "Hẹn ba giờ chiều ở hiệu sách",
+            "",
+            "Đọc giờ trước nơi chốn rồi chốt bằng jiàn, hành động hai bạn cùng làm."
+          ],
+          [
+            "好吗",
+            "Mời bạn xác nhận",
+            "",
+            "Hǎo ma đặt cuối lời hẹn cho phép bạn kia đồng ý hoặc đề nghị giờ khác."
+          ]
+        ]
+      }
+    }
+  ]
+}

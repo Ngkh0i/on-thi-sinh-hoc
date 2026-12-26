@@ -1,0 +1,586 @@
+{
+  "stage": {
+    "level": "HSK 4",
+    "title": "So sánh và lựa chọn",
+    "action": "So hai cách học hoặc hai chỗ ở theo cùng tiêu chí. Thay một điều kiện rồi giải thích vì sao lựa chọn đổi hoặc vẫn giữ nguyên.",
+    "goal": "Một đoạn so sánh hai phương án, dùng hai quan hệ logic và đưa lý do cho lựa chọn.",
+    "anchor": [
+      "ZH0170",
+      "ZH0074",
+      "ZH0003",
+      "ZH0389"
+    ],
+    "start": 28,
+    "end": 35
+  },
+  "lessons": [
+    {
+      "n": 9,
+      "chapter": 5,
+      "id": "ZH-09",
+      "title": "Học một mình hay luyện nói theo nhóm?",
+      "objective": "So sánh hai không gian trên cùng tiêu chí, giải thích lựa chọn và kể lại ý kiến của người khác bằng lời riêng.",
+      "refs": [
+        "ZH0192",
+        "ZHS0279",
+        "ZHY0503"
+      ],
+      "teach": [
+        [
+          "Đặt hai vế lên cùng thước đo",
+          "A 比 B 安静 nói A yên tĩnh hơn B. Muốn nói rõ chênh lệch, đặt 大十平方米, rộng hơn mười mét vuông, hoặc 早半个小时, sớm hơn nửa giờ, sau đối tượng so sánh. 小教室比阅览室晚关门一个小时 nghĩa là phòng học nhỏ đóng muộn hơn phòng đọc một tiếng. A 没有 B 那么安静 khẳng định A kém yên tĩnh hơn B. A 不比 B 安静 chỉ bác ý A yên tĩnh hơn, vẫn có khả năng cả hai ngang nhau."
+        ],
+        [
+          "Phù hợp với ai và với việc gì",
+          "适合 shìhé thường có đối tượng phía sau như 这间教室适合我们练口语, phòng này thích hợp để nhóm mình luyện nói. Với 合适 héshì, nêu nhận xét trọn vẹn 时间很合适, giờ rất phù hợp, hoặc dùng 合适的地方, nơi phù hợp. Khi sửa 时间很适合, hãy kiểm tra ngữ cảnh có cho biết phù hợp với ai hoặc việc gì chưa. Có thể viết 这个时间很适合我 để làm rõ người thụ hưởng."
+        ],
+        [
+          "Giữ tiếng nói của người kể",
+          "Ở bài nói cấp 4 theo mẫu HSK 3.0, tập nghe rồi kể lại bằng lời riêng. Ghi ba ý gồm người chọn, lý do và giới hạn của lựa chọn. Nếu nghe 我觉得咖啡馆更方便，不过到了晚上就太吵了, hãy kể 她觉得咖啡馆方便，但晚上太吵. Khi có giới hạn về buổi tối, bỏ cụm 到了晚上 sẽ làm lời nhận xét nặng hơn. Chỉ thêm suy nghĩ của mình sau tín hiệu 对我来说, đối với tôi."
+        ]
+      ],
+      "vocab": [
+        [
+          "阅览室",
+          "phòng đọc sách, báo",
+          "阅览室里不能大声说话。",
+          "Yuèlǎnshì là không gian cụ thể trong thư viện. Một quy tắc ở phòng này chưa chắc áp dụng cho toàn bộ thư viện."
+        ],
+        [
+          "讨论",
+          "thảo luận, trao đổi ý kiến",
+          "我们打算讨论一下这个问题。",
+          "Tǎolùn có thể dẫn vấn đề sau nó. 讨论一下 thường nhẹ giọng hơn lời yêu cầu thảo luận ngay."
+        ],
+        [
+          "提前",
+          "làm trước thời điểm dự kiến",
+          "请提前一天告诉我。",
+          "Tíqián đi với khoảng thời gian như 一天 để nêu sớm hơn bao lâu."
+        ],
+        [
+          "适合",
+          "thích hợp với một người hoặc hoạt động",
+          "这本书适合刚开始学中文的人。",
+          "Shìhé dẫn người hoặc việc phía sau. Trong ví dụ, 人 là trung tâm của cụm người mới bắt đầu học."
+        ],
+        [
+          "合适",
+          "phù hợp, vừa ý",
+          "你看，周三下午合适吗？",
+          "Héshì nêu đánh giá về buổi chiều thứ Tư. Dùng 很合适 để xác nhận một đề xuất."
+        ],
+        [
+          "互相",
+          "lẫn nhau, hành động có hai chiều",
+          "练习时，我们互相提问题。",
+          "Hùxiāng đặt trước động từ. 互相提问题 cho biết các thành viên đều có lượt hỏi nhau."
+        ]
+      ],
+      "reading": [
+        "Tin nhắn chọn phòng trước buổi thuyết trình",
+        "下周三我们小组要用中文介绍自己的家乡。小周觉得，图书馆的阅览室离宿舍近，比活动楼的小教室安静，而且不用提前订座。小韩却提醒大家，阅览室里只能小声说话，在那儿练习，恐怕连坐在后排的同学都听不清。小教室虽然远一点儿，但有一面大白板，关门时间也比阅览室晚一个小时。最后，大家决定星期一各自在阅览室查资料，星期二一起去小教室练习。小周说他今天就去订星期二的教室，请大家把准备讲的内容先发给他，免得好几个人都介绍同一道菜。"
+      ],
+      "listening": [
+        "Bạn cùng phòng giải thích vì sao đổi chỗ học",
+        "以前我每天晚上都去学校旁边的咖啡馆复习。那儿的椅子很舒服，买一杯饮料就能坐很久。可是最近咖啡馆开始请人来唱歌，晚上七点以后，我连自己读的句子都记不住。现在白天没课的时候，我还会去那儿写作业。到了晚上，我就回宿舍，跟室友约好，八点到九点谁也不放音乐。想休息的时候，我们再一起听歌。"
+      ],
+      "guide": [
+        "xià zhōusān wǒmen xiǎozǔ yào yòng zhōngwén jièshào zìjǐ de jiāxiāng。 xiǎo zhōu juéde， túshūguǎn de yuèlǎnshì lí sùshè jìn， bǐ huódòng lóu de xiǎojiàoshì ānjìng， érqiě bùyòng tíqián dìngzuò。 xiǎo hán què tíxǐng dàjiā， yuèlǎnshì lǐ zhǐnéng xiǎoshēng shuōhuà， zài nà’er liànxí， kǒngpà lián zuòzài hòupái de tóngxué dōu tīngbùqīng。 xiǎojiàoshì suīrán yuǎn yīdiǎn’er， dàn yǒu yīmiàn dà báibǎn， guānmén shíjiān yě bǐ yuèlǎnshì wǎn yígè xiǎoshí。 zuìhòu， dàjiā juédìng xīngqīyī gèzì zài yuèlǎnshì cházīliào， xīngqī’èr yīqǐ qù xiǎojiàoshì liànxí。 xiǎo zhōu shuō tā jīntiān jiù qù dìng xīngqī’èr de jiàoshì， qǐng dàjiā bǎ zhǔnbèi jiǎng de nèiróng xiān fāgěi tā， miǎnde hǎojǐgè rén dōu jièshào tóngyī dàocài。",
+        "yǐqián wǒ měitiānwǎnshang dōu qù xuéxiào pángbiān de kāfēiguǎn fùxí。 nà’er de yǐzi hěn shūfu， mǎi yībēi yǐnliào jiù néng zuò hěn jiǔ。 kěshì zuìjìn kāfēiguǎn kāishǐ qǐng rén lái chànggē， wǎnshang qīdiǎn yǐhòu， wǒ lián zìjǐ dú de jùzi dōu jìbuzhù。 xiànzài báitiān méi kè de shíhou， wǒ hái huì qù nà’er xiě zuòyè。 dào le wǎnshang， wǒ jiù huí sùshè， gēn shìyǒu yuē hǎo， bādiǎn dào jiǔdiǎn shuí yě bù fàng yīnyuè。 xiǎng xiūxi de shíhou， wǒmen zài yīqǐ tīnggē。"
+      ],
+      "order": [
+        "刚开始，我们只想找个离宿舍近的地方。",
+        "按这个要求，楼下的咖啡馆最合适。",
+        "可去了一次才发现，那里的音乐让我们听不清对方的话。",
+        "为了能互相听清楚，我们后来换到了远一点儿的小教室。",
+        "这个要求 trỏ đến khoảng cách đã nêu. 那里的音乐 cần quán cà phê làm tiền đề. Khi tiếng nhạc cản trở nghe nhau, 为了能互相听清楚 mới giải thích được vì sao nhóm chấp nhận đi xa."
+      ],
+      "questions": [
+        [
+          "R",
+          "Vì sao nhóm tách việc thứ Hai và thứ Ba sang hai nơi?",
+          "Mỗi việc cần một mức âm lượng khác nhau.",
+          "Thứ Hai phòng học nhỏ đóng cửa cả ngày.",
+          "Tiểu Chu chỉ được đặt phòng đọc vào thứ Hai.",
+          "查资料 làm riêng cần yên tĩnh, còn 练习 cần nói để cả hàng sau nghe. Hai nơi phục vụ hai mục tiêu.",
+          "Bài chỉ so giờ đóng cửa, không nêu phòng học ngừng hoạt động vào thứ Hai.",
+          "Phòng đọc có ghi 不用提前订座. Tiểu Chu định đặt 小教室 cho thứ Ba."
+        ],
+        [
+          "R",
+          "Mục đích chính của việc gửi trước nội dung cho Tiểu Chu là gì?",
+          "Tránh nhiều bạn cùng giới thiệu một món",
+          "Để cậu ấy đặt đủ ghế phòng đọc",
+          "Để đổi chủ đề sang một món chung",
+          "免得 dẫn điều nhóm muốn tránh, 好几个人都介绍同一道菜. Có nội dung trước thì phát hiện trùng lặp.",
+          "阅览室 không yêu cầu đặt trước, còn lời nhờ gửi có đối tượng là 内容, nội dung.",
+          "同一道菜 nằm sau 免得, là điều muốn tránh chứ không phải mục tiêu mới."
+        ],
+        [
+          "L",
+          "Nhận xét nào giữ đúng giới hạn thời gian trong lời kể?",
+          "Quán vẫn phù hợp để làm bài ban ngày.",
+          "Người kể đã ngừng tới quán hoàn toàn.",
+          "Quán chỉ có chỗ ngồi sau bảy giờ tối.",
+          "白天没课的时候，我还会去那儿写作业 giữ thói quen đến quán khi rảnh ban ngày.",
+          "Chỉ việc ôn buổi tối bị chuyển về ký túc xá. 还会去 bác ý bỏ hẳn.",
+          "七点以后 là lúc tiếng hát ảnh hưởng việc học, không phải lúc quán bắt đầu có chỗ."
+        ],
+        [
+          "L",
+          "Từ tám đến chín giờ tối, hai bạn đã thống nhất điều gì?",
+          "Cả hai đều không bật nhạc",
+          "Chỉ bạn cùng phòng được nghe nhạc",
+          "Cùng đến quán nghe hát rồi về học",
+          "谁也不放音乐 bao quát tất cả người trong phòng trong đúng khung giờ ấy.",
+          "谁也不 không để ngoại lệ cho bạn cùng phòng.",
+          "Người kể nói 到了晚上，我就回宿舍. Cùng nghe nhạc được để dành lúc nghỉ."
+        ],
+        [
+          "V",
+          "Cụm nào hoàn thành 这间小教室很…我们练习口语, giữ nguyên phần sau?",
+          "适合",
+          "合适",
+          "互相",
+          "适合 nhận phần 我们练习口语 làm đối tượng phù hợp. Câu mô tả công dụng phòng.",
+          "合适 thường kết thúc nhận xét hoặc đứng trước 的. Đặt trực tiếp trước 我们练习口语 trong khung này không tự nhiên.",
+          "互相 cần các bên cùng tác động qua lại. Một căn phòng không thể làm chủ thể như vậy."
+        ],
+        [
+          "G",
+          "Nếu chỉ biết 甲教室不比乙教室大, khả năng nào vẫn còn mở?",
+          "Hai phòng rộng bằng nhau",
+          "Phòng Giáp chắc chắn rộng hơn",
+          "Phòng Giáp rộng hơn đúng mười mét vuông",
+          "不比…大 chỉ phủ định Giáp lớn hơn Ất. Hai phòng có thể bằng nhau hoặc Giáp nhỏ hơn.",
+          "Khẳng định chắc chắn rộng hơn đi ngược trực tiếp chữ 不.",
+          "Nêu một chênh lệch dương cụ thể vừa thiếu số liệu vừa trái điều đã phủ định."
+        ],
+        [
+          "W",
+          "Phòng đọc đóng lúc 20 giờ, phòng học đóng lúc 21 giờ. Viết đúng phép so sánh.",
+          "小教室比阅览室晚一个小时关门。",
+          "阅览室比小教室晚一个小时关门。",
+          "小教室比阅览室早一个小时关门。",
+          "Mốc 21 giờ thuộc phòng học nhỏ. Đặt nó làm chủ thể rồi dùng 晚一个小时 so với mốc 20 giờ.",
+          "Đảo phòng mà vẫn giữ 晚 khiến phòng đọc thành nơi đóng muộn hơn.",
+          "Giữ chủ thể phòng học nhưng dùng 早 sẽ thành đóng sớm hơn."
+        ],
+        [
+          "W",
+          "Sau 虽然这家店离学校很近, vế nào tạo lý do hợp lý để chọn nơi khác vì cần yên tĩnh?",
+          "但是晚上太吵，我们换个地方吧。",
+          "所以我们在这儿复习到很晚。",
+          "但是离学校一点儿也不远。",
+          "Tiếng ồn đối lập với lợi thế gần trường. 换个地方 đưa ra lựa chọn theo ưu tiên yên tĩnh.",
+          "所以 nối kết quả thuận lợi và vẫn giữ địa điểm, không giải thích lựa chọn khác.",
+          "一点儿也不远 nhắc lại ý gần, chưa đưa trở ngại cho việc học."
+        ],
+        [
+          "S",
+          "Nghe bạn nói 我白天在家学，晚上去学校. Khi kể lại trải nghiệm của cô ấy, chọn câu nào?",
+          "她白天在家学习，晚上去学校。",
+          "我白天在家学习，晚上去学校。",
+          "她白天去学校，晚上在家学习。",
+          "Chuyển 我 của người kể gốc thành 她 và giữ nguyên thứ tự hai buổi cùng địa điểm.",
+          "Giữ 我 khi kể gián tiếp khiến câu thành thói quen của chính người thuật lại.",
+          "Đại từ đúng nhưng hai nơi và hai buổi bị tráo."
+        ],
+        [
+          "S",
+          "Bạn cần luyện nói to, còn người cùng nhóm lo đường xa. Câu nào vừa thừa nhận lo ngại vừa giải thích lựa chọn?",
+          "是远一点儿，不过那儿可以大声练习。",
+          "就去最远的地方，越远越好。",
+          "你说得对，安静的地方都一样。",
+          "是远一点儿 xác nhận điểm bất tiện. 不过 nêu lợi ích sát nhu cầu luyện nói.",
+          "越远越好 biến trở ngại thành mục tiêu, không nêu công dụng của nơi đến.",
+          "Câu đồng ý chung chung và bỏ qua tiêu chí có được nói to hay không."
+        ]
+      ],
+      "write": [
+        "Nhắn nhóm khoảng 80 đến 110 chữ Hán. So sánh quán gần trường có nhạc với phòng học ở xa cần đặt trước. Chọn một nơi để luyện đối thoại và đề nghị một bạn nhận việc.",
+        "学校旁边的咖啡馆比小教室近，买一杯茶就可以坐一下午。不过，那儿一直放音乐，我们很难听清对方的话。小教室虽然远一点儿，但是更适合练习对话。我们去小教室吧。小张，你今天能帮忙订一下明天的教室吗？",
+        "Hai lựa chọn được đánh giá theo đường đi và khả năng nghe nhau. 虽然…但是… thừa nhận bất tiện trước khi chốt. Lời nhờ cuối có người, thời điểm đặt và ngày sử dụng để tránh lẫn.",
+        "So sánh cùng tiêu chí",
+        "Nêu rõ nhu cầu luyện đối thoại",
+        "Giao đúng người, việc và ngày"
+      ],
+      "speak": [
+        "Kể lại cho bạn mới chuyển đến ký túc xá nội dung bài nghe trong 40 đến 50 giây. Cuối cùng, thêm một đề nghị riêng và báo rõ đó là ý của bạn.",
+        "这位同学以前喜欢晚上去咖啡馆复习，因为那儿坐着舒服，还能坐很久。自从店里晚上有人唱歌，他就把去咖啡馆的时间改到了白天。晚上他和室友都在宿舍，约好八点到九点不放音乐。对我来说，这个办法也不错。我建议咱们先试一个星期，周末再看看合不合适。",
+        "这位同学 đánh dấu thuật lại. 自从 nêu thay đổi tại quán, sau đó mới có lịch mới. 对我来说 chuyển sang ý kiến cá nhân. Bản nghe không nêu giới tính, khi nói tā dùng được cho cả 他 và 她.",
+        "Giữ nguyên lý do đổi lịch",
+        "Nêu đúng khung giờ yên tĩnh",
+        "Tách đề nghị riêng khỏi lời kể"
+      ],
+      "links": {
+        "R": [
+          [
+            "比活动楼的小教室安静",
+            "Điểm mạnh của phòng đọc",
+            "",
+            "Chỗ sau 比 là đối tượng dùng để so. Nơi yên hơn là 阅览室, địa điểm đã nêu ở đầu câu."
+          ],
+          [
+            "恐怕连坐在后排的同学都听不清",
+            "Cảnh báo bất lợi khi diễn tập",
+            "",
+            "恐怕 báo nỗi lo chứ chưa phải kết quả đo. 连…都… nhấn khó khăn cho bạn ngồi hàng sau."
+          ],
+          [
+            "免得好几个人都介绍同一道菜",
+            "Rủi ro cần ngăn khi gom nội dung",
+            "",
+            "免得 dẫn việc không mong muốn. Xem trước đề cương giúp tránh nhiều người cùng kể một món ăn."
+          ]
+        ],
+        "L": [
+          [
+            "晚上七点以后",
+            "Giới hạn thời điểm bị ảnh hưởng",
+            "",
+            "Mốc này theo sau việc quán mời người hát. Không nên suy từ buổi tối sang mọi giờ mở cửa."
+          ],
+          [
+            "我还会去那儿写作业",
+            "Giữ thói quen đến quán ban ngày",
+            "",
+            "还会 cho thấy người kể tiếp tục ghé quán, với điều kiện ban ngày được trống tiết."
+          ],
+          [
+            "八点到九点谁也不放音乐",
+            "Thỏa thuận yên tĩnh trong phòng",
+            "",
+            "谁也不 bao gồm người kể và bạn cùng phòng. Hai đầu giờ giới hạn phạm vi của thỏa thuận."
+          ]
+        ],
+        "W": [
+          [
+            "咖啡馆比小教室近",
+            "Công nhận lợi thế khoảng cách của quán",
+            "",
+            "近 đặt sau cả hai địa điểm nên người đọc biết tiêu chí so sánh trước khi xét tiếng nhạc."
+          ],
+          [
+            "但是更适合练习对话",
+            "Đặt mục tiêu luyện đối thoại lên trước",
+            "",
+            "但是 trở lại lý do chọn phòng học sau khi thừa nhận ở xa. 更适合 gắn lựa chọn với việc cần làm."
+          ],
+          [
+            "你今天能帮忙订一下明天的教室吗",
+            "Phân công đặt phòng cho buổi sau",
+            "",
+            "今天 là lúc cần đặt. 明天的教室 xác định ngày sử dụng phòng, tránh để đến hôm sau mới đặt."
+          ]
+        ],
+        "S": [
+          [
+            "这位同学以前喜欢晚上去咖啡馆复习",
+            "Mở phần thuật lại thói quen cũ",
+            "",
+            "这位同学 cho biết đây là chuyện của một bạn khác. 以前 đặt mốc trước khi quán có ca hát."
+          ],
+          [
+            "对我来说，这个办法也不错",
+            "Chuyển sang đánh giá cá nhân",
+            "",
+            "对我来说 báo người thuật chuyện đang tự đánh giá thỏa thuận yên tĩnh, tách khỏi lời nhân vật."
+          ],
+          [
+            "先试一个星期，周末再看看合不合适",
+            "Đề xuất thử có ngày xem lại",
+            "",
+            "先 đặt giới hạn một tuần, 再 gắn việc đánh giá với cuối tuần. 合不合适 để ngỏ kết quả."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 10,
+      "chapter": 5,
+      "id": "ZH-10",
+      "title": "Chọn phòng cho chuyến đi ngắn",
+      "objective": "Đọc điều kiện đặt phòng, phân biệt điều kiện cần và đủ, so chi phí rồi hỏi rõ một ngoại lệ.",
+      "refs": [
+        "ZH0567",
+        "ZH0193",
+        "ZHY0508"
+      ],
+      "teach": [
+        [
+          "Điều kiện có đủ hay chỉ bắt buộc",
+          "只要提前一天通知，就能免费改日期 nghĩa là chỉ cần báo trước một ngày là đổi ngày miễn phí được, trong phạm vi quy định đang nói. 只有提前一天通知，才能申请改日期 nói báo trước một ngày là điều bắt buộc để xin đổi ngày. Xin đổi còn có thể phụ thuộc phòng trống. Hãy khoanh động từ sau 就 hoặc 才. 申请, nộp yêu cầu, và 成功, được chấp nhận, là hai kết quả khác nhau."
+        ],
+        [
+          "Tách tiền phòng, khoản giữ và phụ phí",
+          "房费每晚三百元 là tiền phòng mỗi đêm. Nếu 另收押金一百元, khách nộp thêm một trăm đồng đặt cọc. Khi 退房时退还押金, khách nhận lại tiền cọc lúc trả phòng. Với hai đêm và không phát sinh gì, số trả ban đầu là bảy trăm, chi phí sau hoàn cọc còn sáu trăm. Đọc tiếp 每人, mỗi người, hoặc 每间, mỗi phòng, trước khi nhân tiền bữa sáng."
+        ],
+        [
+          "Chốt ngoại lệ bằng câu hỏi",
+          "即使下雨，我们也去 có nghĩa dù mưa vẫn đi. Với thông báo có 除了周末以外，每天都能改, hãy tách cuối tuần khỏi phạm vi được đổi hằng ngày. Khi diễn đạt chưa rõ, hỏi 您说的周末包括星期五晚上吗？, cuối tuần bên mình tính cả tối thứ Sáu không. Nhắc lại đúng chữ của người bán giúp họ sửa ngay chỗ có thể hiểu khác nhau."
+        ]
+      ],
+      "vocab": [
+        [
+          "预订",
+          "đặt trước một dịch vụ hoặc chỗ",
+          "我想预订一间双人房。",
+          "Yùdìng viết 订 khi nói đặt phòng, vé hoặc bàn. 双人房 shuāngrénfáng là phòng cho hai người."
+        ],
+        [
+          "押金",
+          "khoản tiền cọc bảo đảm",
+          "房卡交回以后，前台会退还押金。",
+          "Yājīn có thể được hoàn theo điều kiện. Cần phân biệt tiền cọc với tiền phòng không hoàn lại."
+        ],
+        [
+          "包含",
+          "bao gồm trong một khoản hay phạm vi",
+          "这个价格包含两个人的早饭。",
+          "Bāohán thường có tổng thể phía trước và thành phần ở sau. 价格包含… cho biết đã tính trong giá."
+        ],
+        [
+          "另外",
+          "ngoài ra, tính riêng thêm",
+          "停车要另外付钱。",
+          "Lìngwài đứng trước 付钱 báo một khoản riêng. Kiểm tra tiếp đơn vị tính cho từng ngày hay cả chuyến."
+        ],
+        [
+          "取消",
+          "hủy bỏ kế hoạch hoặc đơn đặt",
+          "如果不能去，请早点儿取消预订。",
+          "Qǔxiāo làm đơn không còn hiệu lực. 改日期 chỉ sửa ngày và có thể giữ đơn."
+        ],
+        [
+          "来得及",
+          "còn kịp thời gian làm gì",
+          "现在出发，还来得及坐早班车。",
+          "Láidejí cho biết thời gian còn đủ. Phủ định bằng 来不及 láibují, không kịp."
+        ]
+      ],
+      "reading": [
+        "Hai báo giá cho một đêm ở Hàng Châu",
+        "小孟和朋友星期六要去杭州，住一个晚上，第二天一早在旅馆吃了早饭再去西湖。车站附近的平安旅馆每间房二百六十元，不含早饭。客人可以另外买早饭，每人二十五元。入住时还要交一百元押金，退房时如果房间里的东西没有损坏，押金就全部退还。湖边的春风旅馆每间房三百元，已经包含两份早饭，不收押金。不过，从车站到那里坐车要四十分钟。两人商量，只比较住宿和早饭的钱，路上的费用另算。小孟还想知道，如果周五晚上才决定不去，两家是否都能免费取消。网页上没有写这一点。"
+      ],
+      "listening": [
+        "Nhân viên giải thích quy định đổi ngày",
+        "您好，您订的是星期六晚上的双人房。按照这次活动的规定，只要在星期五下午六点以前联系我们，就能免费取消。过了六点就不能免费取消了。不过，如果只是想换个日期，最晚可以在星期六中午十二点以前提出申请。能不能换成功，还得看您想住的那天有没有空房。我要提醒您，网上写的“免费改一次”指的是不收改日期的手续费，新日期的房价如果高一些，您还得补上差价。"
+      ],
+      "guide": [
+        "xiǎo mèng hé péngyou xīngqīliù yào qù hángzhōu， zhù yígè wǎnshang， dì’èrtiān yīzǎo zài lǚguǎn chī le zǎofàn zài qù xīhú。 chēzhàn fùjìn de píng’ān lǚguǎn měijiānfáng èrbǎiliùshí yuán， bù hán zǎofàn。 kèrén kěyǐ lìngwài mǎi zǎofàn， měirén èrshíwǔyuán。 rùzhù shí háiyào jiāo yìbǎiyuán yājīn， tuìfáng shí rúguǒ fángjiān lǐ de dōngxī méiyǒu sǔnhuài， yājīn jiù quánbù tuìhuán。 húbiān de chūnfēng lǚguǎn měijiānfáng sānbǎiyuán， yǐjīng bāohán liǎngfèn zǎofàn， bù shōu yājīn。 bùguò， cóng chēzhàn dào nàli zuòchē yào sìshífēnzhōng。 liǎng rén shāngliang， zhǐ bǐjiào zhùsù hé zǎofàn de qián， lùshang de fèiyòng lìng suàn。 xiǎo mèng hái xiǎng zhīdào， rúguǒ zhōuwǔ wǎnshang cái juédìng bù qù， liǎngjiā shìfǒu dōu néng miǎnfèi qǔxiāo。 wǎngyè shàng méiyǒu xiě zhè yīdiǎn。",
+        "nínhǎo， nín dìng de shì xīngqīliù wǎnshang de shuāngrénfáng。 ànzhào zhècì huódòng de guīdìng， zhǐyào zài xīngqīwǔ xiàwǔ liùdiǎn yǐqián liánxì wǒmen， jiù néng miǎnfèi qǔxiāo。 guò le liùdiǎn jiù bùnéng miǎnfèi qǔxiāo le。 bùguò， rúguǒ zhǐshì xiǎng huàn gè rìqī， zuì wǎn kěyǐ zài xīngqīliù zhōngwǔ shí’èrdiǎn yǐqián tíchūshēnqǐng。 néng bùnéng huàn chénggōng， hái dé kàn nín xiǎng zhù de nàtiān yǒuméiyǒu kòngfáng。 wǒ yào tíxǐngnín， wǎngshàng xiě de “miǎnfèi gǎi yīcì” zhǐ de shì bù shōu gǎi rìqī de shǒuxùfèi， xīn rìqī de fángjià rúguǒ gāo yīxiē， nín hái dé bǔ shàng chājià。"
+      ],
+      "order": [
+        "我们原来订了星期六晚上的房间。",
+        "后来朋友临时要加班，我们只好打电话问能不能改到星期天。",
+        "前台查了星期天的空房，说可以改，不过每间要多付二十元。",
+        "听到这个价钱，我们商量了一下，决定补上差价，星期天再去。",
+        "房间 ban đầu gắn với thứ Bảy. Người bạn phải tăng ca nên mới có yêu cầu đổi. Nhân viên kiểm tra Chủ nhật và báo chênh hai mươi đồng. 这个价钱 trỏ về khoản vừa báo, làm cơ sở quyết định."
+      ],
+      "questions": [
+        [
+          "R",
+          "Nếu ở chung một phòng, ăn đủ hai suất và được hoàn cọc trọn vẹn, khoản nào thấp hơn theo đúng phạm vi hai bạn chọn?",
+          "Xuân Phong thấp hơn 10 đồng",
+          "Bình An thấp hơn 40 đồng",
+          "Xuân Phong thấp hơn 110 đồng",
+          "Bình An tốn 260 cộng hai suất 25, thành 310. Xuân Phong có sẵn hai suất trong giá 300. Cọc đã trả lại và xe tính riêng.",
+          "Bốn mươi là chênh lệch giá phòng niêm yết trước khi thêm bữa sáng ở Bình An.",
+          "Chênh một trăm mười xuất hiện khi cộng cả khoản cọc một trăm vào chi phí cuối cùng dù đã hoàn."
+        ],
+        [
+          "R",
+          "Điều nào cần hỏi thêm trực tiếp trước khi ra quyết định?",
+          "Có thể hủy miễn phí tối thứ Sáu không",
+          "Từ ga đến Xuân Phong đi mất bao lâu",
+          "Bình An tính bữa sáng theo ai",
+          "Câu cuối 网页上没有写这一点 trỏ về việc hủy miễn phí nếu tối thứ Sáu mới đổi ý.",
+          "坐车要四十分钟 cho biết quãng đi xe đến Xuân Phong mất bốn mươi phút.",
+          "每人二十五元 đã xác định tính từng người, mỗi người hai mươi lăm đồng."
+        ],
+        [
+          "L",
+          "Tối thứ Sáu lúc bảy giờ, một khách vẫn muốn chuyển ngày. Việc nào còn có thể làm theo lời nhân viên?",
+          "Nộp yêu cầu đổi rồi chờ kiểm tra phòng",
+          "Hủy ngay và chắc chắn không mất phí",
+          "Đổi thẳng sang bất cứ ngày nào",
+          "Mốc xin đổi là trước trưa thứ Bảy. Đáp ứng thời hạn rồi vẫn cần xem ngày mới có phòng trống hay không.",
+          "Sáu giờ chiều thứ Sáu là hạn hủy miễn phí. Bảy giờ đã qua một tiếng.",
+          "能不能换成功 còn phụ thuộc 有没有空房, không thể chọn ngày bất kỳ mà được bảo đảm."
+        ],
+        [
+          "L",
+          "Trong ưu đãi 免费改一次, chính xác khoản nào được miễn?",
+          "Phí xử lý thao tác đổi ngày",
+          "Tiền tăng thêm do ngày mới đắt hơn",
+          "Toàn bộ giá phòng đêm mới",
+          "Nhân viên tự định nghĩa 不收改日期的手续费, tức không thu phí làm thủ tục đổi lần đó.",
+          "补上差价 nhắc phải trả bù chênh lệch giá nếu ngày mới đắt hơn.",
+          "Miễn một lần đổi không biến đêm lưu trú thành miễn tiền phòng."
+        ],
+        [
+          "V",
+          "Giá ghi 房费包含早饭，停车另外收费. Điều gì phải trả riêng nếu sử dụng?",
+          "Chỗ đỗ xe",
+          "Bữa sáng",
+          "Cả bữa sáng và chỗ đỗ xe",
+          "另外收费 đứng ngay sau 停车 nên áp dụng cho việc đỗ xe.",
+          "早饭 nằm trong phạm vi của 包含, đã được tính vào giá phòng.",
+          "Chỉ có một dịch vụ theo sau 另外, không có chỉ dẫn thu thêm cho bữa sáng."
+        ],
+        [
+          "G",
+          "Câu 只有出示房卡，才能进这个房间 cho phép kết luận chắc chắn điều gì theo quy định?",
+          "Muốn vào phải xuất trình thẻ phòng.",
+          "Cứ đưa thẻ nào ra cũng được vào.",
+          "Không có thẻ vẫn luôn được vào.",
+          "只有…才… đặt việc xuất trình thẻ làm điều kiện bắt buộc để vào.",
+          "Câu không bảo đảm mọi thẻ đều hợp lệ hay mọi điều kiện khác đã đủ.",
+          "Cho phép vào không cần thẻ phủ nhận điều kiện mà 只有 vừa đặt ra."
+        ],
+        [
+          "W",
+          "Viết ghi chú để bạn hiểu lúc nhận phòng phải nộp 400, trong đó có 100 tiền cọc sẽ hoàn đủ. Chọn bản rõ nhất.",
+          "先付四百，其中一百是退房时退还的押金。",
+          "房费四百，另外再交一百押金。",
+          "先付三百，退房时再交一百押金。",
+          "其中 xác nhận một trăm nằm trong bốn trăm và 退还 nói rõ số ấy được trả lại.",
+          "另外再交 cộng một trăm ngoài bốn trăm, khiến số nộp đầu tăng thành năm trăm.",
+          "Bản này chỉ yêu cầu ba trăm khi vào và lại thu cọc khi trả phòng, sai cả hai mốc."
+        ],
+        [
+          "W",
+          "Muốn cho biết dù mưa vẫn giữ đơn. Chọn câu không làm thay đổi cam kết.",
+          "即使下雨，我们也不取消预订。",
+          "只有下雨，我们才取消预订。",
+          "只要下雨，我们就取消预订。",
+          "即使…也… giữ quyết định 不取消 trong cả tình huống bất lợi là mưa.",
+          "只有…才… biến mưa thành điều kiện cần để hủy, chưa khẳng định sẽ giữ đơn khi mưa.",
+          "只要…就… cam kết hủy ngay khi có mưa, trái quyết định."
+        ],
+        [
+          "S",
+          "Nghe hạn là 周五下午六点以前 nhưng bạn chỉ có thể liên lạc đúng sáu giờ. Hỏi thế nào để làm rõ ranh giới?",
+          "正好六点打电话，还来得及吗？",
+          "星期五能不能打电话？",
+          "我可以提前一天到吗？",
+          "正好六点 đặt đúng mốc sát hạn. 还来得及吗 hỏi thời điểm đó có còn kịp không.",
+          "Hỏi cả ngày thứ Sáu chưa giải quyết trường hợp gọi đúng sáu giờ.",
+          "提前一天到 hỏi đến ở sớm một ngày, khác với thời hạn gọi."
+        ],
+        [
+          "S",
+          "Nhân viên mới nói 可以申请. Bạn nên thuật lại với bạn đi cùng thế nào để giữ đúng mức chắc chắn?",
+          "可以提出申请，还得等确认。",
+          "已经换好了，不用再问。",
+          "他们肯定没有空房了。",
+          "可以提出申请 dừng ở quyền nộp đơn. 等确认 giữ lại bước cần người bán xác nhận.",
+          "已经换好了 biến yêu cầu có thể nộp thành việc đã xong.",
+          "Chưa có kết quả kiểm tra, nên 肯定没有空房 là suy đoán không có căn cứ."
+        ]
+      ],
+      "write": [
+        "Viết cho người đi cùng khoảng 90 đến 130 chữ Hán. Dùng hai báo giá trong bài đọc, nêu tổng sau hoàn cọc, một bất tiện của lựa chọn rẻ hơn, đề xuất của bạn và điều cần hỏi.",
+        "平安旅馆的房费是二百六十元，加上两份早饭，退还押金以后，一共要花三百一十元。春风旅馆三百元就包含两份早饭，比平安便宜十元。虽然从车站坐车要四十分钟，但是第二天去西湖很方便。我想订春风旅馆，先问问周五晚上还能不能免费取消吧。",
+        "Phép cộng được trình bày trước phép so, nên 便宜十元 có căn cứ. 虽然…但是… cân nhắc thời gian đến nơi với kế hoạch sáng sau. Câu cuối vẫn để mở điều khoản mà trang đặt phòng chưa ghi.",
+        "Tính đủ hai suất và hoàn cọc",
+        "Đề cập đường đi khi chọn",
+        "Hỏi đúng điều khoản còn thiếu"
+      ],
+      "speak": [
+        "Trong khoảng 45 đến 60 giây, gọi lại quầy đặt phòng để xác nhận ba điểm ở bài nghe. Nêu trường hợp bạn gọi lúc bảy giờ tối thứ Sáu, muốn đổi sang Chủ nhật và chấp nhận bù chênh nếu còn phòng.",
+        "您好，我想确认一下刚才听到的规定。假如我星期五晚上七点才打电话，已经过了免费取消的时间，对吗？不过，星期六中午十二点以前还可以申请改日期。我想改到星期天，麻烦您帮我查一下那天有没有空房。要是房价高一点儿，我愿意补上差价。请问第一次改日期还要另外交手续费吗？",
+        "Dùng 假如 để dựng tình huống, 对吗 để xác nhận điều đã hiểu. 查一下 đề nghị kiểm tra vì chưa biết còn phòng hay không. Câu hỏi cuối tách phí đổi khỏi phần bù giá vừa chấp nhận, tránh gộp mọi khoản vào 免费.",
+        "Nêu đúng hai thời hạn",
+        "Hỏi phòng trống ngày Chủ nhật",
+        "Tách phí đổi và chênh lệch"
+      ],
+      "links": {
+        "R": [
+          [
+            "每人二十五元",
+            "Đơn giá bữa sáng của từng người",
+            "",
+            "每人 là đơn vị theo khách. Hai người cùng phòng vẫn phải cộng hai suất khi so với giá trọn gói."
+          ],
+          [
+            "押金就全部退还",
+            "Khoản hoàn nếu đồ đạc nguyên vẹn",
+            "",
+            "就 nối với 如果 ở vế trước. Khi điều kiện được đáp ứng, phải trừ cọc đã hoàn ra khỏi chi cuối cùng."
+          ],
+          [
+            "路上的费用另算",
+            "Giới hạn phạm vi so giá",
+            "",
+            "另算 tách chi phí đi lại khỏi tiền phòng và bữa sáng dù thời gian đi xe vẫn tác động đến quyết định."
+          ]
+        ],
+        "L": [
+          [
+            "星期五下午六点以前联系我们",
+            "Hạn liên hệ để được hủy miễn phí",
+            "",
+            "Mốc 星期五 gắn với 取消 ở vế tiếp theo. Hãy tách nó khỏi hạn đề nghị đổi sang ngày khác."
+          ],
+          [
+            "还得看您想住的那天有没有空房",
+            "Điều kiện còn phụ thuộc ngày mới",
+            "",
+            "还得看 giữ lại một bước kiểm tra. Đúng hạn nộp yêu cầu chưa bảo đảm đổi được nếu hết phòng."
+          ],
+          [
+            "您还得补上差价",
+            "Khoản vẫn phải trả khi giá tăng",
+            "",
+            "补上 chỉ phần phải bù. Miễn 手续费 cho một lần đổi không xóa mức chênh giữa hai ngày."
+          ]
+        ],
+        "W": [
+          [
+            "退还押金以后，一共要花三百一十元",
+            "Chi phí ròng của Bình An",
+            "",
+            "Mốc 以后 đặt phép tính sau khi nhận cọc lại. Tổng gồm 260 đồng tiền phòng và hai suất 25 đồng."
+          ],
+          [
+            "比平安便宜十元",
+            "Lợi thế về giá của Xuân Phong",
+            "",
+            "平安 làm mốc sau 比. Cụm 便宜十元 diễn đạt chênh lệch giữa tổng 300 và 310 đồng."
+          ],
+          [
+            "先问问周五晚上还能不能免费取消吧",
+            "Đề xuất xác minh trước khi đặt",
+            "",
+            "先问问 dành ưu tiên cho điều khoản chưa ghi. 能不能 giữ câu hỏi mở thay vì tự giả định được miễn phí."
+          ]
+        ],
+        "S": [
+          [
+            "已经过了免费取消的时间，对吗",
+            "Kiểm tra cách hiểu về hạn hủy",
+            "",
+            "Gọi lúc bảy giờ tối thứ Sáu tức sau mốc sáu giờ. 对吗 mời nhân viên sửa nếu người gọi hiểu sai."
+          ],
+          [
+            "麻烦您帮我查一下那天有没有空房",
+            "Nhờ kiểm tra chỗ trống Chủ nhật",
+            "",
+            "麻烦您 mở lời lịch sự. 那天 nối với 星期天 vừa đề xuất chứ không trỏ ngày cũ."
+          ],
+          [
+            "第一次改日期还要另外交手续费吗",
+            "Hỏi riêng phí thủ tục đổi lần đầu",
+            "",
+            "另外 và 手续费 tách khoản đang hỏi khỏi chênh lệch giá phòng người gọi vừa đồng ý bù."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

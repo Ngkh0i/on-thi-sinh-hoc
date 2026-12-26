@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "B2",
+    "title": "Học theo cụm trong bài đọc",
+    "action": "Ghi một cụm nói về chuyến tàu và một cụm nói về điện năng. Đổi hoàn cảnh nhưng giữ nguyên những từ thường đi cùng nhau.",
+    "goal": "Năm cụm đúng ngữ cảnh và hai câu tự viết. Ôn lại khi không còn nhìn bài.",
+    "anchor": [
+      "EN0456",
+      "EN0513",
+      "ENP0002",
+      "ENP0005",
+      "ENP0006"
+    ],
+    "start": 7,
+    "end": 13
+  },
+  "lessons": [
+    {
+      "n": 3,
+      "chapter": 2,
+      "id": "EN-03",
+      "title": "Lỡ chuyến nối tàu",
+      "objective": "Đọc điều kiện đổi vé, học cụm động từ đi với danh từ và dùng câu điều kiện để giải thích hai cách xử lý.",
+      "refs": [
+        "ENY0104",
+        "EN0533",
+        "EN0513"
+      ],
+      "teach": [
+        [
+          "Ghi cả cụm có thể tái sử dụng",
+          "Trong If you miss a connection, keep your ticket, connection chỉ chuyến đi tiếp theo. Ghi cả miss a connection cùng cụm đối lập make a connection. Che động từ rồi đặt câu mới về một chuyến bay. Với make a claim, thử đổi phần theo sau thành for a delay hoặc for lost luggage. Cách học này giúp nhận ra cả nghĩa và giới từ."
+        ],
+        [
+          "Điều kiện mở và điều kiện bắt buộc",
+          "If your train is late, we’ll help you nói điều sẽ xảy ra nếu có sự cố. Trong mệnh đề if chỉ điều kiện tương lai thông thường, dùng hiện tại đơn. We’ll pay only if you keep the receipt đặt việc giữ hóa đơn thành điều kiện cần. Có hóa đơn chưa chắc đã đủ nếu còn quy định khác. Đọc tiếp sau unless, provided that và only if trước khi kết luận."
+        ],
+        [
+          "Ngắt theo ý khi nói lời khuyên",
+          "Đọc If you miss the last train, call the helpline với một nhịp nghỉ ngắn sau train. Khi kể chuyện cá nhân, cho biết trở ngại trước, rồi kể quyết định có liên hệ với trở ngại. Thử kể lại mà không nhìn chữ và thay một cụm về tàu bằng cụm tương ứng về máy bay."
+        ]
+      ],
+      "vocab": [
+        [
+          "miss a connection",
+          "lỡ chuyến tiếp theo",
+          "Travellers who miss a connection should speak to a guard.",
+          "Connection ở đây là chặng nối tiếp trong hành trình nhiều chặng."
+        ],
+        [
+          "make a connection",
+          "kịp bắt chuyến tiếp theo",
+          "Can we make a connection in ten minutes?",
+          "Make mang nghĩa kịp chuyến trong bối cảnh lịch chạy tàu."
+        ],
+        [
+          "allow extra time",
+          "dành thêm thời gian dự phòng",
+          "Please allow extra time for the walk to the platform.",
+          "Thêm for trước hoạt động cần thời gian."
+        ],
+        [
+          "at no extra cost",
+          "không phải trả thêm phí",
+          "You can change seats at no extra cost.",
+          "Đã có chi phí cơ bản. Cụm này chỉ phần phát sinh bằng không."
+        ],
+        [
+          "make a claim",
+          "nộp yêu cầu bồi hoàn",
+          "We can make a claim for the hotel bill.",
+          "For giới thiệu khoản muốn được hoàn. Nộp yêu cầu chưa đồng nghĩa với được duyệt."
+        ],
+        [
+          "hold on to",
+          "giữ lại, chưa vứt bỏ",
+          "Please hold on to the original receipt.",
+          "Trong lời nhắc về giấy tờ, cụm này gần nghĩa với keep."
+        ]
+      ],
+      "reading": [
+        "Quy định khi trễ tàu của hãng North Vale",
+        "Suppose a late North Vale train causes you to miss a connection. If both journeys are on one ticket, our staff can move you to the next available service at no extra cost. Passengers with separate tickets should contact the company running the second train. Its rules may be different. If you miss the final service of the day, speak to a member of staff before booking a room. North Vale will only cover accommodation that it has approved in advance. Hold on to your receipt and use our online form to make a claim within fourteen days of the journey. Meals are excluded, even when the hotel lists them on the same bill."
+      ],
+      "listening": [
+        "Thông báo cho hành khách đổi tàu",
+        "If you’re travelling on to Westport, you may have seen platform eight on the departure board. Your train is now leaving from platform three. There’s a footbridge at the far end, but the lift on that side is out of order. Anyone with heavy luggage should use the tunnel beside the coffee shop. It takes a little longer, so please allow an extra five minutes. The departure time hasn’t changed."
+      ],
+      "guide": [],
+      "order": [
+        "Our train arrived after the last connection had left.",
+        "With no way to continue, we asked the guard about a hotel.",
+        "She approved a room nearby and told us to keep the receipt.",
+        "We attached that receipt to our claim the following morning.",
+        "The last connection giải thích vì sao không đi tiếp được. The guard là người được thay bằng She. That receipt phải theo lời nhắc giữ hóa đơn và the following morning khép trình tự."
+      ],
+      "questions": [
+        [
+          "R",
+          "Who is explicitly offered a free transfer after a delay caused by North Vale?",
+          "Passengers with one ticket for both legs",
+          "All passengers with separate tickets",
+          "Anyone travelling on the last service",
+          "Both journeys are on one ticket là điều kiện để chuyển miễn phí sang chuyến còn chỗ.",
+          "Người dùng vé riêng cần hỏi hãng chạy chuyến thứ hai. Quy định có thể khác.",
+          "Final service xuất hiện trong phần về chỗ nghỉ. Chuyến cuối tự nó không tạo quyền đổi miễn phí."
+        ],
+        [
+          "R",
+          "Which expense meets the stated rules for a claim submitted on time with a receipt?",
+          "A room approved before booking",
+          "Breakfast on an approved hotel bill",
+          "A room approved only after the stay",
+          "Approved in advance nghĩa là phải được duyệt trước. Phương án nêu đúng trình tự.",
+          "Meals are excluded áp dụng cả khi bữa ăn và phòng nằm trên một hóa đơn.",
+          "Duyệt sau khi ở xong không đáp ứng điều kiện trước lúc đặt."
+        ],
+        [
+          "L",
+          "Where will the Westport train leave from?",
+          "Platform three",
+          "Platform eight",
+          "The coffee shop entrance",
+          "Now leaving from platform three đưa thông tin hiện hành.",
+          "Eight là thông tin cũ trên bảng điện tử được nhắc trước khi sửa.",
+          "Quán cà phê là mốc tìm đường hầm, không phải nơi tàu khởi hành."
+        ],
+        [
+          "L",
+          "Why should people carrying heavy bags allow more time?",
+          "The recommended route is longer.",
+          "The departure has been brought forward.",
+          "The tunnel lift is being repaired.",
+          "It takes a little longer quy chiếu đường hầm được khuyên dùng cho hành lý nặng.",
+          "The departure time hasn’t changed loại khả năng tàu đi sớm.",
+          "Thang máy hỏng ở phía cầu bộ hành. Không có thông báo sửa thang ở đường hầm."
+        ],
+        [
+          "V",
+          "Chọn cụm có nghĩa xin hoàn tiền. We kept the bill so that we could ___ for the cost of the room.",
+          "make a claim",
+          "make a connection",
+          "allow extra time",
+          "Make a claim for the cost là yêu cầu bồi hoàn khoản đã chi.",
+          "Make a connection chỉ kịp chuyến tiếp theo khi đi lại.",
+          "Allow extra time là dành thời gian dự phòng, không giải thích việc giữ hóa đơn."
+        ],
+        [
+          "G",
+          "Hoàn thành câu điều kiện mở về ngày mai. If the train ___ late, we ___ the hotel.",
+          "arrives / will call",
+          "will arrive / call",
+          "arrive / will call",
+          "Arrives chia theo the train trong mệnh đề if. Will call diễn tả phản ứng dự kiến.",
+          "Dự báo thông thường sau if dùng hiện tại đơn. Will arrive đặt sai vế trong trường hợp này.",
+          "Arrive thiếu s sau chủ ngữ số ít the train."
+        ],
+        [
+          "W",
+          "Quy tắc là “Refunds are available only if you apply online.” Câu nào giữ đúng điều kiện mà không hứa được hoàn tiền?",
+          "An online application is required for a refund.",
+          "An online application guarantees a full refund.",
+          "Customers may choose to apply online or by post.",
+          "Is required giữ nghĩa điều kiện cần của only if.",
+          "Guarantees đổi điều kiện cần thành lời bảo đảm và thêm full.",
+          "By post mở thêm cách nộp, trái với yêu cầu chỉ nộp trực tuyến."
+        ],
+        [
+          "W",
+          "Bạn viết lời khuyên cho khách có 20 phút đổi tàu. Đi bộ mất 12 phút. Câu nào phân biệt thời gian đi với phần dự phòng?",
+          "The walk leaves eight minutes to spare.",
+          "Allow eight minutes for the walk between trains.",
+          "The walk alone takes twenty minutes.",
+          "Hai mươi trừ mười hai còn tám phút. To spare chỉ phần còn dư.",
+          "Tám phút là phần dư, ít hơn thời gian đi bộ thật bốn phút.",
+          "Hai mươi phút bao gồm cả dự phòng, không phải riêng thời gian đi."
+        ],
+        [
+          "S",
+          "“Do you plan journeys in advance?” Câu nào vừa trả lời vừa cho ví dụ về thói quen?",
+          "Usually. I check the last train before I leave.",
+          "I prefer trains because I can read on the way.",
+          "My brother missed the last train a few weeks ago.",
+          "Usually nêu tần suất và check the last train minh họa chuẩn bị trước.",
+          "Sở thích đi tàu chưa cho thấy người nói có lên kế hoạch không.",
+          "Đây là sự cố của người khác, không minh họa thói quen của người nói."
+        ],
+        [
+          "S",
+          "Kể lại một lần lỡ chuyến rồi được giúp. Cặp mệnh đề nào thể hiện rõ quan hệ đó?",
+          "I missed my train, so a guard found me a seat on the next one.",
+          "A guard found me a seat before I had to change trains.",
+          "I missed my train because the guard held the door open for me.",
+          "So nối sự cố với cách nhân viên giúp. The next one cho biết chỗ ngồi ở chuyến sau.",
+          "Câu nói về giúp đỡ trước khi đổi tàu, chưa có lần lỡ chuyến.",
+          "Because biến hành động giúp thành nguyên nhân lỡ chuyến, đảo quan hệ cần kể."
+        ]
+      ],
+      "write": [
+        "Viết hướng dẫn 80–100 từ bằng tiếng Anh cho khách của North Vale bị lỡ chuyến. Phân biệt hai loại vé và giải thích điều kiện thanh toán tiền phòng, hạn nộp, chứng từ và khoản bị loại. Dùng ít nhất hai cụm mới.",
+        "If a North Vale delay makes you miss a connection, check your ticket first. Staff can put you on the next available train at no extra cost if one ticket covers both journeys. With separate tickets, contact the second operator. If the last train has gone, get approval from North Vale before you book a hotel. Hold on to the receipt and make a claim online within fourteen days of your journey. Leave meals out of the amount you request, even if they appear on the hotel bill.",
+        "Câu đầu dùng if để khoanh đúng nguyên nhân. With separate tickets tách trường hợp cần liên hệ hãng khác. Before và within giữ đúng hai mốc, còn leave meals out diễn đạt lại khoản bị loại.",
+        "Phân biệt một vé chung với hai vé riêng",
+        "Đúng thứ tự duyệt, đặt, giữ hóa đơn và nộp trong 14 ngày",
+        "Loại tiền ăn và dùng ít nhất hai cụm trong 80–100 từ"
+      ],
+      "speak": [
+        "Part 1. Nói với giám khảo trong khoảng 25–35 giây. Do you prefer to arrive early when you travel? Give a reason and a brief example.",
+        "Yes, especially if I’m going somewhere new. I like to allow extra time to find my platform and get a coffee. Last winter I nearly missed a connection in Leeds because I’d gone to the wrong end of the station. These days I’d rather wait ten minutes than have to run with a suitcase.",
+        "Especially if giới hạn sở thích vào tình huống rõ. Nearly missed là suýt lỡ, khác với missed. Ngắt sau Leeds rồi nhấn wrong end. Câu cuối dùng would rather với hai động từ nguyên mẫu wait và have.",
+        "Nêu lựa chọn cá nhân",
+        "Đưa một việc đã xảy ra để lý giải",
+        "Phân biệt rõ suýt lỡ và thực sự lỡ khi kể"
+      ],
+      "links": {
+        "R": [
+          [
+            "If both journeys are on one ticket",
+            "Điều kiện đổi chuyến miễn phí",
+            "",
+            "If gắn quyền chuyển sang chuyến còn chỗ với việc hai chặng nằm trên cùng một vé."
+          ],
+          [
+            "contact the company running the second train",
+            "Việc cần làm khi có vé riêng",
+            "",
+            "Người đi hai vé cần hỏi hãng vận hành chuyến sau vì quy định của hãng ấy có thể khác."
+          ],
+          [
+            "accommodation that it has approved in advance",
+            "Điều kiện được trả tiền phòng",
+            "",
+            "That giới hạn loại chỗ nghỉ được thanh toán. In advance đặt bước xin duyệt trước khi đặt phòng."
+          ]
+        ],
+        "L": [
+          [
+            "you may have seen platform eight on the departure board",
+            "Thông tin cũ trên bảng tàu",
+            "",
+            "May have seen nhắc lại điều hành khách có thể đã đọc, chuẩn bị cho thông báo đổi sân ga."
+          ],
+          [
+            "Your train is now leaving from platform three",
+            "Sân ga khởi hành hiện tại",
+            "",
+            "Now báo cập nhật. Hành khách đi Westport cần tới sân ga số ba."
+          ],
+          [
+            "please allow an extra five minutes",
+            "Thời gian dự phòng cho lối đi khác",
+            "",
+            "Đường hầm dài hơn nên cần thêm năm phút di chuyển. Giờ tàu khởi hành vẫn giữ nguyên."
+          ]
+        ],
+        "W": [
+          [
+            "get approval from North Vale before you book a hotel",
+            "Thứ tự xin duyệt và đặt phòng",
+            "",
+            "Before đặt sự chấp thuận của hãng lên trước hành động đặt khách sạn."
+          ],
+          [
+            "make a claim online within fourteen days of your journey",
+            "Cách nộp và hạn yêu cầu bồi hoàn",
+            "",
+            "Online nêu kênh gửi đơn. Within tính hạn 14 ngày từ chuyến đi."
+          ],
+          [
+            "Leave meals out of the amount you request",
+            "Chi phí phải loại khi kê khai",
+            "",
+            "Leave… out yêu cầu trừ tiền ăn khỏi khoản xin hoàn dù khách sạn ghi chung hóa đơn."
+          ]
+        ],
+        "S": [
+          [
+            "especially if I’m going somewhere new",
+            "Hoàn cảnh khiến người nói thích đến sớm",
+            "",
+            "Especially if thu hẹp sở thích chung vào trường hợp đến một nơi chưa quen."
+          ],
+          [
+            "I nearly missed a connection in Leeds",
+            "Sự cố dùng làm ví dụ",
+            "",
+            "Nearly cho biết người kể suýt lỡ chuyến nối ở Leeds và tránh khẳng định đã lỡ tàu."
+          ],
+          [
+            "I’d rather wait ten minutes than have to run with a suitcase",
+            "Lựa chọn sau lần suýt lỡ chuyến",
+            "",
+            "Would rather… than đặt hai phương án cạnh nhau và cho biết người kể chấp nhận chờ để khỏi kéo va li chạy."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "chapter": 2,
+      "id": "EN-04",
+      "title": "Điện dùng sau giờ làm",
+      "objective": "Nhận ra các dạng từ cùng họ, phân biệt tỷ trọng với mức thay đổi và báo cáo thử nghiệm mà không suy rộng nguyên nhân.",
+      "refs": [
+        "ENY0106",
+        "ENP0006",
+        "EN0517"
+      ],
+      "teach": [
+        [
+          "Nhìn hai bên chỗ trống",
+          "The office reduced consumption by 10% dùng động từ có tân ngữ. A 10% reduction in consumption dùng danh từ đứng sau a và trước in. Khi ghi một cụm mới, viết lại theo cả hai cách, rồi che phần đuôi của từ. Trong electricity consumption, electricity bổ nghĩa cho danh từ chính đứng sau, vì thế cả cụm đi với động từ số ít."
+        ],
+        [
+          "Tỷ trọng, đích đến và độ chênh",
+          "Cooling accounts for 30% of the total cho biết phần của một tổng. Nếu lượng điện giảm từ 500 xuống 400 đơn vị, viết fell to 400 hoặc fell by 100. Chia 100 cho mốc đầu 500 thì mức giảm là 20%. Tránh lấy 400 làm mẫu số. Trong bài nghe, ghi một mũi tên cạnh to và dấu cộng hoặc trừ cạnh by."
+        ],
+        [
+          "Từ phép đo đến lời nhận xét",
+          "After the change chỉ thứ tự thời gian. Because of the change quy kết nguyên nhân. Nếu hai việc xảy ra đồng thời như lắp hẹn giờ và rút ngắn giờ mở cửa, hãy nêu cả hai rồi giới hạn nhận xét. Tập giải thích bằng lời cho người không chuyên trước khi chuyển sang văn viết."
+        ]
+      ],
+      "vocab": [
+        [
+          "account for",
+          "chiếm một phần trong tổng số",
+          "Printers account for a tenth of our electricity use.",
+          "Cụm này cũng có nghĩa giải thích nguyên nhân. Phân số và of cho thấy nghĩa tỷ trọng."
+        ],
+        [
+          "a reduction in",
+          "sự sụt giảm ở một đại lượng",
+          "We recorded a reduction in heating costs.",
+          "Dùng in trước đại lượng, dùng of trước độ lớn như a reduction of ten units."
+        ],
+        [
+          "on average",
+          "tính trung bình",
+          "On cold days, the heaters run for six hours on average.",
+          "Một ngày riêng lẻ có thể dài hoặc ngắn hơn mức trung bình."
+        ],
+        [
+          "in use",
+          "đang được sử dụng",
+          "A red light shows which rooms are in use.",
+          "Use là danh từ có âm cuối vô thanh trong cụm này."
+        ],
+        [
+          "switch off",
+          "tắt thiết bị",
+          "Please switch off the lights before you leave.",
+          "Với đại từ làm tân ngữ, nói switch them off."
+        ],
+        [
+          "rule out",
+          "loại trừ một khả năng",
+          "We cannot rule out a fault in the meter.",
+          "Cannot rule out nghĩa là khả năng đó vẫn còn, chưa xác nhận nó đúng."
+        ]
+      ],
+      "reading": [
+        "Hai tháng theo dõi điện ở tòa soạn",
+        "In January, staff at a local newspaper measured how much electricity the building used between eight in the evening and six in the morning. Consumption during those hours averaged 500 units a week. Lights accounted for 30% of that figure. In February, the editor installed timers to switch off the lights in empty rooms. During the same month, the printing team moved its final shift to another building. The meter then recorded an average of 400 units a week overnight. The team had no separate reading for lighting in February. Its report therefore gives a figure for the fall in overall overnight consumption but stops short of saying how much electricity the timers saved."
+      ],
+      "listening": [
+        "Ghi chú của kỹ thuật viên về phòng họp",
+        "Let’s look at the meeting rooms this time. Our first estimate was that the projectors were in use for nine hours a day. That was based on room bookings. We’ve now checked the machines themselves. They run for an average of six hours, including one hour when the rooms are empty. Starting next week, a light by each door will remind the last person out to switch off the projector. We’ll try reminders before we consider buying new machines."
+      ],
+      "guide": [],
+      "order": [
+        "A timer now controls the lights in our office.",
+        "Since it was fitted, our electricity bill has fallen.",
+        "That fall also coincided with a cut in opening hours.",
+        "We therefore cannot tell how much of the saving came from the timer alone.",
+        "It was fitted cần vật được lắp là timer. That fall nối đúng với hóa đơn giảm, mở thêm thay đổi về giờ làm. Therefore kết luận vì sao chưa tách được tác dụng riêng của hẹn giờ."
+      ],
+      "questions": [
+        [
+          "R",
+          "Complete the note with ONE NUMBER ONLY. Average weekly units used for lighting overnight in January, ___.",
+          "150",
+          "120",
+          "350",
+          "Lights accounted for 30% of that figure. Lấy 30% của 500 đơn vị trong tháng Một được 150.",
+          "Áp tỷ lệ tháng Một cho 400 của tháng Hai cho ra 120, nhưng thiếu số đo riêng tháng Hai.",
+          "Ba trăm năm mươi là 70% còn lại dùng cho các mục đích khác."
+        ],
+        [
+          "R",
+          "Which change could the report quantify directly?",
+          "A 20% fall in total overnight use",
+          "A 20% fall in overnight lighting use",
+          "A 20% saving due solely to timers",
+          "Mức trung bình qua đêm từ 500 còn 400, giảm 100 trên 500, tức 20%.",
+          "No separate reading for lighting in February khiến mức giảm riêng của đèn chưa tính được.",
+          "Nhóm in cũng chuyển ca cuối. Số tổng không tách được tác động riêng của hẹn giờ."
+        ],
+        [
+          "L",
+          "Which record was used for the revised estimate?",
+          "The projectors’ own records",
+          "The meeting room bookings",
+          "The new lights by the doors",
+          "Checked the machines themselves là căn cứ mới, thay cho lịch đặt phòng.",
+          "Room bookings tạo ra ước tính ban đầu chín giờ.",
+          "Đèn nhắc ở cửa sẽ được lắp tuần tới, nên không cung cấp số đo vừa báo cáo."
+        ],
+        [
+          "L",
+          "On average, how long do projectors run while nobody is in the room?",
+          "One hour a day",
+          "Six hours a day",
+          "Nine hours a day",
+          "Including one hour when the rooms are empty chỉ phần thời gian chạy lúc phòng trống.",
+          "Sáu giờ là tổng mới, trong đó có thời gian chạy khi có người.",
+          "Chín giờ là dự tính theo lịch phòng trước khi kiểm tra máy."
+        ],
+        [
+          "V",
+          "The survey was small, so we cannot ___ a seasonal effect. Chọn cụm để giữ khả năng mùa vụ vẫn có tác động.",
+          "rule out",
+          "account for",
+          "switch off",
+          "Cannot rule out là chưa thể loại trừ ảnh hưởng của mùa.",
+          "Cannot account for nói chưa giải thích được một tác động, hàm ý khác với việc nó có tồn tại hay không.",
+          "Switch off dùng cho thiết bị hoặc hành động ngừng chú ý, không dùng để cân nhắc khả năng."
+        ],
+        [
+          "G",
+          "Điền cùng họ từ reduce. The company ___ costs and reported a ___ in waste.",
+          "reduced / reduction",
+          "reduction / reduced",
+          "reduced / reducing",
+          "Chỗ đầu cần động từ quá khứ song song với reported. Sau a cần danh từ đếm được reduction.",
+          "Danh từ reduction không làm vị ngữ cho company và reduced không đứng một mình sau a ở đây.",
+          "A reducing in waste sai cách kết hợp. Danh từ tự nhiên trong cấu trúc này là reduction."
+        ],
+        [
+          "W",
+          "Viết lại “Use fell from 80 units to 60.” Câu nào tương đương?",
+          "Use fell by 25%.",
+          "Use fell to 25% of its original level.",
+          "Use fell by 20% in total.",
+          "Chênh 20 trên mốc đầu 80 bằng 25%. By chỉ độ giảm.",
+          "Còn 25% của 80 nghĩa là còn 20, trái với mốc cuối 60.",
+          "Hai mươi là số đơn vị giảm, chưa phải tỷ lệ phần trăm."
+        ],
+        [
+          "W",
+          "Một văn phòng vừa thay cửa vừa sửa hệ thống sưởi. Hóa đơn giảm sau đó. Chọn câu tóm tắt thận trọng nhất có đủ hai thay đổi.",
+          "Bills fell after changes to the doors and heating.",
+          "New doors alone brought the heating costs down.",
+          "The heating repairs had no effect once the doors were replaced.",
+          "After gắn hai thay đổi với diễn biến thời gian mà chưa chia công cho từng biện pháp.",
+          "Alone loại vai trò của sửa sưởi khi chưa có phép đo riêng.",
+          "Had no effect khẳng định tác động bằng không dù dữ kiện chỉ cho biết mức tổng."
+        ],
+        [
+          "S",
+          "Giải thích “Computers account for a quarter of the bill” cho đồng nghiệp. Câu nào tự nhiên và đúng nghĩa?",
+          "About one pound in every four goes on computers.",
+          "We pay a quarter less now that we have computers.",
+          "Our computers run for roughly six hours each day.",
+          "One pound in every four đổi tỷ trọng một phần tư thành hình dung về tiền.",
+          "A quarter less diễn tả thay đổi qua thời gian chứ không mô tả cơ cấu hóa đơn.",
+          "Một phần tư chi phí không xác định số giờ máy hoạt động."
+        ],
+        [
+          "S",
+          "“Would you try automatic lights at home?” Câu nào cho quan điểm và một điều kiện có thể kiểm tra?",
+          "I would, provided I could turn them off manually too.",
+          "I did try one at work during the winter holidays.",
+          "Automatic lighting is quite common in modern office blocks.",
+          "I would trả lời lựa chọn. Provided đặt điều kiện là còn điều khiển bằng tay được.",
+          "Trải nghiệm đã qua ở nơi làm việc chưa trả lời liệu có dùng ở nhà.",
+          "Tần suất sử dụng tại văn phòng không cho biết quan điểm của người nói."
+        ]
+      ],
+      "write": [
+        "Viết đoạn báo cáo 90–115 từ cho biên tập viên dựa vào bài đọc. Giới hạn đúng thời điểm đo, tính phần điện dùng cho đèn trong tháng Một, nêu thay đổi theo phần trăm và lý do chưa thể tách riêng tác dụng của bộ hẹn giờ.",
+        "The newspaper monitored electricity use between 8 pm and 6 am in January and February. In January the building used 500 units per week on average during those hours. Lighting accounted for 150 of these units. In February, average weekly consumption overnight fell to 400 units, a reduction of 20%. The editor had installed timers, but the printing team had also moved its last shift elsewhere. Since no separate figure for lighting was available for February, the report cannot establish how much of the overall reduction was due to the timers.",
+        "During those hours giữ đúng phạm vi đo. Of these units chỉ phần trong tổng, còn a reduction of 20% diễn đạt mức thay đổi. Hai mệnh đề có had nêu các thay đổi trước khi xét kết quả. Since đưa ra giới hạn đo lường.",
+        "Nêu giờ đo và mức trung bình theo tuần",
+        "Tính đúng 150 đơn vị và 20%",
+        "Nêu việc chuyển ca và thiếu số đo đèn trong 90–115 từ"
+      ],
+      "speak": [
+        "Part 3 rút gọn. Giải thích cho giám khảo trong 30–45 giây. How could a small office find out whether switching off unused equipment is worth the effort?",
+        "I’d start with one room and check how much electricity it uses overnight for a week. Then I’d ask the last person to leave to switch everything off, apart from anything that needs to stay on. I’d take the same readings for another week. If the office had been much busier in one of those weeks, though, I’d repeat the test before drawing any conclusions.",
+        "I’d start và Then I’d ask tạo thứ tự rõ. Nhấn same readings và another week để nêu cách so. Though trong câu cuối cho thấy người nói đã nghĩ tới khác biệt về mức sử dụng văn phòng.",
+        "Có cách đo trước và sau",
+        "Đưa một ngoại lệ thực tế",
+        "Nêu khi nào cần đo lại"
+      ],
+      "links": {
+        "R": [
+          [
+            "Lights accounted for 30% of that figure",
+            "Tỷ trọng điện chiếu sáng tháng Một",
+            "",
+            "That figure chỉ mức 500 đơn vị mỗi tuần qua đêm. Phần đèn chiếm 150 đơn vị trong tổng này."
+          ],
+          [
+            "the printing team moved its final shift to another building",
+            "Một thay đổi đồng thời với việc lắp hẹn giờ",
+            "",
+            "Ca in cuối chuyển tòa nhà ngay trong tháng Hai nên có thêm một yếu tố có thể làm mức điện giảm."
+          ],
+          [
+            "The team had no separate reading for lighting in February",
+            "Thiếu phép đo riêng cho đèn",
+            "",
+            "No separate reading giải thích vì sao không thể lấy tổng 400 đơn vị để kết luận riêng về điện chiếu sáng."
+          ]
+        ],
+        "L": [
+          [
+            "That was based on room bookings",
+            "Căn cứ của ước tính chín giờ",
+            "",
+            "That trỏ về con số đầu tiên. Lịch đặt phòng chưa cho biết máy chiếu thực sự chạy bao lâu."
+          ],
+          [
+            "We’ve now checked the machines themselves",
+            "Đổi cách xác định thời gian chạy máy",
+            "",
+            "Now đánh dấu bước kiểm tra trực tiếp thiết bị, từ đó có mức trung bình mới là sáu giờ."
+          ],
+          [
+            "including one hour when the rooms are empty",
+            "Phần thời gian máy chạy khi phòng trống",
+            "",
+            "Including cho biết một giờ này nằm trong sáu giờ đã nêu, nên không cộng thêm lần nữa."
+          ]
+        ],
+        "W": [
+          [
+            "between 8 pm and 6 am in January and February",
+            "Giới hạn thời gian của báo cáo",
+            "",
+            "Between… and khoanh khung giờ qua đêm áp dụng cho cả hai tháng, tránh hiểu thành tổng điện cả ngày."
+          ],
+          [
+            "fell to 400 units, a reduction of 20%",
+            "Mức cuối và tỷ lệ giảm",
+            "",
+            "To đứng trước 400 là mức đạt tới. Chênh lệch 100 trên mức đầu 500 tương ứng 20%."
+          ],
+          [
+            "the report cannot establish how much of the overall reduction was due to the timers",
+            "Giới hạn kết luận về nguyên nhân",
+            "",
+            "Cannot establish giữ riêng mức giảm tổng đã đo với phần tác động của hẹn giờ chưa tách được."
+          ]
+        ],
+        "S": [
+          [
+            "I’d start with one room",
+            "Chọn phạm vi thử nghiệm ban đầu",
+            "",
+            "Start with một phòng giúp người nghe hình dung đơn vị sẽ được theo dõi trước khi thay đổi thói quen tắt máy."
+          ],
+          [
+            "I’d take the same readings for another week",
+            "Lặp phép đo sau khi thay đổi",
+            "",
+            "Same readings giữ cùng đại lượng cần đo, còn another week cho một khoảng theo dõi dài bằng lượt đầu."
+          ],
+          [
+            "If the office had been much busier in one of those weeks",
+            "Điều kiện khiến phép so cần làm lại",
+            "",
+            "If nêu tình huống hai tuần khác nhau quá nhiều về mức hoạt động, có thể làm lệch kết quả so điện."
+          ]
+        ]
+      }
+    }
+  ]
+}

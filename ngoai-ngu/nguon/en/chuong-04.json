@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "C1",
+    "title": "Nghe ý đổi chiều và ghi chú",
+    "action": "Nghe trọn lượt trước khi xem chữ. Ghi riêng phương án được nêu ban đầu và thông tin người nói chốt lại.",
+    "goal": "Một đoạn chép 45 giây đã sửa và một bản tóm tắt nói không nhìn chữ.",
+    "anchor": [
+      "EN25",
+      "ENY0800",
+      "EN0402",
+      "EN0637",
+      "EN0770"
+    ],
+    "start": 21,
+    "end": 27
+  },
+  "lessons": [
+    {
+      "n": 7,
+      "chapter": 4,
+      "id": "EN-07",
+      "title": "Lối vào lễ hội ven hồ",
+      "objective": "Theo hai lộ trình cùng điểm xuất phát, cập nhật địa điểm sau lời đính chính và chỉ đường lại cho người có nhu cầu khác.",
+      "refs": [
+        "ENY0800",
+        "EN0638",
+        "EN0655"
+      ],
+      "teach": [
+        [
+          "Vẽ sơ đồ trước một lượt nghe",
+          "Lấy giấy vẽ lối vào ở mép nam, đường chính chạy thẳng lên phía bắc. Bên trái đường có hai nhánh lần lượt dẫn tới P rồi Q khi đi từ cổng vào. Bên phải, một nhánh đối diện Q dẫn tới R. Đánh dấu đài phun nước ngay giữa giao lộ Q–R. Chữ P, Q, R là tên ô trên sơ đồ, bản nghe chỉ mô tả đường đi. Sau khi nghe, thử đi lại bằng ngón tay mà không đọc lời thoại."
+        ],
+        [
+          "Phân biệt đi qua, đi đến và rẽ",
+          "Go past the stage yêu cầu vượt qua sân khấu, còn go up to the stage chỉ đi tới đó. Take the second turning on your left đếm riêng nhánh bên trái. Once you’ve turned, phía tay trái phụ thuộc hướng nhìn mới. Nếu vừa từ hướng bắc rẽ trái về tây, bên trái lúc này là phía nam. Ghi một mũi tên thay vì cố dịch cả câu khi đang nghe."
+        ],
+        [
+          "Xác định thông tin còn hiệu lực",
+          "We were going to put it near the lake giới thiệu dự định cũ. We’ve ended up moving it indoors mới là kết quả. Đừng mặc định địa điểm cuối cùng được nhắc luôn đúng vì người nói có thể quay lại kể chuyện cũ. Sau lượt đầu, chép khoảng 45 giây, khoanh động từ chỉ dự định hoặc quyết định và kiểm tra từng mốc theo chức năng."
+        ]
+      ],
+      "vocab": [
+        [
+          "go past",
+          "đi qua và tiếp tục tiến",
+          "Please go past the ticket office and keep walking.",
+          "Past chỉ hướng đi vượt qua. Passed là quá khứ của động từ pass."
+        ],
+        [
+          "on your left",
+          "ở bên trái theo hướng bạn đi",
+          "The first aid tent is on your left.",
+          "Hướng thay đổi theo người đi, khác với west trên bản đồ cố định."
+        ],
+        [
+          "opposite the entrance",
+          "đối diện lối vào",
+          "The clock stands opposite the entrance.",
+          "Opposite có thể đứng trực tiếp trước danh từ chỉ mốc."
+        ],
+        [
+          "double back",
+          "quay ngược lại theo đường vừa đi",
+          "If you reach the jetty, double back to the steps.",
+          "Khác với đi vòng theo một đường khác."
+        ],
+        [
+          "make way for",
+          "nhường chỗ cho",
+          "The stalls will move to make way for a parade.",
+          "Có thể nói về việc dời một khu vực để lấy chỗ cho hoạt động khác."
+        ],
+        [
+          "end up",
+          "rốt cuộc lại ở một nơi hoặc làm việc gì",
+          "Without clear signs, visitors end up walking in circles.",
+          "Theo sau có thể là động từ đuôi ing hoặc cụm giới từ chỉ nơi chốn."
+        ]
+      ],
+      "reading": [
+        "Thẻ ra vào dành cho người biểu diễn",
+        "A performer’s wristband gives access to the backstage area from noon until an hour after the final act. It does not entitle the holder to bring a guest backstage. Anyone delivering bulky equipment may use the service gate before eleven in the morning, provided their vehicle registration number has been submitted a day in advance. After eleven, staff close this gate to make way for the children’s parade. A trolley service then operates from the main entrance until noon. Performers whose instruments cannot be carried by trolley should contact the site manager beforehand. The access desk can print a replacement for a damaged wristband, but only if the original is handed in. Lost bands must be reported directly to the manager."
+      ],
+      "listening": [
+        "Loa hướng dẫn từ cổng nam, dùng sơ đồ đã vẽ ở mục đầu",
+        "You’re at the south gate now, looking straight up the main path towards the lake. For the instrument store, walk past the first turning on your left. That used to take you to the store, but we needed that space for the puppet theatre. Carry on to the fountain and turn left there. The store is at the end of that path. Now, for anyone heading to the rehearsal tent, start again at the south gate. Walk as far as the fountain, then take the path directly opposite the one to the store. The tent is at the far end, just short of the fence."
+      ],
+      "guide": [],
+      "order": [
+        "Start at the south gate and head towards the lake.",
+        "Before you reach the fountain, you’ll see a path on the left.",
+        "Ignore that path and turn left at the fountain itself.",
+        "The store is at the far end of the path you’ve just taken.",
+        "Start xác định hướng nhìn. Before you reach báo nhánh đầu, that path được lệnh bỏ qua. The path you’ve just taken chỉ nhánh thực sự rẽ vào ở đài phun nước, vì thế câu cuối mới xác định được đích."
+      ],
+      "questions": [
+        [
+          "R",
+          "A registered driver arrives with bulky equipment at 11.20 am. Which routine service is still available before noon?",
+          "A trolley from the main entrance",
+          "Vehicle access through the service gate",
+          "Backstage access on a performer’s band",
+          "Xe đẩy hoạt động từ khi cổng dịch vụ đóng lúc 11 giờ đến trưa.",
+          "Dù đã đăng ký, xe chỉ được vào cổng dịch vụ trước 11 giờ.",
+          "Wristband cho vào hậu trường từ noon, muộn hơn lúc người này đến."
+        ],
+        [
+          "R",
+          "What must a performer give the access desk to obtain a replacement there?",
+          "The damaged band",
+          "A vehicle registration number",
+          "A report of a lost band",
+          "Only if the original is handed in yêu cầu giao lại vòng hỏng để đổi tại quầy.",
+          "Biển số xe dùng cho việc qua cổng dịch vụ, không dùng để đổi vòng.",
+          "Mất vòng cần báo trực tiếp cho quản lý. Không có vòng cũ để đổi tại quầy."
+        ],
+        [
+          "L",
+          "Map labelling. P là cuối nhánh trái thứ nhất từ cổng nam, Q là cuối nhánh trái ở đài phun nước, R là cuối nhánh phải đối diện Q. Instrument store ở ô nào?",
+          "Q",
+          "P",
+          "R",
+          "Walk past the first turning rồi turn left tại fountain dẫn đến Q, cuối nhánh trái thứ hai.",
+          "P từng là đường tới kho. Used to và puppet theatre báo công dụng đã đổi.",
+          "R nằm phía đối diện nhánh trái. Đó là đường đến lều tập."
+        ],
+        [
+          "L",
+          "Rehearsal tent ở đâu nếu đi lại từ cổng nam, hướng bắc rồi rẽ tại đài phun nước?",
+          "East of the fountain, near the fence",
+          "West of the fountain, beyond the store",
+          "South of the fountain, by the first turn",
+          "Directly opposite đường tới kho bên trái là phía phải khi nhìn bắc, tức phía đông. Just short of the fence là ngay trước hàng rào.",
+          "Hướng tây đi tới kho. Lều ở nhánh đối diện chứ không ở quá kho.",
+          "Nhánh đầu nằm trước đài phun nước và nay dành cho rạp múa rối."
+        ],
+        [
+          "V",
+          "You’ve walked too far. To retrace the same route, you need to ___.",
+          "double back",
+          "make way",
+          "go past",
+          "Double back diễn đạt quay ngược theo chính đường vừa đi, đúng với retrace.",
+          "Make way là tránh sang bên để nhường lối.",
+          "Go past yêu cầu đi qua một mốc, không mang nghĩa đi ngược lại."
+        ],
+        [
+          "G",
+          "Chọn cách diễn đạt kết quả ngoài dự tính. We meant to sit near the stage but ended up ___ behind a pillar.",
+          "standing",
+          "to stand",
+          "stood",
+          "End up thường đi với dạng ing chỉ việc rốt cuộc xảy ra.",
+          "To stand thường theo meant trong vế chỉ ý định, không theo ended up ở đây.",
+          "Stood ở dạng quá khứ không thể trực tiếp bổ sung hành động chủ động sau ended up trong câu này."
+        ],
+        [
+          "W",
+          "Hướng dẫn ghi “Take the first right after the gate.” Cách viết nào giữ đúng quan hệ không gian?",
+          "Pass the gate, then turn right at the first opportunity.",
+          "Take the right turn immediately before the gate.",
+          "Go through the gate and pass the first road on your right.",
+          "Pass the gate xác nhận qua cổng trước, còn first opportunity giữ thứ tự nhánh rẽ.",
+          "Before đảo mốc từ sau cổng thành trước cổng.",
+          "Pass the first road yêu cầu bỏ qua đúng chỗ cần rẽ."
+        ],
+        [
+          "W",
+          "Quy định cho vào xe tới trước 11 giờ nếu đã đăng ký từ hôm trước. Chọn thông báo đủ hai ràng buộc.",
+          "Register the day before and arrive before eleven.",
+          "Register on arrival before eleven to gain entry.",
+          "Register a day ahead to use the gate throughout the day.",
+          "The day before và before eleven giữ riêng hạn đăng ký và hạn tới cổng.",
+          "On arrival cho đăng ký cùng ngày, thiếu thời gian báo trước.",
+          "Throughout the day xóa giờ đóng cổng dù giữ điều kiện đăng ký."
+        ],
+        [
+          "S",
+          "Đang hướng mặt về phía bắc, bạn muốn chỉ đường tới một quầy ở phía tây ngay khi đến đài phun nước. Câu nào chính xác?",
+          "Turn left at the fountain.",
+          "Turn right just before the fountain.",
+          "Go straight past the fountain.",
+          "Khi nhìn về bắc, tây ở bên trái. At giữ mốc rẽ ngay tại đài.",
+          "Right dẫn sang đông và before còn chuyển điểm rẽ sớm hơn.",
+          "Straight past tiếp tục về bắc, không đổi sang tây."
+        ],
+        [
+          "S",
+          "Bạn nói nhầm “the first left” và muốn người nghe rẽ trái lần thứ hai. Cách sửa nào dễ làm theo nhất?",
+          "Sorry, go past that one. Take the next left.",
+          "Sorry, take that one, then look for a second left.",
+          "Sorry, there are quite a few left turns around here.",
+          "Go past that one hủy lệnh đầu. The next left đưa ra thao tác thay thế.",
+          "Take that one vẫn khiến người nghe rẽ vào nhánh sai đầu tiên.",
+          "Câu mô tả nhiều đường rẽ nhưng không sửa hướng dẫn cụ thể."
+        ]
+      ],
+      "write": [
+        "Viết thông báo 85–105 từ bằng tiếng Anh cho người biểu diễn chở nhạc cụ. Dựa vào bài đọc để nêu điều kiện dùng cổng, cách vận chuyển thay thế, ngoại lệ cho đồ quá khổ và thời điểm bắt đầu vào hậu trường.",
+        "If you plan to bring bulky instruments by vehicle, send us your registration number a day before you arrive. You can use the service gate before 11 am. We then close it for the children’s parade. From that point until noon, staff at the main entrance can help you move your equipment by trolley. If your instrument is too large for a trolley, please contact the site manager in advance to discuss arrangements. Your performer’s wristband gives you access to the backstage area from noon.",
+        "From that point dùng lại mốc đóng cổng mà không lặp số. If your instrument is too large chuyển ngoại lệ thành hành động liên hệ. Câu cuối tách quyền vào hậu trường khỏi việc giao nhạc cụ.",
+        "Giữ đúng hai hạn liên quan xe",
+        "Nêu quãng thời gian có xe đẩy và ngoại lệ",
+        "Phân biệt giờ vào hậu trường trong 85–105 từ"
+      ],
+      "speak": [
+        "Bài kể lại trước khi luyện Part 2. Không nhìn sơ đồ, hướng dẫn một người bạn từ cổng nam đến kho nhạc cụ rồi chỉ lại từ cổng tới lều tập. Nói 35–50 giây và cảnh báo về lối cũ.",
+        "Stand at the south gate with the lake in front of you. You’ll see a turning on the left quite soon. Don’t take it, even if you remember going that way last year. Keep going until you get to the fountain and take the left there. The store’s at the end. For the rehearsal tent, imagine you’re back at the gate. Follow the same path to the fountain, but this time turn right and stop just before the fence.",
+        "Stand đặt lại góc nhìn. Don’t take it sửa thói quen đi lối cũ. Nhấn back at the gate trước lượt hai, rồi đối chiếu left và right. Thử nhờ người nghe vẽ lại để kiểm tra độ rõ.",
+        "Cảnh báo bỏ nhánh đầu",
+        "Đặt lại điểm xuất phát ở lượt hai",
+        "Tách rõ trái, phải và điểm dừng"
+      ],
+      "links": {
+        "R": [
+          [
+            "It does not entitle the holder to bring a guest backstage",
+            "Giới hạn quyền của người đeo vòng",
+            "",
+            "Người biểu diễn được vào hậu trường nhưng quyền đó không áp dụng cho khách đi cùng."
+          ],
+          [
+            "provided their vehicle registration number has been submitted a day in advance",
+            "Điều kiện để xe qua cổng dịch vụ",
+            "",
+            "Từ provided báo hiệu điều kiện bắt buộc. Ngoài việc đến trước 11 giờ, người giao đồ còn phải báo biển số trước một ngày."
+          ],
+          [
+            "but only if the original is handed in",
+            "Điều kiện đổi vòng bị hỏng",
+            "",
+            "Bàn hỗ trợ cần nhận lại vòng cũ mới in vòng thay thế. Người làm mất vòng phải báo quản lý."
+          ]
+        ],
+        "L": [
+          [
+            "walk past the first turning on your left",
+            "Đi qua lối rẽ cũ",
+            "",
+            "Từ past yêu cầu đi tiếp. Lối bên trái đầu tiên từng dẫn tới kho nhưng nay dành cho nhà hát múa rối."
+          ],
+          [
+            "Carry on to the fountain and turn left there",
+            "Chỗ rẽ mới để đến kho nhạc cụ",
+            "",
+            "Từ there chỉ đài phun nước. Đây mới là mốc để rẽ trái tìm kho."
+          ],
+          [
+            "take the path directly opposite the one to the store",
+            "Chọn đường đến lều tập",
+            "",
+            "Ở đài phun nước, lấy đường vào kho làm mốc rồi chọn nhánh đối diện để đi tới lều."
+          ]
+        ],
+        "W": [
+          [
+            "send us your registration number a day before you arrive",
+            "Việc cần làm trước ngày đến",
+            "",
+            "Động từ send nêu việc phải làm, còn a day before cho biết hạn gửi biển số xe."
+          ],
+          [
+            "From that point until noon",
+            "Khoảng thời gian có xe đẩy",
+            "",
+            "Cụm that point nối với lúc đóng cổng dịch vụ sau 11 giờ. Người đọc cần ghép hai câu để biết giờ bắt đầu."
+          ],
+          [
+            "If your instrument is too large for a trolley",
+            "Trường hợp cần sắp xếp riêng",
+            "",
+            "Kích thước nhạc cụ quyết định khi nào người biểu diễn phải liên hệ trước với quản lý."
+          ]
+        ],
+        "S": [
+          [
+            "even if you remember going that way last year",
+            "Cảnh báo người quen đường cũ",
+            "",
+            "Người nói đoán trước người nghe có thể rẽ theo trí nhớ năm ngoái nên nhấn mạnh vẫn phải đi qua lối đó."
+          ],
+          [
+            "imagine you’re back at the gate",
+            "Đặt lại điểm xuất phát",
+            "",
+            "Trước khi chỉ đường tới lều, người nói đưa người nghe trở về cổng trong hình dung để tránh đi tiếp từ kho."
+          ],
+          [
+            "but this time turn right",
+            "Phân biệt hai tuyến tại cùng một mốc",
+            "",
+            "Cả hai đường cùng tới đài phun nước. Cụm this time báo hiệu đổi hướng từ trái sang phải ở lượt chỉ đường thứ hai."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "chapter": 4,
+      "id": "EN-08",
+      "title": "Âm thanh trong nhà hát",
+      "objective": "Ghi đúng danh từ số nhiều và ý sửa trong bài giảng, phân biệt hai đại lượng gần nghĩa và tóm tắt bằng lời không cần bản chép.",
+      "refs": [
+        "ENY0705",
+        "EN0642",
+        "EN0667"
+      ],
+      "teach": [
+        [
+          "Đoán loại từ nhưng để ngỏ nội dung",
+          "Trong The team covered the floor with two ___, sau two cần danh từ đếm được số nhiều. Nếu nghe two thick rugs và đề ghi ONE WORD ONLY, rugs vừa đủ nghĩa vừa đúng giới hạn. Khi đề yêu cầu dùng từ trong bản ghi, giữ nguyên dạng phù hợp đã nghe. Hãy tự ghi từ trước khi xem các lựa chọn vì bài chọn đáp án chỉ mô phỏng một phần kỹ năng điền."
+        ],
+        [
+          "Ghi chú một lượt theo mục đích đo",
+          "Kẻ ba cột cho vật được thay đổi, đại lượng ghi nhận và giới hạn của phép đo. Trong We had planned to measure volume, but settled on clarity, gạch volume ở cột kết quả rồi ghi clarity. Đừng xóa mọi chi tiết đứng trước but. Có thể chúng vẫn đúng với một thử nghiệm khác. Ở lượt chữa, chép 45 giây rồi đánh dấu nơi ý chính đổi hướng."
+        ],
+        [
+          "Đảo ngữ sau cụm hạn định",
+          "Only after the seats were filled did the echo disappear nghĩa là chỉ sau khi các ghế có người ngồi thì tiếng vang mới mất. Giữ trật tự thường trong mệnh đề nối với after. Đảo trợ động từ ở mệnh đề chính và đưa disappear về nguyên mẫu. Khi nói, The echo only disappeared once people sat down cũng diễn tả đúng ý với ít rủi ro hơn."
+        ]
+      ],
+      "vocab": [
+        [
+          "die away",
+          "nhỏ dần rồi mất hẳn",
+          "Listen to the last note die away.",
+          "Thường mô tả âm thanh giảm dần sau khi nguồn đã ngừng phát."
+        ],
+        [
+          "make out",
+          "nghe ra hoặc nhận ra dù không rõ",
+          "I could barely make out the final word.",
+          "Nêu khó khăn khi nhận diện nội dung, kể cả khi âm lượng đủ lớn."
+        ],
+        [
+          "settle on",
+          "quyết định chọn sau khi cân nhắc",
+          "We may settle on a shorter test.",
+          "Theo sau là phương án cuối, phân biệt với phương án còn đang được tính đến."
+        ],
+        [
+          "in its own right",
+          "xét riêng thì tự nó cũng đáng kể",
+          "The old hall is a landmark in its own right.",
+          "Its thay đổi theo chủ thể, chẳng hạn in their own right với danh từ số nhiều."
+        ],
+        [
+          "under identical conditions",
+          "trong các điều kiện như nhau",
+          "Both microphones were tested under identical conditions.",
+          "Chỉ dùng identical khi các điều kiện liên quan thực sự giống nhau."
+        ],
+        [
+          "at the expense of",
+          "đánh đổi bằng sự suy giảm ở mặt khác",
+          "Extra volume can come at the expense of clarity.",
+          "Đại lượng chịu thiệt đứng sau of."
+        ]
+      ],
+      "reading": [
+        "Hai cách đánh giá âm học của cùng một phòng",
+        "A room in which speech sounds loud need not be one in which every syllable is easy to make out. Reflections arriving soon after a speaker’s voice can reinforce it. Much later reflections, however, may overlap with subsequent sounds, obscuring the very distinctions a listener needs to recognise a word. To assess a school hall, one engineer measured how long a sound took to die away after a loudspeaker was switched off. Another asked pupils to write down unfamiliar sentences read aloud from the stage. The first test could be repeated without recruiting any listeners. The second captured how much the pupils actually understood, although a spelling error might be mistaken for a failure to hear. The school retained both measures and asked pupils to repeat doubtful words aloud before marking them wrong."
+      ],
+      "listening": [
+        "Trích bài giảng về phép thử ở nhà hát nhỏ",
+        "For the pilot, we’d intended to compare the front row with the gallery. We abandoned that idea once we discovered the gallery was shut for repairs. Instead, we took readings at the two ends of a single row near the back. The stage curtains stayed open throughout. What we changed was the material along the side walls. On the first evening the stone was exposed. On the second we hung blankets over it. I almost said carpets, which is what the original plan specified. Now, if you’re filling in the results table, the relevant figure is the number of words correctly repeated. We recorded how long each listener took as well, but that was purely to help us plan the length of future sessions."
+      ],
+      "guide": [],
+      "order": [
+        "We first played a recording in the empty hall.",
+        "The last few words were hard to make out.",
+        "Only after we covered the walls did those words become clear.",
+        "That improvement prompted us to repeat the test with a live speaker.",
+        "The last few words cần một bản ghi đã phát. Those words nối trực tiếp với phần nghe không rõ. That improvement tóm sự thay đổi sau khi che tường và giải thích vì sao đổi sang người nói thật."
+      ],
+      "questions": [
+        [
+          "R",
+          "Match the sentence ending. Asking pupils to speak before rejecting a written answer helped the school…",
+          "distinguish mishearing from misspelling.",
+          "remove late reflections from the hall.",
+          "avoid relying on listeners altogether.",
+          "Đọc lại thành tiếng giúp phân biệt nghe sai với nghe đúng nhưng viết sai chính tả.",
+          "Thay cách chấm không làm thay đổi phản xạ âm trong căn phòng.",
+          "Đây vẫn là phép thử cần học sinh tham gia. Chỉ phép đo âm tắt dần làm được khi không có người nghe."
+        ],
+        [
+          "R",
+          "What distinction does the opening of the passage draw?",
+          "Audibility can coexist with poor word recognition.",
+          "Louder speech always produces earlier reflections.",
+          "Late reflections make individual sounds more distinct.",
+          "Lời nói có thể lớn nhưng các âm tiết khó nhận ra do phần vang muộn chồng lên âm sau.",
+          "Văn bản bàn tác dụng của thời điểm âm phản xạ đến, chưa nói tăng âm lượng sẽ làm nó đến sớm.",
+          "Obscuring the very distinctions mô tả âm phản xạ muộn làm mờ khác biệt, ngược với more distinct."
+        ],
+        [
+          "L",
+          "Note completion. On the second evening, the stone was covered with ___. ONE WORD ONLY.",
+          "blankets",
+          "carpets",
+          "curtains",
+          "We hung blankets over it là thao tác thực hiện. Giữ đuôi s của danh từ số nhiều.",
+          "I almost said carpets chỉ vật trong kế hoạch ban đầu, không phải vật đã treo.",
+          "Curtains là rèm sân khấu, vẫn mở trong cả hai lần đo."
+        ],
+        [
+          "L",
+          "Which entry belongs in the results table as the measure of performance?",
+          "Count of accurately repeated words",
+          "Time required to finish each session",
+          "Difference between gallery and front row",
+          "Number of words correctly repeated chính là biến kết quả. Accurately diễn đạt lại correctly.",
+          "Thời gian có ghi để lên kế hoạch cho đợt sau, không dùng đánh giá kết quả nghe.",
+          "So sánh với gallery bị hủy vì khu ghế này đóng cửa. Hai vị trí thực tế ở hai đầu cùng một hàng."
+        ],
+        [
+          "V",
+          "“We considered three layouts before finally choosing one.” Which phrase can replace finally choosing?",
+          "settling on",
+          "making out",
+          "dying away",
+          "Settling on là đi đến lựa chọn sau quá trình cân nhắc đúng như considered three layouts.",
+          "Making out liên quan nhận ra thứ khó thấy hoặc nghe, không phải chốt phương án.",
+          "Dying away mô tả âm thanh mất dần và không nhận tân ngữ one trong câu này."
+        ],
+        [
+          "G",
+          "Hoàn tất câu có đảo ngữ. Only after the audience left ___ the fault.",
+          "did we notice",
+          "we noticed",
+          "did we noticed",
+          "Only after đứng đầu khiến trợ động từ did ra trước we. Notice trở về nguyên mẫu.",
+          "We noticed là trật tự thường, thiếu đảo trợ động từ ở mệnh đề chính.",
+          "Did đã mang dấu quá khứ nên noticed bị đánh dấu quá khứ hai lần."
+        ],
+        [
+          "W",
+          "Ghi chú “Times logged for scheduling only.” Câu nào phù hợp với báo cáo phương pháp?",
+          "Timing informed the planning of later sessions.",
+          "Response speed determined each listener’s score.",
+          "Since time was irrelevant, no timings were taken.",
+          "Informed the planning giữ đúng công dụng của số liệu thời gian.",
+          "Determined the score biến thông tin hậu cần thành tiêu chí đánh giá.",
+          "Logged nói rõ đã ghi lại, trái với no timings were taken."
+        ],
+        [
+          "W",
+          "Đề nghị đối chiếu hai phép đo ở trường. Câu nào nêu khác biệt thật sự về cách thực hiện?",
+          "Only the sentence test required pupils to respond.",
+          "Both tests depended on the pupils’ spelling skills.",
+          "Neither test could proceed without an audience.",
+          "Bài nghe câu cần học sinh viết hoặc nhắc lại, còn phép đo âm tắt không cần người nghe.",
+          "Lỗi chính tả chỉ có thể ảnh hưởng câu trả lời viết, không ảnh hưởng thiết bị đo.",
+          "Phép đo đầu thực hiện được khi không có khán giả, nên neither sai."
+        ],
+        [
+          "S",
+          "Bạn muốn giải thích “late reflections” cho người không chuyên. Câu nào đúng và dễ hình dung?",
+          "It’s like hearing part of one word over the next.",
+          "It’s what happens when someone starts speaking too late.",
+          "It’s the pause an actor takes before the final line.",
+          "Hình ảnh hai từ chồng lên nhau bám đúng overlap with subsequent sounds.",
+          "Late chỉ lúc âm dội đến, không phải lúc người nói bắt đầu muộn.",
+          "Khoảng nghỉ của diễn viên là lựa chọn nhịp nói, khác với âm phản xạ trong phòng."
+        ],
+        [
+          "S",
+          "Bạn lỡ nói sai vật liệu che tường trong phần tóm tắt. Chọn cách sửa cho khớp bài nghe.",
+          "Carpets, sorry, blankets. Carpets were only proposed.",
+          "Blankets, or rather carpets. We used the latter.",
+          "We used both blankets and carpets on the second night.",
+          "Sau sorry là blankets, rồi câu tiếp theo giải thích vì sao lỡ nhắc carpets.",
+          "The latter chỉ carpets ở vị trí sau, đảo vật liệu thực dùng và dự kiến.",
+          "Bản ghi chỉ xác nhận dùng chăn. Đưa cả hai vật liệu vào đêm thứ hai là sai."
+        ]
+      ],
+      "write": [
+        "Dựa vào bài nghe, viết ghi chú phương pháp 90–115 từ cho trợ lý nghiên cứu. Báo thay đổi vị trí đo, điều kiện giữ nguyên, vật liệu ở hai buổi và cách dùng hai loại số liệu. Không tự thêm kết quả.",
+        "The planned comparison between the front row and the gallery was dropped because repairs had made the gallery inaccessible. Measurements were taken at opposite ends of one row near the back instead. The stage curtains remained open on both evenings. The stone side walls were left bare during the first session and covered with blankets during the second. For the results table, the team counted the words that each listener repeated correctly. Although the researchers also timed the participants, they used these records solely to estimate how long to allow for future sessions.",
+        "Was dropped và instead phân biệt thiết kế cũ với thiết kế thực hiện. Bare và covered tạo cặp đối chiếu vật liệu. Although tách mục đích ghi thời gian khỏi số từ đúng. Không có nhận định buổi nào tốt hơn vì chưa có kết quả.",
+        "Nêu vị trí thay thế và rèm giữ mở",
+        "Phân biệt đúng tường trần và chăn",
+        "Tách hai cách dùng số liệu trong 90–115 từ"
+      ],
+      "speak": [
+        "Luyện tóm tắt để chuyển sang Part 3. Không nhìn chữ, nói 45–60 giây cho một bạn học. Why might a loud theatre still be difficult to listen in, and how could you test that?",
+        "You can hear a voice quite clearly in terms of volume and still miss half the words. Imagine someone reading out a list of names. If the end of one name bounces back off the wall just as the next name starts, the two can run together. I’d try playing the same recording from the stage and asking people in different seats to repeat what they heard. I’d also measure how long the sound hangs around in the room. That way, I’d have a measure of the room itself as well as an idea of what people could actually follow.",
+        "Bounces back và run together biến khái niệm âm học thành lời thường dùng. Ngắt sau names và nhấn next name để làm rõ sự chồng lấn. Câu cuối đối chiếu phép đo phòng và trải nghiệm người nghe.",
+        "Tách độ lớn khỏi độ rõ",
+        "Dùng ví dụ âm trước chồng âm sau",
+        "Nêu một phép đo phòng và một việc người nghe thực hiện"
+      ],
+      "links": {
+        "R": [
+          [
+            "Reflections arriving soon after a speaker’s voice can reinforce it",
+            "Tiếng phản xạ sớm giúp nghe rõ tiếng gốc",
+            "",
+            "Đại từ it chỉ giọng người nói. Âm dội về đủ sớm có thể làm giọng ấy mạnh hơn."
+          ],
+          [
+            "may overlap with subsequent sounds",
+            "Tiếng dội muộn làm lẫn âm",
+            "",
+            "Âm của tiếng trước chồng lên tiếng sau khiến người nghe khó phân biệt các âm cần để nhận ra từ."
+          ],
+          [
+            "a spelling error might be mistaken for a failure to hear",
+            "Nguy cơ diễn giải sai kết quả chép lời",
+            "",
+            "Học sinh có thể nghe đúng nhưng viết sai. Vì thế trường cho các em nhắc lại bằng miệng trước khi đánh dấu sai."
+          ]
+        ],
+        "L": [
+          [
+            "the two ends of a single row near the back",
+            "Vị trí đo sau khi đổi kế hoạch",
+            "",
+            "Cụm a single row cho biết hai điểm đo cùng một hàng ghế. Khu ban công đang sửa nên không thể dùng như dự tính."
+          ],
+          [
+            "On the second we hung blankets over it",
+            "Vật liệu thực tế dùng trong tối thứ hai",
+            "",
+            "Người nói xác nhận đã phủ chăn lên tường đá. Thảm chỉ xuất hiện trong kế hoạch ban đầu."
+          ],
+          [
+            "the number of words correctly repeated",
+            "Số liệu cần điền vào bảng kết quả",
+            "",
+            "Bảng ghi số từ người nghe nhắc lại đúng. Thời gian trả lời chỉ giúp ước lượng độ dài buổi sau."
+          ]
+        ],
+        "W": [
+          [
+            "because repairs had made the gallery inaccessible",
+            "Giải thích vì sao bỏ phép so sánh ban đầu",
+            "",
+            "Mệnh đề sau because nêu trở ngại cụ thể khiến nhóm không thể đo ở khu ban công."
+          ],
+          [
+            "The stage curtains remained open on both evenings",
+            "Yếu tố được giữ ổn định",
+            "",
+            "Động từ remained cùng cụm both evenings cho thấy trạng thái rèm sân khấu giống nhau trong cả hai lần đo."
+          ],
+          [
+            "solely to estimate how long to allow for future sessions",
+            "Giới hạn mục đích của việc bấm giờ",
+            "",
+            "Từ solely thu hẹp công dụng của dữ liệu thời gian vào việc lên lịch cho những buổi tiếp theo."
+          ]
+        ],
+        "S": [
+          [
+            "hear a voice quite clearly in terms of volume and still miss half the words",
+            "Phân biệt độ to với khả năng hiểu lời",
+            "",
+            "Từ still tạo bất ngờ vì giọng đủ lớn mà người nghe vẫn có thể bỏ sót nhiều từ."
+          ],
+          [
+            "Imagine someone reading out a list of names",
+            "Dựng tình huống để giải thích tiếng dội",
+            "",
+            "Danh sách tên giúp người nghe hình dung âm cuối của tên trước có thể dội vào âm đầu của tên sau."
+          ],
+          [
+            "the room itself as well as an idea of what people could actually follow",
+            "Ghép hai góc nhìn khi đánh giá phòng",
+            "",
+            "Một phép đo cho biết âm kéo dài bao lâu, còn việc nhắc lời cho biết người nghe thực sự nắm được gì."
+          ]
+        ]
+      }
+    }
+  ]
+}

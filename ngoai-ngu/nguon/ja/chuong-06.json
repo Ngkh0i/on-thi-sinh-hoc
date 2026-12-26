@@ -1,0 +1,587 @@
+{
+  "stage": {
+    "level": "N1",
+    "title": "Đọc lập luận và nghe quan điểm",
+    "action": "Tìm câu nhượng bộ và kết luận thật sự. Tóm tắt quan điểm người nói mà vẫn giữ mức độ dè dặt.",
+    "goal": "Một bài đọc có dẫn chứng theo câu hỏi và bản tóm tắt 90 giây.",
+    "anchor": [
+      "JA0438",
+      "JA0439",
+      "JA0125",
+      "JA0654",
+      "JA0118"
+    ],
+    "start": 36,
+    "end": 43
+  },
+  "lessons": [
+    {
+      "n": 11,
+      "chapter": 6,
+      "id": "JA-11",
+      "title": "Khoảng lặng trên sân khấu",
+      "objective": "Xác định điều kiện cốt lõi của một nhận định, lần theo hình ảnh lặp lại và tóm tắt quan điểm không làm mất ý nhượng bộ.",
+      "refs": [
+        "JA0438",
+        "JA0442",
+        "JA0660"
+      ],
+      "teach": [
+        [
+          "Tìm điều kiện mà tác giả xem là thiết yếu",
+          "Trong 観客あっての舞台 (かんきゃくあってのぶたい), có khán giả mới có sân khấu đúng nghĩa. Mẫu AあってのB nêu A là nền tảng làm nên B. Thử diễn đạt lại bằng AがあってこそBが成り立つ. Kiểm tra hướng quan hệ trước khi dịch. Sân khấu cần khán giả để thành cuộc diễn, còn câu chưa nói khán giả chỉ tồn tại nhờ sân khấu."
+        ],
+        [
+          "Tách lời thừa nhận khỏi kết luận",
+          "Sau 確かに (たしかに, quả thực), khoanh phần người viết chấp nhận. とはいえ (dẫu vậy) mở lại vấn đề và thường giới hạn điều được phép suy ra. Với わけではない, tìm chính xác nội dung bị bác. 長ければよいというわけではない phủ định công thức cứ dài là tốt. Người viết vẫn có thể ủng hộ một khoảng lặng dài trong cảnh cụ thể."
+        ],
+        [
+          "Đọc một từ theo ngữ cảnh biểu diễn",
+          "間 có thể đọc あいだ trong 二人の間 (ふたりのあいだ, giữa hai người). Trên sân khấu, 間を取る (まをとる) là chủ ý để một nhịp ngừng. Trong đoạn nghị luận, xem từ ấy có đi từ khái niệm đo bằng giây sang quan hệ giữa người nói và người nghe không. Khi tóm tắt, thay ví dụ bằng một câu nêu rõ quan hệ ấy."
+        ]
+      ],
+      "vocab": [
+        [
+          "間合い",
+          "Khoảng cách hoặc nhịp chờ thích hợp giữa hai bên",
+          "相手の息づかいを感じながら、せりふの間合いを変えた。",
+          "Đọc まあい. Trong đối thoại, từ này nhấn cách căn thời điểm theo người kia, khác với 秒数 (びょうすう), số giây."
+        ],
+        [
+          "せりふ",
+          "Lời thoại của nhân vật",
+          "短いせりふに、十年分の思いがこもっている。",
+          "Cũng viết 台詞 (せりふ). Khi bàn về vở kịch, tách lời nhân vật khỏi lời nhận xét của đạo diễn."
+        ],
+        [
+          "余韻",
+          "Dư âm còn lại sau âm thanh hoặc sự việc",
+          "最後の一音の余韻が客席を包んだ。",
+          "Đọc よいん. Có thể nói 余韻に浸る (よいんにひたる) khi còn đắm trong cảm xúc."
+        ],
+        [
+          "一律に",
+          "Một cách đồng loạt, theo cùng một chuẩn",
+          "休止の長さを一律に決めるのは難しい。",
+          "Đọc いちりつに. Hay đi với quyết định áp cho nhiều trường hợp khác nhau."
+        ],
+        [
+          "踏み込む",
+          "Đi sâu vào một vấn đề, bước vào phạm vi mới",
+          "批評は演出の意図にまで踏み込むべきだろうか。",
+          "Đọc ふみこむ. 意図に踏み込む (いとにふみこむ) đi xa hơn việc mô tả những gì quan sát được."
+        ],
+        [
+          "かえって",
+          "Trái với kỳ vọng, rốt cuộc lại",
+          "説明を足すと、かえって緊張感が薄れた。",
+          "Cũng viết 却って (かえって). Kết quả đi ngược điều người thực hiện muốn đạt được."
+        ]
+      ],
+      "reading": [
+        "Ba giây trước câu trả lời",
+        "ある俳優が、別れを告げられたあと、三秒黙ってから「そうか」と答えた。その三秒に胸を打たれたと感想を述べると、俳優は首をかしげた。「昨日はすぐに答えたんです。相手の声が震えていたから、早く返事をしてやりたくてね」。¶確かに、せりふを急げば、観客がその余韻を味わう暇はない。とはいえ、毎晩きっかり三秒待っていたら、あの日の沈黙が再現できるというものでもあるまい。私が心を動かされたのは、答えを待つ相手の様子に応じて、俳優が今まさに言葉を選んでいるように見えたからだ。¶録画から間の長さを測ることには意味がある。だが、そこで得た数字をそのまま次の舞台への指示にしてしまえば、記録しようとしたものを、かえって失いかねない。相手あっての間なのである。"
+      ],
+      "listening": [
+        "Đạo diễn nhắn nhóm diễn viên sau buổi tập",
+        "きのうの通し稽古、最後の場面だけ、もう一度やりたいんです。手紙を読み終えたところで照明を落とすと、確かに終わりは分かりやすい。けれど、客席の人はまだ、手紙を受け取った娘さんの顔を見ているんじゃないでしょうか。だからといって、暗くするのを一律に五秒遅らせるのもちょっとね。きょうは娘さんが手紙をたたんで、顔を上げますよね。その動きを合図にしてみましょう。二度やってみて、客席からどう見えるか、私が確かめます。"
+      ],
+      "guide": [
+        "ある はいゆうが、 わかれを つげられたあと、 さんびょう だまってから 「 そうか」 と こたえた。 その さんびょうに むねを うたれたと かんそうを のべると、 はいゆうは くびを かしげた。 「 きのうは すぐに こたえたんです。 あいての こえが ふるえていたから、 はやく へんじを してやりたくてね」。 ¶ たしかに、 せりふを いそげば、 かんきゃくが その よいんを あじわう いとまは ない。 とは いえ、 まいばん きっかり さんびょう まっていたら、 あのひの ちんもくが さいげん できると いうものでもあるまい。 わたしが こころを うごかされたのは、 こたえを まつ あいての ようすに おうじて、 はいゆうが いま まさに ことばを えらんでいるように みえた からだ。 ¶ ろくがから あいだの ながさを はかることには いみが ある。 だが、 そこで えた すうじを そのまま つぎの ぶたいへの しじにしてしまえば、 きろくしようとしたものを、 かえって うしないかねない。 あいて あっての あいだなのである。",
+        "きのうの とおしけいこ、 さいごの ばめんだけ、 もういちど やりたいんです。 てがみを よみおえたところで しょうめいを おとすと、 たしかに おわりは わかりやすい。 けれど、 きゃくせきの ひとは まだ、 てがみを うけとった むすめさんの かおを みているんじゃないでしょうか。 だからといって、 くらくするのを いちりつに ごびょう おくらせるのも ちょっとね。 きょうは むすめさんが てがみを たたんで、 かおを あげますよね。 その うごきを あいずにしてみましょう。 にど やってみて、 きゃくせきから どう みえるか、 わたしが たしかめます。"
+      ],
+      "order": [
+        "録画を繰り返し見て、返事の前に三秒の間があったと知った。",
+        "そこで、その三秒を次の稽古でも守るよう俳優に頼んだ。",
+        "ところが、同じ長さを守ったはずの沈黙が、今度は妙に長く感じられた。",
+        "この違和感がきっかけで、秒数より相手の表情に目を向けるようになった。",
+        "その三秒 nhắc lại số đo vừa phát hiện. 同じ長さを守ったはず cần có yêu cầu tuân thủ số đo đó. 妙に長く là cảm giác bất thường được gom vào この違和感 trước khi thay đổi cách quan sát."
+      ],
+      "questions": [
+        [
+          "R",
+          "Tại sao tác giả đưa chuyện diễn viên đã đáp ngay trong buổi diễn khác vào đầu bài?",
+          "Cho thấy đổi nhịp có thể xuất phát từ sự chú ý đến bạn diễn",
+          "Chứng minh trí nhớ về ba giây của tác giả đã sai",
+          "Giải thích vì sao khán giả hôm đó không theo kịp lời thoại",
+          "Giọng bạn diễn run khiến diễn viên muốn trả lời sớm. Đó là một trường hợp cụ thể của 相手の様子に応じて ở đoạn sau.",
+          "昨日は chỉ một đêm khác. Hai thời lượng khác nhau có thể đều chính xác.",
+          "Diễn viên nói đến 相手の声, giọng bạn diễn. Không có lời phàn nàn của khán giả về đêm trước."
+        ],
+        [
+          "R",
+          "Ở câu 記録しようとしたものを、かえって失いかねない, điều có nguy cơ mất đi là gì?",
+          "Cảm giác lời đáp nảy sinh ngay trong tương tác",
+          "Khả năng đo số giây im lặng từ bản ghi",
+          "Nội dung chính xác của câu thoại そうか",
+          "今まさに言葉を選んでいるように見えた lý giải điều làm tác giả xúc động. Áp số giây cứng nhắc có thể làm mất vẻ sống động đó.",
+          "Tác giả vẫn khẳng định việc đo có ý nghĩa và con số đã được thu thập.",
+          "Câu thoại có thể giữ nguyên từng chữ trong khi nhịp đối đáp đã khác. Trọng tâm là 間."
+        ],
+        [
+          "L",
+          "Đạo diễn thừa nhận ưu điểm nào của cách hạ đèn cũ?",
+          "Khán giả dễ nhận ra cảnh kết thúc",
+          "Khuôn mặt người con gái rõ hơn",
+          "Thời lượng vở diễn luôn bằng nhau",
+          "確かに終わりは分かりやすい thừa nhận mốc kết thúc dễ hiểu trước khi nêu hạn chế.",
+          "Đạo diễn lo người xem vẫn đang nhìn gương mặt cô gái khi đèn tắt, nên mới muốn thử cách khác.",
+          "Không có nhận xét về thời lượng toàn vở. Năm giây chỉ là phương án bị gạt đi."
+        ],
+        [
+          "L",
+          "Tín hiệu hạ đèn nào được đề nghị cho buổi tập này?",
+          "Cô gái gấp thư rồi ngẩng mặt",
+          "Đọc xong thư thì tắt đèn ngay",
+          "Đủ năm giây tính từ cuối thư",
+          "その動き quay lại chuỗi 手紙をたたんで、顔を上げます, lấy chuyển động làm tín hiệu.",
+          "Đó là cách dàn dựng đã dùng, được nhắc để phân tích ưu và nhược điểm.",
+          "一律に五秒…もちょっとね là lời ngần ngại bác cách đặt khoảng chờ cố định."
+        ],
+        [
+          "V",
+          "Trong lời phê bình “mọi cảnh đều bị buộc ngừng hai giây”, trạng từ nào nêu đúng tính áp dụng đồng loạt?",
+          "一律に",
+          "かえって",
+          "今まさに",
+          "一律に nhấn cùng một chuẩn được áp bất kể đặc điểm từng cảnh.",
+          "かえって biểu thị kết quả ngược mong đợi, chưa nói quy tắc được áp cho bao nhiêu cảnh.",
+          "今まさに là đúng vào khoảnh khắc này, nhấn tính tức thời."
+        ],
+        [
+          "G",
+          "Cách nào diễn đạt gần nhất 相手あっての間だ?",
+          "相手がいてこそ間が生きる。",
+          "間があってこそ相手が存在する。",
+          "相手がいなくても間は同じだ。",
+          "いてこそ giữ đối phương là điều kiện để nhịp ngừng có sức sống.",
+          "Mệnh đề đảo vai điều kiện và kết quả, biến nhịp ngừng thành nguồn gốc của đối phương.",
+          "いなくても gỡ bỏ chính điều kiện mà あっての nhấn mạnh."
+        ],
+        [
+          "W",
+          "Chọn câu tóm tắt bảo toàn cả lời thừa nhận lẫn giới hạn tác giả đặt ra.",
+          "秒数の記録は有用だが、演技の規則にするには慎重さが要る。",
+          "演技は数値化できないため、録画を検討する意味はない。",
+          "録画を根拠にすれば、同じ感動を毎晩再現できる。",
+          "有用だが ghi nhận giá trị đo đạc. 慎重さが要る giữ thái độ dè dặt về biến số đo thành quy tắc.",
+          "意味はない phủ định điều tác giả xác nhận bằng 意味がある.",
+          "再現できる biến khả năng bị tác giả nghi ngờ thành một bảo đảm chắc chắn."
+        ],
+        [
+          "W",
+          "Bạn chỉ quan sát diễn xuất, chưa phỏng vấn về suy nghĩ nhân vật. Câu nào đánh dấu đúng phần diễn giải của mình?",
+          "言葉を探しているように見えた。",
+          "言葉を忘れたと本人が認めた。",
+          "台本を忘れたことは明らかだ。",
+          "ように見えた giữ kết luận ở mức ấn tượng của người xem, để ngỏ ý đồ diễn viên.",
+          "本人が認めた bịa thêm một lời thừa nhận từ chính diễn viên.",
+          "明らかだ khẳng định quên kịch bản là sự thật dù cùng khoảng lặng có thể do chủ ý."
+        ],
+        [
+          "S",
+          "Đồng nghiệp nói “Vậy anh muốn bỏ hẳn việc đo thời gian?”. Bạn phản hồi thế nào để sửa đúng hiểu nhầm?",
+          "測ること自体を否定しているわけではありません。",
+          "そうです。測っても無駄だと思います。",
+          "秒数さえ守れば十分だということです。",
+          "自体を否定しているわけではありません tách việc đo khỏi cách sử dụng kết quả đo.",
+          "そうです xác nhận chính cách hiểu quá rộng của đồng nghiệp.",
+          "さえ…ば biến tuân thủ số giây thành điều kiện đủ, trái lập luận."
+        ],
+        [
+          "S",
+          "Bạn điều hành buổi tập. Cách nào trình bày đúng tính thử nghiệm của tín hiệu mới?",
+          "顔を上げたら照明を落とし、客席から確かめましょう。",
+          "今後は必ず五秒後に照明を落としましょう。",
+          "顔を上げる前に暗くすることに決まりました。",
+          "Tín hiệu ngẩng mặt đi trước việc hạ đèn. 確かめましょう giữ bước quan sát để đánh giá.",
+          "今後は必ず ban hành quy tắc dài hạn bằng phương án năm giây đã bị bác.",
+          "前に đảo thứ tự, còn 決まりました trình bày thử nghiệm thành quyết định cố định."
+        ]
+      ],
+      "write": [
+        "Viết đoạn bình luận bằng tiếng Nhật khoảng 130–180 chữ. Dùng ví dụ ba giây, phân biệt ghi nhận với chỉ đạo và kết bằng một đề nghị cho buổi tập mới.",
+        "「そうか」の前の三秒は、ある晩の演技を理解する手がかりになる。とはいえ、翌晩も三秒待てば同じ効果が得られるとは限らない。声の震えを聞けば、すぐに答えるほうが自然なこともあるからだ。次の稽古では、相手役の言い方を変えてみて、返事までの間がどう変わるかを比べたい。",
+        "手がかり (てがかり) hạ số đo xuống vai trò manh mối. とはいえ mở chỗ cho phản ví dụ giọng run. Câu cuối chuyển nguyên tắc thành thao tác thay đổi cách nói của bạn diễn rồi so sánh.",
+        "Nêu tác dụng của số đo cụ thể.",
+        "Dùng một ngoại lệ để giới hạn kết luận.",
+        "Nêu biến thay đổi và điều sẽ quan sát."
+      ],
+      "speak": [
+        "Bạn trình bày với đoàn kịch trong 60–90 giây. Ghép ý bài đọc với chỉ đạo ánh sáng trong bài nghe. Phân biệt hai người phát biểu, nêu nguyên tắc chung và thêm một cách kiểm tra do bạn đề xuất.",
+        "随筆の筆者が注目したのは、返事の前の三秒でした。ただ、同じ俳優が別の日にはすぐ答えたと知って、相手の様子に合わせることの大切さに気づきます。一方、稽古で演出家が問題にしたのは照明です。手紙を読み終えた瞬間に暗くすると、娘の表情を見届けたい観客がいるかもしれません。そこで、娘が顔を上げる動きを合図にしようと提案しました。どちらも、誰の何を待っているのかを考え直す話だと思います。私なら、二通りの場面を別々の人に見てもらって、最後に何が印象に残ったかを尋ねます。",
+        "筆者 và 演出家 giữ ranh giới hai nguồn. 誰の何を待っているのか khái quát điểm chung bằng lời của người nói. 私なら tách thử nghiệm mới khỏi đề nghị gốc của đạo diễn.",
+        "Phân biệt nhịp nói và tín hiệu ánh sáng.",
+        "Nêu được vai trò bạn diễn lẫn khán giả.",
+        "Gắn đề xuất kiểm tra với chính mình."
+      ],
+      "links": {
+        "R": [
+          [
+            "昨日はすぐに答えたんです",
+            "Phản ví dụ cho thời lượng cố định",
+            "",
+            "Đêm trước diễn viên trả lời ngay. Cùng vai diễn vẫn đổi nhịp để đáp lại giọng run của bạn diễn."
+          ],
+          [
+            "録画から間の長さを測ることには意味がある",
+            "Thừa nhận ích lợi của việc đo",
+            "",
+            "意味がある giữ lại giá trị phân tích bản ghi, tạo ranh giới với lời cảnh báo về áp số đo sang buổi khác."
+          ],
+          [
+            "相手あっての間",
+            "Luận điểm về bản chất nhịp ngừng",
+            "",
+            "Trong AあってのB, sự có mặt của A làm nên B. Nhịp chờ có ý nghĩa nhờ tương tác với bạn diễn."
+          ]
+        ],
+        "L": [
+          [
+            "確かに終わりは分かりやすい",
+            "Ghi nhận ưu điểm của cách hạ đèn cũ",
+            "",
+            "確かに mở lời nhượng bộ. Hạ đèn lúc đọc thư xong giúp khán giả nhận ra cảnh đã hết."
+          ],
+          [
+            "一律に五秒遅らせるのもちょっとね",
+            "Ngầm bác cách chờ năm giây đồng loạt",
+            "",
+            "ちょっとね bỏ lửng ở cuối diễn tả dè dặt. 一律に là phần cứng nhắc mà đạo diễn không tán thành."
+          ],
+          [
+            "その動きを合図にしてみましょう",
+            "Thử tín hiệu từ chuyển động diễn viên",
+            "",
+            "その動き quay về lúc cô gái gấp thư và ngẩng mặt. てみましょう cho biết đây là một lần thử."
+          ]
+        ],
+        "W": [
+          [
+            "ある晩の演技を理解する手がかり",
+            "Giới hạn giá trị ba giây vào một buổi",
+            "",
+            "ある晩 thu hẹp phạm vi bằng chứng. 手がかり coi con số là manh mối giúp đọc diễn xuất."
+          ],
+          [
+            "同じ効果が得られるとは限らない",
+            "Bác suy luận tái tạo hiệu quả chắc chắn",
+            "",
+            "とは限らない để ngỏ khả năng buổi khác cần một nhịp đáp khác khi giọng bạn diễn thay đổi."
+          ],
+          [
+            "相手役の言い方を変えてみて",
+            "Chọn yếu tố thay đổi trong buổi thử",
+            "",
+            "Cách nói của diễn viên đối diện là biến được chủ động thay đổi rồi mới so thời gian chờ đáp."
+          ]
+        ],
+        "S": [
+          [
+            "一方、稽古で演出家が問題にしたのは照明です",
+            "Chuyển từ lời tác giả sang đạo diễn",
+            "",
+            "一方 cùng chức danh 演出家 tách nguồn nghe khỏi bài đọc, chuyển đối tượng từ khoảng lặng sang ánh sáng."
+          ],
+          [
+            "誰の何を待っているのか",
+            "Rút câu hỏi chung của hai tình huống",
+            "",
+            "誰の mở ra người cần quan sát, 何を hỏi dấu hiệu cần chờ. Câu hỏi dùng được cho cả lời đáp lẫn lúc hạ đèn."
+          ],
+          [
+            "私なら、二通りの場面を別々の人に",
+            "Tách đề xuất cá nhân khỏi nội dung gốc",
+            "",
+            "私なら báo đây là ý riêng. Người nói dự định chia hai phiên bản cho những khán giả khác nhau."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 12,
+      "chapter": 6,
+      "id": "JA-12",
+      "title": "Ai có quyền sửa lời kể?",
+      "objective": "Đối chiếu hai quan điểm về biên tập ký ức, nhận diện giới hạn đồng thuận và diễn đạt mức can thiệp tối thiểu.",
+      "refs": [
+        "JA0445",
+        "JA0654",
+        "JAY0103"
+      ],
+      "teach": [
+        [
+          "Đọc chéo hai văn bản",
+          "Đầu tiên tìm cùng một quyết định mà cả hai tác giả phải đưa ra. Ở mỗi đoạn, ghi riêng thứ cần giữ, thứ có thể sửa và ai có quyền quyết định. Một tác giả nói nên lưu bản gốc, người kia nêu điều kiện công bố. Hai ý có thể cùng đúng vì 保存 (ほぞん, lưu giữ) và 公開 (こうかい, công bố) là hai hành động khác nhau."
+        ],
+        [
+          "Từ kỳ vọng cao đến mức tối thiểu",
+          "Trong 全文を載せないまでも、削除の理由は示したい (ぜんぶんをのせないまでも、さくじょのりゆうはしめしたい), dù không đăng toàn văn thì ít nhất cũng muốn nêu lý do lược bỏ. Vế phủ định trước までも hạ yêu cầu cao, vế sau giữ một điều vẫn đáng làm. Mẫu này không cấm đăng toàn văn. Để diễn đạt điều kiện bắt buộc, tách rõ bằng 同意なしには公開できない, thiếu đồng ý thì không được công bố."
+        ],
+        [
+          "Tách trích dẫn khỏi diễn giải",
+          "Dấu 「　」 khiến người đọc kỳ vọng đó là lời được trích. Nếu rút ý nhiều câu thành một, bỏ ngoặc rồi dùng …という趣旨の発言があった (đã có phát biểu với đại ý…). Với lời kể tự đính chính như 三年、いや、二年, bản tóm tắt có thể lấy hai năm làm thông tin sau cùng. Trong nghiên cứu quá trình nhớ lại, chính chữ いや cũng có giá trị."
+        ]
+      ],
+      "vocab": [
+        [
+          "聞き書き",
+          "Bản ghi chép được viết lại từ lời kể trực tiếp",
+          "祖父の聞き書きを地域の冊子にまとめた。",
+          "Đọc ききがき. 冊子 (さっし) là tập sách mỏng. Chữ 書き đổi âm đầu trong từ ghép."
+        ],
+        [
+          "言いよどみ",
+          "Sự ngập ngừng, khựng giữa lời",
+          "言いよどみにも耳を傾けた。",
+          "Đọc いいよどみ. Có thể viết 言い淀み. Tùy mục đích, đây có thể là dữ liệu cần giữ."
+        ],
+        [
+          "裏付け",
+          "Căn cứ kiểm chứng, bằng chứng hỗ trợ",
+          "当時の手紙が証言の裏付けになった。",
+          "Đọc うらづけ. 証言 (しょうげん) là lời chứng. Một lá thư có thể hỗ trợ một chi tiết mà chưa xác nhận toàn bộ câu chuyện."
+        ],
+        [
+          "匿名",
+          "Ẩn danh, không nêu tên thật",
+          "本人の希望で匿名にした。",
+          "Đọc とくめい. Người đọc vẫn có thể nhận diện qua nghề hoặc địa chỉ nếu những chi tiết này còn nguyên."
+        ],
+        [
+          "差し控える",
+          "Chủ động tạm không làm vì cân nhắc hoàn cảnh",
+          "本人の意向が分かるまで掲載を差し控える。",
+          "Đọc さしひかえる. 掲載 (けいさい) là đăng tải. Thường thấy khi giải thích một quyết định dè dặt."
+        ],
+        [
+          "趣旨",
+          "Ý chính hoặc mục đích cốt lõi của lời nói, văn bản",
+          "発言の趣旨を一文にまとめた。",
+          "Đọc しゅし. Khác với 一字一句 (いちじいっく), từng chữ từng câu theo nguyên văn."
+        ]
+      ],
+      "reading": [
+        "Hai ý kiến về tập ký ức của phố chợ",
+        "甲　市場で働いてきた人の聞き書きを編んでいる。「店を閉めたのは三月、いや、四月だったかな」。短くするなら「四月に閉店した」で済む。だが、帳簿には三月末に最後の売り上げがあり、鍵を返したのは四月だ。言いよどみを残したおかげで、本人にとって何をもって閉店とするのか、改めて尋ねることができた。録音をすべて公開しないまでも、こうした迷いの跡は資料として保存したい。¶乙　掲載前に原稿を本人に見せると、言い直した箇所を削ってほしいと言われることがある。資料として貴重だといくら説明しても、ためらいまで他人に読まれたくないという気持ちは変わらないかもしれない。原音を残すことに賛成でも、それを誰にでも聞かせてよいと承知したことにはならない。保存の許可と、どの形でどこまで公開するかの確認は、分けて行うべきだ。"
+      ],
+      "listening": [
+        "Cuộc họp trước khi phát hành tập san",
+        "先週、商店街の写真に添える文章を見ていただきましたね。お一人から、名前を出さなければ構わないというお返事がありました。ただ、この通りで時計店を営んでいたのはその方だけなんです。店の名前を伏せても、職業を書けば誰だか分かってしまう。そこで、職業も削った案を先ほどご本人に送りました。お返事を待っていては今月号の締め切りに間に合いませんので、今月は写真だけ、許可をいただいた範囲で載せましょう。文章のほうは、お返事次第で来月号に回します。"
+      ],
+      "guide": [
+        "こうしじょうで はたらいてきた ひとの ききがきを あんでいる。 「 みせを しめたのは さんがつ、 いや、 しがつだったかな」。 みじかくするなら 「 しがつに へいてんした」 で すむ。 だが、 ちょうぼには さんがつまつに さいごの うりあげが あり、 かぎを かえしたのは しがつだ。 いいよどみを のこした おかげで、 ほんにんに とって なにを もって へいてんとするのか、 あらためて たずねることが できた。 ろくおんを すべて こうかいしないまでも、 こうした まよいの あとは しりょうとして ほぞんしたい。 ¶ おつけいさいまえに げんこうを ほんにんに みせると、 いいなおした かしょを けずってほしいと いわれることが ある。 しりょうとして きちょうだと いくら せつめいしても、 ためらいまで たにんに よまれたくないと いう きもちは かわらないかも しれない。 げんおんを のこすことに さんせいでも、 それを だれにでも きかせてよいと しょうちしたことにはならない。 ほぞんの きょかと、 どの かたちで どこまで こうかいするかの かくにんは、 わけて おこなうべきだ。",
+        "せんしゅう、 しょうてんがいの しゃしんに そえる ぶんしょうを みて いただきましたね。 おひとりから、 なまえを ださなければ かまわないと いう おへんじが ありました。 ただ、 この とおりで とけいてんを いとなんでいたのは そのかただけなんです。 みせの なまえを ふせても、 しょくぎょうを かけば だれだか わかってしまう。 そこで、 しょくぎょうも けずった あんを さきほど ごほんにんに おくりました。 おへんじを まっていては こんげつごうの しめきりに まにあいませんので、 こんげつは しゃしんだけ、 きょかを いただいた はんいで のせましょう。 ぶんしょうのほうは、 おへんじしだいで らいげつごうに まわします。"
+      ],
+      "order": [
+        "聞き取りで、閉店は三月とも四月とも取れる答えが返ってきた。",
+        "この食い違いが気になり、当時の帳簿を調べた。",
+        "そこには三月末を最後に、売り上げの記録がなかった。",
+        "その記録を手がかりに、最後の営業日と鍵を返した日を分けて尋ね直した。",
+        "この食い違い cần hai tháng không khớp. そこには trỏ về cuốn sổ đã tra. その記録 dẫn lại dữ kiện doanh thu vừa đọc để giải thích vì sao câu hỏi sau tách hai mốc."
+      ],
+      "questions": [
+        [
+          "R",
+          "Sổ sách và ngày trả chìa khóa giúp tác giả 甲 nhận ra điều gì?",
+          "Từ “đóng cửa” có thể chỉ hai mốc khác nhau",
+          "Lời kể tháng Tư chắc chắn sai vì không có doanh thu",
+          "Người được hỏi cố ý che giấu ngày bán cuối",
+          "何をもって閉店とするのか đặt lại tiêu chí. Lần bán cuối và lúc giao trả chìa khóa không cùng tháng.",
+          "Tháng Tư có căn cứ nếu lấy ngày trả chìa khóa. Sổ doanh thu chỉ xác nhận một loại mốc.",
+          "迷いの跡 mô tả dấu vết phân vân, không có bằng chứng dùng để quy kết động cơ giấu giếm."
+        ],
+        [
+          "R",
+          "Phương án nào phù hợp đồng thời với mối quan tâm của 甲 và nguyên tắc của 乙?",
+          "Xin phép giữ lời ngập ngừng, duyệt riêng phần được công bố",
+          "Mặc định cho công chúng nghe mọi bản đã được phép lưu",
+          "Xóa hết lời ngập ngừng khỏi cả kho lẫn bản in",
+          "甲 muốn bảo tồn chi tiết có giá trị tư liệu. 乙 yêu cầu tách xác nhận lưu trữ và phạm vi công bố.",
+          "乙 bác trực tiếp phép suy từ đồng ý giữ bản gốc sang được phát cho mọi người.",
+          "Xóa khỏi kho làm mất dấu vết mà 甲 cần để đặt các câu hỏi tiếp theo."
+        ],
+        [
+          "L",
+          "Vì sao ẩn tên người và tên tiệm vẫn chưa giải quyết lo ngại?",
+          "Nghề nghiệp đủ để nhận ra người duy nhất",
+          "Trong ảnh vẫn có bảng ghi đầy đủ họ tên",
+          "Người đó đã rút mọi đồng ý về ảnh",
+          "この通りで時計店を営んでいたのはその方だけ cho biết chỉ một người từng làm nghề ấy trên phố.",
+          "Người nói nhắc đến nghề ghi trong phần chữ, không nói ảnh có bảng tên.",
+          "Ảnh vẫn có thể đăng trong phạm vi đã được cho phép. Chỗ cần xác nhận mới là phần chữ."
+        ],
+        [
+          "L",
+          "Kế hoạch biên tập hiện tại là gì?",
+          "Số này đăng ảnh được phép, phần chữ chờ phản hồi",
+          "Số này đăng cả bản đã bỏ nghề và toàn bộ ảnh",
+          "Hoãn cả hai sang tháng sau và chắc chắn đăng đủ",
+          "今月は写真だけ và 許可をいただいた範囲で giới hạn số này. お返事次第 giữ phần chữ tùy câu trả lời.",
+          "Bản bỏ nghề mới được gửi đi, chưa được duyệt. Phạm vi ảnh cũng có giới hạn.",
+          "Ảnh đã được phép vẫn ra số này. Tháng sau chưa chắc có phần chữ."
+        ],
+        [
+          "V",
+          "Bạn ghép đại ý ba câu trong phỏng vấn thành một câu mới. Cách gọi nào chính xác?",
+          "発言の趣旨",
+          "発言の原文",
+          "発言の裏付け",
+          "趣旨 cho phép giữ ý chính bằng lời của người tóm tắt.",
+          "原文 (げんぶん) là nguyên văn, không còn phù hợp sau khi gộp và viết lại.",
+          "裏付け là căn cứ kiểm chứng lời nói, chẳng hạn sổ sách, không phải lời diễn giải."
+        ],
+        [
+          "G",
+          "Câu 全文を載せないまでも、要点は伝えたい giữ yêu cầu nào ngay cả khi hạ mục tiêu?",
+          "Truyền đạt được các ý chính",
+          "Nhất thiết phải đăng toàn văn",
+          "Cấm công bố mọi đoạn trích",
+          "要点は伝えたい là mong muốn vẫn giữ sau khi nhượng bộ ở vế trước.",
+          "ないまでも cho phép lùi khỏi mục tiêu đăng toàn bộ.",
+          "Không đăng toàn văn là giả định có thể chấp nhận, chưa đặt ra lệnh cấm trích đoạn."
+        ],
+        [
+          "W",
+          "Đang viết phần chú thích từ hai mốc của 甲. Dòng nào bám sát bằng chứng nhất?",
+          "最後の売り上げは三月末で、鍵の返却は四月だった。",
+          "四月まで毎日営業していたことが帳簿で確認できる。",
+          "三月中に閉店の手続きはすべて済んでいた。",
+          "Câu nêu riêng hai sự kiện đã có căn cứ, không buộc cả hai vào cùng một định nghĩa đóng cửa.",
+          "帳簿 dừng doanh thu ở cuối tháng Ba, không xác minh việc mở cửa hằng ngày đến tháng Tư.",
+          "すべて gồm cả việc trả chìa khóa, vốn xảy ra tháng sau."
+        ],
+        [
+          "W",
+          "Nhóm chỉ được phép lưu âm thanh nội bộ. Câu nào ghi biên bản mà không mở rộng quyền?",
+          "内部保存の許可を得た。公開は別途確認する。",
+          "保存を認めたため、一般公開も了承済みだ。",
+          "公開の許可はあるが、保存は認められていない。",
+          "内部保存 khóa đúng phạm vi đã duyệt. 別途 (べっと) đặt công bố thành việc còn phải hỏi.",
+          "了承済み tuyên bố đã có chấp thuận rộng hơn dù chưa hề được hỏi.",
+          "Câu đổi chỗ hai quyền và còn nói việc đã được phép là bị cấm."
+        ],
+        [
+          "S",
+          "Người kể không muốn đăng phần ngập ngừng. Đáp thế nào để tôn trọng yêu cầu đồng thời xin giữ tư liệu riêng?",
+          "掲載は控えます。資料として保存してもよろしいですか。",
+          "匿名にしますから、そのまま掲載しますね。",
+          "掲載しないので、録音はもう消しておきました。",
+          "Một câu xác nhận ngừng đăng, một câu xin phép lưu. Người kể còn quyền từ chối bước sau.",
+          "Ẩn tên không tự giải quyết phản đối về chính phần ngập ngừng.",
+          "Xóa bản ghi là quyết định đã rồi và không còn đáp ứng mong muốn xin giữ riêng."
+        ],
+        [
+          "S",
+          "Đồng nghiệp nói cứ bỏ tên là an toàn. Phản hồi nào nêu đúng điểm còn thiếu trong tình huống quầy đồng hồ?",
+          "職業だけで本人が分かる場合もあります。",
+          "職業を書かなければ必ず匿名になります。",
+          "本人は写真も一切拒否したそうです。",
+          "場合もあります nêu khả năng nhận diện qua nghề và phù hợp việc chỉ có một chủ tiệm.",
+          "必ず cam kết quá rộng. Những yếu tố khác cũng có thể nhận diện được một người.",
+          "一切拒否 phóng đại phản hồi, trong khi ảnh vẫn có phần được phép đăng."
+        ]
+      ],
+      "write": [
+        "Soạn đề xuất biên tập 150–210 chữ cho ban tập san. Dẫn một chi tiết từ 甲, một nguyên tắc từ 乙, rồi quy định cách xử lý khi chưa có đồng ý công bố.",
+        "甲の例では、閉店の月をめぐる言いよどみから、営業を終えた日と鍵を返した日を区別する必要が見えてきた。記録を読みやすく整える際にも、こうした手がかりを失いたくない。一方、乙が指摘するように、保存の許可は公開の許可を兼ねない。原音の保存について本人の意向を尋ね、掲載案は別に確認してもらう。返答が届くまでは、該当箇所の掲載を差し控える。",
+        "甲の例では và 乙が指摘するように ghi nguồn sát từng mệnh đề. 兼ねない (かねない) ở đây là phủ định của 兼ねる, không đồng thời bao gồm quyền kia. Hai câu cuối chuyển sang đề xuất của người viết.",
+        "Nêu giá trị cụ thể của lời ngập ngừng.",
+        "Tách hai phạm vi đồng thuận theo 乙.",
+        "Ghi cách xử lý cho tới khi có hồi đáp."
+      ],
+      "speak": [
+        "Trong 60–90 giây, báo cáo lại quyết định về chủ tiệm đồng hồ cho tổng biên tập. Giải thích tình huống, việc đã làm, kế hoạch hai số và trả lời phản biện “Đã bỏ tên rồi mà?”.",
+        "商店街の写真に添える文章についてご相談です。ご本人からは、名前を出さなければ構わないとうかがっています。確かに、原稿からお名前は外せます。ただ、この通りで時計店を営んでいた方はお一人ですから、職業を残せば、近所の方には誰の話か分かってしまいます。職業も削った案をお送りし、今はお返事を待っているところです。今月号は締め切りの関係で、許可をいただいた写真だけを載せます。文章は来月号を考えていますが、掲載できるかどうかは、ご本人のお返事を待って判断します。",
+        "Đặt phản biện vào cụm 確かに rồi bổ sung rủi ro bằng ただ. 待っているところです phân biệt đã gửi với đã được duyệt. Cuối lời giữ tháng sau ở mức dự kiến.",
+        "Giải thích đường nhận diện qua nghề.",
+        "Nêu rõ đã gửi bản sửa và đang chờ.",
+        "Tách ảnh tháng này khỏi phần chữ có điều kiện."
+      ],
+      "links": {
+        "R": [
+          [
+            "三月、いや、四月だったかな",
+            "Dấu vết do dự cần giữ để truy hỏi",
+            "",
+            "いや báo tự sửa, かな giữ sắc thái chưa chắc. Hai tháng gợi hai cách hiểu thời điểm đóng cửa."
+          ],
+          [
+            "録音をすべて公開しないまでも",
+            "Hạ mục tiêu công khai toàn bộ",
+            "",
+            "ないまでも mở lối cho mục tiêu vẫn cần theo đuổi ở vế sau, lưu lại dấu vết lưỡng lự làm tư liệu."
+          ],
+          [
+            "分けて行うべきだ",
+            "Nguyên tắc xin hai xác nhận riêng",
+            "",
+            "Hai việc phía trước là xin phép lưu và hỏi hình thức, phạm vi công bố. 分けて yêu cầu không gộp chúng."
+          ]
+        ],
+        "L": [
+          [
+            "時計店を営んでいたのはその方だけ",
+            "Nguy cơ nhận diện qua nghề độc nhất",
+            "",
+            "だけ khóa nhóm chủ tiệm đồng hồ vào một người, nên xóa tên vẫn chưa giấu được danh tính."
+          ],
+          [
+            "今月は写真だけ、許可をいただいた範囲で",
+            "Phạm vi phát hành của số hiện tại",
+            "",
+            "だけ giới hạn ở ảnh, 範囲で bổ sung rằng chỉ được dùng phần đã được đồng ý."
+          ],
+          [
+            "お返事次第で来月号に回します",
+            "Điều kiện chuyển phần chữ sang tháng sau",
+            "",
+            "次第で đặt quyết định tùy vào hồi đáp. Chưa thể coi đây là lịch đăng chắc chắn."
+          ]
+        ],
+        "W": [
+          [
+            "営業を終えた日と鍵を返した日を区別する",
+            "Điều rút ra từ sổ bán hàng và chìa khóa",
+            "",
+            "区別する tách lần kinh doanh cuối khỏi ngày trả khóa, giải thích tại sao hai tháng đều có lý do."
+          ],
+          [
+            "保存の許可は公開の許可を兼ねない",
+            "Ranh giới giữa hai quyền",
+            "",
+            "兼ねない ở đây phủ định động từ 兼ねる. Đồng ý cho lưu không đồng thời bao gồm quyền phổ biến."
+          ],
+          [
+            "返答が届くまでは、該当箇所の掲載を差し控える",
+            "Quy tắc xử lý trong lúc chờ",
+            "",
+            "までは xác định khi nào có thể xem lại. 該当箇所 chỉ đích danh phần liên quan cần tạm ngừng đăng."
+          ]
+        ],
+        "S": [
+          [
+            "確かに、原稿からお名前は外せます",
+            "Thừa nhận điểm hợp lý của phản biện",
+            "",
+            "確かに thể hiện đã nghe đề nghị bỏ tên. Câu sau mới nêu tại sao cách đó còn thiếu."
+          ],
+          [
+            "職業も削った案をお送りし",
+            "Báo hành động sửa bổ sung đã thực hiện",
+            "",
+            "も mở rộng việc lược từ tên sang cả nghề. お送りし khẳng định đã gửi bản đề xuất mới."
+          ],
+          [
+            "ご本人のお返事を待って判断します",
+            "Dành quyết định cuối cho lúc có hồi đáp",
+            "",
+            "待って đặt phản hồi của chính người được nhắc tới trước bước phán đoán có thể đăng hay không."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

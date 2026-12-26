@@ -1,0 +1,587 @@
+{
+  "stage": {
+    "level": "N3",
+    "title": "Liên kết, lý do và suy luận",
+    "action": "Xác định ai giúp ai khi chủ ngữ bị lược. Dùng cách đó để chọn đúng chuyến đi theo nhu cầu từng người.",
+    "goal": "Nêu hai bằng chứng đọc, giải thích một lựa chọn gây nhiễu và thu tóm tắt 1 phút.",
+    "anchor": [
+      "JA13",
+      "JA0587",
+      "JA0674",
+      "JA0652",
+      "JA0116"
+    ],
+    "start": 21,
+    "end": 27
+  },
+  "lessons": [
+    {
+      "n": 7,
+      "chapter": 4,
+      "id": "JA-07",
+      "title": "Ai giúp ai ở vườn rau chung?",
+      "objective": "Khôi phục chủ thể bị lược, giải thích nguyên nhân và bàn giao một việc mà người nghe có thể làm ngay.",
+      "refs": [
+        "JA0470",
+        "JA0107",
+        "JAY0300"
+      ],
+      "teach": [
+        [
+          "Lần theo người cho và người nhận",
+          "Trong 先輩が教えてくれた (せんぱいがおしえてくれた), anh chị đi trước đã chỉ cho tôi, chủ thể của くれた là người giúp. Đổi góc nhìn thành 先輩に教えてもらった, chủ thể thường bị lược là tôi, người được chỉ. Nếu câu sau tiếp tục bằng お礼を言った (đã cảm ơn), thử điền 私は trước khi dịch. Chỉ giữ giả thiết ấy nếu phù hợp với hành động và ngữ cảnh."
+        ],
+        [
+          "Nguyên nhân kèm thái độ",
+          "Đặt động từ thể thường trước おかげで để ghi nhận điều giúp mang lại kết quả tốt. Với danh từ, thêm の như 仲間のおかげで (なかまのおかげで, nhờ đồng đội). せいで thường nêu nguyên nhân của điều bất lợi. Nếu chưa chắc lỗi thuộc về ai, nói thẳng sự việc rồi dùng ため hoặc ので. So 当番が来なかったため (do người trực vắng) với 当番のせいで (tại người trực)."
+        ],
+        [
+          "Bắt thay đổi trong lời dặn",
+          "Đừng ghi mọi động từ nghe thấy vào danh sách việc cần làm. Chú ý もう…てあります, ai đó đã làm sẵn, và …なくていい, được phép bỏ qua. その代わりに (そのかわりに, thay vào đó) thường dẫn vào phần việc mới. Sau khi nghe, tóm tắt bằng ba ô trên giấy gồm người phụ trách, việc còn lại và thời hạn."
+        ]
+      ],
+      "vocab": [
+        [
+          "当番",
+          "Người trực hoặc lượt trực theo phân công",
+          "水やりの当番は毎週変わります。",
+          "Đọc とうばん. 水やり (みずやり) là việc tưới nước. Có thể nói 当番を代わる (とうばんをかわる) khi đổi lượt cho ai."
+        ],
+        [
+          "苗",
+          "Cây con để đem trồng",
+          "苗を畑に植えました。",
+          "Đọc なえ. 畑 (はたけ) là ruộng trồng hoa màu. Phân biệt với 種 (たね), hạt giống."
+        ],
+        [
+          "枯れる",
+          "Héo khô, chết khô",
+          "水がないと、苗が枯れることがあります。",
+          "Đọc かれる. Cây là chủ thể với が. 枯らす (からす) là làm cây héo chết."
+        ],
+        [
+          "引き受ける",
+          "Nhận đảm đương một việc",
+          "今週は私が当番を引き受けることにしました。",
+          "Đọc ひきうける. Người nhận trách nhiệm đứng trước が, việc nhận đi với を."
+        ],
+        [
+          "札",
+          "Thẻ, biển nhỏ có ghi thông tin",
+          "苗の横に名前を書いた札を立てました。",
+          "Đọc ふだ trong ngữ cảnh này. Khi ghép thành 名札 (なふだ), từ chỉ bảng tên."
+        ],
+        [
+          "念のため",
+          "Để chắc ăn, đề phòng có sơ sót",
+          "念のため、もう一度畑を見に行きます。",
+          "Đọc ねんのため. Đặt trước hành động kiểm tra thêm, ngay cả khi chưa có dấu hiệu trục trặc."
+        ]
+      ],
+      "reading": [
+        "Chuyện hai luống cà chua",
+        "先月、町の畑でトマトを育て始めた。水やりは二人ずつ交代で行う。私の最初の当番の日、仕事が長引いたので、同じ組の山本さんに先に行ってもらった。着くと、手前の苗にはもう水がやってあった。奥の苗にもやろうとしたら、「そっちはまだ土がぬれているよ」と教えてくれた。山本さんは、前の日の雨で畑の奥に水がたまっていることに気づいていたのだ。おかげで水をやりすぎずにすんだ。その後は、当番の日には土をさわってから、水が必要かどうか決めるようにしている。"
+      ],
+      "listening": [
+        "Tin thoại trước lượt trực chiều",
+        "ミンさん、きょうは畑に着いたら、まずトマトの苗に水をやってほしいって、けさお願いしましたよね。さっき急に雨が降ったので、それはしなくていいです。その代わり、風で飛んだ札を探してもらえますか。名前が読めるものは元の場所に戻してください。読めないものは、わたしがあした書き直すので、物置の机に置いておいてくださいね。"
+      ],
+      "guide": [
+        "せんげつ、 まちの はたけで とまとを そだてはじめた。 みずやりは ふたりずつ こうたいで おこなう。 わたしの さいしょの とうばんのひ、 しごとが ながびいたので、 おなじ くみの やまもとさんに さきに いってもらった。 つくと、 てまえの なえには もう みずが やってあった。 おくの なえにも やろうとしたら、 「 そっちは まだ つちが ぬれているよ」 と おしえてくれた。 やまもとさんは、 まえのひの あめで はたけの おくに みずが たまっていることに きづいていたのだ。 おかげで みずを やりすぎずに すんだ。 そのごは、 とうばんのひには つちを さわってから、 みずが ひつようか どうか きめるようにしている。",
+        "みんさん、 きょうは はたけに ついたら、 まず とまとの なえに みずを やってほしいって、 けさおねがいしましたよね。 さっき きゅうに あめが ふったので、 それは しなくていいです。 その かわり、 かぜで とんだ さつを さがしてもらえますか。 なまえが よめるものは もとの ばしょに もどしてください。 よめないものは、 わたしが あした かきなおすので、 ものおきの つくえに おいておいてくださいね。"
+      ],
+      "order": [
+        "けさ、畑に行くと、苗の横に札がなかった。",
+        "そこで、昨日の当番に電話して、そのことを伝えた。",
+        "すると、「風で飛んだかもしれない」と言われた。",
+        "その言葉を聞いて、畑の外まで探しに行った。",
+        "そのこと thay cho việc mất thẻ. Phải có cuộc gọi thì mới nhận được phỏng đoán qua 言われた. その言葉 ở câu cuối dẫn lại chính phỏng đoán gió thổi bay thẻ, giải thích vì sao tìm cả ngoài vườn."
+      ],
+      "questions": [
+        [
+          "R",
+          "Ai nói câu そっちはまだ土がぬれているよ và nói với ai?",
+          "Yamamoto nói với người kể",
+          "Người kể nói với Yamamoto",
+          "Người trực hôm trước nói với cả hai",
+          "教えてくれた đặt người kể ở phía nhận lời chỉ dẫn. Câu sau xác nhận Yamamoto đã nhận ra nước đọng.",
+          "Người kể đang định tưới ở luống phía trong, lời nhắc khiến người này dừng tay.",
+          "前の日 đi với 雨, trận mưa hôm trước. Không có người trực hôm trước tham gia đối thoại."
+        ],
+        [
+          "R",
+          "Thói quen nào được hình thành sau lần trực đầu?",
+          "Sờ đất trước khi quyết định tưới",
+          "Chỉ tưới luống phía ngoài mỗi hôm",
+          "Luôn để đồng đội đến trước mình",
+          "土をさわってから đặt việc kiểm tra đất trước quyết định 水が必要かどうか.",
+          "Luống phía trong còn ẩm trong một dịp cụ thể, không có lệnh ngừng tưới lâu dài.",
+          "先に行ってもらった do người kể phải làm việc muộn hôm đó, không thành lịch cố định."
+        ],
+        [
+          "L",
+          "Minh làm gì thay cho việc đã được giao buổi sáng?",
+          "Tìm các thẻ bị gió cuốn",
+          "Tưới hết cây cà chua",
+          "Viết lại mọi thẻ trong vườn",
+          "その代わり dẫn vào yêu cầu 探してもらえますか. Vật cần tìm là các thẻ bị gió cuốn.",
+          "それはしなくていいです hủy lời nhờ tưới sau khi trời đổ mưa.",
+          "Người nói nhận viết lại vào ngày mai và chỉ áp dụng với thẻ không đọc được."
+        ],
+        [
+          "L",
+          "Minh tìm thấy thẻ còn rõ chữ và thẻ mờ chữ. Thứ tự xử lý tương ứng là gì?",
+          "Trả về chỗ cũ, để lên bàn trong kho",
+          "Để lên bàn trong kho, trả về chỗ cũ",
+          "Để cả hai trên bàn để viết lại",
+          "読めるもの đi với 元の場所, thẻ còn đọc được trở về chỗ cũ. 読めないもの đi với 物置の机.",
+          "Đảo hai hành động có thể khiến thẻ mờ chữ quay lại luống mà chưa được sửa.",
+          "Chỉ thẻ không đọc được mới chờ người nói viết lại vào ngày mai."
+        ],
+        [
+          "V",
+          "Muốn báo “tuần này tôi sẽ nhận ca trực”, dùng động từ nào với 当番を?",
+          "引き受ける",
+          "枯れる",
+          "育てる",
+          "当番を引き受ける nhận phần trách nhiệm trực trong tuần.",
+          "枯れる diễn tả cây héo, không nhận tân ngữ 当番を.",
+          "育てる (そだてる) dùng cho việc nuôi trồng, chẳng hạn トマトを育てる."
+        ],
+        [
+          "G",
+          "Nếu câu gốc là 山本さんが手伝ってくれた, chọn câu đổi góc nhìn vẫn giữ đúng người giúp.",
+          "山本さんに手伝ってもらった。",
+          "山本さんに手伝ってあげた。",
+          "山本さんが私に手伝ってもらった。",
+          "Với もらった, người kể nhận giúp đỡ, còn 山本さんに là người giúp.",
+          "あげた chuyển người kể thành người làm giúp Yamamoto.",
+          "山本さんが đặt Yamamoto vào vai người được giúp, 私に là người thực hiện."
+        ],
+        [
+          "W",
+          "Ghi nhận công lao người hướng dẫn mà không có ý mỉa mai. Điền 先輩の＿、苗を守れた。",
+          "おかげで",
+          "せいで",
+          "代わりに",
+          "おかげで đánh dấu sự biết ơn, phù hợp kết quả tích cực bảo vệ được cây.",
+          "せいで thường quy lỗi, dễ bị hiểu là mỉa mai khi kết quả có lợi.",
+          "代わりに là thay cho người đi trước, chuyển nghĩa sang việc làm thay."
+        ],
+        [
+          "W",
+          "Viết lời dặn chỉ nhắm vào thẻ bị mờ chữ. Dòng nào giới hạn đúng?",
+          "読めない札だけ机に置いてください。",
+          "読める札だけ机に置いてください。",
+          "読めない札も机に置いてください。",
+          "読めない lọc theo tình trạng chữ, だけ giới hạn việc để lên bàn cho nhóm ấy.",
+          "読める là còn đọc được, chọn nhầm nửa kia.",
+          "も thêm thẻ mờ vào một nhóm khác, làm mất ý chỉ những thẻ đó."
+        ],
+        [
+          "S",
+          "Bạn chưa rõ có còn cần tưới sau mưa. Hỏi lại theo cách nào để xác nhận được phép bỏ qua?",
+          "水やりはしなくてもいいですか。",
+          "水やりをしてもいいですか。",
+          "水をやらないでください。",
+          "なくてもいいですか xin xác nhận không làm việc ấy cũng được.",
+          "てもいいですか xin phép làm việc tưới, ngược điều cần xác nhận.",
+          "ないでください đề nghị người nghe đừng tưới, thay đổi cả vai lẫn mục đích câu nói."
+        ],
+        [
+          "S",
+          "Đồng đội xin đổi ca. Bạn đồng ý và muốn nói rõ mình sẽ trực thay hôm nay. Đáp thế nào?",
+          "きょうは私が代わります。",
+          "きょうは代わってくれますか。",
+          "きょうは誰が当番ですか。",
+          "私が xác định người nhận việc là bạn. 代わります (かわります) báo sẽ trực thay.",
+          "くれますか lại yêu cầu đồng đội giúp bạn đổi ca.",
+          "誰 hỏi danh tính người trực và chưa bày tỏ đồng ý."
+        ]
+      ],
+      "write": [
+        "Viết 4–5 câu bàn giao cho ca ngày mai. Báo chiều nay có mưa, bạn đã không tưới, hai thẻ không đọc được đang để ở đâu và nhờ ca sau xử lý.",
+        "きょうの午後は雨が降ったため、水やりはしませんでした。風で飛んだ札のうち、二枚は名前が読めませんでした。その二枚は物置の机に置いてあります。あしたの当番の方、名前を確認してから書き直していただけませんか。",
+        "ため nêu lý do trung tính. のうち chọn hai thẻ trong số thẻ bị gió cuốn. その二枚 giữ cùng đối tượng, rồi てあります báo trạng thái đã chuẩn bị cho ca sau.",
+        "Giải thích vì sao bỏ tưới.",
+        "Nêu số thẻ và đúng chỗ để.",
+        "Đề nghị xác nhận tên trước khi viết lại."
+      ],
+      "speak": [
+        "Trong khoảng một phút, kể với người mới vì sao không nên cứ đến lượt là tưới. Nêu hai chi tiết từ chuyện cà chua, nói ai giúp ai và chốt bằng cách kiểm tra.",
+        "当番の日でも、すぐに水をやらないほうがいいですよ。私が初めて当番になった日、仕事で遅くなって、山本さんに先に行ってもらったんです。手前の苗には水がやってありました。でも、奥は前の日の雨でまだ土がぬれていたんです。山本さんが教えてくれたおかげで、水をやりすぎずにすみました。まず、場所ごとに土をさわってみてくださいね。",
+        "手前 (てまえ) và 奥 (おく) chia vườn thành phần gần và phần sâu bên trong. Đổi てもらった sang てくれた để kể cùng mối quan hệ dưới hai góc nhìn. ずにすみました diễn tả tránh được một việc không mong muốn.",
+        "Đối chiếu hai luống cụ thể.",
+        "Nêu đúng người phát hiện đất còn ẩm.",
+        "Chốt bằng thao tác người mới làm được."
+      ],
+      "links": {
+        "R": [
+          [
+            "山本さんに先に行ってもらった",
+            "Nhờ Yamamoto đến trước",
+            "",
+            "に đánh dấu người giúp trong cấu trúc てもらった. Người được giúp là người kể đang bận việc."
+          ],
+          [
+            "手前の苗にはもう水がやってあった",
+            "Cây phía gần đã được tưới",
+            "",
+            "もう và てあった nhấn kết quả có sẵn khi người kể vừa đến, chưa nói gì về phía trong."
+          ],
+          [
+            "おかげで水をやりすぎずにすんだ",
+            "Nhờ lời nhắc mà tránh tưới quá tay",
+            "",
+            "おかげで nối với thông tin đất còn ẩm. ずにすんだ đánh dấu điều bất lợi đã tránh được."
+          ]
+        ],
+        "L": [
+          [
+            "それはしなくていいです",
+            "Rút lại việc tưới cây",
+            "",
+            "それ thay cho việc được giao buổi sáng. Mưa vừa đổ xuống nên giờ có thể bỏ việc đó."
+          ],
+          [
+            "風で飛んだ札を探してもらえますか",
+            "Giao việc tìm thẻ bay mất",
+            "",
+            "風で cho biết nguyên nhân thẻ thất lạc. Câu hỏi nhờ Minh tìm giúp thay việc đã hủy."
+          ],
+          [
+            "名前が読めるものは元の場所に",
+            "Hướng xử lý thẻ còn rõ chữ",
+            "",
+            "読める lọc ra nhóm có thể đọc tên. Chỉ nhóm này được trả về chỗ cũ ngay."
+          ]
+        ],
+        "W": [
+          [
+            "雨が降ったため",
+            "Lý do khách quan để không tưới",
+            "",
+            "ため trình bày nguyên nhân trung tính, thích hợp trong ghi chép bàn giao."
+          ],
+          [
+            "その二枚は物置の机に置いてあります",
+            "Nơi để sẵn hai thẻ mờ",
+            "",
+            "その二枚 dẫn lại đúng hai tấm trước đó. てあります báo người viết đã đặt sẵn cho ca sau."
+          ],
+          [
+            "名前を確認してから書き直して",
+            "Thứ tự các bước phục hồi thẻ",
+            "",
+            "Tên phải được kiểm tra trước khi viết lại vì hai thao tác nối bằng てから."
+          ]
+        ],
+        "S": [
+          [
+            "すぐに水をやらないほうがいいですよ",
+            "Khuyên người mới đừng vội tưới",
+            "",
+            "ないほうがいい là lời khuyên tránh một hành động, áp dụng ở đây cho việc tưới ngay lập tức."
+          ],
+          [
+            "奥は前の日の雨でまだ土がぬれていた",
+            "Căn cứ từ luống phía trong",
+            "",
+            "奥は chuyển sang vùng khác với phần đã tưới. まだ chỉ độ ẩm còn lại từ trận mưa hôm trước."
+          ],
+          [
+            "場所ごとに土をさわってみてください",
+            "Chốt bằng thao tác kiểm tra từng nơi",
+            "",
+            "ごとに chia việc ra từng khu vực. てみてください khuyến khích người nghe thử sờ đất."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 8,
+      "chapter": 4,
+      "id": "JA-08",
+      "title": "Chọn chuyến đi bộ phù hợp",
+      "objective": "Đối chiếu mô tả với nhu cầu của khách, nhận ra ngoại lệ và tóm tắt lựa chọn cuối cùng sau khi đổi ý.",
+      "refs": [
+        "JA0479",
+        "JA0652",
+        "JA0657"
+      ],
+      "teach": [
+        [
+          "Bác một kết luận quá rộng",
+          "近いからといって、早く着くとは限らない có nghĩa là dù gần cũng chưa chắc đến sớm. とは限らない (とはかぎらない) để ngỏ cả khả năng đúng lẫn ngoại lệ. Nếu đổi thành 決して早く着かない (けっしてはやくつかない), bạn đã khẳng định không bao giờ đến sớm. Khi đọc, thử nêu một tình huống làm nhận định ban đầu sai."
+        ],
+        [
+          "So sánh có tiêu chí",
+          "Trong 海の道に比べて、山の道は短い (うみのみちにくらべて、やまのみちはみじかい), đường ven biển là mốc sau đó có に比べて, đường núi là đối tượng được mô tả. Đổi câu thành 山の道のほうが短い để tự kiểm hướng so sánh. Giữ riêng các tiêu chí như 距離 (きょり, quãng đường) và 時間 (じかん, thời gian). Chưa chắc đường ngắn hơn sẽ đi nhanh hơn."
+        ],
+        [
+          "Phân biệt lý do với điều kiện bắt buộc",
+          "Trong lời tư vấn, できれば là nếu có thể, còn 必ず (かならず) nhấn điều nhất định phải làm. Ưu tiên điều kiện bắt buộc trước sở thích. Khi nghe やっぱり…にします (nghĩ lại thì tôi chọn…), hãy sửa lựa chọn cũ trên giấy. Đuôi にしようかな mới là tự hỏi có nên chọn hay không."
+        ]
+      ],
+      "vocab": [
+        [
+          "坂道",
+          "Đường dốc",
+          "この坂道を上ると、港が見えます。",
+          "Đọc さかみち. 上る (のぼる) là đi lên, 港 (みなと) là cảng."
+        ],
+        [
+          "平らな道",
+          "Đường bằng phẳng",
+          "駅から川までは平らな道が続きます。",
+          "Đọc たいらなみち. Giữ な khi bổ nghĩa cho danh từ, nhưng cuối câu dùng 道は平らです."
+        ],
+        [
+          "所要時間",
+          "Thời gian cần để hoàn thành hành trình",
+          "休憩を含めた所要時間は九十分です。",
+          "Đọc しょようじかん. 休憩を含めた (きゅうけいをふくめた) báo đã tính cả thời gian nghỉ."
+        ],
+        [
+          "たとえ",
+          "Cho dù, kể cả trong giả định",
+          "たとえ雨が降っても、案内は続けます。",
+          "Đọc たとえ và tìm ても hay でも ở cuối vế. 案内 (あんない) ở đây là việc hướng dẫn khách."
+        ],
+        [
+          "見送る",
+          "Tạm gác một phương án, chưa thực hiện",
+          "今回は山のコースへの参加を見送るつもりです。",
+          "Đọc みおくる. Trong 友人を見送る (ゆうじんをみおくる), cùng từ này lại có nghĩa tiễn bạn."
+        ],
+        [
+          "申し込む",
+          "Đăng ký tham gia",
+          "前の日までに電話で申し込むことができます。",
+          "Đọc もうしこむ. 前の日までに là chậm nhất vào ngày liền trước."
+        ]
+      ],
+      "reading": [
+        "Hai tuyến tham quan ở phố cảng",
+        "町の案内所では、朝九時に駅を出て、港で終わる二つの散歩コースを用意しています。山のコースは二キロで、海のコースの半分です。ただし、急な坂道を上ってから、古い家を一軒ずつ見て回るため、所要時間は二時間です。海のコースは平らな道を歩きます。途中で十五分休みますが、その時間を含めても一時間半で港に着きます。距離が短いほうが早く終わるとは限りません。どちらも前日までに予約が必要です。港から駅に戻る時間は含まれていません。"
+      ],
+      "listening": [
+        "Khách gọi lại quầy đăng ký",
+        "もしもし、きのう山のコースを予約した林です。古い家を見たかったんですが、十時四十分に港を出る船に必ず乗らなきゃいけなくなったんです。海のほうなら、出発の十分前には港に着くんですよね。じゃあ、やっぱりそちらに変えてください。えっ、あしたの海のコースはもういっぱいですか。そうですか。それなら今回は散歩を見送ります。山の予約も取り消してください。"
+      ],
+      "guide": [
+        "まちの あんないじょでは、 あさ きゅうじに えきを でて、 みなとで おわる ふたつの さんぽこーすを よういしています。 やまの こーすは にきろで、 うみの こーすの はんぶんです。 ただし、 きゅうな さかみちを のぼってから、 ふるい いえを いっけんずつ みてまわるため、 しょようじかんは にじかんです。 うみの こーすは たいらな みちを あるきます。 とちゅうで じゅう ごふん やすみますが、 その じかんを ふくめても いちじかんはんで みなとに つきます。 きょりが みじかいほうが はやく おわるとは かぎりません。 どちらも ぜんじつまでに よやくが ひつようです。 みなとから えきに もどる じかんは ふくまれていません。",
+        "もしもし、 きのう やまの こーすを よやくした はやしです。 ふるい いえを みたかったんですが、 じゅうじ よんじゅうふんに みなとを でる ふねに かならず のらなきゃ いけなく なったんです。 うみのほうなら、 しゅっぱつの じゅっぷんまえには みなとに つくんですよね。 じゃあ、 やっぱり そちらに かえてください。 えっ、 あしたの うみの こーすは もういっぱいですか。 そうですか。 それなら こんかいは さんぽを みおくります。 やまの よやくも とりけしてください。"
+      ],
+      "order": [
+        "二つのコースを比べると、山のほうが短い。",
+        "そこで、時間がない私は山を選ぼうと思った。",
+        "ところが、案内をよく読むと、そのコースのほうが三十分長くかかる。",
+        "結局、私は先に港に着く海のコースを選んだ。",
+        "Nhận xét về quãng đường dẫn đến dự định chọn đường núi. そのコース quay lại dự định vừa nêu. ところが báo phát hiện trái kỳ vọng về thời gian, tạo lý do đổi lựa chọn sau 結局."
+      ],
+      "questions": [
+        [
+          "R",
+          "Người muốn đi cả tuyến và có mặt ở cảng lúc 10 giờ 35 nên chọn gì?",
+          "Tuyến biển, đến lúc 10 giờ 30",
+          "Tuyến núi, đến lúc 10 giờ",
+          "Tuyến biển, đến lúc 10 giờ 45",
+          "Cả hai xuất phát lúc chín giờ. Một giờ rưỡi trên tuyến biển đã gồm giờ nghỉ nên đến sớm năm phút.",
+          "Hai ki-lô-mét là độ dài tuyến núi. Thời gian thực tế hai giờ, kết thúc lúc mười một giờ.",
+          "Cộng thêm mười lăm phút lần nữa là tính trùng phần nghỉ đã nằm trong その時間を含めても."
+        ],
+        [
+          "R",
+          "Khoảng thời gian nào cần tự tính thêm nếu khách phải đón tàu hỏa sau chuyến đi bộ?",
+          "Từ cảng về nhà ga",
+          "Dừng nghỉ dọc bờ biển",
+          "Ghé từng ngôi nhà cổ",
+          "Câu cuối ghi 港から駅に戻る時間は含まれていません, thời gian trở về ga nằm ngoài lịch.",
+          "Mười lăm phút nghỉ đã nằm trong tổng giờ của tuyến ven biển.",
+          "Việc xem từng nhà cổ là một lý do tuyến núi mất hai giờ, đã nằm trong mô tả hành trình."
+        ],
+        [
+          "L",
+          "Sau cuộc gọi, khách muốn quầy xử lý thế nào?",
+          "Hủy đặt chỗ tuyến núi",
+          "Giữ tuyến núi làm dự phòng",
+          "Đặt tuyến biển vào hôm khác",
+          "山の予約も取り消してください là yêu cầu cuối cùng, sau khi khách quyết định bỏ lần đi bộ này.",
+          "Giữ tuyến núi sẽ không kịp tàu. Khách đã dùng 取り消す (とりけす), hủy đặt chỗ.",
+          "Khách từng nhờ đổi sang tuyến biển nhưng không đề xuất ngày thay thế khi biết hết chỗ."
+        ],
+        [
+          "L",
+          "Chi tiết mới nào khiến khách bỏ luôn phương án đi bộ?",
+          "Tuyến biển đã kín chỗ",
+          "Chuyến tàu bị lùi giờ",
+          "Tuyến núi không còn nhà cổ",
+          "Câu hỏi nhắc lại もういっぱいですか cho thấy không còn suất tuyến biển. Ngay sau đó khách nói 見送ります.",
+          "Giờ tàu mười giờ bốn mươi là lý do muốn đổi tuyến lần đầu, không có tin dời giờ.",
+          "Khách vẫn muốn xem nhà cổ. Trở ngại là không đủ thời gian và thiếu chỗ ở tuyến thay thế."
+        ],
+        [
+          "V",
+          "Trong 今回は参加を見送ります, khách đang làm gì?",
+          "Tạm không tham gia lần này",
+          "Ra tiễn người khác tham gia",
+          "Đăng ký ngay chuyến kế tiếp",
+          "参加 là đối tượng được gác lại, 今回 giới hạn quyết định ở dịp này.",
+          "Nghĩa tiễn thường có người được tiễn làm tân ngữ, như 友人を見送る.",
+          "見送ります chưa tạo đặt chỗ mới. Việc đăng ký cần 申し込む."
+        ],
+        [
+          "G",
+          "Câu nào giữ đúng mức độ chắc chắn của ý “đường ngắn chưa chắc nhanh”?",
+          "短い道のほうが早く着くとは限らない。",
+          "短い道では決して早く着けない。",
+          "短い道なら必ず早く着く。",
+          "とは限らない chừa chỗ cho ngoại lệ mà vẫn cho phép một số đường ngắn đi nhanh.",
+          "決して kèm phủ định loại hết các trường hợp đường ngắn đi nhanh.",
+          "必ず biến điều vừa bị giới hạn thành một quy tắc tuyệt đối."
+        ],
+        [
+          "W",
+          "Đường núi dài hai ki-lô-mét, đường biển dài bốn. Viết phép so sánh nào đúng?",
+          "海に比べて山は短い。",
+          "山に比べて海は短い。",
+          "山は海と同じ長さだ。",
+          "海 đứng trước に比べて làm mốc bốn ki-lô-mét. 山 là tuyến ngắn hơn được mô tả.",
+          "Đảo hai tuyến trước và sau に比べて khiến tuyến biển thành ngắn hơn.",
+          "同じ長さ (おなじながさ) là cùng độ dài, trái với tỉ lệ một nửa."
+        ],
+        [
+          "W",
+          "Viết chú thích loại bỏ nguy cơ cộng giờ nghỉ hai lần. Chọn cách rõ nhất.",
+          "休憩を含めて九十分です。",
+          "休憩を除いて九十分です。",
+          "九十分の後に休憩します。",
+          "含めて nói rõ toàn bộ chín mươi phút có cả nghỉ.",
+          "除いて (のぞいて) loại phần nghỉ khỏi chín mươi phút, người đọc phải cộng thêm.",
+          "後に (あとに) đẩy giờ nghỉ ra sau khi đã đi đủ chín mươi phút."
+        ],
+        [
+          "S",
+          "Bạn bắt buộc lên tàu nhưng chỉ muốn ngắm phố cổ nếu có thể. Cách diễn đạt nào đặt ưu tiên đúng?",
+          "船には必ず乗ります。できれば古い町も見たいです。",
+          "できれば船に乗ります。古い町は必ず見ます。",
+          "船も古い町も、できればお願いします。",
+          "必ず buộc việc lên tàu, できれば hạ việc tham quan xuống thành mong muốn.",
+          "Hai từ chỉ mức độ đã đổi chỗ, khiến chuyến tàu trở thành tùy chọn.",
+          "Dùng できれば cho cả hai đặt hai nhu cầu ngang nhau và đều không bắt buộc."
+        ],
+        [
+          "S",
+          "Nhân viên chờ quyết định cuối cùng. Bạn đã chọn dứt khoát tuyến biển, nên nói gì?",
+          "海のコースにします。",
+          "海のコースにしようかな。",
+          "海のコースもありますか。",
+          "にします báo lựa chọn đã chốt để nhân viên tiếp tục đặt chỗ.",
+          "にしようかな diễn tả vẫn tự cân nhắc, chưa chắc chắn.",
+          "ありますか chỉ hỏi xem có tuyến đó hay không."
+        ]
+      ],
+      "write": [
+        "Một khách thích đường ngắn nhưng chỉ rảnh đến 10 giờ 45 ở cảng. Viết lời tư vấn 4–5 câu, so sánh hai tuyến, khuyến nghị một tuyến và nhắc hạn đặt chỗ.",
+        "山のコースは海のコースに比べて短いのですが、急な坂道があり、港に着くのは十一時です。十時四十五分まででしたら、海のコースをおすすめします。十五分の休憩を含めても、十時半には港に着きます。前日までにお申し込みください。",
+        "Mở bằng ưu điểm khách quan tâm rồi chỉ ra điểm vướng ở mốc mười một giờ. まででしたら nhắc điều kiện của khách trước đề xuất. には nhấn thời điểm đến đủ sớm.",
+        "Dùng độ dài và giờ đến làm hai tiêu chí riêng.",
+        "Chọn tuyến kịp hạn và tính đúng giờ nghỉ.",
+        "Nêu rõ hạn đăng ký trước một ngày."
+      ],
+      "speak": [
+        "Tóm tắt cuộc gọi cho đồng nghiệp trong 45–60 giây. Kể dự định ban đầu, lý do đổi, trở ngại mới và việc cuối cùng quầy cần làm. Đừng báo một việc đã làm xong nếu khách chỉ vừa yêu cầu.",
+        "林さんからお電話がありました。古い家を見たいということで、昨日は山のコースを予約なさったそうです。ただ、十時四十分の船に乗る必要があるので、海のコースに変えたいとのことでした。そちらはもう満員だとお伝えしたところ、今回は散歩を見送るそうです。山の予約を取り消してほしいとのことです。手続きをお願いします。",
+        "昨日 và ただ tách lý do ban đầu khỏi nhu cầu mới. 満員 (まんいん) cô đọng ý hết chỗ. Kết bằng 取り消してほしいとのことです để báo yêu cầu còn chờ xử lý.",
+        "Nêu đúng lý do chọn rồi đổi tuyến.",
+        "Nhắc tình trạng hết chỗ trước quyết định cuối.",
+        "Phân biệt yêu cầu hủy với việc đã hủy."
+      ],
+      "links": {
+        "R": [
+          [
+            "海のコースの半分",
+            "Độ dài đường núi so với đường biển",
+            "",
+            "半分 ở ngay sau chi tiết hai ki-lô-mét, vì thế đang so chiều dài chứ chưa so thời gian."
+          ],
+          [
+            "その時間を含めても一時間半",
+            "Tổng giờ tuyến biển đã tính nghỉ",
+            "",
+            "その時間 trỏ về mười lăm phút nghỉ. 含めても báo đã cộng vào một giờ rưỡi."
+          ],
+          [
+            "港から駅に戻る時間は含まれていません",
+            "Chặng về ga cần tự tính thêm",
+            "",
+            "Lần này 含まれていません phủ định việc tính sẵn. Cả hai tuyến chỉ kết thúc ở cảng."
+          ]
+        ],
+        "L": [
+          [
+            "船に必ず乗らなきゃいけなくなった",
+            "Ràng buộc buộc khách đổi kế hoạch",
+            "",
+            "必ず và cách nói gọn なきゃいけない cho thấy đón tàu là việc bắt buộc mới phát sinh."
+          ],
+          [
+            "海のコースはもういっぱいですか",
+            "Phát hiện tuyến thay thế đã kín",
+            "",
+            "もういっぱい trong câu hỏi xác nhận không còn suất. Đây là bước ngoặt sau yêu cầu đổi tuyến."
+          ],
+          [
+            "山の予約も取り消してください",
+            "Chỉ thị cuối cùng cho quầy",
+            "",
+            "取り消す yêu cầu hủy chỗ đã đặt. も bổ sung việc này sau khi khách bỏ cả chuyến đi bộ."
+          ]
+        ],
+        "W": [
+          [
+            "海のコースに比べて短いのですが",
+            "Thừa nhận lợi thế chiều dài của đường núi",
+            "",
+            "に比べて đặt đường biển làm mốc. が báo sắp đưa thông tin khiến lợi thế ấy chưa đủ."
+          ],
+          [
+            "十時四十五分まででしたら",
+            "Nhắc lại giới hạn của khách",
+            "",
+            "まで đặt hạn ở mười giờ bốn mươi lăm, でしたら đưa hạn ấy thành điều kiện tư vấn."
+          ],
+          [
+            "前日までにお申し込みください",
+            "Lời nhắc hạn đăng ký",
+            "",
+            "前日 là ngày liền trước chuyến đi. までに đặt mốc hoàn tất thao tác đăng ký."
+          ]
+        ],
+        "S": [
+          [
+            "古い家を見たいということで",
+            "Lý do của lựa chọn ban đầu",
+            "",
+            "たい nêu mong muốn xem nhà cổ. ということで dẫn đến việc đã đặt tuyến núi."
+          ],
+          [
+            "そちらはもう満員だとお伝えしたところ",
+            "Tin quầy báo trước khi khách đổi ý",
+            "",
+            "そちら quy chiếu về tuyến biển. 満員 là hết chỗ, còn たところ dẫn vào phản ứng tiếp theo."
+          ],
+          [
+            "取り消してほしいとのことです",
+            "Chuyển yêu cầu hủy còn chờ xử lý",
+            "",
+            "てほしい thuật mong muốn của khách. とのことです báo lại mong muốn ấy, chưa xác nhận đã thực hiện."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

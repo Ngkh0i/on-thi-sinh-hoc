@@ -1,0 +1,584 @@
+{
+  "stage": {
+    "level": "0",
+    "title": "Thanh điệu, pinyin và âm tiết",
+    "action": "Luyện đọc tên, họ và cách hỏi lại. Đánh dấu thanh dễ lẫn, tự giới thiệu bằng lời rồi gõ lại bằng chữ Hán.",
+    "goal": "Phân biệt được cặp âm mình hay lẫn trong câu mới. Ghi 5 câu tự giới thiệu.",
+    "anchor": [
+      "ZH0330",
+      "ZH0122",
+      "ZH0278",
+      "ZH0621"
+    ],
+    "start": 1,
+    "end": 6
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "chapter": 1,
+      "id": "ZH-01",
+      "title": "Mở lời bằng tên mình",
+      "objective": "Đọc bốn thanh và thanh nhẹ, chào bạn mới, hỏi tên rồi xác nhận tên vừa nghe.",
+      "refs": [
+        "ZH07",
+        "ZH0437",
+        "ZHS0002"
+      ],
+      "teach": [
+        [
+          "Từ âm đến chữ",
+          "Pinyin ghi âm tiếng Phổ thông bằng chữ cái La-tinh. Mỗi âm tiết có vần và thanh điệu, phía trước có thể có âm đầu. Trong mā, khép hai môi để ngân m rồi mở miệng đọc a, giữ một nhịp cho cả âm tiết. Cùng âm đầu và vần, đổi đường đi của giọng sẽ đổi nghĩa. Thanh một đi ngang ở cao độ tương đối cao như 妈 mā, mẹ. Thanh hai đi từ giữa lên cao như 麻 má, cây gai. Thanh ba hạ thấp rồi nhấc lên khi đọc riêng như 马 mǎ, ngựa. Thanh bốn hạ dứt khoát từ cao xuống thấp như 骂 mà, mắng. Thử dùng tay vẽ bốn đường giọng ấy khi đọc. Đọc 吗 ma thật ngắn sau một tiếng có thanh, đừng nhấn thành mā."
+        ],
+        [
+          "Đánh dấu và đọc liền",
+          "Nếu chỉ có một nguyên âm, đặt dấu trên nó. Khi có nhiều nguyên âm, ưu tiên a, kế đến o hoặc e như trong hǎo, wǒ, xiè. Trong iu và ui, đánh dấu nguyên âm đứng sau như liù và shuǐ. Khi đánh dấu trên i, bỏ chấm như nǐ. Đọc 你 nǐ và 好 hǎo riêng từng tiếng rồi ghép. Hai thanh ba đi liền trong 你好 khiến tiếng đầu nghe như thanh hai, ní hǎo. Phần phiên âm vẫn ghi thanh gốc nǐ hǎo. Trước thanh bốn của 叫 jiào, thanh ba của 我 wǒ thường chỉ hạ thấp, không cần uốn lên hết."
+        ],
+        [
+          "Hỏi mở hay xác nhận",
+          "我叫林安 Wǒ jiào Lín Ān nghĩa là mình tên Lâm An. Với j trong jiào, đặt đầu lưỡi sát sau răng dưới, nâng mặt lưỡi trước về phía ngạc cứng rồi nhả nhẹ, lướt từ i sang ao trong một nhịp. Chưa biết tên thì hỏi 你叫什么名字？Nǐ jiào shénme míngzi? Đã đoán một tên thì đặt 吗 ma sau lời đoán, như 你叫小明吗？Nǐ jiào Xiǎomíng ma? Hai cách hỏi này dùng riêng. Khi nghe, chú ý tiếng cuối để biết bạn cần nói tên hay xác nhận."
+        ]
+      ],
+      "vocab": [
+        [
+          "你好",
+          "xin chào",
+          "你好，我叫小明。",
+          "Nǐ hǎo, wǒ jiào Xiǎomíng. Nói với một người ngang hàng, đọc liền hai tiếng chào."
+        ],
+        [
+          "我叫",
+          "tôi tên là",
+          "我叫安娜。",
+          "Wǒ jiào Ānnà. Sau 叫 jiào đặt tên, không chen 是 shì."
+        ],
+        [
+          "什么名字",
+          "tên gì",
+          "你叫什么名字？",
+          "Nǐ jiào shénme míngzi? Trong shénme và míngzi, me và zi đều nhẹ."
+        ],
+        [
+          "你呢",
+          "còn bạn thì sao",
+          "我叫林安，你呢？",
+          "Wǒ jiào Lín Ān, nǐ ne? 呢 ne mượn lại câu hỏi đã rõ từ ngữ cảnh."
+        ],
+        [
+          "吗",
+          "trợ từ cuối câu hỏi có hay không",
+          "你叫安娜吗？",
+          "Nǐ jiào Ānnà ma? Đọc ma nhẹ. Chữ 吗 có 口 ở bên trái, khác chữ 马 mǎ đứng riêng."
+        ],
+        [
+          "再见",
+          "tạm biệt",
+          "小明，再见！",
+          "Xiǎomíng, zàijiàn! Cả zài lẫn jiàn đều mang thanh bốn, tiếng đầu thường rơi ngắn hơn."
+        ]
+      ],
+      "reading": [
+        "Lời nhắn đầu tiên trong lớp",
+        "你好！我叫林安。你叫什么名字？"
+      ],
+      "listening": [
+        "Làm quen ở cửa lớp",
+        "你叫小文吗？你好，我叫小马。"
+      ],
+      "guide": [
+        "Nǐ hǎo! Wǒ jiào Lín Ān. Nǐ jiào shénme míngzi?",
+        "Nǐ jiào Xiǎowén ma? Nǐ hǎo, wǒ jiào Xiǎo Mǎ."
+      ],
+      "order": [
+        "你好，你叫什么名字？",
+        "我叫小明，你呢？",
+        "我叫安娜。",
+        "安娜，再见！",
+        "Câu hỏi có 什么名字 mở cuộc làm quen. Tiểu Minh đáp rồi hỏi lại bằng 你呢. Sau khi người kia xưng tên Anna, Tiểu Minh mới dùng tên ấy để chào tạm biệt."
+      ],
+      "questions": [
+        [
+          "R",
+          "Người viết tự giới thiệu bằng tên nào?",
+          "林安 Lín Ān",
+          "小明 Xiǎomíng",
+          "安娜 Ānnà",
+          "Sau 我叫, hai chữ 林安 ghi tên người viết.",
+          "小明 là tên trong câu luyện chào, không có trong lời nhắn.",
+          "Âm Ān của 安 trong 林安 dễ gợi Anna, nhưng 安娜 kết thúc bằng 娜."
+        ],
+        [
+          "R",
+          "Để đáp đúng câu cuối, bạn cần làm gì?",
+          "Nói tên của mình",
+          "Xác nhận tên Lâm An",
+          "Chào tạm biệt bạn",
+          "什么名字 hỏi tên chưa biết của người đọc. Có thể đáp bằng 我叫 và tên mình.",
+          "Muốn xác nhận Lâm An, người viết có thể hỏi 你叫林安吗. Câu cuối không nêu tên dự đoán.",
+          "再见 dùng lúc chia tay. Người viết mới bắt đầu làm quen và còn đợi câu trả lời."
+        ],
+        [
+          "L",
+          "Tên nào người nói còn muốn kiểm tra?",
+          "小文 Xiǎowén",
+          "小马 Xiǎo Mǎ",
+          "林安 Lín Ān",
+          "Câu đầu kết thúc bằng 吗 ma sau 小文, báo hiệu người nói đang hỏi xem đã gọi đúng bạn chưa.",
+          "小马 đi sau 我叫, là tên người nói tự xưng.",
+          "Không có hai tiếng Lín Ān trong đoạn nghe. Tên cần xác nhận mở đầu bằng xiǎo."
+        ],
+        [
+          "L",
+          "Ở cuối đoạn, người nói tự xưng bằng hai tiếng nào?",
+          "Xiǎo Mǎ",
+          "Xiǎowén",
+          "Xiǎomíng",
+          "Nghe sau wǒ jiào sẽ thấy âm cuối mǎ có vần a. Đây là 小马.",
+          "Wén có đuôi n và nằm trong câu hỏi mở đầu, trước ma nhẹ.",
+          "Míng có đuôi ng. Âm cuối đoạn nghe là mǎ, không có đuôi mũi."
+        ],
+        [
+          "V",
+          "Từ nào là cách hỏi lại ngắn sau khi bạn vừa nói tên?",
+          "你呢 nǐ ne",
+          "你好 nǐ hǎo",
+          "再见 zàijiàn",
+          "呢 ne đưa cùng câu hỏi về phía người đối diện. Ở đây người ấy sẽ nói tên.",
+          "你好 mở lời chào, chưa yêu cầu người kia đáp cùng một câu hỏi.",
+          "再见 kết thúc cuộc gặp, không chuyển lượt để hỏi tên."
+        ],
+        [
+          "G",
+          "Điền một tiếng để xác nhận tên trong 你叫安娜…？",
+          "吗 ma",
+          "我 wǒ",
+          "叫 jiào",
+          "Câu đã có người, động từ và tên phỏng đoán. Thêm 吗 vào cuối là đủ.",
+          "我 là người tự xưng. Đặt sau 安娜 sẽ thừa một đại từ ở cuối câu.",
+          "叫 đã đứng trước tên. Lặp nó sau tên không tạo câu hỏi xác nhận."
+        ],
+        [
+          "W",
+          "Bảng tên ghi 林安. Dòng nào tự giới thiệu đúng người?",
+          "我叫林安。",
+          "你叫林安。",
+          "我叫安林。",
+          "我 là tôi, 叫 dẫn tên, và hai chữ 林安 giữ nguyên thứ tự.",
+          "你 nǐ là bạn. Câu này nói về người đối diện.",
+          "安林 đảo hai chữ trên bảng tên, làm đổi tên được ghi."
+        ],
+        [
+          "W",
+          "Bạn chưa hề biết tên người nhận. Chọn câu viết để hỏi thẳng tên.",
+          "你叫什么名字？",
+          "你叫小明吗？",
+          "我叫什么名字？",
+          "你 hướng đến người nhận và 什么名字 để trống phần tên cần trả lời.",
+          "Câu này đưa sẵn phỏng đoán Tiểu Minh, chỉ cần xác nhận hoặc sửa.",
+          "我 đổi người được hỏi tên thành chính người viết."
+        ],
+        [
+          "S",
+          "Khi đọc liền 你好 nǐ hǎo, tiếng đầu thường đi thế nào?",
+          "Đi lên như ní",
+          "Ngang cao như nī",
+          "Rơi mạnh như nì",
+          "Hai thanh ba trong cùng lời chào làm thanh ba đầu chuyển thành thanh hai khi nói.",
+          "Đường ngang cao thuộc thanh một. Biến điệu ở đây vẫn cần hướng đi lên.",
+          "Đường rơi mạnh thuộc thanh bốn, trái hướng đi của ní trong lời chào."
+        ],
+        [
+          "S",
+          "Bạn tên Anna. Bạn mới nói 我叫林安，你呢？ Bạn đáp thế nào để giới thiệu mình?",
+          "我叫安娜。",
+          "你好，林安。",
+          "你叫安娜吗？",
+          "Sau 你呢, Anna tiếp lượt với 我叫 Ānnà, cung cấp đúng tên được hỏi.",
+          "Gọi tên Lâm An là chào người vừa nói, vẫn còn thiếu tên mình.",
+          "Câu hỏi có 你 và 吗 quay sang kiểm tra xem người kia có tên Anna hay không."
+        ]
+      ],
+      "write": [
+        "Viết hai câu cho bạn cùng lớp. Tự giới thiệu là 小文 rồi hỏi tên bạn bằng một câu hỏi đầy đủ.",
+        "我叫小文。你叫什么名字？",
+        "Đọc Wǒ jiào Xiǎowén. Nǐ jiào shénme míngzi? Hai câu đổi từ 我 sang 你. Khi gõ xiaowen, so từng chữ với 小文 để tránh chọn 小问 có âm cuối khác thanh.",
+        "Giữ đúng hai chữ 小文",
+        "Đặt 叫 trước tên",
+        "Khép câu hỏi bằng 名字？"
+      ],
+      "speak": [
+        "Bạn là Tiểu Minh. Trong khoảng 10 giây, chào người ngồi cạnh, nói tên mình và hỏi xem bạn ấy có phải Anna không.",
+        "你好！我叫小明。你叫安娜吗？",
+        "Đọc Nǐ hǎo! Wǒ jiào Xiǎomíng. Nǐ jiào Ānnà ma? Nghe lại bản thu xem tiếng đầu lời chào có đi lên và ma có ngắn, nhẹ hơn nà không.",
+        "Mở bằng lời chào",
+        "Tự xưng 小明 rõ hai tiếng",
+        "Hỏi đúng tên Anna và đọc nhẹ 吗"
+      ],
+      "links": {
+        "R": [
+          [
+            "你好",
+            "Chào người nhận",
+            "",
+            "Đọc liền nǐ hǎo, tiếng đầu nghe gần như ní. Hai chữ này mở lời trước khi giới thiệu."
+          ],
+          [
+            "我叫林安",
+            "Người viết tên Lâm An",
+            "",
+            "我 là người viết. Sau 叫 là hai chữ ghi họ tên, đọc Lín Ān."
+          ],
+          [
+            "你叫什么名字",
+            "Hỏi tên chưa biết",
+            "",
+            "什么名字 để trống phần tên cho người nhận tự điền khi đáp."
+          ]
+        ],
+        "L": [
+          [
+            "你叫小文吗",
+            "Kiểm tra tên Tiểu Văn",
+            "",
+            "Sau tên có ma nhẹ. Người nói đưa ra một phỏng đoán và chờ xác nhận."
+          ],
+          [
+            "你好",
+            "Chào bạn vừa gặp",
+            "",
+            "Nǐ hǎo là lời chào nằm giữa câu hỏi và phần tự xưng."
+          ],
+          [
+            "我叫小马",
+            "Người nói tự xưng Tiểu Mã",
+            "",
+            "Nghe wǒ jiào để nhận ra đây là tên của người nói. Mǎ cuối tên có thanh ba, khác ma nhẹ trong câu hỏi."
+          ]
+        ],
+        "W": [
+          [
+            "我叫",
+            "Mở phần tự giới thiệu",
+            "",
+            "Đại từ 我 đi trước 叫. Viết tiếp tên mình ngay sau động từ này."
+          ],
+          [
+            "小文",
+            "Tên điền sau động từ",
+            "",
+            "Hai chữ Xiǎowén hoàn thành lời tự xưng. Giữ 文 ở vị trí cuối tên."
+          ],
+          [
+            "你叫什么名字",
+            "Chuyển câu hỏi sang bạn cùng lớp",
+            "",
+            "Đổi từ 我 sang 你 rồi dùng 什么名字 để mời bạn kia nói tên."
+          ]
+        ],
+        "S": [
+          [
+            "你好",
+            "Mở cuộc trò chuyện",
+            "",
+            "Người nói chào trước. Hãy nhấc giọng ở tiếng đầu của cụm hai thanh ba này."
+          ],
+          [
+            "我叫小明",
+            "Giới thiệu mình là Tiểu Minh",
+            "",
+            "Xiǎomíng đứng sau wǒ jiào, cho biết ai đang nói."
+          ],
+          [
+            "你叫安娜吗",
+            "Hỏi bạn có phải Anna không",
+            "",
+            "Tên Ānnà đã có sẵn. Ma nhẹ cuối câu yêu cầu xác nhận hoặc sửa tên."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "chapter": 1,
+      "id": "ZH-02",
+      "title": "Họ, tên và thẻ học viên",
+      "objective": "Phân biệt âm bật hơi, gõ đúng chữ, viết nét cơ bản và tự giới thiệu bằng năm câu ngắn.",
+      "refs": [
+        "ZH0622",
+        "ZH0429",
+        "ZH0447"
+      ],
+      "teach": [
+        [
+          "Đặt tay trước miệng",
+          "Đọc bā 八, số tám, rồi pā 趴, nằm sấp. Cả hai đều khép môi, nhưng với p luồng hơi bật ra rõ hơn. Giữ mảnh giấy mỏng cách miệng vài xăng-ti-mét để thử. Lặp lại với dā 搭 và tā 他, gē 哥 và kē 科. Trong gē và kē, giữ lưỡi lùi nhẹ, môi thả lỏng, không tròn môi khi phát âm e. Trong jī 鸡, qī 七, xī 西, giữ đầu lưỡi sau răng dưới. j nhả nhẹ, q bật hơi, x cho hơi xát liên tục. Trong shì 是, nâng đầu lưỡi về sau lợi trên. Vần viết i ở đây giữ thế lưỡi đó, không đọc như i trong xī."
+        ],
+        [
+          "Chọn đúng chữ từ pinyin",
+          "Đọc i rồi giữ vị trí lưỡi và tròn môi để có ü. So nǚ 女, nữ, với nǔ 努 trong 努力 nǔlì, cố gắng. Sau j, q, x, hai chấm trên ü được lược như trong xué 学, học. Khi ü đứng riêng, viết yu như 雨 yǔ, mưa. Tập gõ xue rồi chọn 学 trong 学生 xuésheng, học sinh. Viết 人 rén, người, bằng nét phẩy xuống trái rồi nét mác xuống phải. Với 大 dà, lớn, viết ngang trước rồi phẩy và mác. So hai chữ sau khi viết để thấy tác dụng của nét ngang."
+        ],
+        [
+          "Ba cách tự giới thiệu",
+          "我姓白 Wǒ xìng Bái cho biết họ. 我叫白雨 Wǒ jiào Bái Yǔ cho biết cả họ và tên. 我是学生 Wǒ shì xuésheng nêu tư cách học sinh. Muốn đính chính, đặt 不 bù trước 是 shì. Khi nói, 不 trước thanh bốn chuyển thành bú nên 不是 nghe như bú shì. Câu hỏi 你是老师吗？Nǐ shì lǎoshī ma? có thể đáp gọn 是 hoặc 不是, rồi bổ sung vai trò thật."
+        ]
+      ],
+      "vocab": [
+        [
+          "姓",
+          "mang họ",
+          "我姓白。",
+          "Wǒ xìng Bái. Chữ 白 Bái đọc với b ít hơi. Họ đứng trước tên trong 白雨 Bái Yǔ."
+        ],
+        [
+          "是",
+          "là, dùng để xác định danh tính hoặc vai trò",
+          "我是小林。",
+          "Wǒ shì Xiǎo Lín. Giữ shì ở thanh bốn để phân biệt với 十 shí, số mười."
+        ],
+        [
+          "不是",
+          "không phải là",
+          "我不是老师。",
+          "Wǒ bù shì lǎoshī. Khi nói liền, 不是 nghe như bú shì."
+        ],
+        [
+          "学生",
+          "học sinh, sinh viên",
+          "白雨是学生。",
+          "Bái Yǔ shì xuésheng. Tiếng sheng trong cách nói thông thường đọc nhẹ."
+        ],
+        [
+          "老师",
+          "giáo viên, thầy hoặc cô",
+          "林老师，你好！",
+          "Lín lǎoshī, nǐ hǎo! Đặt họ trước 老师 khi chào trực tiếp."
+        ],
+        [
+          "学中文",
+          "học tiếng Trung",
+          "我学中文。",
+          "Wǒ xué Zhōngwén. Dùng 学 trước tên ngôn ngữ. 中文 Zhōngwén đọc liền thành một cụm."
+        ]
+      ],
+      "reading": [
+        "Dòng giới thiệu trên thẻ lớp",
+        "你好！我姓白。我叫白雨。我是学生。我学中文。"
+      ],
+      "listening": [
+        "Nhận nhầm người ở bàn đón tiếp",
+        "你好，我姓林。我不是学生，我是老师。你叫白雨吗？"
+      ],
+      "guide": [
+        "Nǐ hǎo! Wǒ xìng Bái. Wǒ jiào Bái Yǔ. Wǒ shì xuésheng. Wǒ xué Zhōngwén.",
+        "Nǐ hǎo, wǒ xìng Lín. Wǒ bù shì xuésheng, wǒ shì lǎoshī. Nǐ jiào Bái Yǔ ma?"
+      ],
+      "order": [
+        "你好，你姓白吗？",
+        "是，我姓白。",
+        "白老师，你好！",
+        "我不是老师，我是学生。",
+        "Nghe hỏi họ trước nên người kia xác nhận bằng 是. Có họ rồi, người hỏi gọi 白老师. Lúc này mới có lý do sửa cách gọi bằng 不是老师 và nói vai trò thật."
+      ],
+      "questions": [
+        [
+          "R",
+          "Hai chữ nào cần ghi vào ô họ và tên đầy đủ?",
+          "白雨 Bái Yǔ",
+          "小白 Xiǎo Bái",
+          "林雨 Lín Yǔ",
+          "Dòng 我叫白雨 nêu cả hai chữ cần điền. Dòng trước xác nhận họ 白.",
+          "小白 là cách gọi thân mật có chữ 小. Thẻ ghi chữ 雨 sau họ.",
+          "Tên có 雨 nhưng họ được ghi rõ là 白, không phải 林."
+        ],
+        [
+          "R",
+          "Thông tin nào mô tả đúng người trên thẻ?",
+          "Học viên học tiếng Trung",
+          "Giáo viên dạy tiếng Trung",
+          "Học viên tên Trung Văn",
+          "Ghép 我是学生 với 我学中文 được tư cách người học và môn đang học.",
+          "学生 chỉ người học. Đoạn văn không tự nhận là 老师.",
+          "中文 đứng sau 学 để nêu môn học. Tên đã xuất hiện sau 叫."
+        ],
+        [
+          "L",
+          "Nếu đáp lại người vừa nói, cách gọi nào hợp cả họ và nghề?",
+          "林老师 Lín lǎoshī",
+          "白老师 Bái lǎoshī",
+          "小白 Xiǎo Bái",
+          "Ghép họ từ 我姓林 với 老师 ở câu đính chính để gọi cô hoặc thầy Lâm.",
+          "白 xuất hiện trong tên người được hỏi ở cuối đoạn. Người nói họ 林.",
+          "小白 gọi thân mật một người họ Bạch, sai cả họ lẫn cách xưng hô với giáo viên này."
+        ],
+        [
+          "L",
+          "Điều nào người nói chưa chắc chắn?",
+          "Bạn nghe có tên Bạch Vũ không",
+          "Mình có phải giáo viên không",
+          "Mình mang họ Lâm hay Bạch",
+          "Ngữ đoạn 你叫白雨吗 kết bằng ma nhẹ, hướng câu hỏi đến tên người nghe.",
+          "我是老师 là câu xác định nghề sau khi bác vai trò học viên.",
+          "我姓林 được nói ngay sau lời chào, không kèm dấu hiệu hỏi."
+        ],
+        [
+          "V",
+          "Muốn điền một tiếng vào 我…林 để nêu rõ họ, chọn tiếng nào?",
+          "姓 xìng",
+          "学 xué",
+          "叫 jiào",
+          "姓 chỉ riêng họ. 我姓林 có nghĩa là tôi họ Lâm.",
+          "学 nêu hành động học, không giới thiệu họ.",
+          "叫 có thể dẫn tên gọi, nhưng tự nó không xác định 林 là họ."
+        ],
+        [
+          "G",
+          "Điền vào 我…学生，我是老师 để phủ nhận vế đầu.",
+          "不是 bù shì",
+          "是 shì",
+          "不学 bù xué",
+          "不 phải đứng trước 是 để phủ định quan hệ giữa 我 và 学生.",
+          "是 khẳng định mình là học viên, trái ý muốn sửa.",
+          "不学 phủ định hành động học. 学生 ở đây là danh từ chỉ người."
+        ],
+        [
+          "W",
+          "Bạn đã viết 人. Nếu viết lại từ đầu để được 大, nên bắt đầu bằng nét gì?",
+          "Nét ngang 一",
+          "Nét sổ dọc 丨",
+          "Nét chấm 丶",
+          "大 có nét ngang trên hai nét phẩy và mác. Viết ngang trước giúp canh điểm giao.",
+          "Chữ 大 không có một nét sổ dọc độc lập ở giữa.",
+          "Một nét chấm không tạo thanh ngang của 大 và có thể làm thành chữ khác."
+        ],
+        [
+          "W",
+          "Thẻ ghi họ 林, tên 雨. Dòng nào gõ đúng cả thứ tự lẫn chữ của tên?",
+          "我叫林雨。",
+          "我叫雨林。",
+          "我叫林语。",
+          "林 đứng trước 雨 theo thứ tự họ và tên trên thẻ.",
+          "雨林 đảo tên lên trước họ. Cụm này còn có thể nghĩa là rừng mưa.",
+          "语 cũng đọc yǔ nhưng hình chữ khác 雨. Khi gõ cùng âm vẫn phải so lại mặt chữ."
+        ],
+        [
+          "S",
+          "Tập đọc 八 bā rồi 趴 pā. Mảnh giấy trước môi nên động mạnh hơn ở tiếng nào?",
+          "pā",
+          "bā",
+          "Hai tiếng bật hơi như nhau",
+          "p là âm bật hơi. Khép môi rồi thả luồng hơi rõ khi đọc pā.",
+          "b nhả ít hơi hơn p, dù cả hai có cùng vần và thanh.",
+          "Giữ cả hai ở thanh một để nghe riêng sự khác nhau về độ bật hơi."
+        ],
+        [
+          "S",
+          "Bạn muốn nói 不是 thật tự nhiên. Cách đọc nào phù hợp khi nối liền?",
+          "bú shì",
+          "bù shí",
+          "bū shì",
+          "Trước shì thanh bốn, 不 chuyển sang thanh hai trong lời nói. 是 vẫn rơi giọng.",
+          "Đổi 是 sang shí làm mất thanh bốn của từ cần nói.",
+          "Thanh ngang cao ở bū không phải cách biến điệu của 不 trước thanh bốn."
+        ]
+      ],
+      "write": [
+        "Làm thẻ năm câu cho học viên 林雨. Chào, ghi họ, ghi họ tên, nêu vai trò và môn tiếng Trung.",
+        "你好！我姓林。我叫林雨。我是学生。我学中文。",
+        "Đọc Nǐ hǎo! Wǒ xìng Lín. Wǒ jiào Lín Yǔ. Wǒ shì xuésheng. Wǒ xué Zhōngwén. Hãy chép lại từ trí nhớ rồi khoanh 林 ở cả hai câu để tự so họ.",
+        "Đủ năm câu ngắn",
+        "Giữ 林 trước 雨",
+        "Dùng 是 cho vai trò và 学 cho môn"
+      ],
+      "speak": [
+        "Trong khoảng 15 giây, chào thầy Bạch, tự xưng là 小文, đính chính rằng bạn là học viên, rồi nói bạn học gì.",
+        "白老师，你好！我叫小文。我不是老师，我是学生。我学中文。",
+        "Đọc Bái lǎoshī, nǐ hǎo! Wǒ jiào Xiǎowén. Wǒ bù shì lǎoshī, wǒ shì xuésheng. Wǒ xué Zhōngwén. Ngắt sau lời gọi, đọc bú shì và nhấn nhẹ vào 学生 khi sửa.",
+        "Gọi đúng 白老师",
+        "Nói rõ tên và vai trò",
+        "Đọc đúng âm đầu x của 学"
+      ],
+      "links": {
+        "R": [
+          [
+            "我姓白",
+            "Khai họ Bạch",
+            "",
+            "姓 xìng chỉ riêng họ. Chữ 白 ở đây dùng làm họ chứ không tả màu."
+          ],
+          [
+            "我叫白雨",
+            "Ghi đủ họ và tên",
+            "",
+            "Sau 叫 là Bái Yǔ. Chữ đầu lặp lại họ ở câu trước, chữ thứ hai là tên."
+          ],
+          [
+            "我学中文",
+            "Nêu môn đang học",
+            "",
+            "学 xué là học, còn 中文 đứng sau để cho biết người trên thẻ học tiếng Trung."
+          ]
+        ],
+        "L": [
+          [
+            "我姓林",
+            "Người đón tiếp họ Lâm",
+            "",
+            "Lắng nghe xìng rồi Lín. Bái Yǔ ở cuối đoạn lại là tên người đang được hỏi."
+          ],
+          [
+            "我不是学生",
+            "Bác vai trò học viên",
+            "",
+            "Bú shì trước xuésheng phủ định vai trò. Đừng chỉ nghe thấy chữ 学生 rồi chọn ngay."
+          ],
+          [
+            "我是老师",
+            "Xác nhận là giáo viên",
+            "",
+            "Lần này trước shì không còn 不. Nghề được nói sau đó là lǎoshī."
+          ]
+        ],
+        "W": [
+          [
+            "我姓林",
+            "Điền họ trong hồ sơ",
+            "",
+            "Điền một chữ 林 sau 姓. Câu kế tiếp sẽ dùng lại chính chữ này."
+          ],
+          [
+            "我叫林雨",
+            "Thêm tên Vũ sau họ Lâm",
+            "",
+            "雨 yǔ là chữ thứ hai. Đảo thành 雨林 sẽ đổi thông tin trên thẻ."
+          ],
+          [
+            "我是学生",
+            "Tự nhận là người học",
+            "",
+            "是 nối người viết với danh từ 学生. Môn học cần một câu khác dùng 学."
+          ]
+        ],
+        "S": [
+          [
+            "白老师，你好",
+            "Chào giáo viên họ Bạch",
+            "",
+            "Gọi họ 白 trước chức danh 老师, rồi nghỉ nhẹ trước lời chào."
+          ],
+          [
+            "我叫小文",
+            "Nêu tên của học viên",
+            "",
+            "我 chuyển từ người được chào sang chính người đang giới thiệu, tên Tiểu Văn."
+          ],
+          [
+            "我不是老师，我是学生",
+            "Đính chính vai trò của mình",
+            "",
+            "Cặp bú shì rồi shì giúp người nghe loại vai giáo viên và giữ vai học viên."
+          ]
+        ]
+      }
+    }
+  ]
+}

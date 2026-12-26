@@ -1,0 +1,587 @@
+{
+  "stage": {
+    "level": "N1+",
+    "title": "Hai thước đo độc lập",
+    "action": "Chữa từng lỗi trong bài mô phỏng N1. Lưu riêng bản viết và bài trình bày về truyền nghề để đánh giá năng lực sử dụng sau kỳ thi.",
+    "goal": "Điểm từng phần thi thử và hai sản phẩm thực tế có nhận xét riêng. Không suy ra cấp C2 từ N1.",
+    "anchor": [
+      "JA25",
+      "JA26",
+      "JA0654",
+      "JA0699",
+      "JA0691"
+    ],
+    "start": 59,
+    "end": 65
+  },
+  "lessons": [
+    {
+      "n": 17,
+      "chapter": 9,
+      "id": "JA-17",
+      "title": "Thi thử N1 và truy lại nguyên nhân sai",
+      "objective": "Đọc lập luận có ẩn dụ, nghe quyết định sau nhiều lần điều chỉnh và phân loại lỗi theo từng phần luyện thi.",
+      "refs": [
+        "JA25",
+        "JA0118",
+        "JAY0100"
+      ],
+      "teach": [
+        [
+          "Chạy một lượt thi thử độc lập",
+          "Dùng các câu dưới đây để khởi động, sau đó lấy một bộ đầy đủ chưa làm từ nguồn luyện thi. Với N1, dành 110 phút cho kiến thức ngôn ngữ và đọc, rồi làm phần nghe theo luồng âm thanh khoảng 55 phút. Đối chiếu hướng dẫn của bộ đề trước khi bấm giờ. Tắt gợi ý, che lời nghe, chỉ mở đáp án khi đã xong lượt. Ghi số đúng trên số đã làm và số bỏ trống riêng cho từ vựng, ngữ pháp, đọc và nghe. Các con số này dùng theo dõi luyện tập, không quy đổi thành điểm JLPT."
+        ],
+        [
+          "Kiểm tra giới hạn của hình ảnh ẩn dụ",
+          "Đề đọc lập luận có thể dùng いわば (có thể ví như) để đổi từ ví dụ cụ thể sang một hình ảnh. Ghi hai đặc điểm tác giả thực sự đem ra so sánh. Nếu chọn đáp án chỉ vì nó lặp đúng danh từ trong hình ảnh, bạn có thể kéo theo cả đặc điểm chưa từng được nêu. Với 必ずしも…ない, thử tìm một trường hợp ngoại lệ để kiểm tra xem đáp án có quá tuyệt đối hay không."
+        ],
+        [
+          "Lập sổ lỗi có thể làm lại",
+          "Mỗi câu sai cần một dấu hiệu nguyên văn, cách hiểu cũ và quy tắc kiểm tra mới. Chẳng hạn nghe 出すには出すが, phần 出す được xác nhận nhưng sau が thường có điều chỉnh về thời điểm hoặc cách làm. Ngày sau che lời giải, thử nói vì sao phương án gần đúng nhất vẫn sai. Hai sản phẩm nói, viết ở cuối bài luyện năng lực diễn giải riêng, không tính vào kết quả thi thử N1."
+        ]
+      ],
+      "vocab": [
+        [
+          "目安",
+          "Mốc tham khảo để ước lượng hoặc định hướng",
+          "地図にある時間はあくまで目安だ。",
+          "Đọc めやす. あくまで nhấn giới hạn của thông tin. Phân biệt với 期限 (きげん), hạn chót."
+        ],
+        [
+          "道草を食う",
+          "La cà, dừng dọc đường để làm việc khác",
+          "帰り道に道草を食う楽しみを覚えた。",
+          "Đọc みちくさをくう. Cụm cố định gợi việc chậm về vì mải làm điều khác, không dịch theo từng chữ."
+        ],
+        [
+          "見落とす",
+          "Bỏ sót dù có thể nhìn thấy",
+          "急いで読むと、小さな注記を見落とす。",
+          "Đọc みおとす. Khác với 見失う (みうしなう), mất dấu điều đang dõi theo."
+        ],
+        [
+          "委ねる",
+          "Giao quyền quyết định, phó thác",
+          "どこで立ち止まるかは歩く人に委ねる。",
+          "Đọc ゆだねる. Người được trao quyền đi với に. Đối tượng có thể là cả mệnh đề nghi vấn."
+        ],
+        [
+          "余地",
+          "Khoảng còn để thực hiện hoặc cân nhắc việc gì",
+          "説明の仕方には工夫の余地がある。",
+          "Đọc よち. 工夫の余地 (くふうのよち) là phần còn có thể cải tiến."
+        ],
+        [
+          "一概に",
+          "Một cách bao quát mọi trường hợp, không phân biệt",
+          "案内は詳しいほどよいとは一概に言えない。",
+          "Đọc いちがいに. Thường đi cùng phủ định để tránh nhận xét vơ đũa cả nắm."
+        ]
+      ],
+      "reading": [
+        "Bài đọc mô phỏng N1 về tấm bản đồ bỏ trống",
+        "旅先で手に入れた町歩きの地図には、名所の解説に交じって、何も書かれていない吹き出しがいくつもあった。印刷の手違いかと思い、案内所で尋ねると、「何か見つけたら、そこに書いてください」と鉛筆を渡された。¶不親切な地図だ、と最初は思った。旅に出てまで宿題を課されたくはない。ところが、一本裏の道に入ったとき、店先で日なたの移るのに合わせて植木鉢をずらす人を見かけ、思わず地図を広げた。毎日この道を通う人には、書き留めるほどのことでもあるまい。¶案内するとは、いわば、他人の目に代わって何に目を向けるかをあらかじめ選ぶことだ。初めて町を訪れた人にとって、その選択はありがたい。問題は、それが、ここに記されていないものは見るに値しないという無言の指示になりかねないことにある。あの空欄は、道に迷わせることなく、道草を食う余地を残してくれた。私がそこに何かを書き込んだかどうかは、さして重要ではない。"
+      ],
+      "listening": [
+        "Bài nghe mô phỏng N1 tại ban biên tập bản đồ",
+        "試しに配った地図の件です。空欄に何を書けばいいのか分からない、という声がありました。それで、次の版には記入例を三つ入れようという話になっていたんですが、三つも載せると、似たものばかり探すようになるんじゃないか、と印刷所の方がおっしゃいましてね。なるほどと思ったんです。例は出すには出します。ただし、地図そのものには載せず、希望なさった方にだけ別の紙でお渡ししましょう。まず、きょう中に地図から例を外した原稿を印刷所に送ってください。別紙のほうは来週、私が案を作ります。案内所への連絡は、その案ができてからで結構です。"
+      ],
+      "guide": [
+        "たびさきで てにいれた まちあるきの ちずには、 めいしょの かいせつに まじって、 なにも かかれていない ふきだしが いくつも あった。 いんさつの てちがいかと おもい、 あんないじょで たずねると、 「 なにか みつけたら、 そこに かいてください」 と えんぴつを わたされた。 ¶ ふしんせつな ちずだ、 と さいしょは おもった。 たびに でてまで しゅくだいを かされたくは ない。 ところが、 いっぽんうらの みちに はいったとき、 みせさきで ひなたの うつるのに あわせて うえきばちを ずらす ひとを みかけ、 おもわず ちずを ひろげた。 まいにち この みちを かよう ひとには、 かきとめるほどのことでもあるまい。 ¶ あんないするとは、 いわば、 たにんの めに かわって なにに めを むけるかを あらかじめ えらぶことだ。 はじめて まちを おとずれた ひとに とって、 その せんたくは ありがたい。 もんだいは、 それが、 ここに しるされていないものは みるに あたいしないと いう むごんの しじに なりかねないことに ある。 あの くうらんは、 みちに まよわせること なく、 みちくさを くう よちを のこしてくれた。 わたしが そこに なにかを かきこんだか どうかは、 さして じゅうようでは ない。",
+        "ためしに くばった ちずの けんです。 くうらんに なにを かけば いいのか わからない、 と いう こえが ありました。 それで、 つぎの はんには きにゅうれいを みっつ いれようと いう はなしに なっていたんですが、 みっつも のせると、 にたものばかり さがすように なるんじゃないか、 と いんさつしょのほうが おっ しゃい ましてね。 なるほど と おもったんです。 れいは だすには だします。 ただし、 ちずそのものには のせず、 きぼう なさったほうにだけ べつの かみで おわたししましょう。 まず、 きょうちゅうに ちずから れいを はずした げんこうを いんさつしょに おくってください。 べっしのほうは らいしゅう、 わたしが あんを つくります。 あんないじょへの れんらくは、 その あんが できてからで けっこうです。"
+      ],
+      "order": [
+        "地図の空欄を見て、説明が抜けているのだと思った。",
+        "そのことを案内所で尋ねたところ、書き込むための欄だと言われた。",
+        "そう聞いても、わざわざ書くことなどないだろうと考えていた。",
+        "その予想が外れたのは、裏通りで植木鉢を動かす人を見たときだった。",
+        "そのこと trỏ về nghi ngờ thiếu lời giải thích. そう聞いても cần câu trả lời của quầy. その予想 phải gắn với dự đoán không có gì đáng ghi, sau đó mới đến sự việc làm người kể đổi ý."
+      ],
+      "questions": [
+        [
+          "R",
+          "Trong 無言の指示, “chỉ thị không lời” nào khiến người viết lo ngại?",
+          "地図にないものには目を向ける必要がないという含み",
+          "地図に載った名所は必ず順番どおり回れという命令",
+          "空欄をすべて埋めなければ帰れないという規則",
+          "ここに記されていないものは見るに値しない là dấu hiệu trực tiếp. Lựa chọn sẵn có thể ngầm thu hẹp điều người đi thấy đáng chú ý.",
+          "Tác giả bàn việc chọn cái gì để nhìn, không bàn thứ tự đi qua danh thắng.",
+          "宿題 là phản ứng đầu tiên của người kể. Cuối bài, việc có viết hay không được xem là ít quan trọng."
+        ],
+        [
+          "R",
+          "Diễn đạt nào gần nhất với chức năng của chỗ trống theo kết bài?",
+          "道順を示しつつ、自分なりの発見を促すこと。",
+          "名所の情報をなくし、あえて道に迷わせること。",
+          "利用者に解説を書かせ、印刷費を節約すること。",
+          "道に迷わせることなく giữ chức năng chỉ đường. 道草を食う余地 để người đi tự chú ý đến điều bất ngờ dọc đường.",
+          "Bản đồ vẫn có 名所の解説. Tác giả còn nhấn không làm khách lạc.",
+          "Không có mục tiêu tiết kiệm chi phí. Việc điền chữ vào ô không phải kết quả quan trọng nhất."
+        ],
+        [
+          "L",
+          "Người nghe phải làm gì trước tiên trong hôm nay?",
+          "Gửi nhà in bản đồ đã bỏ ví dụ",
+          "Soạn ba ví dụ trên tờ rời mới",
+          "Gọi ngay cho quầy hướng dẫn",
+          "まず、きょう中に gắn với hành động gửi 原稿 đã 外した các ví dụ, cần hoàn tất trong ngày.",
+          "Người nói nhận soạn tờ rời vào tuần sau. Con số ba thuộc dự định ban đầu.",
+          "案ができてから cho phép đợi có bản tờ rời rồi mới liên lạc quầy."
+        ],
+        [
+          "L",
+          "Vì sao cả nhóm giữ ví dụ nhưng thay cách cung cấp?",
+          "Tránh khiến khách chỉ tìm những thứ giống ví dụ",
+          "Tuân thủ yêu cầu không được in thêm bất cứ tờ nào",
+          "Buộc tất cả khách làm theo một mẫu thống nhất",
+          "似たものばかり探す nêu nguy cơ thu hẹp cách quan sát. Chỉ đưa tờ riêng cho người yêu cầu giải quyết cả nhu cầu gợi ý.",
+          "別の紙でお渡ししましょう vẫn dùng giấy riêng, không có lệnh cấm in.",
+          "希望なさった方にだけ giới hạn theo yêu cầu của khách, loại cách phát bắt buộc cho tất cả."
+        ],
+        [
+          "V",
+          "Trong ngữ cảnh cuối bài đọc, 道草を食う gần với cách nói nào?",
+          "寄り道を楽しむ",
+          "道を見失う",
+          "道順を暗記する",
+          "寄り道 (よりみち) là ghé ngang hoặc đi vòng vì tò mò, phù hợp chi tiết quan sát chậu cây.",
+          "見失う là mất dấu đường đi. Câu trước nêu rõ 道に迷わせることなく.",
+          "暗記する (あんきする) là học thuộc lòng, không liên quan đến việc dừng lại khám phá."
+        ],
+        [
+          "G",
+          "Cấu trúc 例は出すには出します。ただし… báo trước quan hệ nào?",
+          "Vẫn đưa ví dụ nhưng kèm giới hạn",
+          "Hủy hoàn toàn việc đưa ví dụ",
+          "Chưa từng có ý định đưa ví dụ",
+          "Lặp động từ ở mẫu VにはV xác nhận hành động nhưng dành chỗ cho điều kiện ở sau ただし.",
+          "Khẳng định 出します vẫn còn hiệu lực. Thứ bị bỏ là vị trí trên bản đồ.",
+          "Mở đầu đã kể dự định 三つ入れよう, không thể phủ nhận từng có ý định."
+        ],
+        [
+          "W",
+          "Sau khi chọn nhầm “không đưa ví dụ”, dòng sổ lỗi nào cho phép kiểm tra lại cách hiểu?",
+          "出すには出す xác nhận có đưa, 地図には載せず chỉ giới hạn nơi in.",
+          "Nghe thấy ただし nên luôn đảo nghĩa phần khẳng định ngay trước.",
+          "Đáp án nói đến tờ rời dài hơn nên có lẽ đúng.",
+          "Dòng này trích hai tín hiệu có phạm vi khác nhau, có thể nghe lại và kiểm tra trực tiếp.",
+          "ただし có thể thêm ngoại lệ về nơi, người hoặc lúc mà không phủ nhận toàn bộ hành động.",
+          "Độ dài phương án không phải bằng chứng từ lời nghe và sẽ không giúp nhận ra lỗi ở câu khác."
+        ],
+        [
+          "W",
+          "Câu tóm tắt nào giữ thái độ thay đổi của tác giả?",
+          "空欄を負担に感じていたが、後にその意味に気づいた。",
+          "初めから空欄に賛成し、すべて書き込んだ。",
+          "案内所の説明を聞いても、最後まで欠陥だと考えた。",
+          "宿題 bộc lộ cảm giác bị giao việc lúc đầu. Cuối bài 余地を残してくれた đánh giá tích cực.",
+          "Ban đầu người viết nghĩ in sai và không nói đã điền hết ô.",
+          "Cách hiểu lỗi in chỉ có lúc đầu. Chi tiết phía đường sau làm người kể thay đổi."
+        ],
+        [
+          "S",
+          "Bạn học hỏi vì sao bản đồ có phần hướng dẫn sẵn vẫn đáng giá. Đáp án nào bám vào lời tác giả?",
+          "初めての人には、選んでもらえるのがありがたいからです。",
+          "何も選ばないほうが、必ず町を理解できるからです。",
+          "地図にない場所は、どれも危ないからです。",
+          "初めて町を訪れた人にとって、その選択はありがたい thừa nhận lợi ích của người đi trước đã chọn thông tin.",
+          "必ず tuyệt đối hóa, còn 何も選ばない xóa hẳn lợi ích vừa được ghi nhận.",
+          "Không có bằng chứng về nguy hiểm. Vấn đề nằm ở hướng chú ý của người dùng bản đồ."
+        ],
+        [
+          "S",
+          "Bạn vừa làm đúng 7 trong 10 câu tự luyện. Báo kết quả thế nào mà không gán điểm thi chính thức?",
+          "練習問題十問のうち七問に正解しました。",
+          "本試験でも必ず七割取れます。",
+          "これで話す力もＮ１と証明されました。",
+          "Câu chỉ ghi bộ câu luyện và số đúng, có thể kiểm tra từ bài đã làm.",
+          "必ず suy ra điều chắc chắn ở kỳ thi khác từ mẫu quá nhỏ.",
+          "Bài tự luyện không chứng nhận năng lực nói. JLPT không trực tiếp tổ chức phần thi nói."
+        ]
+      ],
+      "write": [
+        "Lập bản tự chữa bằng tiếng Nhật 130–190 chữ cho lỗi nhầm việc liên hệ quầy với việc phải làm ngay. Ghi cách hiểu cũ, hai tín hiệu thời gian, chủ thể và cách kiểm tra ở lượt sau.",
+        "「案内所への連絡」という語が最後に聞こえたため、それが最初の仕事だと思い込んだ。しかし、「きょう中に」は印刷所に原稿を送る作業にかかる。別紙の案は話し手が来週作り、案内所への連絡は「その案ができてから」でよい。次は、作業ごとに担当者と期限を並べ、最後に聞いた語だけで判断しないようにする。",
+        "と思い込んだ ghi giả định đã dẫn đến lỗi. にかかる gắn mốc thời gian với đúng động từ. Câu cuối đề xuất cách ghi chép có thể thực hiện trong lần nghe kế tiếp.",
+        "Nêu chính xác lựa chọn nhầm.",
+        "Chứng minh bằng hai mốc và người thực hiện.",
+        "Ghi thao tác sửa cho lần sau."
+      ],
+      "speak": [
+        "Trong khoảng 90 giây, giải thích cho bạn cùng học hai điểm tương đồng giữa bài đọc và bài nghe, thêm một khác biệt, rồi bác một đáp án nhiễu bằng cụm từ nguyên văn.",
+        "二つの資料に共通するのは、まず、町に慣れていない人には手がかりが必要だと認めている点です。筆者は名所を選んでくれることに感謝していますし、編集の担当者も、例を求める人には別紙で渡そうとしています。もう一つは、案内が詳しすぎると、自分の目で発見する機会を奪いかねないという心配です。ただ、文章の中心は旅をした本人の気づきで、音声の中心は次の版をどう作るかという判断です。ですから、例を全部やめるという選択肢は合いません。「出すには出します」と、担当者は例を出すこと自体は認めています。配り方を変えるんですね。",
+        "Dùng まず và もう一つ cho hai điểm chung, ただ cho khác biệt về góc nhìn. Sau khi trích đúng 出すには出します, giải thích lại bằng 配り方を変える để tách quyết định có ví dụ khỏi cách phát.",
+        "Nêu hai điểm chung có căn cứ.",
+        "Tách trải nghiệm cá nhân khỏi quyết định biên tập.",
+        "Bác một phương án bằng lời nghe cụ thể."
+      ],
+      "links": {
+        "R": [
+          [
+            "旅に出てまで宿題を課されたくはない",
+            "Phản ứng ban đầu trước ô để trống",
+            "",
+            "Từ 宿題 ví lời mời viết thêm như bài tập người kể không muốn bị giao khi đi du lịch."
+          ],
+          [
+            "ここに記されていないものは見るに値しない",
+            "Thông điệp ngầm có thể làm hẹp chú ý",
+            "",
+            "見るに値しない gạt điều ngoài bản đồ ra khỏi những gì đáng nhìn. Tác giả đang nêu nguy cơ của chỉ dẫn quá chi tiết."
+          ],
+          [
+            "道草を食う余地を残してくれた",
+            "Đánh giá tích cực sau khi đổi ý",
+            "",
+            "余地 là khoảng trống cho người đi tự khám phá. くれた biểu lộ sự trân trọng giá trị ấy."
+          ]
+        ],
+        "L": [
+          [
+            "似たものばかり探すようになるんじゃないか",
+            "Lo ngại nêu ra từ phía nhà in",
+            "",
+            "ばかり gợi khả năng khách chỉ chăm tìm thứ giống các ví dụ được in sẵn."
+          ],
+          [
+            "希望なさった方にだけ別の紙で",
+            "Cách cung cấp ví dụ sau điều chỉnh",
+            "",
+            "だけ giới hạn người nhận vào khách yêu cầu, 別の紙 chuyển ví dụ khỏi bản đồ sang tờ rời."
+          ],
+          [
+            "その案ができてからで結構です",
+            "Cho phép đợi để liên hệ quầy",
+            "",
+            "その案 chỉ bản dự thảo tờ rời tuần sau mới có. てから loại việc gọi quầy khỏi nhiệm vụ gấp hôm nay."
+          ]
+        ],
+        "W": [
+          [
+            "最後に聞こえたため",
+            "Nguyên nhân nhận nhầm việc ưu tiên",
+            "",
+            "ため giải thích người học bám vào vị trí xuất hiện cuối của cụm nghe được, dẫn đến suy đoán sai."
+          ],
+          [
+            "印刷所に原稿を送る作業にかかる",
+            "Sửa chỗ gắn mốc hoàn tất hôm nay",
+            "",
+            "にかかる cho biết chính thao tác gửi bản thảo tới nhà in chịu hạn きょう中に."
+          ],
+          [
+            "作業ごとに担当者と期限を並べ",
+            "Kỹ thuật tự kiểm ở lượt nghe kế",
+            "",
+            "ごとに yêu cầu tách theo từng việc, ghép với đúng người phụ trách và hạn để tránh đoán theo thứ tự nghe."
+          ]
+        ],
+        "S": [
+          [
+            "町に慣れていない人には手がかりが必要",
+            "Điểm chung về nhu cầu định hướng",
+            "",
+            "手がかり bao quát cả việc chọn sẵn danh thắng lẫn cung cấp ví dụ cho người cần gợi ý."
+          ],
+          [
+            "自分の目で発見する機会を奪いかねない",
+            "Điểm chung về rủi ro chỉ dẫn quá kỹ",
+            "",
+            "かねない nêu khả năng không mong muốn là người đi ít tự khám phá hơn khi chỉ theo khuôn sẵn."
+          ],
+          [
+            "「出すには出します」",
+            "Dẫn chứng bác đáp án bỏ hết ví dụ",
+            "",
+            "Cách lặp động từ vẫn khẳng định sẽ đưa ví dụ. Phần hạn chế sau đó chỉ điều chỉnh cách phát."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 18,
+      "chapter": 9,
+      "id": "JA-18",
+      "title": "Hồ sơ cuối khóa · Bàn giao tay nghề",
+      "objective": "Viết bài kiến nghị dựa trên hai tư liệu, ứng đáp khi bị phản đối rồi tự lập hồ sơ đánh giá nói và viết tách khỏi kết quả JLPT.",
+      "refs": [
+        "JA0696",
+        "JA0409",
+        "JAY0402"
+      ],
+      "teach": [
+        [
+          "Hai kết quả đầu ra sau N1",
+          "Ghi riêng số đúng cho kiến thức ngôn ngữ, đọc và nghe trong bài 17. Ở bài này, dành 30 phút viết 400–500 chữ theo yêu cầu bên dưới. Trước khi đọc mẫu, khoanh luận đề, đánh số các bước suy luận và kiểm tra tư liệu được trích có thật sự nâng đỡ kết luận hay không. Phiếu đánh giá viết của EJU giúp xem xét cấu trúc và khả năng diễn đạt của một bài nghị luận. Nhiệm vụ tích hợp hai nguồn này là bài tập riêng, không thay thế đề EJU. Sau đó lấy thẻ vai JF, mời một người đóng vai đối tác và đổi một điều kiện ngay giữa cuộc thoại. Không cộng kết quả của hai hoạt động này vào điểm JLPT."
+        ],
+        [
+          "Phân biệt lời người khác và kết luận của mình",
+          "So sánh 記録によれば、再発は二件だった (theo sổ có hai ca tái diễn) với 再発が減ったとは言い切れない (chưa thể khẳng định số ca tái diễn giảm). Câu đầu cần chỉ nguồn và phạm vi. Câu sau cần nêu điều kiện còn thiếu, chẳng hạn chưa có số ca trước khi thay quy trình. Khi hai tư liệu khác nhau về đối tượng hoặc thời điểm, hãy giữ hai phạm vi ngay trong câu, tránh gom cả hai vào một chủ ngữ như 現場では."
+        ],
+        [
+          "Khi người nghe chất vấn chi phí",
+          "Mở bằng cách nhắc lại trở ngại thật cụ thể, chẳng hạn 一度に二人が作業を離れる点ですね (ý ông là hai người cùng phải rời công việc một lúc). Đề xuất thay đổi cách làm bằng ～てはいかがでしょうか. Nếu biện pháp vẫn tiêu tốn thời gian, hãy thừa nhận phần đó, nêu một ngưỡng dừng và xác nhận ai sẽ quyết định. Ghi hai lượt nói rồi đánh dấu đúng chỗ phản hồi mới làm mình thay đổi câu trả lời."
+        ]
+      ],
+      "vocab": [
+        [
+          "引き継ぐ",
+          "tiếp nhận, kế thừa công việc hoặc kinh nghiệm",
+          "前任者から修理の手順を引き継ぐ。",
+          "ひきつぐ. Dùng から để chỉ người bàn giao và を cho phần việc tiếp nhận."
+        ],
+        [
+          "手がかり",
+          "manh mối làm căn cứ phán đoán",
+          "私は音の変化を手がかりに故障箇所を絞った。",
+          "てがかり. Mẫu ～を手がかりに nói rõ dữ kiện mình đã dùng để suy ra điều khác."
+        ],
+        [
+          "退ける",
+          "bác bỏ một khả năng sau khi xem xét",
+          "その仮説を退けるには、もう一つ証拠がいる。",
+          "しりぞける. Khi đi với 仮説 hoặc 可能性, cụm này cho thấy người nói có căn cứ để loại một cách giải thích."
+        ],
+        [
+          "言い切れない",
+          "chưa thể khẳng định dứt khoát",
+          "この差は指導法によるものだとは言い切れない。",
+          "いいきれない. Đặt sau とは để giới hạn mức chắc chắn của cả nhận định vừa nêu."
+        ],
+        [
+          "差し支える",
+          "gây trở ngại cho việc gì",
+          "長引くと、午後の作業に差し支える。",
+          "さしつかえる. Việc bị ảnh hưởng đứng trước に. Lịch sự hơn có thể dùng 差し支えが出ます."
+        ],
+        [
+          "折り合いをつける",
+          "tìm cách dung hòa hai yêu cầu",
+          "現場の負担と記録の詳しさにどう折り合いをつけるか。",
+          "おりあいをつける. Nêu rõ hai phía phải điều chỉnh, sau đó trình bày giải pháp cụ thể."
+        ]
+      ],
+      "reading": [
+        "Hai tư liệu về đào tạo người mới ở xưởng sửa đồng hồ",
+        "資料一　修理担当者の手記¶針が時々止まる時計を直した後、私は台帳に「歯車を交換」とだけ記した。ところが、同じ型の時計を持ってきた新人に、なぜ油切れではないと分かったのかと聞かれ、返答に詰まった。思い返せば、裏ぶたを開ける前に、時計を傾けて音の間隔が変わるかどうかを確かめていた。新人が引き継ぎたいのは、私が下した結論よりも、別の可能性を退ける手がかりのほうだったのだ。¶資料二　研修担当者の報告¶四月に配属された八人のうち、希望者三人には判断の過程を記した台帳を、残る五人には従来の台帳を渡した。一か月後、初めて見る故障について、複数の原因を挙げて調べる順序を説明できたのは、前者で二人、後者でも二人だった。この間、担当した時計の種類は各人に任せた。"
+      ],
+      "listening": [
+        "Trưởng xưởng điều chỉnh đề xuất ban đầu",
+        "台帳の件ですが、初めは修理が終わるたびに、担当者と新人が一緒に五分ずつ振り返ればいいと思っていたんです。ところが、午後は二人がそろって手を止めると、受け付けまで人が足りなくなるそうです。そこで、当面は一日の最後に、その日いちばん判断に迷った一件だけ、担当者に音声で残してもらいます。新人には翌朝、それを聞く前に自分なら何を先に調べるか、書いてもらいましょう。録音を聞いて違いが分かったら、質問は金曜日にまとめてください。なお、お客様のお名前は録音しないでくださいね。"
+      ],
+      "guide": [
+        "しりょういちしゅうりたんとうしゃの しゅき ¶ はりが ときどき とまる とけいを なおしたあと、 わたしは だいちょうに 「 はぐるまを こうかん」 とだけ しるした。 ところが、 おなじ かたの とけいを もってきた しんじんに、 なぜ あぶらぎれでは ないと わかったのかと きかれ、 へんとうに つまった。 おもいかえせば、 うらぶたを あける まえに、 とけいを かたむけて おとの かんかくが かわるか どうかを たしかめていた。 しんじんが ひきつぎたいのは、 わたしが くだした けつろんよりも、 べつの かのうせいを しりぞける てがかりのほうだったのだ。 ¶ しりょうにけんしゅうたんとうしゃの ほうこく ¶ しがつに はいぞくされた はちにんのうち、 きぼうしゃ さんにんには はんだんの かていを しるした だいちょうを、 のこる ごにんには じゅうらいの だいちょうを わたした。 いちかげつご、 はじめて みる こしょうに ついて、 ふくすうの げんいんを あげて しらべる じゅんじょを せつめい できたのは、 ぜんしゃで ふたり、 こうしゃでも ふたりだった。 このあいだ、 たんとうした とけいの しゅるいは かくじんに まかせた。",
+        "だいちょうの けんですが、 はじめは しゅうりが おわるたびに、 たんとうしゃと しんじんが いっしょに ごぶずつ ふりかえれば いいと おもっていたんです。 ところが、 ごごは ふたりが そろって てを とめると、 うけつけまで ひとが たりなく なる そうです。 そこで、 とうめんは いちにちの さいごに、 そのひ いちばんはんだんに まよった いっけんだけ、 たんとうしゃに おんせいで のこしてもらいます。 しんじんには よくあさ、 それを きく まえに じぶんなら なにを さきに しらべるか、 かいてもらいましょう。 ろくおんを きいて ちがいが わかったら、 しつもんは きんようびに まとめてください。 なお、 おきゃくさまの おなまえは ろくおんしないでくださいね。"
+      ],
+      "order": [
+        "新人に作業の手順を伝えるだけでは、同じ手順が通用しない場合に困る。",
+        "そこで、手順に加え、ほかの方法を採らなかった理由を一つ記すことにした。",
+        "だが、その理由を最初から読ませると、自分で考える機会を奪いかねない。",
+        "この懸念を踏まえ、まず自分の案を書き、その後で理由を読む順序に改めた。",
+        "Câu đầu nêu thiếu sót của việc chỉ dạy quy trình. そこで đưa ra cách bổ sung một lý do. その理由 ở câu thứ ba cần có tiền đề đó và だが nêu rủi ro mới. この懸念 phải quy chiếu đến chính rủi ro mất cơ hội tự nghĩ, từ đó dẫn đến việc đảo thứ tự học."
+      ],
+      "questions": [
+        [
+          "R",
+          "Điều gì khiến người thợ nhận ra sổ ghi của mình thiếu phần quan trọng?",
+          "Câu hỏi vì sao có thể loại trừ khả năng khô dầu",
+          "Người mới không tìm ra tên bánh răng cần thay",
+          "Chủ đồng hồ yêu cầu thợ giải thích chi phí sửa",
+          "なぜ油切れではないと分かったのか hỏi căn cứ để loại trừ một nguyên nhân. Lúc ấy người thợ mới nhớ đến thao tác nghiêng đồng hồ để nghe.",
+          "Trong sổ đã ghi đổi bánh răng. Người mới quan tâm vì sao chọn cách ấy, không hỏi tên phụ tùng.",
+          "Tư liệu không có yêu cầu báo giá hay lời của khách. Câu hỏi xuất phát từ người mới."
+        ],
+        [
+          "R",
+          "Đọc tư liệu hai, nhận xét nào có thể bảo vệ được?",
+          "Cùng hai người đạt nhưng tỷ lệ khác, còn thiếu điều kiện để kết luận tác động.",
+          "Số người đạt bằng nhau nên hai cách hướng dẫn hiệu quả ngang nhau.",
+          "Tỷ lệ nhóm tự chọn cao hơn cho phép quy chênh lệch cho loại sổ.",
+          "Hai trên ba khác hai trên năm. Nhóm nhỏ tự chọn và kinh nghiệm tiếp xúc từng loại đồng hồ chưa đồng đều nên chưa cô lập tác động của sổ.",
+          "Mẫu số của hai nhóm khác nhau. Chỉ nhìn hai con số 二人 sẽ bỏ sót phần này.",
+          "希望者 cho thấy có tự chọn. Các loại đồng hồ cũng do từng người lựa chọn nên chưa kiểm soát hết khác biệt."
+        ],
+        [
+          "L",
+          "Theo phương án sẽ áp dụng, người mới làm gì trước khi nghe bản ghi?",
+          "Viết ra việc mình sẽ kiểm tra trước tiên",
+          "Ghép các câu hỏi rồi giao cho người trực quầy",
+          "Dành năm phút cuối mỗi ca để trao đổi tại chỗ",
+          "翌朝 và 聞く前に xác định đúng trình tự. Người mới phải viết lựa chọn của mình trước khi tiếp xúc suy luận của thợ.",
+          "Câu hỏi được dồn vào thứ Sáu sau khi nghe và đối chiếu. Quầy tiếp nhận chỉ xuất hiện như một khó khăn về nhân sự.",
+          "五分ずつ thuộc kế hoạch lúc đầu. ところが đánh dấu lý do người nói đổi cách làm."
+        ],
+        [
+          "L",
+          "Giới hạn nào đi cùng việc ghi âm?",
+          "Chọn một ca khó quyết định nhất trong ngày, không đọc tên khách",
+          "Kể mọi ca phải thay linh kiện, bỏ địa chỉ và giữ lại tên khách",
+          "Chỉ ghi lại ngày thứ Sáu, chọn ca tốn thời gian sửa nhất",
+          "一件だけ giới hạn số ca, 判断に迷った chỉ độ khó khi phán đoán, còn お名前は録音しない yêu cầu tránh ghi tên.",
+          "Không có tiêu chí thay phụ tùng. Giữ tên khách còn trái với câu dặn cuối.",
+          "Thứ Sáu là thời điểm tập hợp câu hỏi. Thời gian sửa dài nhất không đồng nghĩa với khó phán đoán nhất."
+        ],
+        [
+          "V",
+          "Cách điền nào làm cho âm thanh trở thành căn cứ trong 音の違いを（　）、故障の原因を探った。?",
+          "手がかりに",
+          "きっかけを",
+          "引き継いで",
+          "～を手がかりに đánh dấu dấu hiệu được dùng để lần ra nguyên nhân. Phần sau 探った phù hợp với chức năng ấy.",
+          "Cấu trúc đang có を đứng trước chỗ trống. Muốn chỉ cơ hội khởi đầu thường dùng ～をきっかけに, và đó vẫn là nghĩa khởi phát.",
+          "引き継いで diễn tả tiếp nhận công việc. Khác biệt âm thanh ở đây là tín hiệu chẩn đoán, không phải phần việc được bàn giao."
+        ],
+        [
+          "G",
+          "Chọn kết thúc giữ khả năng có tác dụng nhưng không khẳng định quan hệ nhân quả. この結果だけでは、台帳の変更が上達を促した（　）。",
+          "とは言い切れない",
+          "にほかならない",
+          "と見て間違いない",
+          "とは言い切れない đặt giới hạn cho cả mệnh đề trước とは. Mức dè dặt này hợp với việc người học tự chọn nhóm.",
+          "にほかならない khẳng định mạnh bản chất hay nguyên nhân. Ở đây còn thiếu danh hóa hoặc cách nối phù hợp sau 促した.",
+          "と見て間違いない bày tỏ tin chắc cách hiểu trước đó là đúng, vượt quá điều thiết kế so sánh cho phép."
+        ],
+        [
+          "W",
+          "Trong phần dẫn báo cáo, câu nào giữ đúng đối tượng đã được đo?",
+          "調べる順序を説明できたのは、どちらの群も二人だった。",
+          "修理に成功したのは、両群とも二人にとどまった。",
+          "作業の速さでは、希望者の三人が他の五人を上回った。",
+          "説明できた phản ánh nhiệm vụ giải thích trình tự kiểm tra. Cùng hai người là số quan sát, chưa đưa ra phán đoán về hiệu quả.",
+          "Đổi khả năng lập kế hoạch thành sửa thành công là đổi biến kết quả. Báo cáo không cho số ca sửa xong.",
+          "Không có phép đo thời gian. Ba và năm là quy mô nhóm, không phải số người làm nhanh."
+        ],
+        [
+          "W",
+          "Câu nào nối hai tư liệu mà vẫn giữ giới hạn của bằng chứng?",
+          "手記は記録すべき内容を示唆するが、その効果を報告だけで断定するのは早い。",
+          "報告によれば、手記の筆者が指導した三人全員が判断の仕方を身につけた。",
+          "手記にも報告にも、記録を詳しくすれば修理時間が短くなるとある。",
+          "手記 cho một ví dụ về điều còn thiếu trong sổ, còn 報告 cung cấp kết quả so sánh hạn chế. 断定するのは早い giữ hai vai trò này tách biệt.",
+          "Báo cáo không nói ba người do tác giả hồi ký phụ trách. Chỉ hai trong ba người ở nhóm tự chọn đạt yêu cầu.",
+          "Không văn bản nào đưa ra kết quả về thời gian sửa. Khẳng định chung cho cả hai càng thiếu căn cứ."
+        ],
+        [
+          "S",
+          "Trưởng xưởng lo mất người trực quầy. Đáp lời nào giải quyết trực tiếp trở ngại?",
+          "お二人が一緒に持ち場を離れずに済むよう、時間をずらしてはいかがでしょうか。",
+          "担当者の説明が大切ですから、窓口の方にも同席していただきましょう。",
+          "修理件数の集計が済むまでは、新人全員で受付を休みましょう。",
+          "～ずに済むよう nhắc đúng điều phải tránh. 時間をずらす đề nghị tách thời gian, còn ～てはいかがでしょうか mời người nghe cân nhắc.",
+          "Mời thêm nhân viên quầy đi họp chỉ làm trở ngại về nhân sự rõ hơn.",
+          "Cho cả nhóm nghỉ trực quầy không giải quyết nhu cầu giữ người, đồng thời tự đưa vào việc thống kê số ca."
+        ],
+        [
+          "S",
+          "Đối tác hỏi nếu bản ghi vẫn gây làm thêm giờ thì sao. Lượt đáp nào đưa ra điều kiện xem xét lại?",
+          "週に二度でも残業が出たら、いったん録音を止めて、対象を絞り直しましょう。",
+          "録音は短くするつもりですので、これまでどおり毎日続けていただけますか。",
+          "残業の手当については、他の部署の方にも感想を聞いてみます。",
+          "週に二度 là ngưỡng quan sát được. ～たら gắn ngưỡng ấy với hai hành động tạm dừng và thu hẹp phạm vi.",
+          "Ý định rút ngắn chưa cho người hỏi biết xử lý ra sao nếu vẫn có làm thêm.",
+          "Chuyện phụ cấp và ý kiến bộ phận khác không xác định khi nào phải điều chỉnh việc ghi âm."
+        ]
+      ],
+      "write": [
+        "Trong 30 phút viết một kiến nghị 400–500 chữ tiếng Nhật gửi ban đào tạo. Dựa vào hai tư liệu đọc, nêu điều nên ghi trong sổ, giới hạn của kết quả thử nghiệm, một phương án ít tốn nhân lực và cách đánh giá lại. Dùng văn phong nhất quán.",
+        "修理の記録には、作業の結果だけでなく、一度は疑いながらも退けた原因と、その判断の根拠を一つずつ残すべきだ。新人が未知の故障に出会ったとき、必要になるのは部品の名前よりも、何から調べればよいかを決める力だからである。¶資料一の担当者は、歯車を交換する前に時計を傾け、音の変化を確かめていた。この一手間こそ、従来の台帳からは読み取れなかった情報である。一方、資料二では、調べる順序を説明できた人の割合は新しい台帳を使った側で高いものの、人数は両群とも二人にすぎない。しかも、希望者とそれ以外の人では当初の意欲が違った可能性があり、扱った時計の種類も統一されていない。台帳の効果だと言い切るには無理がある。¶そこで、まず一日一件に限り、担当者が理由を短く録音し、新人が翌日、自分の案を書いてから聞く方法を提案する。次の研修では、経験年数が近い者同士で組を作り、使う台帳をくじで決める。全員に同じ未知の故障を示し、説明の筋道を共通の基準で評価するとともに、記録に要した時間も測りたい。",
+        "Câu đầu định danh chính xác phần thông tin cần bổ sung. Chuyển từ 資料一 sang 資料二 bằng 一方 để phân biệt ví dụ về quy trình với phép so kết quả. 高いものの thừa nhận chênh lệch tỷ lệ trước khi nêu hai giới hạn. Đoạn cuối đáp ứng đồng thời chi phí và chất lượng, đề xuất bốc thăm trong cặp có kinh nghiệm gần nhau và đánh giá trên một lỗi máy chung.",
+        "Đủ 400–500 chữ, văn phong だ・である nhất quán và có luận đề ngay đầu.",
+        "Trích đúng hai tư liệu, phân biệt số người với tỷ lệ và giới hạn của so sánh.",
+        "Nêu cách giảm tải, cách phân nhóm, thước đo năng lực và chi phí thời gian."
+      ],
+      "speak": [
+        "Tình huống đóng vai. Trong khoảng 60–90 giây trình bày với trưởng xưởng vì sao cần ghi cách suy luận. Đối tác ngắt lời và lo phát sinh làm thêm. Đáp lại bằng một ngưỡng dừng cụ thể rồi xin xác nhận. Dùng hai đoạn mẫu như hai lượt đáp của cùng một người.",
+        "台帳には、交換した部品だけでなく、ほかの原因をどうやって除いたかも残していただきたいんです。例えば、時計を傾けて音を確かめたという一言があれば、新人も次に似た時計を預かったとき、どこから調べるか見当がつきますよね。毎回二人で話し合うのは難しいでしょうから、一日のうち一件だけ、音声で残してみてはいかがでしょうか。¶ああ、閉店後の作業が増えるのでは、というご心配ですね。でしたら、録音は勤務時間内の一分に限って、時間が取れない日は見送りましょう。それでも一週間に二度、録音のために残業が出たら、いったん中止します。金曜日に私が所要時間をまとめますので、その時点で続けるかどうか、もう一度ご相談してもよろしいでしょうか。",
+        "Lượt đầu lấy một thao tác thực tế để lý giải lợi ích. Lượt sau xác nhận trở ngại bằng ～というご心配ですね rồi mới đặt giới hạn một phút, cho phép bỏ ngày bận và nêu ngưỡng hai lần trong một tuần. Ngắt nhẹ trước それでも để người nghe nhận ra điều kiện dự phòng, hạ giọng ở 中止します và nhường lượt ở câu xin phép cuối.",
+        "Trình bày lợi ích bằng ví dụ gắn với kiểm tra chiếc đồng hồ.",
+        "Nói lại đúng nỗi lo của đối tác rồi thay đổi phương án.",
+        "Có giới hạn cụ thể, ngưỡng dừng, người theo dõi và lời xin xác nhận."
+      ],
+      "links": {
+        "R": [
+          [
+            "なぜ油切れではないと分かったのか",
+            "Câu hỏi làm lộ chỗ thiếu trong sổ",
+            "",
+            "なぜ hỏi cơ sở loại trừ tình trạng thiếu dầu, phần suy luận mà ghi chú thay bánh răng chưa nêu."
+          ],
+          [
+            "時計を傾けて音の間隔が変わるかどうか",
+            "Thao tác kiểm tra được nhớ lại",
+            "",
+            "Nghiêng đồng hồ rồi nghe khoảng giữa các tiếng cho thấy người thợ đã kiểm tra gì trước khi mở nắp."
+          ],
+          [
+            "担当した時計の種類は各人に任せた",
+            "Yếu tố chưa được kiểm soát trong so sánh",
+            "",
+            "各人に任せた cho phép từng người chọn loại đồng hồ nên trải nghiệm thực hành hai nhóm có thể khác nhau."
+          ]
+        ],
+        "L": [
+          [
+            "二人がそろって手を止めると",
+            "Trở ngại của cách trao đổi ban đầu",
+            "",
+            "そろって đặt hai người vào cùng thời điểm ngừng làm. Hệ quả là cả quầy tiếp nhận cũng thiếu người."
+          ],
+          [
+            "その日いちばん判断に迷った一件だけ",
+            "Tiêu chí chọn ca để ghi âm",
+            "",
+            "いちばん đánh giá độ khó khi phán đoán, 一件だけ giới hạn một ca để giảm tải."
+          ],
+          [
+            "それを聞く前に自分なら何を先に調べるか",
+            "Yêu cầu người mới tự suy luận trước",
+            "",
+            "聞く前に đặt bước viết phán đoán cá nhân trước khi tiếp xúc cách làm của người thợ."
+          ]
+        ],
+        "W": [
+          [
+            "一度は疑いながらも退けた原因と、その判断の根拠",
+            "Hai nội dung đề xuất ghi thêm",
+            "",
+            "ながらも cho thấy nguyên nhân từng được cân nhắc nhưng bị loại. Cần ghi cả lý do dẫn đến quyết định ấy."
+          ],
+          [
+            "人数は両群とも二人にすぎない",
+            "Giới hạn diễn giải chênh lệch tỉ lệ",
+            "",
+            "にすぎない nhấn số người đạt còn ít. Hai người ở nhóm ba khác về tỉ lệ với hai người ở nhóm năm."
+          ],
+          [
+            "経験年数が近い者同士で組を作り",
+            "Cách giảm khác biệt kinh nghiệm khi thử lại",
+            "",
+            "近い者同士 ghép người có thâm niên gần nhau trước khi bốc thăm dùng loại sổ nào."
+          ]
+        ],
+        "S": [
+          [
+            "どこから調べるか見当がつきますよね",
+            "Lợi ích cụ thể khi bàn giao kỹ năng",
+            "",
+            "見当がつく là bước đầu định hướng được nơi nên kiểm tra khi gặp một đồng hồ tương tự."
+          ],
+          [
+            "閉店後の作業が増えるのでは、というご心配ですね",
+            "Xác nhận đúng nỗi lo người quản lý",
+            "",
+            "というご心配ですね diễn đạt lại lo ngại phát sinh công việc sau giờ đóng trước khi đề xuất điều chỉnh."
+          ],
+          [
+            "一週間に二度、録音のために残業が出たら",
+            "Ngưỡng tạm dừng để xem lại",
+            "",
+            "たら đặt điều kiện đo được là hai lần làm thêm trong tuần vì ghi âm, rồi mới áp dụng bước tạm dừng."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

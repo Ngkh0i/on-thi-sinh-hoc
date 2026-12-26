@@ -1,0 +1,583 @@
+{
+  "stage": {
+    "level": "HSK 2",
+    "title": "Hỏi đáp và kể việc đã xảy ra",
+    "action": "Khi nghe, ghi giờ trước và sau khi đổi hẹn. Ở bài hóa đơn, chỉ rõ mình đã mua gì và số tiền tương ứng.",
+    "goal": "Một hội thoại sáu lượt và tin nhắn hẹn có thay đổi kế hoạch.",
+    "anchor": [
+      "ZH0137",
+      "ZH0072",
+      "ZH15"
+    ],
+    "start": 14,
+    "end": 20
+  },
+  "lessons": [
+    {
+      "n": 5,
+      "chapter": 3,
+      "id": "ZH-05",
+      "title": "Đổi điểm hẹn ở nhà ga",
+      "objective": "Nghe mốc cũ và mốc mới, phân biệt đã đến với chưa đến và thương lượng lại lịch gặp.",
+      "refs": [
+        "ZH0137",
+        "ZHS0030",
+        "ZH0624"
+      ],
+      "teach": [
+        [
+          "Đã đến hay vẫn đang đi",
+          "我已经到车站了 nghĩa là tôi đã tới ga. 已经 yǐjīng nhấn mạnh đến thời điểm này sự việc đã xảy ra, còn 了 le ở cuối báo tình hình mới. Muốn nói đến giờ vẫn chưa tới, đáp 我还没到呢, tôi vẫn chưa đến. Trong mẫu này dùng 还没 hái méi trước động từ và bỏ 了. 我不去 là tôi không đi, một quyết định, khác 我还没去, tôi vẫn chưa đi."
+        ],
+        [
+          "Đổi một chi tiết, giữ một chi tiết",
+          "Dùng 本来 běnlái để nêu dự định ban đầu. 我们本来想三点见，可是火车晚了 có nghĩa là ban đầu định gặp lúc ba giờ nhưng tàu bị trễ. Sau 可是 kěshì, chờ thông tin làm thay đổi kế hoạch. Có thể đề xuất bằng 我们四点见吧, bốn giờ gặp nhé. Nếu điểm gặp giữ nguyên, nhắc 还是在北门见, vẫn gặp ở cổng bắc. Đặt 吗 vào 能…吗 để hỏi người kia thu xếp được không."
+        ],
+        [
+          "Nghe hướng và phút",
+          "东 dōng là đông, 西 xī là tây, 南 nán là nam, 北 běi là bắc. 火车站北门 là cổng bắc nhà ga. Để phân biệt n và ng, kết thúc nán 南 bằng đầu lưỡi chạm lợi trên, còn dōng 东 khép bằng phần sau lưỡi nâng lên gần ngạc mềm. Nghe 三点十分 sān diǎn shí fēn là ba giờ mười, khác 三点四十, ba giờ bốn mươi. Khi nghe 我再等你十分钟, tôi đợi bạn thêm mười phút, 分钟 fēnzhōng chỉ khoảng kéo dài. Đừng chép thành một giờ hẹn nếu chưa biết người nói bắt đầu chờ khi nào."
+        ]
+      ],
+      "vocab": [
+        [
+          "本来",
+          "ban đầu, theo dự định cũ",
+          "我本来想坐火车去。",
+          "Wǒ běnlái xiǎng zuò huǒchē qù. Běnlái dẫn dự định có thể sẽ thay đổi. 想 xiǎng nêu điều đã định làm."
+        ],
+        [
+          "已经",
+          "đã, tính đến mốc đang nói",
+          "我已经买票了。",
+          "Wǒ yǐjīng mǎi piào le. Yǐjīng đứng trước 买票 mǎi piào, mua vé. Câu báo vé đã mua xong."
+        ],
+        [
+          "还没",
+          "vẫn chưa",
+          "小文还没下车。",
+          "Xiǎowén hái méi xià chē. Hái méi đứng trước 下车 xià chē, xuống xe. Người nghe có thể hiểu việc đó sẽ xảy ra sau."
+        ],
+        [
+          "火车站",
+          "nhà ga xe lửa",
+          "火车站有两个门。",
+          "Huǒchēzhàn yǒu liǎng ge mén. Huǒchēzhàn là nơi đón tàu. 火车 huǒchē chỉ đoàn tàu."
+        ],
+        [
+          "等一下",
+          "đợi một lát",
+          "请在门口等一下。",
+          "Qǐng zài ménkǒu děng yīxià. Děng yīxià đọc liền thành děng yíxià. 请 qǐng làm lời nhờ lịch sự hơn."
+        ],
+        [
+          "改到",
+          "đổi sang một mốc hoặc nơi mới",
+          "我们把时间改到五点吧。",
+          "Wǒmen bǎ shíjiān gǎi dào wǔ diǎn ba. Gǎi dào đưa ra đích mới. Nếu chưa quen 把, có thể nói 改到五点，行吗, đổi sang năm giờ được không."
+        ]
+      ],
+      "reading": [
+        "Tin nhắn từ trên tàu",
+        "小雨，我们本来想下午两点在火车站南门见。可是火车晚了半个小时。我还没到，你先去南门旁边的书店吧。我们改到两点四十见，还是在南门。到了我给你打电话。"
+      ],
+      "listening": [
+        "Lời nhắn khi tìm sai cổng",
+        "小林，我已经到火车站了。你说你在东门，可是我现在在西门。我去东门找你，你别过来。从这儿走过去要十分钟。现在三点二十，我们三点半见吧。"
+      ],
+      "guide": [
+        "Xiǎoyǔ, wǒmen běnlái xiǎng xiàwǔ liǎng diǎn zài huǒchēzhàn nánmén jiàn. Kěshì huǒchē wǎn le bàn ge xiǎoshí. Wǒ hái méi dào, nǐ xiān qù nánmén pángbiān de shūdiàn ba. Wǒmen gǎi dào liǎng diǎn sìshí jiàn, háishi zài nánmén. Dào le wǒ gěi nǐ dǎ diànhuà.",
+        "Xiǎo Lín, wǒ yǐjīng dào huǒchēzhàn le. Nǐ shuō nǐ zài dōngmén, kěshì wǒ xiànzài zài xīmén. Wǒ qù dōngmén zhǎo nǐ, nǐ bié guòlai. Cóng zhèr zǒu guòqu yào shí fēnzhōng. Xiànzài sān diǎn èrshí, wǒmen sān diǎn bàn jiàn ba."
+      ],
+      "order": [
+        "你到火车站了吗？",
+        "我还没到，火车晚了。",
+        "那我们改到四点见，行吗？",
+        "行，四点在北门见。",
+        "了吗 hỏi đã đến chưa nên 还没到 mở lời đáp. Tàu trễ tạo lý do đổi giờ, 那 dẫn đề xuất. 行 xác nhận và câu cuối nhắc cả giờ lẫn cổng."
+      ],
+      "questions": [
+        [
+          "R",
+          "Tiểu Vũ cần có mặt ở đâu vào giờ gặp mới?",
+          "Cổng nam lúc 14 giờ 40",
+          "Hiệu sách lúc 14 giờ 30",
+          "Cổng nam lúc 14 giờ",
+          "改到两点四十 đổi giờ thành 14 giờ 40, còn 还是在南门 giữ nguyên cổng nam.",
+          "Hiệu sách là nơi gợi ý chờ tạm. Nửa giờ chỉ độ trễ của tàu, không phải giờ hẹn đã chốt.",
+          "两点 xuất hiện sau 本来想, đó là dự định cũ."
+        ],
+        [
+          "R",
+          "Ai sẽ chủ động liên lạc và vào lúc nào?",
+          "Người đi tàu gọi khi đến",
+          "Tiểu Vũ gọi khi tới hiệu sách",
+          "Người đi tàu gọi trước khi đến",
+          "到了我给你打电话 nghĩa là khi đến nơi tôi sẽ gọi bạn. 我 chính là người báo mình chưa tới.",
+          "Trong 你先去, Tiểu Vũ được đề nghị vào hiệu sách trước. Chủ thể của 打电话 là 我.",
+          "到了 đặt việc tới nơi trước cuộc gọi. 还没到 chỉ tình trạng lúc viết tin."
+        ],
+        [
+          "L",
+          "Tiểu Lâm nên làm gì để hai người khỏi đi lướt qua nhau?",
+          "Đứng chờ ở cổng đông",
+          "Đi sang cổng tây tìm bạn",
+          "Ra cổng bắc sau mười phút",
+          "Người gọi sẽ 去东门找你 và dặn 你别过来, đừng đi sang đây. Tiểu Lâm nên giữ chỗ ở cổng đông.",
+          "Cổng tây là chỗ người gọi đang đứng, sắp rời đi.",
+          "Không có 北门 trong lời nhắn. Mười phút là thời gian đi bộ sang cổng đông."
+        ],
+        [
+          "L",
+          "Từ lúc gọi đến giờ hẹn còn bao lâu?",
+          "Mười phút",
+          "Hai mươi phút",
+          "Ba mươi phút",
+          "Người gọi nói 现在三点二十 rồi 三点半见. Từ 15 giờ 20 đến 15 giờ 30 là mười phút, đúng với 十分钟.",
+          "二十 là số phút sau ba giờ lúc gọi, không phải thời gian còn lại.",
+          "半 ở đây chỉ phút thứ ba mươi của giờ hẹn. Hai người không chờ thêm cả nửa giờ."
+        ],
+        [
+          "V",
+          "Trong 明天的课改到下午, từ nào cho biết mốc sau là mốc mới?",
+          "改到 gǎi dào",
+          "本来 běnlái",
+          "已经 yǐjīng",
+          "改 nêu sự thay đổi và 到 dẫn thời điểm thay thế, ở đây là buổi chiều.",
+          "本来 chỉ tình hình trước khi có thay đổi, không giới thiệu đích mới.",
+          "已经 nhấn mạnh một việc đã xảy ra, tự nó chưa nêu việc dời lịch."
+        ],
+        [
+          "G",
+          "Bạn vẫn trên đường. Chọn câu đáp phù hợp cho 你到了吗？",
+          "我还没到呢。",
+          "我已经到了。",
+          "我不去了。",
+          "还没到 nói đến lúc này chưa đến và 呢 gợi trạng thái ấy còn tiếp diễn.",
+          "已经到了 báo bạn đã có mặt, mâu thuẫn với việc vẫn đang đi.",
+          "不去了 cho biết đổi ý, không đi nữa. Người hỏi dễ bỏ về."
+        ],
+        [
+          "W",
+          "Tin cũ hẹn ba giờ ở cổng bắc. Chỉ dời muộn thêm nửa giờ. Chọn tin sửa đúng.",
+          "三点半见，还是在北门。",
+          "三点见，改到南门。",
+          "两点半见，还是在北门。",
+          "三点半 muộn hơn 三点 nửa giờ. 还是在北门 giữ nguyên cổng bắc.",
+          "Câu này giữ giờ cũ và đổi cổng, ngược điều cần sửa.",
+          "两点半 là hai rưỡi, sớm hơn giờ cũ nửa tiếng."
+        ],
+        [
+          "W",
+          "Bạn muốn người nhận chờ ở hiệu sách rồi gặp mình ở cổng. Viết theo trình tự nào?",
+          "你先在书店等，等我到了，我们再到门口见。",
+          "先在门口见，再去书店等。",
+          "你在门口等，我到了去书店见你。",
+          "先 đánh dấu chờ ở hiệu sách. 等我到了，我们再… đặt cuộc gặp ở cổng sau lúc người nhắn đến.",
+          "Hai hành động bị đảo. Gặp rồi mới đến hiệu sách chờ.",
+          "Câu này giao cổng cho việc chờ và hiệu sách cho việc gặp, tráo hai nơi."
+        ],
+        [
+          "S",
+          "Bạn gọi để xin bạn mình đợi một lát. Cách nói nào thể hiện đúng người cần chờ?",
+          "请等我一下。",
+          "我等你一下。",
+          "请别等我了。",
+          "请 mở lời nhờ. 等我 yêu cầu người nghe chờ người nói, 一下 làm yêu cầu nhẹ hơn.",
+          "我 đứng trước 等 nên chính người nói sẽ chờ người nghe.",
+          "别 đặt trước 等 có nghĩa đừng chờ tôi nữa."
+        ],
+        [
+          "S",
+          "Bạn đề nghị dời sang năm giờ và muốn người kia trả lời có thu xếp được không. Chọn câu nói.",
+          "改到五点，你能来吗？",
+          "五点我已经到了。",
+          "五点你别来了。",
+          "改到 nêu giờ thay thế, 能来吗 nhường lượt để bạn mình xác nhận khả năng đến.",
+          "Câu dùng 已经 báo người nói đã tới lúc năm giờ, không hỏi lịch người nghe.",
+          "别来了 có nghĩa là đừng đến nữa, hủy việc gặp thay vì hỏi."
+        ]
+      ],
+      "write": [
+        "Nhắn Tiểu Đông rằng tàu trễ, bạn chưa tới. Đổi giờ gặp từ bốn sang bốn rưỡi, giữ cổng tây và hứa gọi lúc tới.",
+        "小东，我们本来想四点见。火车晚了，我还没到。改到四点半，行吗？还是在西门见。我到了就给你打电话。",
+        "Běnlái xiǎng sì diǎn jiàn đặt mốc cũ. Đọc mốc mới Gǎi dào sì diǎn bàn, xíng ma? Ở cuối, 到了就给你打电话 dào le jiù gěi nǐ dǎ diànhuà hứa tới là gọi ngay.",
+        "Phân biệt giờ cũ và mới",
+        "Nêu tàu trễ và 还没到",
+        "Giữ cổng tây và hứa gọi"
+      ],
+      "speak": [
+        "Thu hội thoại sáu lượt trong khoảng 25 giây, đổi giọng cho hai bạn. Một người đã đến, một người cần mười phút nữa. Thống nhất cổng và giờ gặp khi bây giờ là ba giờ.",
+        "你到车站了吗？我已经到了，你呢？我还没到，还要十分钟。现在三点，那我们三点十分在东门见吧？好，你在东门等我。行，一会儿见！",
+        "Đọc yǐjīng dào le đối lập với hái méi dào. Đổi shí fēnzhōng, khoảng mười phút, thành sān diǎn shí fēn, mốc ba giờ mười. 一会儿见 yīhuìr jiàn dùng khi sắp gặp lại.",
+        "Đủ sáu lượt có đổi vai",
+        "Tách đã đến với chưa đến",
+        "Chốt ba giờ mười và cổng đông"
+      ],
+      "links": {
+        "R": [
+          [
+            "本来想下午两点",
+            "Mốc hai giờ lúc đầu",
+            "",
+            "本来 dẫn dự định trước sự cố. Mốc này sẽ bị thay khi tàu trễ."
+          ],
+          [
+            "改到两点四十见",
+            "Chuyển cuộc hẹn sang hai giờ bốn mươi",
+            "",
+            "改到 dẫn giờ thay thế. Dùng chính số 四十 ghi ở đây thay vì tự cộng giờ trễ của tàu."
+          ],
+          [
+            "还是在南门",
+            "Giữ nguyên cổng nam",
+            "",
+            "还是 cho biết chỉ đổi giờ. Nơi gặp vẫn là 南门 dù có nhắc một hiệu sách kế bên."
+          ]
+        ],
+        "L": [
+          [
+            "我现在在西门",
+            "Người gọi đang ở cổng tây",
+            "",
+            "Wǒ và xiànzài đánh dấu vị trí hiện tại của người nói, khác cổng đông của người nghe."
+          ],
+          [
+            "我去东门找你",
+            "Người gọi sẽ sang cổng đông",
+            "",
+            "Qù dẫn nơi sắp đến. Zhǎo nǐ giải thích vì sao người nói phải di chuyển."
+          ],
+          [
+            "你别过来",
+            "Dặn Tiểu Lâm đứng chờ",
+            "",
+            "Bié đặt trước guòlai là lời ngăn người nghe đi sang phía người gọi."
+          ]
+        ],
+        "W": [
+          [
+            "火车晚了，我还没到",
+            "Giải thích vì sao chưa có mặt",
+            "",
+            "Tàu trễ là nguyên nhân. 还没到 nói hiện tại vẫn chưa đến, không hủy cuộc gặp."
+          ],
+          [
+            "改到四点半，行吗",
+            "Xin đổi sang bốn rưỡi",
+            "",
+            "Đưa mốc mới sau 改到 rồi dùng 行吗 để bạn xác nhận có sắp xếp được hay không."
+          ],
+          [
+            "我到了就给你打电话",
+            "Hứa tới là gọi",
+            "",
+            "到了 nêu điều kiện thời gian. 就 nối ngay đến hành động liên lạc với người đang đợi."
+          ]
+        ],
+        "S": [
+          [
+            "我已经到了，你呢",
+            "Báo đã đến rồi hỏi lại",
+            "",
+            "Yǐjīng và le xác nhận người này đã có mặt. Nǐ ne chuyển cùng câu hỏi sang bạn kia."
+          ],
+          [
+            "还要十分钟",
+            "Ước lượng thời gian còn phải đi",
+            "",
+            "Shí fēnzhōng là một khoảng kéo dài mười phút, cần cộng vào giờ hiện tại."
+          ],
+          [
+            "三点十分在东门见吧",
+            "Chốt ba giờ mười tại cổng đông",
+            "",
+            "Sau sān diǎn là shí fēn chỉ phút trên đồng hồ. Ba nhẹ cuối câu làm thành lời rủ."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "chapter": 3,
+      "id": "ZH-06",
+      "title": "Hóa đơn bữa sáng",
+      "objective": "Kể lại một lần mua đồ khác thói quen, ghép số với lượng từ và xác nhận giá tiền.",
+      "refs": [
+        "ZH0222",
+        "ZHS0032",
+        "ZHY0105"
+      ],
+      "teach": [
+        [
+          "Thói quen và một lần cụ thể",
+          "我每天买两个包子 là ngày nào tôi cũng mua hai chiếc bánh bao. 每天 měitiān đi với sự lặp lại nên mẫu này không cần 了. Đổi sang 昨天我买了两个包子, hôm qua tôi đã mua hai chiếc. 了 sau 买 trình bày việc mua như một sự kiện trọn vẹn. Với sự việc đã không xảy ra, viết 昨天我没买包子, bỏ 了 sau động từ. Thời quá khứ vẫn do 昨天 zuótiān cho biết."
+        ],
+        [
+          "Đếm món, hỏi giá",
+          "Đọc 一 yī thành yí trước thanh bốn như 一共 yígòng, thành yì trước thanh một, hai hoặc ba như 一杯 yì bēi. Trước 个 ge đọc nhẹ từ gè, ta thường nghe yí ge. Phần phiên âm vẫn ghi yī. Dùng 个 ge cho từng chiếc 包子 bāozi và 杯 bēi cho đồ uống đựng trong cốc. 两个包子和一杯豆浆 là hai bánh bao và một cốc sữa đậu nành. Hỏi 一共多少钱？Yīgòng duōshao qián? để lấy tổng, còn 一个多少钱？ hỏi đơn giá. Trong lời nói, 块 kuài tương ứng với 元 yuán. Ba đồng rưỡi có thể nói 三块五, tức ba đồng năm hào. 十五块 là mười lăm đồng."
+        ],
+        [
+          "Tách chi tiết muốn nhấn",
+          "Khi đã biết người kia mua đồ, hỏi 你是在哪儿买的？, bạn đã mua ở đâu. Đáp 我是在楼下买的, tôi mua ở dưới nhà. Đổi phần sau 是 sang 今天早上 jīntiān zǎoshang, sáng nay, để nhấn thời gian. Mẫu 是…的 ở đây làm nổi chi tiết của một việc đã biết. Muốn kể việc mới, chỉ cần 我买了豆浆, tôi đã mua sữa đậu nành."
+        ]
+      ],
+      "vocab": [
+        [
+          "每天",
+          "mỗi ngày",
+          "我每天在家吃早饭。",
+          "Wǒ měitiān zài jiā chī zǎofàn. Měitiān đi trước cụm 在家吃早饭 zài jiā chī zǎofàn, ăn sáng ở nhà."
+        ],
+        [
+          "包子",
+          "bánh bao có nhân",
+          "这两个包子是爸爸买的。",
+          "Zhè liǎng ge bāozi shì bàba mǎi de. Bāozi có zi nhẹ. Khi hỏi người mua, đổi 爸爸 thành 谁 shéi."
+        ],
+        [
+          "一杯豆浆",
+          "một cốc sữa đậu nành",
+          "我要一杯豆浆。",
+          "Wǒ yào yī bēi dòujiāng. Yī bēi dòujiāng khi nói thành yì bēi dòujiāng vì 一 đứng trước thanh một. Trong 我要, 要 là muốn lấy món."
+        ],
+        [
+          "一共",
+          "tổng cộng",
+          "这两杯一共六块钱。",
+          "Zhè liǎng bēi yīgòng liù kuài qián. Yīgòng đọc liền thành yígòng vì 共 mang thanh bốn. Một tổng tiền có thể bao gồm nhiều món."
+        ],
+        [
+          "多少钱",
+          "bao nhiêu tiền",
+          "一个包子多少钱？",
+          "Yī ge bāozi duōshao qián? Duōshao qián hỏi giá. Thay 一个包子 bằng 这些 zhèxiē để hỏi giá cả nhóm."
+        ],
+        [
+          "楼下",
+          "ở tầng dưới, dưới nhà",
+          "楼下有一家小店。",
+          "Lóuxià yǒu yī jiā xiǎodiàn. Lóuxià là vị trí. Trong 一家小店 yī jiā xiǎodiàn, 家 đếm cửa tiệm."
+        ]
+      ],
+      "reading": [
+        "Bữa sáng thay đổi khi em gái đến chơi",
+        "我每天早上在楼下买一个包子、喝一杯豆浆。今天妹妹来我家吃早饭，我买了三个包子和两杯豆浆。一个包子两块钱，一杯豆浆三块钱。妹妹吃了两个包子，我吃了一个。我们一人喝了一杯豆浆。"
+      ],
+      "listening": [
+        "Nhờ bạn kiểm tra tiền thừa",
+        "小文，你给了我二十块钱。我是早上七点在学校门口买的早饭。那家店今天没有豆浆，我就买了两杯牛奶，一杯四块。还买了两个包子，一共六块。现在我还有六块钱，下午给你。"
+      ],
+      "guide": [
+        "Wǒ měitiān zǎoshang zài lóuxià mǎi yī ge bāozi, hē yī bēi dòujiāng. Jīntiān mèimei lái wǒ jiā chī zǎofàn, wǒ mǎi le sān ge bāozi hé liǎng bēi dòujiāng. Yī ge bāozi liǎng kuài qián, yī bēi dòujiāng sān kuài qián. Mèimei chī le liǎng ge bāozi, wǒ chī le yī ge. Wǒmen yī rén hē le yī bēi dòujiāng.",
+        "Xiǎowén, nǐ gěi le wǒ èrshí kuài qián. Wǒ shì zǎoshang qī diǎn zài xuéxiào ménkǒu mǎi de zǎofàn. Nà jiā diàn jīntiān méiyǒu dòujiāng, wǒ jiù mǎi le liǎng bēi niúnǎi, yī bēi sì kuài. Hái mǎi le liǎng ge bāozi, yīgòng liù kuài. Xiànzài wǒ hái yǒu liù kuài qián, xiàwǔ gěi nǐ."
+      ],
+      "order": [
+        "你今天买早饭了吗？",
+        "买了，我买了两个包子。",
+        "这两个包子你是在哪儿买的？",
+        "我是在楼下那家小店买的。",
+        "Hỏi có mua chưa, rồi đáp đã mua và giới thiệu hai chiếc bánh. 这两个包子 trỏ lại hai chiếc ấy. Khi món đã rõ, 在哪儿 và 在楼下 tạo cặp hỏi đáp về nơi mua."
+      ],
+      "questions": [
+        [
+          "R",
+          "So với thường ngày, hôm nay người viết mua thêm bao nhiêu chiếc bánh?",
+          "Hai chiếc",
+          "Một chiếc",
+          "Ba chiếc",
+          "Mốc 每天 là một chiếc và 今天买了 là ba. Số tăng thêm bằng ba trừ một.",
+          "Một chiếc là lượng thường mua và cũng là phần người kể ăn hôm nay.",
+          "Ba chiếc là tổng hôm nay, chưa trừ đi một chiếc của ngày thường."
+        ],
+        [
+          "R",
+          "Cả bữa sáng hôm nay có giá bao nhiêu?",
+          "Mười hai đồng",
+          "Năm đồng",
+          "Chín đồng",
+          "Ba bánh nhân hai đồng là sáu. Hai cốc nhân ba đồng cũng là sáu. Tổng cộng mười hai.",
+          "Hai đồng cộng ba đồng mới là một bánh và một cốc như ngày thường.",
+          "Chín đồng chỉ tính ba bánh và một cốc. Bài ghi 两杯豆浆."
+        ],
+        [
+          "L",
+          "Vì sao người nói mua sữa bò thay sữa đậu nành?",
+          "Hôm nay cửa hàng không có sữa đậu nành",
+          "Tiểu Văn đổi ý lúc bảy giờ",
+          "Sữa bò có giá rẻ hơn",
+          "Nghe 那家店今天没有豆浆 là biết cửa hàng đó hôm nay không có sữa đậu nành. 就 dẫn lựa chọn tiếp theo.",
+          "七点 là giờ đi mua, không có lời nào cho biết Tiểu Văn đổi ý.",
+          "Chỉ nghe được giá sữa bò 一杯四块. Không có giá sữa đậu nành để so."
+        ],
+        [
+          "L",
+          "Khoản sáu đồng người nói định đưa lại chiều nay là khoản gì?",
+          "Tiền còn thừa từ hai mươi đồng",
+          "Giá của riêng hai cốc sữa",
+          "Tiền phải bù thêm cho bữa sáng",
+          "Hai cốc hết tám, hai bánh hết sáu, còn sáu trong hai mươi. 还有六块钱 xác nhận khoản thừa.",
+          "Hai cốc sữa mỗi cốc bốn đồng, tổng là tám. Sáu đồng trước đó là giá cả hai bánh.",
+          "Tổng chi mười bốn chưa vượt hai mươi. Người nói sẽ trả lại tiền, không xin thêm."
+        ],
+        [
+          "V",
+          "Người bán báo 一杯三块五. Một cốc giá bao nhiêu?",
+          "3,5 đồng",
+          "35 đồng",
+          "5,3 đồng",
+          "Sau 三块, số 五 sau cùng chỉ năm hào, tức nửa đồng.",
+          "Ba mươi lăm cần nói 三十五块, có 十 giữa 三 và 五.",
+          "Năm đồng ba hào sẽ là 五块三, đảo vị trí hai số."
+        ],
+        [
+          "G",
+          "Chọn câu phủ định đúng cho 昨天我买了包子.",
+          "昨天我没买包子。",
+          "昨天我没买了包子。",
+          "昨天我不是包子。",
+          "没 đặt trước 买 và 了 sau 买 được bỏ khi phủ định sự kiện mua hôm qua.",
+          "了 sau 买 lại trình bày việc mua như đã thực hiện, không hợp mẫu phủ định này.",
+          "不是 phủ định danh tính và câu không còn động từ mua."
+        ],
+        [
+          "W",
+          "Ghi đơn gồm hai cốc sữa đậu nành và một bánh bao. Dòng nào đúng?",
+          "两杯豆浆，一个包子。",
+          "两个豆浆，一杯包子。",
+          "一杯豆浆，两个包子。",
+          "杯 đếm cốc đồ uống và 个 đếm bánh. Hai số lượng khớp yêu cầu.",
+          "一杯包子 gán cốc cho bánh bao, trái đơn hàng.",
+          "Các lượng từ đúng nhưng số cốc và số bánh bị đổi chỗ."
+        ],
+        [
+          "W",
+          "Đang kể lần đầu việc sáng nay đã mua hai cốc sữa. Câu nào đáp ứng đủ?",
+          "今天早上我买了两杯牛奶。",
+          "我每天早上买两杯牛奶。",
+          "今天早上我想买两杯牛奶。",
+          "今天早上 định thời gian và 买了 xác nhận giao dịch đã diễn ra.",
+          "每天早上 biến một lần cụ thể thành thói quen mỗi sáng.",
+          "想买 mới nêu ý muốn, chưa xác nhận đã mua."
+        ],
+        [
+          "S",
+          "Bạn nghe 你是在哪儿买的？ Câu trả lời nào cung cấp đúng chi tiết còn thiếu?",
+          "我是在学校门口买的。",
+          "我是早上七点买的。",
+          "是我妹妹买的。",
+          "在哪儿 hỏi địa điểm, 在学校门口 cho biết ở cổng trường.",
+          "早上七点 là mốc thời gian, hợp câu hỏi 什么时候.",
+          "我妹妹 xác định người mua, hợp với câu hỏi 谁买的."
+        ],
+        [
+          "S",
+          "Đã gọi ba món, bạn muốn nghe số tiền cuối cùng. Hỏi thế nào?",
+          "一共多少钱？",
+          "一个多少钱？",
+          "你买了几个？",
+          "一共 gộp giá các món. Người bán có thể đáp trực tiếp bằng số tiền phải trả.",
+          "一个 hỏi giá một chiếc, chưa bao gồm cả đơn.",
+          "几个 hỏi số món đã mua, không hỏi giá."
+        ]
+      ],
+      "write": [
+        "Viết ba hoặc bốn câu cho bạn. Hằng ngày mua một bánh, hôm qua mua hai bánh ở dưới nhà, không mua sữa đậu nành. Nêu rõ tổng bốn đồng.",
+        "我每天买一个包子。昨天我在楼下买了两个包子，没买豆浆。两个包子一共四块钱。",
+        "Měitiān và zuótiān giữ hai mốc riêng. Đọc mǎi le liǎng ge bāozi rồi méi mǎi dòujiāng để nghe rõ chỗ mất 了. Cuối cùng dùng yīgòng sì kuài qián cho tổng của cả hai.",
+        "Đối lập 每天 với 昨天",
+        "Giữ địa điểm và số bánh",
+        "Phủ định đồ uống rồi chốt tổng"
+      ],
+      "speak": [
+        "Đóng vai người mua trong 15 đến 20 giây. Gọi hai bánh và một cốc sữa đậu nành, hỏi tổng rồi xác nhận lại khi nghe giá bảy đồng.",
+        "你好！我要两个包子和一杯豆浆。一共多少钱？七块，对吗？好，谢谢！",
+        "Đọc Wǒ yào liǎng ge bāozi hé yī bēi dòujiāng. Yīgòng duōshao qián? Qī kuài, duì ma? Nghỉ một nhịp sau câu hỏi giá như đang chờ người bán đáp. Khi nói, đọc yì bēi và yígòng.",
+        "Gọi đủ hai loại món",
+        "Dừng sau câu hỏi tổng",
+        "Nhắc lại bảy đồng để xác nhận"
+      ],
+      "links": {
+        "R": [
+          [
+            "每天早上在楼下买一个包子",
+            "Thói quen mua một bánh mỗi sáng",
+            "",
+            "每天 đặt nhịp lặp lại. 一个 là số bánh thường mua trước ngày em gái ghé."
+          ],
+          [
+            "买了三个包子和两杯豆浆",
+            "Đơn lần này gồm ba bánh, hai cốc",
+            "",
+            "了 sau 买 gắn giao dịch cụ thể với hôm nay. 个 đếm bánh, 杯 đếm cốc."
+          ],
+          [
+            "妹妹吃了两个包子",
+            "Phần em gái ăn",
+            "",
+            "妹妹 đứng trước 吃 nên là người ăn hai bánh. Người kể ăn chiếc còn lại."
+          ]
+        ],
+        "L": [
+          [
+            "你给了我二十块钱",
+            "Số tiền ban đầu được đưa",
+            "",
+            "Nǐ là Tiểu Văn, còn wǒ là người nhận tiền đi mua bữa sáng. Èrshí chỉ hai mươi."
+          ],
+          [
+            "两杯牛奶，一杯四块",
+            "Hai cốc sữa bò, bốn đồng mỗi cốc",
+            "",
+            "Yī bēi trước sì kuài báo đơn giá. Cả hai cốc phải tính tám đồng."
+          ],
+          [
+            "现在我还有六块钱",
+            "Còn thừa sáu đồng",
+            "",
+            "Hái yǒu đánh dấu phần còn trong tay. Sáu đồng này tách khỏi sáu đồng đã chi cho bánh."
+          ]
+        ],
+        "W": [
+          [
+            "我每天买一个包子",
+            "Đặt lượng mua thường ngày làm mốc",
+            "",
+            "每天 cùng 一个 cho người đọc căn cứ so với lần mua hai chiếc hôm qua."
+          ],
+          [
+            "没买豆浆",
+            "Loại sữa đậu nành khỏi hóa đơn",
+            "",
+            "没 phủ định việc mua. Sau 买 không dùng 了 trong mẫu phủ định này."
+          ],
+          [
+            "两个包子一共四块钱",
+            "Tổng hai bánh là bốn đồng",
+            "",
+            "一共 gộp tiền hai chiếc. Bốn đồng là tổng chứ không phải giá từng chiếc."
+          ]
+        ],
+        "S": [
+          [
+            "我要两个包子和一杯豆浆",
+            "Gọi hai bánh và một cốc sữa đậu nành",
+            "",
+            "Liǎng ge đi với bánh, yì bēi đi với đồ uống. Đọc rõ số trước mỗi món."
+          ],
+          [
+            "一共多少钱",
+            "Hỏi giá cả đơn",
+            "",
+            "Yígòng gom các món vừa gọi. Dừng sau qián để người bán báo số tiền."
+          ],
+          [
+            "七块，对吗",
+            "Đọc lại giá để xác nhận",
+            "",
+            "Nhắc đúng số qī kuài rồi hỏi duì ma giúp người bán phát hiện ngay nếu khách nghe nhầm."
+          ]
+        ]
+      }
+    }
+  ]
+}

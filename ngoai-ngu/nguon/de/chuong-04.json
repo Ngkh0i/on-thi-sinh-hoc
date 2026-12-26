@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "B2",
+    "title": "Ý kiến và bằng chứng",
+    "action": "Phân biệt ý kiến, lý do và bằng chứng trong tranh luận. Thay một ví dụ khác mà vẫn giữ nguyên lập trường.",
+    "goal": "Một Erörterung ngắn, phần mở bằng câu hỏi và một phản biện có dẫn chứng.",
+    "anchor": [
+      "DEX0013",
+      "DEX0014",
+      "DEX0016",
+      "DE0670",
+      "DE0011"
+    ],
+    "start": 21,
+    "end": 27
+  },
+  "lessons": [
+    {
+      "n": 7,
+      "chapter": 4,
+      "id": "DE-07",
+      "title": "Hộp dùng lại trong căng tin",
+      "objective": "Phân biệt luận điểm, lý do và ví dụ, tính tỷ lệ hoàn trả rồi đề xuất thử nghiệm có cách kiểm tra.",
+      "refs": [
+        "DEX0027",
+        "DE1097",
+        "DEY0506"
+      ],
+      "teach": [
+        [
+          "Từ một lời khẳng định tới bằng chứng",
+          "Thử hỏi Warum? sau Die Rückgabe sollte einfacher werden. Một lý do là Wer spät Feierabend hat, steht vor verschlossenen Türen. Ví dụ cụ thể là Eine Pflegerin beendet ihren Dienst um 19 Uhr, die Rückgabe schließt um 17 Uhr. Ví dụ làm rõ cơ chế, còn muốn biết vấn đề phổ biến đến đâu thì cần dữ liệu của nhiều ca. Đặt câu hỏi mở đầu về điều phải quyết định, rồi chọn bằng chứng trả lời đúng câu ấy."
+        ],
+        [
+          "Đổi cách nối hệ quả",
+          "Der Weg ist weit, sodass viele ihre Box behalten đặt hệ quả vào mệnh đề phụ với behalten ở cuối. Trong Der Weg ist weit. Deshalb behalten viele ihre Box, động từ chia đứng ngay sau deshalb. Dạng so …, dass … nhấn mức độ trong Der Weg ist so weit, dass sich die Fahrt kaum lohnt. Dấu phẩy đặt trước dass."
+        ],
+        [
+          "Đọc số cùng mẫu số",
+          "Chia zurückgegebene Boxen cho ausgegebene Boxen của cùng đợt và cùng hạn trả. Nếu tỷ lệ từ 60 % lên 75 %, mức tăng là 15 Prozentpunkte. Mức tăng tương đối là 15 chia 60, tức 25 Prozent. Viết stieg von … auf … khi nêu điểm đầu và cuối, stieg um … khi nêu độ tăng. Tách phần tính được với nguyên nhân còn phải kiểm tra."
+        ]
+      ],
+      "vocab": [
+        [
+          "Pfand erheben",
+          "thu tiền đặt cọc",
+          "Soll die Mensa künftig Pfand erheben?",
+          "Das Pfand là khoản thu có thể hoàn lại, khác với die Gebühr là phí."
+        ],
+        [
+          "eine Box zurückgeben",
+          "trả lại một hộp",
+          "Hier kann man auch abends eine Box zurückgeben.",
+          "Phân biệt zurückgeben do người dùng thực hiện với zurücknehmen do điểm nhận thực hiện."
+        ],
+        [
+          "die Rückgabequote",
+          "tỷ lệ hoàn trả",
+          "Die Rückgabequote liegt bei achtzig Prozent.",
+          "Ghi rõ hạn trả và tổng số hộp đã phát để người đọc hiểu cách tính."
+        ],
+        [
+          "um zehn Prozentpunkte",
+          "thêm hoặc bớt mười điểm phần trăm",
+          "Die Quote sank um zehn Prozentpunkte.",
+          "Um nêu độ thay đổi, còn động từ sank hoặc stieg xác định chiều thay đổi."
+        ],
+        [
+          "darauf hinweisen",
+          "chỉ ra, lưu ý về điều gì",
+          "Ich möchte darauf hinweisen, dass der Automat oft voll ist.",
+          "Dùng auf die Kosten hinweisen với danh từ ở Akkusativ, dùng darauf trước mệnh đề dass."
+        ],
+        [
+          "sich lohnen",
+          "đáng công hoặc xứng với chi phí",
+          "Ein zweiter Automat könnte sich lohnen.",
+          "Có thể nêu đối tượng hưởng lợi bằng für die Mensa."
+        ]
+      ],
+      "reading": [
+        "Trích biên bản thử hộp dùng lại",
+        "Soll die Mensa das Pfand für ihre Mehrwegboxen verdoppeln? Bevor der Ausschuss darüber abstimmt, hat er zwei Ausgabestellen verglichen. Am Hauptgebäude kamen von 400 im Mai ausgegebenen Boxen 300 innerhalb einer Woche zurück. Am Sportplatz waren es im selben Zeitraum 180 von 200. Beide Stellen erheben zwei Euro Pfand. Am Sportplatz kann man die Boxen rund um die Uhr in einen Automaten stellen. Im Hauptgebäude nimmt sie das Personal nur bis vierzehn Uhr an. Allerdings essen am Sportplatz vor allem Vereinsmitglieder, die ohnehin mehrmals pro Woche zum Training kommen. Eine Studentin schlägt vor, den Automaten für einen Monat ins Hauptgebäude zu versetzen. Der Ausschuss will zunächst klären, wo die Sportler dann ihre Boxen abgeben könnten."
+      ],
+      "listening": [
+        "Phóng sự ngắn về ca muộn ở căng tin",
+        "Seit April nimmt der Pförtner bei uns abends Mehrwegboxen an. Im ersten Monat kamen auf diesem Weg fast neunzig Boxen zurück. Das klingt gut, aber viele davon hatten die Leute schon im März ausgeliehen. Damals war die Rückgabe am Abend noch gar nicht möglich. Ob die neuen Boxen nun schneller zurückkommen, erfahren wir erst, wenn wir auf jeder Box das Ausgabedatum erfassen. Am Pfand hat sich im April übrigens nichts geändert."
+      ],
+      "guide": [],
+      "order": [
+        "Die Mensa möchte weniger Ersatzboxen kaufen.",
+        "Dazu muss sie mehr der ausgegebenen Behälter rechtzeitig zurückbekommen.",
+        "Derzeit scheitert diese schnelle Rückgabe oft an den kurzen Öffnungszeiten.",
+        "Längere Öffnungszeiten wären daher einen Versuch wert.",
+        "Dazu trỏ về mục tiêu giảm mua bổ sung. Diese schnelle Rückgabe gọi lại việc thu hồi kịp hạn. Daher dựa vào trở ngại về giờ mở để đề nghị thử kéo dài giờ."
+      ],
+      "questions": [
+        [
+          "R",
+          "Trong vòng một tuần, tỷ lệ hoàn trả ở sân thể thao cao hơn tòa nhà chính bao nhiêu?",
+          "15 Prozentpunkte",
+          "25 Prozentpunkte",
+          "120 Prozentpunkte",
+          "Tòa nhà chính đạt 300 chia 400 là 75 %. Sân thể thao đạt 180 chia 200 là 90 %. Hiệu bằng 15 điểm phần trăm.",
+          "25 % là tỷ lệ chưa trả ở tòa nhà chính, không phải chênh lệch tỷ lệ trả.",
+          "120 là hiệu giữa hai số hộp trả về, trừ trực tiếp 300 và 180 không cho điểm phần trăm."
+        ],
+        [
+          "R",
+          "Chi tiết nào làm yếu nhận định máy tự động giải thích toàn bộ chênh lệch?",
+          "Die Sportler kommen ohnehin häufig wieder.",
+          "Beide Stellen verlangen dasselbe Pfand.",
+          "Im Hauptgebäude endet die Annahme um zwei.",
+          "Lịch tập khiến nhiều người tự quay lại sân, tạo thêm cơ hội trả hộp bất kể có máy hay không.",
+          "Mức cọc giống nhau loại bớt một khác biệt giữa hai điểm, chưa đưa ra nguyên nhân cạnh tranh.",
+          "Giờ nhận ngắn tại tòa nhà chính phù hợp chính giả thuyết về lợi thế tiếp nhận ngoài giờ của máy."
+        ],
+        [
+          "L",
+          "Vì sao chưa thể dùng gần chín mươi hộp để kết luận hộp tháng Tư được trả nhanh hơn?",
+          "Viele Boxen stammten noch aus dem März.",
+          "Der Pförtner nahm die Boxen nur morgens an.",
+          "Im April wurde das Pfand deutlich höher.",
+          "Viele davon … schon im März cho thấy số thu tháng Tư trộn nhiều đợt phát.",
+          "Từ abends xác định người trực nhận hộp buổi tối.",
+          "Câu cuối nhấn mạnh khoản cọc không đổi trong tháng Tư."
+        ],
+        [
+          "L",
+          "Để đo tốc độ trả, người nói muốn bổ sung thông tin gì trên mỗi hộp?",
+          "Das Datum der Ausgabe",
+          "Den Namen des Pförtners",
+          "Den Betrag des Pfands",
+          "Ausgabedatum là ngày phát, kết hợp với ngày trả mới tính được thời gian giữ hộp.",
+          "Người nhận hộp giúp tổ chức việc thu, tên người ấy không cho biết hộp đã đi bao lâu.",
+          "Tiền cọc vẫn giữ nguyên và không phải dấu mốc thời gian."
+        ],
+        [
+          "V",
+          "Tòa nhà chính nâng tỷ lệ trả từ 75 % lên 85 %. Cụm nào mô tả chính xác độ tăng?",
+          "um zehn Prozentpunkte",
+          "auf zehn Prozent",
+          "um zehn Prozent",
+          "Hiệu giữa 85 và 75 là mười điểm phần trăm, dùng um với Prozentpunkte.",
+          "Auf zehn Prozent đặt giá trị cuối là 10 %, mâu thuẫn với 85 %.",
+          "Tăng tương đối 10 % từ 75 % sẽ lên 82,5 %, chưa đạt 85 %."
+        ],
+        [
+          "G",
+          "Ghép với Die Annahme schließt früh, … để nêu hệ quả bằng một mệnh đề phụ.",
+          "sodass viele Gäste vor verschlossenen Türen stehen.",
+          "deshalb viele Gäste vor verschlossenen Türen stehen.",
+          "sodass stehen viele Gäste vor verschlossenen Türen.",
+          "Sodass mở vế phụ và đẩy stehen về cuối, diễn đạt hệ quả của việc đóng cửa sớm.",
+          "Deshalb đòi trật tự câu chính, cụ thể là deshalb stehen viele Gäste …",
+          "Sau sodass, stehen không đứng trước chủ ngữ như trong câu chính."
+        ],
+        [
+          "W",
+          "Bạn muốn mở bài nghị luận bằng một câu hỏi không mặc định nguyên nhân. Chọn câu phù hợp.",
+          "Wie ließe sich die Rückgabe am Hauptgebäude verbessern?",
+          "Warum sind die Gäste am Hauptgebäude so nachlässig?",
+          "Wann verdoppeln wir endlich das viel zu niedrige Pfand?",
+          "Wie ließe sich mở ra nhiều biện pháp mà chưa quy sẵn lỗi cho ai.",
+          "Nachlässig đã gán thái độ bất cẩn cho khách khi giờ nhận cũng có thể là nguyên nhân.",
+          "Endlich và viel zu niedrig coi tăng tiền cọc là giải pháp hiển nhiên trước khi xem bằng chứng."
+        ],
+        [
+          "W",
+          "Sau lập luận giờ nhận ngắn gây khó cho ca muộn, câu nào làm ví dụ trực tiếp?",
+          "Mara beendet ihre Schicht um drei, die Kasse schließt um zwei.",
+          "Die Rückgabe sollte für möglichst viele Menschen bequem sein.",
+          "Mara findet, dass längere Öffnungszeiten zu teuer wären.",
+          "Hai mốc giờ của một người cho thấy cô tan làm sau lúc quầy đóng.",
+          "Đây là một nguyên tắc chung, chưa minh họa người gặp trở ngại cụ thể.",
+          "Việc lo chi phí là ý kiến về giải pháp kéo dài giờ, chưa nêu trường hợp ca muộn bị ảnh hưởng."
+        ],
+        [
+          "S",
+          "Một bạn nói chỉ cần tăng tiền cọc là giải quyết xong. Phản biện nào bám vào phép so sánh trong bài?",
+          "Wie erklären wir dann verschiedene Quoten bei gleichem Pfand?",
+          "Warum hat der Sportplatz das doppelte Pfand verlangt?",
+          "Wie viel würde die Mensa durch höheres Pfand einnehmen?",
+          "Câu hỏi yêu cầu giải thích vì sao cùng hai euro vẫn có hai tỷ lệ trả, qua đó mở thêm giả thuyết.",
+          "Câu này mặc định sai về mức tiền tại sân thể thao.",
+          "Câu hỏi hướng sang dòng tiền của căng tin, bỏ qua hai tỷ lệ trả với mức cọc hiện có."
+        ],
+        [
+          "S",
+          "Chủ tọa hỏi nếu chuyển máy đi thì người tập trả hộp thế nào. Đề xuất nào trả lời đúng vướng mắc?",
+          "Könnte der Empfang am Sportplatz vorübergehend Boxen annehmen?",
+          "Könnten wir den Versuch zunächst auf zwei Wochen verkürzen?",
+          "Könnte die Mensa den Sportlern mehr Zeit für die Rückgabe lassen?",
+          "Quầy tiếp tân tại sân thay máy trong thời gian thử nghiệm, trực tiếp giữ nơi nhận cho người tập.",
+          "Rút ngắn thử nghiệm giảm thời gian thiếu máy, vẫn chưa có cách nhận hộp trong thời gian đó.",
+          "Gia hạn trả có thể giúp người dùng, nhưng chưa chỉ ra nơi thay máy để người tập mang hộp tới."
+        ]
+      ],
+      "write": [
+        "Viết bài 110–145 từ cho diễn đàn sinh viên. Mở bằng câu hỏi, so sánh hai tỷ lệ trong bài đọc, giải thích một khả năng khác ngoài máy và đề xuất cách thử có tiêu chí đánh giá.",
+        "Müssen wir wirklich mehr Pfand zahlen, um unsere Boxen pünktlich zurückzugeben? Am Sportplatz kommen innerhalb einer Woche 90 Prozent der Behälter zurück, am Hauptgebäude nur 75 Prozent. Dabei zahlen alle denselben Betrag.¶Der Automat am Sportplatz nimmt auch spätabends Boxen an, sodass man sie nach dem Training abgeben kann. Allerdings kommen viele Vereinsmitglieder ohnehin regelmäßig vorbei. Vielleicht erklärt auch das einen Teil des Unterschieds.¶Ich würde deshalb im Hauptgebäude für vier Wochen die Rückgabe am Abend ermöglichen. Ein zweiter Automat ließe sich dafür mieten. Danach sollten wir prüfen, welcher Anteil der in dieser Zeit ausgegebenen Boxen binnen einer Woche zurückkam. Zum Vergleich brauchen wir die Quote der vier Wochen davor, möglichst ebenfalls während der Vorlesungszeit.",
+        "Câu hỏi đặt đúng quyết định về tiền cọc. Dabei nhấn điều kiện chung, sodass mô tả cơ chế còn allerdings mở cách giải thích khác. Mẫu thử so cùng một nơi trước và sau, cùng hạn bảy ngày. Lịch học vẫn có thể ảnh hưởng nên cần ghi rõ giai đoạn.",
+        "Có câu hỏi mở và hai tỷ lệ đúng hạn",
+        "Phân biệt lợi thế của máy với lịch quay lại",
+        "Xác định nơi thử, thời gian và cách so kết quả"
+      ],
+      "speak": [
+        "Trình bày khoảng 70–90 giây trước hội đồng. Dùng bài nghe để phản hồi lời khen về chín mươi hộp, đề xuất một thay đổi và hỏi ý kiến về chi phí.",
+        "Auf den ersten Blick klingt die Zahl überzeugend. Fast neunzig Boxen hat der Pförtner im April abends angenommen. Das zeigt immerhin, dass die Gäste das neue Angebot nutzen. Aber bedeutet es auch, dass eine Box jetzt schneller wieder in der Küche landet?¶Ein Teil der Behälter war schon im März im Umlauf. Nehmen wir an, jemand hat seine Box drei Wochen lang zu Hause vergessen und sie dann im April zurückgebracht. Für die Rückgabe am Abend zählt das als Erfolg. Für die Küche war die Box trotzdem lange weg.¶Mein Vorschlag wäre, bei der Ausgabe das Datum zu vermerken und nach einer Woche nachzusehen, wie viele Boxen des jeweiligen Tages noch fehlen. Wer könnte abschätzen, wie viel zusätzliche Arbeitszeit uns das kosten würde?",
+        "Câu đầu thừa nhận đúng thành quả có thể thấy. Nehmen wir an đánh dấu tình huống giả định, tránh biến ví dụ thành dữ kiện của bản tin. Đổi trọng âm giữa Rückgabe am Abend và Küche để nêu hai mục tiêu đo lường.",
+        "Nêu điều số hộp tháng Tư chứng minh được",
+        "Giải thích vấn đề lẫn đợt phát bằng ví dụ",
+        "Đưa ra cách ghi và hỏi chi phí thực hiện"
+      ],
+      "links": {
+        "R": [
+          [
+            "von 400 im Mai ausgegebenen Boxen 300 innerhalb einer Woche",
+            "Tử số, mẫu số và hạn hoàn trả ở tòa nhà chính",
+            "",
+            "Bốn trăm là số hộp phát tháng Năm, ba trăm là số về trong tuần. Chia 300 cho 400 được 75 %."
+          ],
+          [
+            "Beide Stellen erheben zwei Euro Pfand.",
+            "Điều kiện tiền cọc giống nhau",
+            "",
+            "Beide Stellen gộp hai nơi. Mức hai euro không thay đổi giữa hai nhóm đang so nên chưa giải thích được chênh lệch."
+          ],
+          [
+            "die ohnehin mehrmals pro Woche zum Training kommen",
+            "Khả năng khác ngoài tác dụng của máy",
+            "",
+            "Ohnehin cho biết hội viên vốn phải quay lại tập nhiều lần, vì thế có sẵn dịp trả hộp."
+          ]
+        ],
+        "L": [
+          [
+            "Seit April nimmt der Pförtner bei uns abends Mehrwegboxen an.",
+            "Kênh hoàn trả mới ngoài giờ",
+            "",
+            "Hai mốc seit April và abends cho biết từ tháng nào người trực nhận hộp và nhận vào buổi nào."
+          ],
+          [
+            "viele davon hatten die Leute schon im März ausgeliehen",
+            "Lý do số thu về lẫn nhiều đợt",
+            "",
+            "Hatten … ausgeliehen đẩy việc mượn về trước tháng nhận lại. Một phần hộp về tháng Tư đã được phát từ tháng Ba."
+          ],
+          [
+            "auf jeder Box das Ausgabedatum erfassen",
+            "Dữ liệu bổ sung để tính thời gian giữ hộp",
+            "",
+            "Ngày phát của từng hộp ghép với ngày nhận lại mới cho khoảng thời gian cụ thể, điều số thu tổng chưa thể nói."
+          ]
+        ],
+        "W": [
+          [
+            "Müssen wir wirklich mehr Pfand zahlen",
+            "Đặt vấn đề cần quyết định",
+            "",
+            "Wirklich mời người đọc xét sự cần thiết của việc tăng tiền cọc trước khi nhìn hai tỷ lệ."
+          ],
+          [
+            "sodass man sie nach dem Training abgeben kann",
+            "Cơ chế giúp hội viên trả hộp",
+            "",
+            "Sodass nối thời gian vận hành đến tối muộn của máy với khả năng trả ngay sau buổi tập."
+          ],
+          [
+            "möglichst ebenfalls während der Vorlesungszeit",
+            "Giữ hai giai đoạn có thể so sánh",
+            "",
+            "Ebenfalls yêu cầu cả thời kỳ trước thử nghiệm cũng thuộc kỳ lên lớp, hạn chế chênh lệch do lịch nghỉ."
+          ]
+        ],
+        "S": [
+          [
+            "Das zeigt immerhin, dass die Gäste das neue Angebot nutzen.",
+            "Thừa nhận kết luận tối thiểu",
+            "",
+            "Immerhin xác định điều chín mươi hộp có thể cho thấy là có người dùng kênh mới, chưa xác nhận tốc độ trả."
+          ],
+          [
+            "Nehmen wir an, jemand hat seine Box drei Wochen lang zu Hause vergessen",
+            "Đưa ví dụ giả định để thử suy luận",
+            "",
+            "Nehmen wir an tách tình huống quên hộp ba tuần khỏi số liệu thực trong bản tin."
+          ],
+          [
+            "wie viel zusätzliche Arbeitszeit uns das kosten würde",
+            "Hỏi chi phí vận hành của cách đo mới",
+            "",
+            "Zusätzliche Arbeitszeit chuyển thảo luận từ giá trị ghi ngày sang số giờ cần thêm để thực hiện."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "chapter": 4,
+      "id": "DE-08",
+      "title": "Có nên mở phòng tập nhạc buổi tối?",
+      "objective": "Phản biện một lệnh cấm bằng cách đối chiếu lời phàn nàn với phép đo và giới hạn ngoại lệ bằng câu điều kiện.",
+      "refs": [
+        "DE1096",
+        "DE0011",
+        "DEY0101"
+      ],
+      "teach": [
+        [
+          "Không đánh đồng hai nguồn âm",
+          "Lập hai cột im Proberaum và vor dem Haus. Ghi kèm từng cột ai quan sát, vào giờ nào và âm phát ra từ đâu. Câu Die Nachbarn beschweren sich über Lärm nêu cảm nhận. Câu Die Messung erfasst nur die Musik bei geschlossenen Fenstern giới hạn phạm vi phép đo. Hai câu có thể cùng đúng nếu người dân nghe tiếng sau khi buổi tập đã kết thúc."
+        ],
+        [
+          "Nguyên nhân, phản đề và điều kiện",
+          "Da die Fenster geschlossen bleiben, hört man wenig Musik giải thích nguyên nhân và đặt bleibt hoặc bleiben cuối vế phụ theo chủ ngữ. Zwar ist der Raum gut gedämmt, aber der Hof ist laut thừa nhận điểm có lợi trước khi nêu phản đề. Sofern alle den Seitenausgang benutzen giới hạn trường hợp được phép. Đưa vế sofern lên trước thì động từ của câu chính theo ngay sau dấu phẩy."
+        ],
+        [
+          "Tính từ sau mạo từ và giới từ",
+          "So sánh ein offenes Fenster, das offene Fenster và bei geschlossenem Fenster. Khi không có mạo từ báo cách trong cụm sau bei, tính từ gánh đuôi em của Dativ trung tính. Nếu có dem thì dùng bei dem geschlossenen Fenster. Trong wegen des offenen Fensters, văn viết chuẩn dùng Genitiv, thêm s vào Fenster và en vào tính từ."
+        ]
+      ],
+      "vocab": [
+        [
+          "sich über Lärm beschweren",
+          "phàn nàn về tiếng ồn",
+          "Die Mieter wollen sich über Lärm beschweren.",
+          "Dùng bei der Leitung cho bên tiếp nhận lời phàn nàn, über với Akkusativ cho sự việc."
+        ],
+        [
+          "bei geschlossenem Fenster",
+          "trong điều kiện cửa sổ đóng",
+          "Man hört den Bass sogar bei geschlossenem Fenster.",
+          "Bei ở đây nêu điều kiện khi đo hoặc cảm nhận."
+        ],
+        [
+          "den Betrieb einstellen",
+          "ngừng hoạt động",
+          "Muss der Club den Betrieb einstellen?",
+          "Einstellen đi với Betrieb là dừng vận hành. Cụm Personal einstellen lại có nghĩa tuyển người."
+        ],
+        [
+          "Rücksicht auf",
+          "sự lưu ý tới quyền lợi hoặc hoàn cảnh của ai",
+          "Bitte nehmt Rücksicht auf die Nachbarn.",
+          "Học cả cụm Rücksicht auf jemanden nehmen với Akkusativ."
+        ],
+        [
+          "unter der Voraussetzung",
+          "với điều kiện",
+          "Wir stimmen unter der Voraussetzung zu, dass die Tür geschlossen bleibt.",
+          "Theo sau thường là dấu phẩy và dass, nêu điều kiện cụ thể."
+        ],
+        [
+          "befristet",
+          "có giới hạn thời gian",
+          "Der Vertrag ist bis Ende Juni befristet.",
+          "Gần nghĩa với auf Zeit. Phân biệt với endgültig là dứt khoát, sau cùng."
+        ]
+      ],
+      "reading": [
+        "Hai ý kiến gửi hội đồng phường",
+        "Der Musikverein beantragt, seinen Kellerraum künftig donnerstags bis 22 Uhr nutzen zu dürfen. Bisher endet die Probe um 20 Uhr. „Wer im Einzelhandel arbeitet, schafft es oft erst kurz vor Schluss zu uns“, schreibt die Vorsitzende. Bei einem Test bis 22 Uhr sei im Schlafzimmer über dem Keller kaum Musik zu hören gewesen. Während der Messung waren alle Kellerfenster geschlossen.¶Ein Bewohner des Hinterhauses bestätigt, dass ihn die Musik selten störe. Er widerspricht jedoch der Schlussfolgerung, die Verlängerung sei für alle unproblematisch. Gerade nach der Probe würden die Musiker im Hof ihre Instrumente ins Auto laden und dabei lange miteinander reden. Sein Vorschlag lautet, die schweren Instrumente im Keller zu lassen und den Ausgang zur Straße zu benutzen."
+      ],
+      "listening": [
+        "Báo cáo của người giám sát lần thử thứ hai",
+        "Am zweiten Donnerstag blieben die Instrumente tatsächlich im Keller. Trotzdem klingelte gegen halb elf mein Telefon. Eine Nachbarin meldete laute Stimmen aus dem Hof. Ich bin gleich hinausgegangen. Die Mitglieder des Vereins waren zu diesem Zeitpunkt schon durch den vorderen Ausgang gegangen. Im Hof standen noch Gäste der Pizzeria nebenan. Ob die Nachbarin diese Gäste oder vorher die Musiker gehört hatte, konnte ich im Nachhinein nicht mehr feststellen."
+      ],
+      "guide": [],
+      "order": [
+        "Der Verein möchte die Probe um zwei Stunden verlängern.",
+        "Dagegen spricht aus Sicht der Anwohner vor allem der Lärm beim Abschied.",
+        "Dieser Einwand ließe sich prüfen, wenn eine Person nach der Probe im Hof bliebe.",
+        "Von ihrem Bericht sollten wir die Entscheidung über weitere Abendtermine abhängig machen.",
+        "Dagegen phản hồi đề xuất kéo dài buổi tập. Dieser Einwand chỉ đúng lo ngại khi ra về. Eine Person giới thiệu người quan sát để ihrem Bericht ở cuối có đối tượng quy chiếu rõ."
+      ],
+      "questions": [
+        [
+          "R",
+          "Vì sao hội muốn đổi giờ?",
+          "Người làm bán lẻ thường tới sát lúc kết thúc.",
+          "Phòng tập chưa thể mở trước tám giờ tối.",
+          "Cư dân muốn đổi giờ giao nhạc cụ.",
+          "Wer im Einzelhandel arbeitet … erst kurz vor Schluss diễn tả bất lợi của lịch hiện tại với người làm bán lẻ.",
+          "Bisher endet … um 20 Uhr cho biết tám giờ là lúc kết thúc hiện nay, không phải lúc mở cửa.",
+          "Cư dân nêu chuyện cất nhạc cụ và lối ra, không yêu cầu lịch giao hàng."
+        ],
+        [
+          "R",
+          "Điểm nào trong phản hồi của cư dân vẫn phù hợp với kết quả đo?",
+          "Er hört selten Musik, stört sich aber an den Gesprächen im Hof.",
+          "Er bezweifelt, dass die Fenster während des Tests zu waren.",
+          "Er findet die Musik zu laut, sobald die Probe beginnt.",
+          "Phép đo nhạc trong phòng ngủ khi cửa đóng không bao quát tiếng nói ngoài sân sau buổi tập.",
+          "Cư dân không phản đối lời tường thuật về cách đóng cửa khi đo.",
+          "Ông xác nhận âm nhạc hiếm khi làm mình khó chịu, khác với phàn nàn ngay khi nhạc bắt đầu."
+        ],
+        [
+          "L",
+          "Khi người giám sát bước ra, ai còn đứng ngoài sân?",
+          "Gäste der Pizzeria",
+          "Mitglieder des Vereins",
+          "Bewohner des Vorderhauses",
+          "Lời kể dùng Im Hof standen noch Gäste der Pizzeria để xác định nhóm tại thời điểm quan sát.",
+          "Các nhạc công đã đi trước đó qua lối phía trước theo câu có schon.",
+          "Một người hàng xóm gọi điện, không có thông tin cư dân tòa phía trước đang đứng ngoài sân."
+        ],
+        [
+          "L",
+          "Vì sao chưa xác định được tiếng nói mà người gọi đã nghe?",
+          "Việc quan sát diễn ra sau thời điểm có tiếng.",
+          "Điện thoại không cho biết địa điểm gây ồn.",
+          "Người trông coi không ra ngoài kiểm tra.",
+          "Im Nachhinein gợi khoảng trễ. Nhóm có mặt lúc ra sân có thể khác nhóm người gọi từng nghe.",
+          "Lời báo chỉ đích danh aus dem Hof, tức âm đến từ sân.",
+          "Ich bin gleich hinausgegangen xác nhận người kể ra ngoài ngay sau cuộc gọi."
+        ],
+        [
+          "V",
+          "Hội muốn nói việc mở tối chỉ được đồng ý nếu cửa đóng. Chọn cách mở câu đúng.",
+          "Wir stimmen unter der Voraussetzung zu, dass …",
+          "Wir stimmen unabhängig davon zu, ob …",
+          "Wir stellen den Betrieb endgültig ein, weil …",
+          "Unter der Voraussetzung báo trước điều kiện bắt buộc để có sự chấp thuận.",
+          "Unabhängig davon, ob coi chuyện mở hay đóng cửa không ảnh hưởng quyết định.",
+          "Den Betrieb einstellen là chấm dứt hoạt động, khác với cho phép có điều kiện."
+        ],
+        [
+          "G",
+          "Hoàn thành biên bản Die Messung erfolgte bei … Fenster.",
+          "geschlossenem",
+          "geschlossenen",
+          "geschlossenes",
+          "Bei yêu cầu Dativ. Khi Fenster đứng sau tính từ mà không có mạo từ, tính từ mang đuôi em.",
+          "Đuôi en cần một từ đã thể hiện cách như dem trong bei dem geschlossenen Fenster.",
+          "Đuôi es hợp với Nominativ hoặc Akkusativ trung tính khi không có mạo từ chỉ rõ cách."
+        ],
+        [
+          "W",
+          "Viết câu nhận một điểm đúng của hội rồi nêu giới hạn. Cặp từ nối nào phù hợp?",
+          "Zwar war die Musik leise, aber der Hof blieb laut.",
+          "Da die Musik leise war, blieb auch der Hof ruhig.",
+          "Je leiser die Musik war, desto ruhiger wurde der Hof.",
+          "Zwar … aber thừa nhận nhạc nhỏ và chuyển sang vấn đề riêng ở sân.",
+          "Da thêm quan hệ nguyên nhân và kết luận sân yên mà tư liệu không xác lập.",
+          "Je … desto khẳng định hai mức âm biến đổi tương ứng, điều chưa được đo."
+        ],
+        [
+          "W",
+          "Bạn muốn viết giấy phép có thời hạn kèm điều kiện đi cửa trước. Chọn câu sát yêu cầu.",
+          "Bis Ende Mai darf länger geprobt werden, sofern alle den Vorderausgang nehmen.",
+          "Ab Mai darf länger geprobt werden, selbst wenn alle durch den Hof gehen.",
+          "Bis Ende Mai bleibt der Raum geschlossen, da der Vorderausgang zu ist.",
+          "Bis Ende Mai giới hạn thời gian, sofern buộc mọi người dùng lối trước.",
+          "Ab Mai chỉ đặt lúc bắt đầu. Selbst wenn còn cho phép đi qua sân.",
+          "Bleibt geschlossen đóng hẳn phòng và thêm thông tin lối trước bị khóa."
+        ],
+        [
+          "S",
+          "Chủ tọa kết luận khách quán chắc chắn gây tiếng ồn. Câu hỏi nào kiểm tra lỗ hổng thời gian?",
+          "Wissen wir, wer beim ersten Geräusch im Hof stand?",
+          "Wie viele Gäste zählte die Aufsicht, als sie in den Hof kam?",
+          "Waren am Ende noch Instrumente im Keller?",
+          "Beim ersten Geräusch đưa cuộc thảo luận về thời điểm có tiếng chứ không chỉ lúc người giám sát tới.",
+          "Đếm người lúc giám sát tới vẫn bỏ qua người đã rời đi giữa tiếng ồn và lúc kiểm tra.",
+          "Việc để nhạc cụ lại đã được xác nhận, còn âm gây phàn nàn là tiếng người."
+        ],
+        [
+          "S",
+          "Người dân lo mất ngủ. Bạn đồng tình với mối lo nhưng muốn giữ thử nghiệm ngắn hạn. Nói sao?",
+          "Ich verstehe Ihre Sorge. Wäre ein Versuch an zwei Abenden denkbar?",
+          "Sie hören doch kaum Musik. Damit ist das Thema erledigt.",
+          "Sie haben völlig recht. Streichen wir alle Abendproben.",
+          "Câu đầu thừa nhận mối lo, câu sau dùng wäre và nêu giới hạn hai tối để thương lượng.",
+          "Doch và erledigt khép trao đổi mà chưa xét tiếng nói sau giờ tập.",
+          "Streichen wir alle loại cả những buổi bạn muốn tiếp tục thử."
+        ]
+      ],
+      "write": [
+        "Viết ý kiến 120–155 từ cho bản tin phường. Đặt câu hỏi mở, dẫn cả bài đọc lẫn bài nghe, xử lý phản đối của cư dân và nêu điều kiện xem xét lại.",
+        "Darf die Probe am Donnerstag länger dauern, wenn einige Nachbarn schon schlafen möchten? Wer bis zum Abend im Laden steht, kann zurzeit kaum mitspielen. Ich würde deshalb zwei weitere Proben bis 22 Uhr zulassen.¶Zwar war die Musik beim Test im Schlafzimmer kaum zu hören, aber die Messung bei geschlossenem Fenster sagt wenig über die Gespräche im Hof aus. Auch der zweite Versuch klärt die Sache nicht. Als die Aufsicht nach draußen kam, sah sie Gäste der Pizzeria. Wen die Anruferin vorher gehört hatte, blieb offen.¶Mein Vorschlag gilt nur unter der Voraussetzung, dass alle Musiker das Haus zur Straße hin verlassen. Eine Aufsicht sollte schon vor Probenende im Hof sein. Falls dabei wiederholt laute Gespräche der Gruppe zu hören sind, sollten wir zur alten Uhrzeit zurückkehren.",
+        "Câu mở đặt quyền lợi hai phía trong cùng một câu hỏi. Zwar … aber giới hạn kết quả đo, sau đó Als phân biệt thời điểm giám sát với lúc có tiếng. Điều kiện cuối cho hội đồng căn cứ quay lại lịch cũ.",
+        "Mở bằng câu hỏi và nêu kiến nghị có thời hạn",
+        "Dùng hai nguồn mà không quy kết khách quán",
+        "Có người kiểm tra và điều kiện đổi quyết định"
+      ],
+      "speak": [
+        "Tham gia họp phường khoảng 75–90 giây. Nói với đại diện hội nhạc và cư dân. Nêu một điểm đồng thuận, phản hồi đề xuất cấm hẳn, đưa ra phương án đo và xin ý kiến.",
+        "Darf ich kurz zusammenfassen, worin wir uns schon einig sind? Sowohl der Verein als auch der Nachbar aus dem Hinterhaus sagen, dass die Musik selbst kaum stört. Umstritten ist vor allem die Zeit danach.¶Ich verstehe, dass Sie abends Ihre Ruhe haben möchten. Den Raum grundsätzlich um acht zu schließen, fände ich trotzdem schade. Mehrere Mitglieder kommen direkt von der Arbeit und könnten dann kaum noch mitspielen.¶Wie wäre es, wenn wir an zwei Donnerstagen schon ab Viertel vor zehn jemanden in den Hof schicken? Die Person könnte aufschreiben, wann die Musiker gehen, welchen Ausgang sie nehmen und wann Gespräche zu hören sind. Namen brauchen wir dafür keine. Wäre das aus Ihrer Sicht ausreichend, oder sollten wir zusätzlich einen Abend ohne Probe zum Vergleich auswählen?",
+        "Mở bằng điểm chung rồi ngắt một nhịp trước Umstritten. Đại từ Sie hướng tới cư dân, còn fände ich giảm độ đối đầu. Câu hỏi cuối mở cơ hội bổ sung một tối đối chứng.",
+        "Gọi đúng âm thanh đang gây tranh luận",
+        "Nêu bất lợi của lệnh cấm và thời điểm quan sát",
+        "Hỏi các bên về một lựa chọn có thể thực hiện"
+      ],
+      "links": {
+        "R": [
+          [
+            "Wer im Einzelhandel arbeitet, schafft es oft erst kurz vor Schluss zu uns",
+            "Nhóm chịu bất lợi bởi lịch hiện tại",
+            "",
+            "Erst kurz vor Schluss diễn tả người bán lẻ thường chỉ vừa kịp tới khi buổi tập sắp hết."
+          ],
+          [
+            "Während der Messung waren alle Kellerfenster geschlossen.",
+            "Giới hạn của phép đo trong hầm",
+            "",
+            "Während gắn điều kiện đóng cửa với riêng lúc đo âm nhạc. Chưa thể suy ra mức ồn ngoài sân sau buổi tập."
+          ],
+          [
+            "die schweren Instrumente im Keller zu lassen",
+            "Cách giảm việc khuân đồ ngoài sân",
+            "",
+            "Cư dân muốn nhạc cụ nặng ở lại để giảm thời gian nhóm chất đồ lên xe và trò chuyện sau buổi tập."
+          ]
+        ],
+        "L": [
+          [
+            "Am zweiten Donnerstag blieben die Instrumente tatsächlich im Keller.",
+            "Biện pháp đã thực sự được thử",
+            "",
+            "Tatsächlich xác nhận nhóm đã làm theo đề nghị để nhạc cụ lại trong hầm vào thứ Năm thứ hai."
+          ],
+          [
+            "Im Hof standen noch Gäste der Pizzeria nebenan.",
+            "Điều người giám sát tận mắt thấy",
+            "",
+            "Noch chỉ ai còn có mặt lúc người kể bước ra. Quan sát đó chưa xác định nhóm gây tiếng trước đó."
+          ],
+          [
+            "konnte ich im Nachhinein nicht mehr feststellen",
+            "Giới hạn khi kiểm tra sau cuộc gọi",
+            "",
+            "Im Nachhinein nêu sự chậm hơn của lượt quan sát so với khoảnh khắc hàng xóm nghe tiếng."
+          ]
+        ],
+        "W": [
+          [
+            "Zwar war die Musik beim Test im Schlafzimmer kaum zu hören",
+            "Nhượng bộ trước phản biện",
+            "",
+            "Zwar ghi nhận kết quả đo có lợi cho hội nhạc, chuẩn bị cho aber chuyển sang tiếng trò chuyện ngoài sân."
+          ],
+          [
+            "Eine Aufsicht sollte schon vor Probenende im Hof sein.",
+            "Sửa điểm yếu về thời điểm quan sát",
+            "",
+            "Schon vor đưa người giám sát tới sớm, giúp chứng kiến cả lúc người chơi nhạc ra về."
+          ],
+          [
+            "sollten wir zur alten Uhrzeit zurückkehren",
+            "Hệ quả nếu nhóm tiếp tục gây ồn",
+            "",
+            "Zurückkehren xác định cách xử lý sau điều kiện Falls dabei wiederholt, vì vậy lịch mới vẫn có thể được xét lại."
+          ]
+        ],
+        "S": [
+          [
+            "Darf ich kurz zusammenfassen, worin wir uns schon einig sind?",
+            "Mở đầu bằng điểm đồng thuận",
+            "",
+            "Schon einig mời hai bên xác nhận phần có thể cùng chấp nhận trước khi nói điều còn tranh cãi."
+          ],
+          [
+            "Den Raum grundsätzlich um acht zu schließen, fände ich trotzdem schade.",
+            "Từ chối phương án cấm hẳn một cách ôn hòa",
+            "",
+            "Fände ich biến lập trường thành đánh giá cá nhân, còn trotzdem giữ quan hệ với nhu cầu nghỉ ngơi vừa thừa nhận."
+          ],
+          [
+            "einen Abend ohne Probe zum Vergleich auswählen",
+            "Gợi ý thêm tối đối chứng",
+            "",
+            "Ohne Probe giúp kiểm tra mức tiếng ồn thường có ngoài sân khi câu lạc bộ không tập."
+          ]
+        ]
+      }
+    }
+  ]
+}

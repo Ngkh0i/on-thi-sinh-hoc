@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "C1",
+    "title": "Ghi chú và trình bày học thuật",
+    "action": "Khi nghe phần trình bày, chia ghi chú thành luận điểm, minh họa và giới hạn. Dùng chúng để nói lại cho người chưa nghe.",
+    "goal": "Tóm tắt 150 từ và bài trình bày có phần hỏi lại. DSH và telc là nguồn rèn bổ sung.",
+    "anchor": [
+      "DE0446",
+      "DEX0005",
+      "DEX0007",
+      "DEX0114",
+      "DE0012"
+    ],
+    "start": 36,
+    "end": 43
+  },
+  "lessons": [
+    {
+      "n": 11,
+      "chapter": 6,
+      "id": "DE-11",
+      "title": "Đọc bản đồ bầu trời đêm",
+      "objective": "Ghi chú một bài giảng theo luận điểm, minh họa và giới hạn, tháo cụm phân từ rồi tóm tắt phương pháp trong khoảng 150 từ.",
+      "refs": [
+        "DE1131",
+        "DEX0005",
+        "DEY0807"
+      ],
+      "teach": [
+        [
+          "Giải nén cụm phân từ trước khi ghi chú",
+          "Tìm danh từ cuối trong die von Freiwilligen gemeldeten Helligkeitsstufen. Đưa phần còn lại về câu Die Freiwilligen meldeten die Helligkeitsstufen. Partizip II gemeldet ở đây cho thấy các mức sáng được báo lại. Ngược lại, die am Projekt teilnehmenden Schulen là các trường tự tham gia nên dùng Partizip I. Trong mit den nachts erhobenen Daten, đuôi en của erhobenen theo Dativ số nhiều sau den."
+        ],
+        [
+          "Nghe để tách hiện tượng và cách đo",
+          "Kẻ ba cột Aussage, Beispiel và Grenze. Với câu Man sieht weniger Sterne, đừng chép ngay Die Stadt ist heller geworden. Ghi người quan sát thấy gì, ví dụ cụ thể ở đâu, yếu tố nào cũng có thể làm giảm tầm nhìn. Lần nghe sau, đánh dấu erst nachdem hoặc nur wenn để khôi phục thứ tự điều kiện."
+        ],
+        [
+          "Tóm tắt học thuật có giới hạn",
+          "Bắt đầu bằng Untersucht wurde, ob … để nêu câu hỏi nghiên cứu. Dùng der Vergleich legt nahe, dass … cho cách diễn giải còn dè dặt. Kết bằng Offen bleibt, inwieweit … nếu chưa rõ mức độ. Khi dùng dabei hoặc dadurch, đọc lại xem cụm nào ngay trước nó chỉ đúng thao tác liên quan. Nếu có hai khả năng, thay bằng bei dieser zweiten Zählung hoặc durch den Standortwechsel."
+        ]
+      ],
+      "vocab": [
+        [
+          "mit bloßem Auge",
+          "bằng mắt thường",
+          "Der Stern ist mit bloßem Auge kaum zu erkennen.",
+          "Dativ trung tính không có mạo từ khiến bloß nhận đuôi em."
+        ],
+        [
+          "die Sichtbarkeit",
+          "khả năng nhìn thấy được",
+          "Die Sichtbarkeit schwacher Sterne hängt vom Umfeld ab.",
+          "Phân biệt với die Helligkeit là độ sáng của vật hoặc nền trời."
+        ],
+        [
+          "auf etwas zurückführen",
+          "quy một hiện tượng cho một nguyên nhân",
+          "Lässt sich die Abweichung allein auf etwas zurückführen, das vor Ort passiert ist?",
+          "Trong etwas auf den Nebel zurückführen, cả hiện tượng và cụm sau auf đều ở Akkusativ."
+        ],
+        [
+          "unter vergleichbaren Bedingungen",
+          "trong những điều kiện có thể so sánh",
+          "Wir wiederholen die Zählung unter vergleichbaren Bedingungen.",
+          "So sánh được không đòi mọi yếu tố giống hệt, cần chỉ ra yếu tố giữ ổn định."
+        ],
+        [
+          "in die Auswertung einfließen",
+          "được tính vào phần phân tích",
+          "Welche Meldungen dürfen in die Auswertung einfließen?",
+          "Chủ ngữ là thông tin được dùng. Ở hiện tại số nhiều nói Die Meldungen fließen ein."
+        ],
+        [
+          "Rückschlüsse auf",
+          "những suy luận từ dữ liệu về điều gì",
+          "Die Karte erlaubt Rückschlüsse auf lokale Unterschiede.",
+          "Auf đi với Akkusativ. Có thể dùng Rückschlüsse auf etwas ziehen."
+        ]
+      ],
+      "reading": [
+        "Trích báo cáo của đài thiên văn học đường",
+        "Bei der Aktion „Sieben Sterne“ vergleichen Schulklassen den Nachthimmel mit sechs gedruckten Karten desselben Sternbilds. Auf jeder weiteren Karte sind schwächere Sterne eingezeichnet. Gemeldet wird die Karte, die dem mit bloßem Auge sichtbaren Ausschnitt am ehesten entspricht. Das Verfahren soll zeigen, wo eine genauere Messung der Himmelshelligkeit sinnvoll wäre.¶Auf der erstmals veröffentlichten Stadtkarte fallen besonders viele Meldungen entlang der Flusspromenade auf. Dort liegen drei der vier beteiligten Schulen. Um die Sichtverhältnisse an verschiedenen Orten zu vergleichen, bildet das Team für jeden Standort den mittleren Rang der ausgewählten Sternkarten. Die Anzahl der Meldungen stellt es gesondert dar. Für das Industriegebiet liegt bislang keine einzige Beobachtung vor. Die im Plan weiß gelassene Fläche bezeichnet daher eine Lücke in der Erhebung. Sie als besonders dunklen Teil der Stadt auszuweisen, wäre voreilig."
+      ],
+      "listening": [
+        "Bài giảng về hai lần đếm ở cùng một sân trường",
+        "Eine Klasse hat vom selben Schulhof aus an zwei Abenden unterschiedlich viele Sterne erkannt. Beim ersten Mal waren die Kinder gerade aus der hellen Turnhalle gekommen. Beim zweiten Mal hatten sie bereits zwanzig Minuten draußen gewartet. Nun könnte man meinen, die Straßenbeleuchtung sei inzwischen gedimmt worden. Tatsächlich blieb sie unverändert. Wir haben den Vergleich daher noch einmal am selben Abend durchgeführt. Erst zählte die Gruppe unmittelbar nach dem Verlassen der Halle, dann nach einer Pause im Dunkeln. Auch diesmal nahm die Zahl der erkannten Sterne zu. Welchen Anteil die Gewöhnung der Augen daran hatte, lässt sich ohne weitere Kontrollen allerdings nicht beziffern."
+      ],
+      "guide": [],
+      "order": [
+        "Die Karte enthält im Westen eine auffällige weiße Fläche.",
+        "Eine Schülerin deutete sie zunächst als Hinweis auf einen besonders dunklen Himmel.",
+        "Dieser Deutung widersprach die Projektleiterin mit einem Blick auf die Legende.",
+        "Dort steht Weiß für fehlende Beobachtungen, sodass sich die Helligkeit im Westen noch gar nicht beurteilen lässt.",
+        "Sie cần danh từ Fläche. Dieser Deutung chỉ cách hiểu của nữ sinh, còn dort ở câu kết dẫn người đọc tới Legende, nơi có chìa khóa giải thích khoảng trắng."
+      ],
+      "questions": [
+        [
+          "R",
+          "Wie soll die Sternkartenaktion nach dem Bericht genutzt werden?",
+          "Um Orte für genauere Messungen auszuwählen.",
+          "Um die Himmelshelligkeit unmittelbar in physikalischen Einheiten anzugeben.",
+          "Um die Zahl der Straßenlampen in jedem Viertel zu ermitteln.",
+          "Wo eine genauere Messung … sinnvoll wäre cho thấy việc đối chiếu thẻ dùng định hướng đo sâu hơn.",
+          "Xếp hạng thẻ cho mức tương ứng thị giác, chưa cho đại lượng vật lý về độ sáng.",
+          "Báo cáo không đếm đèn đường hay yêu cầu học sinh ghi số đèn."
+        ],
+        [
+          "R",
+          "Warum wird die Zahl der Meldungen gesondert dargestellt?",
+          "Die Nähe der Schulen kann die Häufung erklären.",
+          "Unbeobachtete Flächen sollen als besonders dunkel gelten.",
+          "Die Karten zeigen an jedem Ort dasselbe Beobachtungsergebnis.",
+          "Ba trong bốn trường nằm gần bờ sông. Số phiếu đông ở đó có thể phản ánh nơi người tham gia tập trung.",
+          "Khu trắng là thiếu quan sát và báo cáo cảnh báo tránh suy ra trời tối.",
+          "Các thẻ cùng chòm sao nhưng có mức sao mờ khác nhau. Kết quả từng nơi vẫn có thể khác."
+        ],
+        [
+          "L",
+          "Điều gì được giữ giống nhau hơn ở lần kiểm tra lại?",
+          "Hai lượt đếm diễn ra trong cùng một tối.",
+          "Cả hai lượt đều đợi đúng hai mươi phút.",
+          "Mỗi lượt dùng một sân trường khác nhau.",
+          "Am selben Abend giảm khác biệt giữa hai buổi tối của lần quan sát ban đầu.",
+          "Lượt đầu diễn ra unmittelbar nach dem Verlassen, lượt sau mới có thời gian chờ trong tối.",
+          "Ngay từ đầu địa điểm đã là cùng một sân trường, lần sau cũng không nói đổi sân."
+        ],
+        [
+          "L",
+          "Với kết quả lặp lại, người giảng vẫn để ngỏ điều gì?",
+          "Tỷ phần thay đổi do mắt thích nghi",
+          "Chiều thay đổi của số sao nhìn thấy",
+          "Việc đèn đường có bị giảm sáng lần đầu",
+          "Welchen Anteil … nicht beziffern giới hạn khả năng định lượng đóng góp của sự thích nghi.",
+          "Auch diesmal nahm … zu xác nhận ở lần thử lại số sao vẫn tăng.",
+          "Tatsächlich blieb sie unverändert chốt tình trạng chiếu sáng giữa hai tối ban đầu."
+        ],
+        [
+          "V",
+          "Câu nào chỉ nói một số phiếu được đưa vào phân tích mà chưa gán cho chúng nguyên nhân cụ thể?",
+          "Die geprüften Meldungen flossen in die Auswertung ein.",
+          "Die geprüften Meldungen führten zu einer helleren Beleuchtung.",
+          "Die geprüften Meldungen gingen bei der Auswertung verloren.",
+          "Einfließen mô tả dữ liệu được tính tới trong bước xử lý.",
+          "Führten zu gán một hệ quả vật lý là hệ thống đèn sáng hơn.",
+          "Gingen verloren báo dữ liệu thất lạc trong lúc phân tích."
+        ],
+        [
+          "G",
+          "Rút gọn die Karten, die von den Schulen ausgewählt wurden thành cụm phân từ.",
+          "die von den Schulen ausgewählten Karten",
+          "die von den Schulen auswählenden Karten",
+          "die von den Schulen ausgewählte Karten",
+          "Karten là vật được chọn nên dùng Partizip II ausgewählt. Sau die số nhiều, tính từ nhận en.",
+          "Auswählend cho Karten vai chủ thể đang chọn, ngược với câu bị động.",
+          "Ausgewählte thiếu n của dạng yếu sau mạo từ xác định số nhiều."
+        ],
+        [
+          "W",
+          "Ghi chú nào giữ được khác biệt giữa số lượt quan sát và mức độ nhìn thấy sao?",
+          "Viele Meldungen am Fluss, Sichtbarkeit gesondert prüfen.",
+          "Viele Meldungen am Fluss, folglich besonders gute Sicht.",
+          "Mehr Meldungen am Fluss als im Westen, also dort mehr Sterne sichtbar.",
+          "Ghi chú giữ dữ kiện về số lượt và dành một bước riêng để đánh giá tầm nhìn.",
+          "Folglich biến mật độ người báo thành chất lượng quan sát dù chưa có phép nối ấy.",
+          "Dù có thể so số lượt giữa hai khu, kết luận thấy nhiều sao hơn vẫn cần dữ liệu từ thẻ chứ không chỉ số lượt."
+        ],
+        [
+          "W",
+          "Sau khi kể hai thao tác ra khỏi phòng sáng rồi chờ, câu nào quy chiếu rõ lần đếm sau?",
+          "Bei der Zählung nach der Dunkelpause erkannten die Kinder mehr Sterne.",
+          "Bei dieser Beobachtung erkannten die Kinder mehr Sterne.",
+          "Bei der Zählung nach dem Verlassen der Halle erkannten die Kinder mehr Sterne.",
+          "Nach der Dunkelpause nhận diện rõ mốc đếm mà không bắt người đọc đoán dabei chỉ việc nào.",
+          "Dieser Beobachtung không nêu mốc phân biệt hai lần quan sát đã nói, người đọc phải suy từ câu trước.",
+          "Nach dem Verlassen der Halle có thể chỉ ngay lần đếm đầu, bỏ mất dấu hiệu thời gian chờ trong tối."
+        ],
+        [
+          "S",
+          "Một bạn gọi khoảng trắng trên bản đồ là nơi lý tưởng để ngắm sao. Bạn chất vấn sát nguồn thế nào?",
+          "Wofür steht Weiß in der Legende, und liegen dort überhaupt Meldungen vor?",
+          "Warum sind die Laternen im Industriegebiet heller als am Fluss?",
+          "Wie viele Sterne sind auf der dunkelsten der sechs Karten verzeichnet?",
+          "Câu hỏi quay lại chú giải và sự hiện diện của dữ liệu, hai điều cần để đọc khoảng trắng.",
+          "Nó đã giả định kết quả so sánh mà bản đồ không cung cấp.",
+          "Đếm sao trên thẻ cho biết mức tham chiếu, chưa xác định có ai thực sự chọn thẻ đó trong vùng trắng."
+        ],
+        [
+          "S",
+          "Người nghe hỏi mắt thích nghi giải thích bao nhiêu phần trăm. Câu trả lời nào đúng mức?",
+          "Der Anteil lässt sich bislang nicht beziffern.",
+          "Der Anteil entspricht genau dem Zuwachs an Sternen.",
+          "Der Anteil muss nach dem zweiten Versuch null sein.",
+          "Không thể định lượng riêng phần tác động của mắt khi thiếu kiểm soát thêm, đúng lời cuối bài giảng.",
+          "Gán toàn bộ phần tăng cho mắt bỏ qua các tác nhân chưa được loại trừ.",
+          "Lần thử lại vẫn có tăng, chưa tạo căn cứ kết luận tác động bằng không."
+        ]
+      ],
+      "write": [
+        "Viết tóm tắt 140–165 từ cho nhóm nghiên cứu. Nêu mục tiêu bản đồ và một khoảng trống, mô tả hai lần quan sát trong bài giảng, kết bằng giới hạn và một đề xuất do bạn tự nêu.",
+        "Die Schulaktion soll Standorte ermitteln, an denen sich eine genauere Messung der Himmelshelligkeit lohnt. Dazu wählen die Klassen aus sechs Karten diejenige aus, die dem sichtbaren Sternbild am nächsten kommt. Die Häufung der Meldungen am Fluss dürfte auch mit der Lage der Schulen zusammenhängen. Für das Industriegebiet fehlen Beobachtungen.¶Der Vortrag zeigt, dass schon die Vorbereitung einer Zählung ins Gewicht fallen kann. An zwei Abenden erkannte dieselbe Klasse vom Schulhof aus unterschiedlich viele Sterne. Nur beim zweiten Termin hatte sie zuvor zwanzig Minuten im Dunkeln gewartet. Die Straßenbeleuchtung blieb gleich. Bei einer Wiederholung am selben Abend sah die Gruppe nach einer Dunkelpause erneut mehr Sterne als unmittelbar nach dem Verlassen der hellen Halle.¶Wie viel dieses Unterschieds auf die Anpassung der Augen entfällt, bleibt offen. Für künftige Vergleiche würde ich deshalb an allen beteiligten Schulen eine einheitliche Wartezeit vorsehen und zusätzlich die Bewölkung zu Beginn jeder Zählung protokollieren.",
+        "Đoạn đầu nêu mục đích và giới hạn không gian. Der Vortrag chuyển rõ nguồn. Nur beim zweiten Termin tách điều kiện chờ ở lần đầu khỏi lượt lặp cùng tối. Würde ich đánh dấu bước đề xuất của người viết.",
+        "Có mục tiêu và khu vực thiếu dữ liệu",
+        "Tách hai tối ban đầu khỏi lần thử trong cùng tối",
+        "Giới hạn được nêu trước kiến nghị cá nhân"
+      ],
+      "speak": [
+        "Trình bày 90–110 giây trước nhóm sinh viên. Dùng ghi chú gồm luận điểm, ví dụ và giới hạn để giải thích vì sao cùng nơi vẫn thấy số sao khác. Kết bằng một câu hỏi có thể kiểm tra.",
+        "Wie dunkel ist eigentlich der Himmel über unserem Schulhof? Bevor ich darauf antworte, müsste ich Sie fragen, wie lange Sie schon draußen stehen. Im Vortrag ging es um eine Klasse, die beim zweiten Besuch mehr Sterne erkannte als beim ersten. Der Ort war derselbe, und auch die Straßenbeleuchtung hatte sich nicht verändert. Anders war der Weg zur Beobachtung. Einmal kamen die Kinder direkt aus der hellen Halle, das andere Mal warteten sie zwanzig Minuten im Freien.¶Das Team wiederholte beide Schritte innerhalb eines Abends. Nach der Pause sah die Gruppe wieder mehr Sterne. Die Beobachtung passt also zu der Vermutung, dass sich die Augen an die Dunkelheit gewöhnt hatten. Wie groß dieser Effekt war, wissen wir allerdings nicht. Vielleicht kannten die Kinder beim zweiten Zählen auch die Position der Sterne schon besser.¶Für die nächste Runde würde ich deshalb zwei Gruppen zur gleichen Zeit beobachten lassen, eine mit und eine ohne Wartezeit. Welche Unterschiede zwischen den Gruppen müssten wir zusätzlich berücksichtigen, damit der Vergleich fair bleibt?",
+        "Câu mở đưa thính giả vào điều kiện quan sát. Nhấn einmal và das andere Mal để tách hai lần. Vielleicht gợi khả năng đã nhớ vị trí sao như giả thuyết riêng. Câu hỏi cuối mời nhóm nêu biến cần kiểm soát.",
+        "Nêu hai điều giữ nguyên và một điều thay đổi",
+        "Tách diễn giải có thể có khỏi dữ kiện",
+        "Đề xuất đối chiếu và đặt câu hỏi tiếp"
+      ],
+      "links": {
+        "R": [
+          [
+            "die dem mit bloßem Auge sichtbaren Ausschnitt am ehesten entspricht",
+            "Tiêu chí để học sinh chọn thẻ",
+            "",
+            "Am ehesten yêu cầu chọn hình gần nhất với phần chòm sao quan sát bằng mắt thường, chưa phải đo độ sáng tuyệt đối."
+          ],
+          [
+            "Dort liegen drei der vier beteiligten Schulen.",
+            "Cách giải thích mật độ báo cáo ven sông",
+            "",
+            "Dort nối với bờ sông. Ba trong bốn trường nằm gần đây nên có sẵn nhiều người quan sát."
+          ],
+          [
+            "eine Lücke in der Erhebung",
+            "Ý nghĩa vùng màu trắng",
+            "",
+            "Khu công nghiệp chưa có lần quan sát nào. Lücke chỉ thiếu dữ liệu, chưa khẳng định nơi ấy tối hay sáng."
+          ]
+        ],
+        "L": [
+          [
+            "Nun könnte man meinen, die Straßenbeleuchtung sei inzwischen gedimmt worden.",
+            "Giả thuyết được nêu để kiểm tra",
+            "",
+            "Könnte man meinen gợi điều người nghe dễ suy đoán về đèn, ngay sau đó tatsächlich bác bỏ cách giải thích này."
+          ],
+          [
+            "noch einmal am selben Abend durchgeführt",
+            "Cách giảm khác biệt giữa hai tối",
+            "",
+            "Noch einmal báo thử lặp, am selben Abend gom hai lượt đếm vào một buổi thay vì hai ngày riêng."
+          ],
+          [
+            "lässt sich ohne weitere Kontrollen allerdings nicht beziffern",
+            "Ranh giới của suy luận định lượng",
+            "",
+            "Nicht beziffern giới hạn điều có thể nói về tỷ phần do mắt thích nghi dù số sao đếm được đã tăng."
+          ]
+        ],
+        "W": [
+          [
+            "an denen sich eine genauere Messung der Himmelshelligkeit lohnt",
+            "Nêu mục tiêu sàng lọc địa điểm",
+            "",
+            "An denen quy chiếu tới Standorte. Thẻ sao giúp chọn nơi đáng đo kỹ bằng bước tiếp theo."
+          ],
+          [
+            "Nur beim zweiten Termin hatte sie zuvor zwanzig Minuten im Dunkeln gewartet.",
+            "Đối chiếu điều kiện trước hai lượt ban đầu",
+            "",
+            "Nur định vị thời gian chờ ở lần thứ hai. Hatte … gewartet đặt việc chờ trước lúc đếm."
+          ],
+          [
+            "eine einheitliche Wartezeit vorsehen",
+            "Đề xuất chuẩn hóa cách thu thập",
+            "",
+            "Einheitlich nhằm loại khác biệt về thời gian mắt có cơ hội thích nghi giữa các trường tham gia."
+          ]
+        ],
+        "S": [
+          [
+            "wie lange Sie schon draußen stehen",
+            "Lôi người nghe vào điều kiện quan sát",
+            "",
+            "Câu hỏi chuyển từ độ tối của trời sang thời gian đích thân người nghe ở ngoài, biến điều kiện đo thành trải nghiệm."
+          ],
+          [
+            "Vielleicht kannten die Kinder beim zweiten Zählen auch die Position der Sterne schon besser.",
+            "Đưa ra khả năng đã học vị trí sao",
+            "",
+            "Vielleicht báo giả thuyết của người trình bày. Lần đếm trước có thể làm việc tìm sao lần sau dễ hơn."
+          ],
+          [
+            "eine mit und eine ohne Wartezeit",
+            "Thiết kế phép đối chiếu mới",
+            "",
+            "Hai nhóm cùng quan sát một thời điểm, điểm khác nhau được chủ ý đặt vào thời gian chờ."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "chapter": 6,
+      "id": "DE-12",
+      "title": "Khi người kể đổi ngôn ngữ",
+      "objective": "Đối chiếu bản ghi với lời diễn giải, quản lý đại từ quy chiếu và trình bày một giả thuyết ngôn ngữ học có phản ví dụ.",
+      "refs": [
+        "DE1138",
+        "DEX0114",
+        "DEY0800"
+      ],
+      "teach": [
+        [
+          "Phân ba lớp trong ghi chép học thuật",
+          "Ghi riêng Wortlaut là từ ngữ thực tế, Deutung der Beteiligten là cách người trong cuộc hiểu và eigene Hypothese là giả thuyết của mình. Câu Die Sprecherin wechselt ins Italienische mô tả một hành động. Sie habe ihre Großmutter nachgeahmt là lời giải thích gián tiếp. Der Wechsel könnte eine gemeinsame Erinnerung aufrufen là diễn giải dè dặt của người phân tích. Đừng quy cả ba cho một tác giả."
+        ],
+        [
+          "Đại từ sở hữu và mệnh đề quan hệ",
+          "Trong Die Enkelin sprach mit ihrer Tante über deren Kindheit, deren quy về die Tante gần trước đó, giúp tránh sự lưỡng nghĩa của ihre Kindheit. Dùng dessen với danh từ giống đực hoặc trung tính số ít như der Onkel, dessen Stimme sie imitiert. Deren và dessen đã thể hiện quan hệ sở hữu, tránh thêm ihr hay sein vào trước Stimme. Khi vẫn còn hai người cùng giống và số, nhắc lại danh từ."
+        ],
+        [
+          "Tổ chức phản ví dụ trong bài nói",
+          "Nêu giới hạn bằng Das mag für den ersten Ausschnitt zutreffen. Sau đó dùng Im zweiten Ausschnitt hingegen … và chỉ ra đúng điều khác. Thay vì kết cả lớp hiện tượng có một nguyên nhân, thu hẹp bằng zumindest in dieser Passage. Kết thúc với một câu hỏi phân biệt hai giả thuyết, chẳng hạn Was geschieht, wenn die Sprecherin dieselbe Geschichte einem fremden Gast erzählt?"
+        ]
+      ],
+      "vocab": [
+        [
+          "zwischen zwei Sprachen wechseln",
+          "chuyển qua lại giữa hai ngôn ngữ",
+          "Beim Erzählen kann man zwischen zwei Sprachen wechseln.",
+          "Zwischen đi với Dativ số nhiều khi nêu hai hệ ngôn ngữ trong cách dùng này."
+        ],
+        [
+          "in wörtlicher Rede",
+          "theo lối dẫn nguyên văn",
+          "Die Erzählerin zitiert ihren Onkel in wörtlicher Rede.",
+          "Khác với indirekte Rede, lời được dẫn lại như chính nhân vật đang nói."
+        ],
+        [
+          "eine Stimme nachahmen",
+          "bắt chước giọng nói",
+          "Wer kann eine Stimme nachahmen, ohne die Wörter zu kennen?",
+          "Nachahmen tách thành sie ahmt … nach. Phân từ là nachgeahmt."
+        ],
+        [
+          "aus dem Zusammenhang erschließen",
+          "suy ra từ ngữ cảnh",
+          "Die Bedeutung lässt sich aus dem Zusammenhang erschließen.",
+          "Phân biệt etwas erschließen là suy ra, còn sich jemandem erschließen là trở nên dễ hiểu với ai."
+        ],
+        [
+          "zu kurz greifen",
+          "chưa bao quát đủ vấn đề",
+          "Eine rein sprachliche Erklärung dürfte zu kurz greifen.",
+          "Dùng để phê bình phạm vi của cách giải thích, không phủ nhận toàn bộ."
+        ],
+        [
+          "eine Deutung nahelegen",
+          "gợi một cách diễn giải",
+          "Auch eine längere Pause kann eine Deutung nahelegen.",
+          "Nahelegen tách thành legt … nahe. Không nâng thành beweisen nếu còn nhiều cách đọc."
+        ]
+      ],
+      "reading": [
+        "Hai bản chép của cùng một câu chuyện",
+        "Für ein Seminar zur Mehrsprachigkeit erzählte Elena ihrer Cousine auf Deutsch, wie die Großmutter früher sonntags alle zum Essen gerufen hatte. Unmittelbar vor dem Ruf wechselte Elena ins Italienische und hob die Stimme. Noch ehe der Satz zu Ende war, sprach die Cousine die letzten Wörter mit. In einer für das Seminar angefertigten deutschen Übersetzung steht an dieser Stelle lediglich „Kommt endlich zu Tisch!“ Ein Hinweis auf den Wechsel der Sprache und das gemeinsame Sprechen fehlt.¶Auf Nachfrage erklärte Elena, ihr sei die deutsche Formulierung durchaus geläufig. Sie habe die Großmutter so klingen lassen wollen, wie beide sie in Erinnerung hätten. Die Seminarleiterin schlägt vor, der Übersetzung eine zweite Zeile mit Angaben zu Sprache, Tonhöhe und Überlappung hinzuzufügen. Das Originalzitat allein lasse noch nicht erkennen, wann die Cousine eingesetzt habe."
+      ],
+      "listening": [
+        "Một giảng viên đưa ví dụ đối chiếu",
+        "Im zweiten Ausschnitt spricht Elena mit einem neuen Kollegen über einen Mietvertrag. Sie beginnt auf Deutsch, stockt bei der Bezeichnung für eine bestimmte Klausel und nennt sie schließlich auf Italienisch. Der Kollege schlägt einen deutschen Ausdruck vor, den Elena sofort wiederholt. Später sagt sie, das Wort sei ihr in diesem Augenblick einfach nicht eingefallen. Auch hier wechseln die Sprachen. Eine fremde Stimme wird aber nicht nachgeahmt. Achten Sie bei der nächsten Wiedergabe darauf, ob die Pause vor oder nach dem italienischen Ausdruck liegt. Für die Deutung macht das einen Unterschied."
+      ],
+      "guide": [],
+      "order": [
+        "Im ersten Protokoll ist nur die deutsche Übersetzung des Essensrufs zu lesen.",
+        "Darin fehlt jeder Hinweis darauf, dass die Cousine die letzten Wörter mitspricht.",
+        "Genau dieses gemeinsame Sprechen könnte jedoch die Vertrautheit der beiden mit dem Ruf zeigen.",
+        "Um diese Vermutung zu prüfen, müsste man den Einsatz der zweiten Stimme in der Aufnahme lokalisieren.",
+        "Darin quy về bản chép đầu. Dieses gemeinsame Sprechen nêu lại sự kiện bị bỏ sót. Diese Vermutung chỉ giả thuyết về sự quen thuộc và dẫn tới cách dò thời điểm giọng thứ hai cất lên."
+      ],
+      "questions": [
+        [
+          "R",
+          "Welches Detail belegt, dass die Cousine den Ruf bereits vor seinem Ende erkannt haben könnte?",
+          "Sie spricht die letzten Wörter mit.",
+          "Sie übersetzt den Ruf ins Deutsche.",
+          "Sie bittet um eine zweite Textzeile.",
+          "Noch ehe der Satz zu Ende war xác định việc nói cùng diễn ra khi câu chưa kết thúc, phù hợp với giả thuyết nhận ra sớm.",
+          "Bản dịch được làm cho seminar, không có thông tin người em hoặc chị họ là người dịch.",
+          "Đề xuất thêm dòng chú thích đến từ giảng viên, sau khi nghe câu chuyện."
+        ],
+        [
+          "R",
+          "Warum reicht selbst ein italienisches Originalzitat für das Ziel der Seminarleiterin nicht aus?",
+          "Der Einsatz der zweiten Stimme bliebe unmarkiert.",
+          "Die Seminarleiterin brauchte dafür eine zweite deutsche Übersetzung.",
+          "Ohne Übersetzung ließe sich die Sprache des Zitats nicht erkennen.",
+          "Câu cuối nói riêng đến wann die Cousine eingesetzt habe. Chỉ ghi từ ngữ chưa cho mốc hai giọng chồng nhau.",
+          "Dòng thứ hai được đề nghị là chú thích ngôn ngữ, cao độ và hai giọng chồng nhau, không phải bản dịch thứ hai.",
+          "Một trích dẫn nguyên văn tiếng Ý vẫn có thể cho biết ngôn ngữ được dùng, nhưng chưa chỉ ra thời điểm hai giọng trùng nhau."
+        ],
+        [
+          "L",
+          "Chuỗi hành động nào nghe được ở đoạn hợp đồng thuê nhà?",
+          "Ngập ngừng, nói tiếng Ý, nhắc lại từ Đức do đồng nghiệp gợi.",
+          "Nói tiếng Ý, dịch cho đồng nghiệp, dừng trước khi ký hợp đồng.",
+          "Nhại giọng họ hàng, ngập ngừng, đổi sang tiếng Đức để giải thích.",
+          "Stockt báo khoảng ngừng trước tên điều khoản tiếng Ý. Người đồng nghiệp đưa từ tiếng Đức rồi Elena lặp lại.",
+          "Người đồng nghiệp mới là người gợi từ tiếng Đức và bản ghi không đề cập ký hợp đồng.",
+          "Giảng viên nói rõ không bắt chước giọng ai trong đoạn thứ hai."
+        ],
+        [
+          "L",
+          "Theo chính Elena, lý do nhất thời là gì?",
+          "Từ cần dùng không hiện ra trong đầu.",
+          "Đồng nghiệp không hiểu tiếng Đức.",
+          "Muốn gợi lại câu nói quen thuộc của bà.",
+          "Das Wort sei ihr … nicht eingefallen thuật lại lời Elena về trở ngại nhớ từ ngay lúc đó.",
+          "Đồng nghiệp chủ động gợi cách gọi bằng tiếng Đức, chưa có căn cứ cho rằng anh không hiểu.",
+          "Gợi giọng bà thuộc tình huống kể chuyện gia đình ở bài đọc."
+        ],
+        [
+          "V",
+          "Cách nhận xét nào nói lối giải thích duy nhất bằng thiếu từ còn quá hẹp?",
+          "Eine reine Wortschatzthese greift zu kurz.",
+          "Die These lässt sich zweifelsfrei beweisen.",
+          "Die Wortschatzthese entbehrt jeder Grundlage.",
+          "Greift zu kurz chỉ ra luận điểm chưa giải thích được mọi trường hợp, vẫn có thể đúng với một đoạn.",
+          "Zweifelsfrei beweisen khẳng định mức chắc chắn tuyệt đối, trái với yêu cầu phê bình phạm vi.",
+          "Entbehrt jeder Grundlage bác bỏ mọi căn cứ, vượt quá mức nói rằng giả thuyết chỉ giải thích được một phần."
+        ],
+        [
+          "G",
+          "Cần nói rõ giọng được bắt chước thuộc về người chú. Chọn dạng chuẩn trong Der Onkel, … Stimme Elena nachahmt, lebt in Rom.",
+          "dessen",
+          "deren",
+          "dessen seine",
+          "Quan hệ sở hữu gắn với der Onkel giống đực số ít, do đó dùng dessen dù Stimme là giống cái.",
+          "Deren dựa trên danh từ sở hữu giống cái hoặc số nhiều, ở đây người sở hữu là Onkel.",
+          "Dessen đã nêu quan hệ sở hữu nên thêm seine bị lặp chức năng."
+        ],
+        [
+          "W",
+          "Chọn câu tách lời tự giải thích của Elena khỏi giả thuyết của bạn.",
+          "Elena zufolge fehlte ihr das Wort. Die Pause könnte dazu passen.",
+          "Die Pause beweist, dass Elena grundsätzlich zu wenig Deutsch kann.",
+          "Elena zufolge beweist die Pause, dass ihr das Wort fehlte.",
+          "Zufolge gắn nguồn cho mệnh đề đầu. Könnte giới hạn mức độ diễn giải dấu hiệu ở câu sau.",
+          "Beweist và grundsätzlich biến một lần khó nhớ từ thành phán xét năng lực chung.",
+          "Elena chỉ tự nói mình không nhớ từ. Gán cả việc coi khoảng ngừng là bằng chứng cho cô đã trộn lời kể với suy luận."
+        ],
+        [
+          "W",
+          "Để người đọc kiểm tra hiện tượng hai giọng cùng nói, bản chép nên thêm gì?",
+          "Zeitpunkt und Dauer der Überlappung",
+          "Nur eine flüssigere deutsche Übersetzung",
+          "Eine Angabe zur Tonhöhe von Elenas Ruf",
+          "Thời điểm bắt đầu và khoảng hai giọng trùng nhau cho phép dò lại ngay trong âm thanh.",
+          "Văn dịch trôi chảy hơn vẫn có thể xóa hết thông tin ai nói lúc nào.",
+          "Cao độ cho biết Elena cất giọng thế nào, chưa định vị được lúc giọng thứ hai bắt đầu và dừng."
+        ],
+        [
+          "S",
+          "Bạn đang phản hồi nhận định lần đổi tiếng nào cũng vì quên từ. Cách đưa phản ví dụ có căn cứ nhất là gì?",
+          "Beim Essensruf kannte Elena nach eigener Aussage auch die deutsche Formulierung.",
+          "Beim Mietvertrag übernahm Elena sofort den deutschen Vorschlag ihres Kollegen.",
+          "Beim Essensruf fehlte in der deutschen Übersetzung jeder Hinweis auf den Sprachwechsel.",
+          "Nach eigener Aussage giữ nguồn và chi tiết biết cách nói bằng tiếng Đức gây khó cho nhận định tuyệt đối.",
+          "Việc nhận từ do đồng nghiệp gợi phù hợp với giả thuyết quên từ trong đoạn hợp đồng, chưa cho phản ví dụ.",
+          "Thiếu chú thích là đặc điểm của bản chép, chưa cho biết nguyên nhân đổi ngôn ngữ của người kể."
+        ],
+        [
+          "S",
+          "Câu hỏi tiếp theo nào thay đổi người nghe mà giữ nguyên câu chuyện gia đình?",
+          "Wie erzählt Elena dieselbe Szene einem neuen Kollegen?",
+          "Wie bespricht Elena einen neuen Vertrag mit ihrer Cousine?",
+          "Wie beschreibt die Cousine eine andere Familienfeier?",
+          "Dieselbe Szene giữ nội dung, còn một đồng nghiệp mới thay người nghe là họ hàng.",
+          "Hợp đồng là câu chuyện khác, trong khi người em hoặc chị họ lại trở về làm người nghe.",
+          "Đổi cả người kể lẫn sự kiện nên khó cô lập vai trò của người nghe."
+        ]
+      ],
+      "write": [
+        "Viết tóm tắt đối chiếu 140–165 từ cho người vắng buổi học. Phân biệt hành động, lời Elena và suy luận. Nêu một chi tiết cần giữ trong bản chép và tránh chẩn đoán năng lực chung.",
+        "In beiden Ausschnitten wechselt Elena vom Deutschen ins Italienische. Die Funktion des Wechsels scheint jedoch vom jeweiligen Gespräch abzuhängen.¶Als Elena ihrer Cousine vom sonntäglichen Essen erzählt, hebt sie beim Ruf der Großmutter die Stimme. Die Cousine spricht die letzten Wörter mit. In der vorliegenden deutschen Übersetzung fehlt dieser Hinweis. Elena erklärte später, sie habe die vertraute Stimme nachahmen wollen. Die deutsche Entsprechung sei ihr bekannt gewesen. Das gemeinsame Sprechen könnte auf eine geteilte Erinnerung hindeuten. Um diese Deutung zu überprüfen, sollte das Protokoll festhalten, an welcher Stelle die Cousine einsetzt.¶Im Gespräch über den Mietvertrag stockt Elena vor einem Fachausdruck. Auf das italienische Wort folgt ein deutscher Vorschlag ihres Kollegen, den sie sofort wiederholt. Nach ihrer Darstellung war ihr die Bezeichnung kurzzeitig entfallen. Hier liegt die Vermutung nahe, dass der Sprachwechsel die Suche nach einem Wort erleichtert hat. Über Elenas allgemeine Deutschkenntnisse lässt sich aus den beiden Situationen wenig ableiten.",
+        "Scheint nêu nhận xét ban đầu có giới hạn. Habe và sei giữ giọng tường thuật ở ví dụ gia đình. Könnte cùng liegt die Vermutung nahe đánh dấu phần phân tích. Đề xuất ghi mốc bắt đầu của người họ hàng giúp kiểm tra giả thuyết.",
+        "Tách cách giải thích của Elena khỏi suy luận",
+        "Đối chiếu chức năng chuyển ngôn ngữ ở hai đoạn",
+        "Nêu cách ghi hai giọng và giới hạn khái quát hóa"
+      ],
+      "speak": [
+        "Thuyết trình 90–120 giây tại seminar. Phản hồi ý kiến đổi tiếng luôn là thiếu từ. Dùng hai đoạn làm chứng, đưa một giả thuyết khác và đề nghị người nghe góp ý cho cách kiểm tra.",
+        "Zeigt ein Wechsel der Sprache, dass uns ein Wort fehlt? Für das Gespräch über den Mietvertrag ist das durchaus plausibel. Elena stockt vor dem italienischen Fachausdruck. Ihr Kollege bietet ein deutsches Wort an, und sie übernimmt es sofort. Auch ihre eigene Erklärung passt zu dieser Abfolge.¶Beim Ruf der Großmutter hingegen greift dieselbe Erklärung zu kurz. Elena kannte nach eigener Aussage die deutsche Formulierung. Interessant finde ich, dass ihre Cousine schon vor dem Satzende mitspricht. Vielleicht ruft der Wechsel ins Italienische hier eine gemeinsame Erinnerung wach. Denkbar wäre allerdings auch, dass allein die besondere Tonhöhe genügt, damit die Cousine den vertrauten Ruf erkennt.¶Wie ließe sich das unterscheiden? Wir könnten Elena bitten, den Ruf einmal auf Deutsch und einmal auf Italienisch mit möglichst ähnlicher Betonung zu sprechen. Wenn die Cousine beide Fassungen hört, kennt sie allerdings nach der ersten schon den Ablauf. Deshalb würde ich gern von Ihnen wissen, wie wir einen solchen Reihenfolgeeffekt bei der Planung berücksichtigen könnten.",
+        "Chấp nhận một phần bằng durchaus plausibel trước khi đưa phản ví dụ. Allein die besondere Tonhöhe mở cách giải thích cạnh tranh. Hạ nhịp ở Allerdings để báo hạn chế của chính thiết kế vừa đề xuất. Câu cuối mời người nghe giải quyết hạn chế đó.",
+        "Nêu đúng trật tự ở cuộc nói chuyện thuê nhà",
+        "Có phản ví dụ và giả thuyết riêng về ngữ điệu",
+        "Chỉ ra vấn đề của phép thử và hỏi lại cử tọa"
+      ],
+      "links": {
+        "R": [
+          [
+            "Noch ehe der Satz zu Ende war, sprach die Cousine die letzten Wörter mit.",
+            "Dấu hiệu người nghe có thể đã biết trước câu",
+            "",
+            "Noch ehe cho biết người họ hàng đã nói cùng trước khi câu kết thúc, gợi khả năng nhận ra lời gọi quen."
+          ],
+          [
+            "ihr sei die deutsche Formulierung durchaus geläufig",
+            "Lời Elena về vốn từ ở tình huống gia đình",
+            "",
+            "Sei cho biết đây là lời được thuật lại. Durchaus geläufig thể hiện cô biết rõ cách nói bằng tiếng Đức."
+          ],
+          [
+            "eine zweite Zeile mit Angaben zu Sprache, Tonhöhe und Überlappung",
+            "Cách phục hồi điều bản dịch bỏ mất",
+            "",
+            "Giảng viên muốn thêm lớp chú giải về ngôn ngữ, độ cao giọng và lúc hai người cùng nói."
+          ]
+        ],
+        "L": [
+          [
+            "stockt bei der Bezeichnung für eine bestimmte Klausel",
+            "Vị trí ngập ngừng trong lời kể",
+            "",
+            "Stockt xảy ra khi tìm tên điều khoản, ngay trước lúc Elena dùng từ tiếng Ý."
+          ],
+          [
+            "den Elena sofort wiederholt",
+            "Phản ứng trước từ đồng nghiệp gợi",
+            "",
+            "Den quy về einen deutschen Ausdruck. Sofort cho biết Elena tiếp nhận cách gọi và nhắc lại ngay."
+          ],
+          [
+            "Eine fremde Stimme wird aber nicht nachgeahmt.",
+            "Điểm khác với chuyện bữa ăn",
+            "",
+            "Aber tách ví dụ hợp đồng khỏi cảnh bắt chước giọng người bà dù cả hai cùng có chuyển ngôn ngữ."
+          ]
+        ],
+        "W": [
+          [
+            "Die Funktion des Wechsels scheint jedoch vom jeweiligen Gespräch abzuhängen.",
+            "Luận điểm đối chiếu được diễn đạt dè dặt",
+            "",
+            "Scheint giữ khoảng cách với kết luận chắc chắn, còn jeweiligen hướng người đọc tới từng bối cảnh riêng."
+          ],
+          [
+            "Das gemeinsame Sprechen könnte auf eine geteilte Erinnerung hindeuten.",
+            "Suy luận của người viết về ký ức chung",
+            "",
+            "Könnte và hindeuten đưa một diễn giải từ việc cùng nói, chưa xác nhận chắc chắn hai người đang nhớ cùng chuyện."
+          ],
+          [
+            "Nach ihrer Darstellung war ihr die Bezeichnung kurzzeitig entfallen.",
+            "Lời giải thích của Elena về hợp đồng",
+            "",
+            "Nach ihrer Darstellung gắn nguồn cho nhận định. Kurzzeitig giới hạn khó khăn tìm từ ở một thời điểm."
+          ]
+        ],
+        "S": [
+          [
+            "Für das Gespräch über den Mietvertrag ist das durchaus plausibel.",
+            "Công nhận phạm vi có lý của giả thuyết thiếu từ",
+            "",
+            "Für giới hạn sự đồng tình vào ví dụ hợp đồng, chuẩn bị đối chiếu với tiếng gọi của bà."
+          ],
+          [
+            "dass allein die besondere Tonhöhe genügt",
+            "Giả thuyết cạnh tranh về ngữ điệu",
+            "",
+            "Allein đặt khả năng chỉ độ cao giọng đã đủ giúp nhận ra lời gọi dù không đổi tiếng."
+          ],
+          [
+            "kennt sie allerdings nach der ersten schon den Ablauf",
+            "Nhận ra hạn chế về thứ tự nghe",
+            "",
+            "Sau phiên bản đầu, người nghe đã biết diễn tiến nên phản ứng với phiên bản thứ hai có thể chịu ảnh hưởng ghi nhớ."
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "C2",
+    "title": "Đọc gắn với viết",
+    "action": "Đọc nhiều nguồn trước khi chọn cấu trúc cho bài dài. Dành thời gian lập dàn ý, viết và rà cách dẫn lời trong vai người được giao.",
+    "goal": "Một bài ít nhất 700 từ theo đề thực hành C2. Kiểm soát dẫn chứng và giọng văn qua hai lượt sửa.",
+    "anchor": [
+      "FR0025",
+      "FR0027",
+      "FR0029",
+      "FRX1507"
+    ],
+    "start": 52,
+    "end": 58
+  },
+  "lessons": [
+    {
+      "n": 15,
+      "chapter": 8,
+      "id": "FR-15",
+      "title": "Đưa lời kể riêng tư lên kho lưu trữ công cộng",
+      "objective": "Làm trọn một bài đọc gắn với viết DALF C2 trên hồ sơ mô phỏng, chuyển ba nguồn thành bài báo có lập trường, giữ riêng điều đã ghi nhận, suy luận và đề xuất.",
+      "refs": [
+        "FR0025",
+        "FR0029",
+        "FRY0307"
+      ],
+      "teach": [
+        [
+          "Hai khối tích hợp ở C2",
+          "Khối đọc gắn với viết đòi hỏi văn bản có mục đích, người nhận và tiếng nói riêng. Khối nghe gắn với nói đi từ thuật lại đến lập luận và trao đổi. Ở bài này hãy ưu tiên hồ sơ đọc, lập bảng ba cột gồm nội dung tài liệu, điều tài liệu chưa cho biết và cách dùng vào bài báo. Dành bản ghi âm cho lượt nói riêng. Bài luyện dùng hồ sơ tự soạn, không phải đề thi chính thức."
+        ],
+        [
+          "Đan giọng nói của ba nguồn",
+          "Trong Un accord de consultation, rappelle la fiche, ne dit rien de la diffusion en ligne, phần chen rappelle la fiche xác định nguồn mà không phá nhịp lập luận. Đổi nguồn bằng La réserve du témoin déplace toutefois le débat. Đừng viết điều khoản pháp lý do mình suy ra như thể tài liệu đã ban hành. Quay lại từng câu có doit để kiểm tra ai đặt ra nghĩa vụ đó."
+        ],
+        [
+          "Dùng điều kiện quá khứ đúng mục đích",
+          "Si le formulaire avait mentionné Internet, certains témoins auraient peut-être refusé là giả định trái với việc mẫu cũ không nhắc Internet. Plus-que-parfait sau si và conditionnel passé ở vế chính giúp diễn đạt điều không quan sát được. Peut-être tránh biến suy đoán về ý định thành kết luận chắc chắn. Khi sửa bài dài, đọc một lượt chỉ để kiểm tra chủ thể và một lượt để dò sắc thái, nhịp và số từ."
+        ]
+      ],
+      "vocab": [
+        [
+          "un fonds sonore",
+          "một phông lưu trữ âm thanh",
+          "Un fonds sonore rassemble les entretiens du quartier.",
+          "Fonds giữ s cả ở số ít. Fond không có s thường chỉ đáy, nền hoặc phần nội dung cốt lõi."
+        ],
+        [
+          "la mise à disposition",
+          "việc đưa ra cho người khác sử dụng",
+          "La mise à disposition des fichiers sera progressive.",
+          "Trong mettre ces fichiers à la disposition du public, ces fichiers chỉ thứ được chia sẻ và le public là bên tiếp nhận."
+        ],
+        [
+          "se prévaloir de",
+          "viện dẫn một căn cứ làm chỗ dựa cho quyền hay yêu cầu",
+          "La ville entend se prévaloir de l’accord signé en mairie.",
+          "Sắc thái trang trọng, thường dùng khi đang tranh luận về giá trị của căn cứ ấy."
+        ],
+        [
+          "une tierce personne",
+          "một người thứ ba liên quan",
+          "Une tierce personne est nommée dans le récit.",
+          "Ở đây chỉ người được nhắc tới ngoài người phỏng vấn và người kể."
+        ],
+        [
+          "à l’insu de",
+          "mà người liên quan không hay biết",
+          "L’extrait a circulé à l’insu de son auteur.",
+          "Khác với contre son gré, trái ý người ấy. Không biết và phản đối là hai tình trạng khác nhau."
+        ],
+        [
+          "la portée d’un accord",
+          "phạm vi hiệu lực của một thỏa thuận",
+          "Le comité s’interroge sur la portée d’un accord ancien.",
+          "Portée ở đây nói điều thỏa thuận bao hàm, không phải độ lan truyền của một đoạn ghi âm."
+        ]
+      ],
+      "reading": [
+        "Hồ sơ đọc về kho ký ức của thị trấn Port-Lys",
+        "Document A. Inventaire présenté au conseil municipal de Port-Lys. ¶ Entre 1996 et 2001, la bibliothèque a recueilli quatre-vingt-seize entretiens auprès de familles ayant vécu dans les logements du port. Chaque personne enregistrée a signé la même phrase, « J’autorise la consultation de mon entretien dans la salle de lecture de la bibliothèque de Port-Lys. » Le formulaire ne prévoit aucune autre utilisation. Les bandes sont en cours de numérisation pour éviter la perte des enregistrements. La salle reste ouverte trois après-midi par semaine. ¶ Une recherche de coordonnées a permis de reprendre contact avec cinquante-quatre témoins. Parmi eux, trente et un accepteraient que leur entretien intégral soit accessible sur le site municipal, quatorze souhaitent choisir des extraits et neuf s’en tiennent à la consultation sur place. Ces réponses, données au téléphone, doivent encore être consignées dans les nouveaux formulaires. Pour les quarante-deux autres témoins, l’équipe n’a trouvé ni adresse actualisée ni interlocuteur susceptible de transmettre une invitation. ¶ Document B. Lettre ouverte du cercle des anciens habitants. ¶ Nombre de nos enfants résident désormais loin du port. Ils savent qu’une grand-mère a tenu le café du quai mais ignorent la langue dans laquelle elle accueillait les équipages. Dans la transcription de son entretien, les prénoms sont impeccables. Rien ne dit le moment où, cherchant une expression dans une langue, elle se tourne vers l’autre et se met à rire. À quoi bon sauver une voix si les premiers intéressés doivent traverser le pays pour l’entendre ? ¶ Nous proposons que chaque famille puisse signaler les passages qu’elle aimerait transmettre. Encore faudrait-il ne pas faire peser sur les seules familles la tâche d’établir les notices. Un récit enregistré après la fermeture des entrepôts ne dit pas forcément ce qu’en pensait son auteur au temps où il y travaillait. Il faudrait que la bibliothèque restitue les circonstances de l’entretien. ¶ Document C. Carnet de la responsable des archives. ¶ Lors d’un essai en salle, un témoin favorable à la publication intégrale a reconnu, dans sa propre description d’un conflit, un collègue désigné par le seul surnom de « la Vigie ». Il m’a expliqué que trois anecdotes suffiraient à l’identifier dans le quartier. Il tenait néanmoins à garder le récit entier, y compris la dispute, pour les chercheurs venant sur place. ¶ Nous savons aujourd’hui préparer une copie d’écoute où quelques secondes sont remplacées par un silence signalé. L’original demeure intact. En revanche, le budget de cette année permet de décrire et de vérifier douze entretiens seulement. Le temps requis dépend moins de la durée des bandes que du nombre de personnes et d’événements à replacer dans leur contexte."
+      ],
+      "listening": [
+        "Phản hồi của một nhà sản xuất phát thanh sau buổi nghe thử",
+        "Au début, je m’étais dit qu’il suffirait de prendre les passages les plus drôles. Et puis j’ai fait entendre à l’un des témoins un extrait de trente secondes dans lequel il imitait le directeur du port. Il a souri, puis il m’a demandé de remettre les vingt secondes précédentes. On y entendait le directeur lui offrir son premier emploi. Avec ce début, l’imitation avait quelque chose de tendre. Toute seule, elle ressemblait à une moquerie. Depuis, quand on me demande combien doit durer un bon extrait, je réponds que j’attends d’avoir entendu ce qu’il y a juste avant."
+      ],
+      "guide": [],
+      "order": [
+        "La bibliothèque possède une autorisation de consultation sur place.",
+        "La portée de cet accord se limite à la salle de lecture.",
+        "En déduire un consentement à la diffusion en ligne supposerait donc une extension que le texte ne prévoit pas.",
+        "C’est précisément pour recueillir ce second consentement que de nouveaux formulaires ont été préparés.",
+        "Cet accord trỏ về giấy cho nghe tại chỗ. En déduire lấy quyền hạn vừa xác định làm tiền đề cho một phép suy luận bị chất vấn. Ce second consentement chỉ sự đồng ý đăng mạng, do đó phải đứng cuối."
+      ],
+      "questions": [
+        [
+          "R",
+          "Có thể khẳng định gì về 45 người được liên hệ lại và cởi mở với một hình thức đăng mạng?",
+          "31 người dự tính đăng trọn, 14 người muốn chọn đoạn.",
+          "45 người đã ký mới và đều chấp thuận đăng toàn bộ.",
+          "14 người đồng ý tại chỗ, 31 người từ chối mọi hình thức chia sẻ.",
+          "Cộng hai nhóm 31 và 14 cho 45. Câu cuối đoạn nhấn trả lời mới qua điện thoại.",
+          "Chưa ghi nhận vào biểu mẫu mới, đồng thời 14 người chỉ muốn chọn trích đoạn.",
+          "Chín người chọn giữ nguyên điều kiện tại chỗ. Nhóm 31 bày tỏ hướng ngược với từ chối."
+        ],
+        [
+          "R",
+          "Đặt ví dụ người bà trong B cạnh biệt danh trong C làm lộ điều gì?",
+          "Chi tiết sống động cũng có thể làm lộ danh tính người khác.",
+          "Bản chép tự động xóa được mọi rủi ro nhận diện người thứ ba.",
+          "Các gia đình muốn công bố mọi xung đột dù người kể phản đối.",
+          "Chuyển ngôn ngữ và tiếng cười làm giọng kể đáng nghe. Ba giai thoại quanh biệt danh lại có thể chỉ ra đồng nghiệp, nên phải xét từng ngữ cảnh.",
+          "Danh tính có thể lộ từ nội dung giai thoại, kể cả khi chuyển sang chữ viết.",
+          "B đề xuất gia đình gợi ý đoạn, chưa yêu cầu công bố mọi xung đột bất kể ý kiến."
+        ],
+        [
+          "L",
+          "Hai mươi giây được thêm vào làm thay đổi cách hiểu qua cơ chế nào?",
+          "Cho thấy một ân tình trước màn bắt chước.",
+          "Cung cấp lời xin lỗi sau câu chế nhạo.",
+          "Xác nhận giám đốc phản đối việc ghi âm.",
+          "Trong phần trước, giám đốc trao công việc đầu tiên, khiến màn bắt chước có sắc thái trìu mến.",
+          "Đoạn được phục hồi nằm trước, không có lời xin lỗi theo sau.",
+          "Người yêu cầu nghe lại là nhân chứng, không có phản ứng của giám đốc đối với bản thu."
+        ],
+        [
+          "L",
+          "Câu kết về độ dài đoạn trích hàm ý gì?",
+          "Cần kiểm tra phần tiếp giáp trước khi quyết định chỗ cắt.",
+          "Mọi trích đoạn phát thanh nên dài đúng năm mươi giây.",
+          "Nên ưu tiên đoạn làm khách nghe bật cười nhất.",
+          "J’attends d’avoir entendu ce qu’il y a juste avant đặt việc xem ngữ cảnh trước quy tắc thời lượng.",
+          "Ba mươi cộng hai mươi là độ dài riêng của ví dụ, không thành chuẩn chung.",
+          "Đó là dự định ban đầu mà trải nghiệm đã khiến người sản xuất xem lại."
+        ],
+        [
+          "V",
+          "Trong tranh luận này, “se prévaloir du formulaire” hàm ý điều gì?",
+          "Viện biểu mẫu để xác lập quyền.",
+          "Thừa nhận biểu mẫu chưa từng được ký.",
+          "Giao cho người khác việc lưu giữ biểu mẫu.",
+          "Se prévaloir de nêu chỗ dựa của một lập luận về quyền. Viện ra chưa bảo đảm căn cứ đó đủ rộng.",
+          "Người ta đang viện một tài liệu hiện có, không phủ nhận chữ ký.",
+          "Ý lưu giữ sẽ cần conserver hoặc confier la garde de, khác với hành vi lập luận."
+        ],
+        [
+          "G",
+          "Điền vào giả định quá khứ “Si le texte avait prévu Internet, certaines familles ... autrement.”",
+          "auraient peut-être réagi",
+          "réagiront peut-être",
+          "avaient peut-être réagi",
+          "Si cộng plus-que-parfait mở điều kiện không xảy ra, conditionnel passé diễn đạt phản ứng giả định khi ấy.",
+          "Futur simple đặt phản ứng ở tương lai thực, không cùng mốc quá khứ giả định.",
+          "Plus-que-parfait ở vế chính sẽ kể một sự việc trước một mốc quá khứ, thiếu dấu hiệu hệ quả giả định ở đây."
+        ],
+        [
+          "W",
+          "Bạn muốn mở bài bằng một khoảng cách có thật giữa hai nguồn. Câu nào làm được mà không thêm dữ kiện?",
+          "Une voix numérisée peut rester à des centaines de kilomètres de ses auditeurs.",
+          "Toutes les familles du port s’opposent désormais au projet de la bibliothèque.",
+          "La municipalité a mis les quatre-vingt-seize récits en ligne hier.",
+          "Giọng nói được số hóa để bảo quản ở A, nhưng ở B có người vẫn phải đi xuyên đất nước để nghe. Peut giới hạn nhận định ở khả năng này.",
+          "B yêu cầu thư viện tham gia biên soạn bối cảnh, không xác nhận mọi gia đình chống thư viện.",
+          "Tư liệu đang số hóa và điều kiện đăng chưa chốt, không có mốc công bố hôm qua."
+        ],
+        [
+          "W",
+          "Muốn biến giới hạn xử lý mười hai hồ sơ thành phương án do mình chịu trách nhiệm. Chọn câu nào?",
+          "Je réserverais les douze examens possibles à des cas de difficulté variée.",
+          "Le carnet garantit déjà douze mises en ligne intégrales.",
+          "Les douze entretiens les plus courts sont évidemment les seuls admissibles.",
+          "Je và conditionnel đánh dấu đề xuất, examens giữ đúng việc mô tả và kiểm tra thay vì hứa xuất bản.",
+          "C chỉ nói năng lực rà soát, mỗi lần rà có thể dẫn đến giữ quyền nghe tại chỗ.",
+          "Ghi chép cho thấy độ phức tạp tùy người và sự kiện nhiều hơn độ dài. Không có chuẩn bắt buộc chọn ngắn."
+        ],
+        [
+          "S",
+          "Bạn cần thuật lại biến đổi giọng điệu mà chưa thêm phán xét đạo đức. Cách nào sát nhất?",
+          "Selon le producteur, le contexte rendait l’imitation affectueuse.",
+          "Le témoin a voulu humilier son ancien directeur en public.",
+          "Le producteur a sciemment fabriqué un faux témoignage.",
+          "Selon gắn đánh giá với nhà sản xuất, affectueuse chuyển nghĩa từ tendre.",
+          "Gán động cơ làm nhục trái với sắc thái đoạn đầy đủ mà lời kể mô tả.",
+          "Chưa có chứng cứ cố ý tạo giả. Người nói chủ động rút bài học sau thử nghiệm."
+        ],
+        [
+          "S",
+          "Khi bị hỏi “Faut-il tout diffuser pour être fidèle ?”, cách đáp nào phá thế chỉ được chọn một trong hai?",
+          "On peut couper en vérifiant l’effet sur le sens.",
+          "Seule une bande intégrale peut être honnête, sans exception.",
+          "Tout ce qui fait rire le public mérite d’être conservé.",
+          "Điều kiện kiểm tra tác động của chỗ cắt cho phép rút gọn mà vẫn giữ ý và sắc thái.",
+          "Khẳng định toàn bộ hoặc không có gì giữ nguyên thế lưỡng phân mà câu hỏi yêu cầu vượt qua.",
+          "Tiếng cười không bảo đảm trung thành với người kể, như ví dụ giám đốc cho thấy."
+        ]
+      ],
+      "write": [
+        "Bài đọc gắn với viết C2. Viết 700–810 từ cho chuyên mục tranh luận trên báo Port-Lys. Với tư cách cư dân, bảo vệ phương án mở kho cho độc giả ở xa. Đan cả ba nguồn đọc bằng lời riêng, nêu giới hạn đồng thuận, vai trò của gia đình, cách dùng ngân sách năm đầu và trả lời phản biện mạnh nhất. Không dùng bài nghe làm nguồn hoặc tự đặt luật pháp.",
+        "À qui rendre les voix du port ? ¶ Une femme cherche un mot, change de langue et se met à rire. Voilà, à en croire le cercle des anciens habitants, ce que les enfants partis vivre loin de Port-Lys ne trouveront dans aucune transcription du récit de leur grand-mère. Pour entendre ce rire, il leur faudrait aujourd’hui revenir au port et trouver porte ouverte un des trois après-midi où la bibliothèque accueille les auditeurs. Nous aurons bientôt sauvé les bandes de l’usure. Aurons-nous pour autant rendu ces voix à ceux qui les attendent ? ¶ Comme habitant de Port-Lys, je défends la création d’une collection sonore en ligne, dont les premiers titres devraient pouvoir être choisis cette année. À une condition qui risque de décevoir les amateurs de grandes inaugurations. La réussite de ce chantier se jugera aussi à la qualité des décisions de ne pas publier. ¶ Reprenons la phrase signée au moment des entretiens. Elle nomme un lieu, la salle de lecture. Entrer dans cette salle, demander une bande et prendre le temps de l’écouter constituent déjà une démarche. Tomber au hasard d’une recherche sur la dispute de deux anciens collègues en est une autre. Si la seconde possibilité avait été évoquée il y a trente ans, certains témoins auraient peut-être pesé leurs mots différemment. Nous ne le saurons jamais. Il nous appartient en revanche de demander à chacun ce qu’il souhaite aujourd’hui. ¶ Les premières réponses invitent à se garder des raccourcis. Sur les cinquante-quatre personnes retrouvées, trente et une envisagent de rendre accessible la totalité de leur récit. Quatorze voudraient en choisir des passages et neuf tiennent au cadre initial. Encore faut-il donner à ces témoins la possibilité de confirmer par écrit ce qu’ils ont dit au téléphone. Quant aux quarante-deux personnes que la bibliothèque cherche toujours à joindre, leur silence nous renseigne sur l’état de notre carnet d’adresses. Sur leurs intentions, il ne nous apprend rien. ¶ Supposons maintenant qu’un accord pour une diffusion intégrale soit acquis. Le carnet de l’archiviste nous oblige à regarder au-delà de celui qui tient le micro. Un sobriquet et quelques souvenirs partagés suffisent à faire surgir, aux yeux de tout un quartier, le visage d’un collègue mêlé à un conflit. Que sait-on de la façon dont cet homme accueillerait la publication de cet épisode ? Une copie destinée au site pourrait ménager un silence à l’endroit sensible, à charge pour la bibliothèque de signaler la coupure et d’en vérifier les effets avec le narrateur. Si la scène devient incompréhensible, mieux vaut garder cet entretien en salle. Dans les deux cas, la bande originale restera entière. ¶ On m’objectera qu’à force de précautions, les voix les plus faciles à présenter finiront seules par se faire entendre. C’est, à mes yeux, le danger le plus sérieux. Notre budget ne permet cette année d’étudier que douze entretiens. En réservant ces moyens aux récits qui ne soulèvent aucune difficulté, nous risquerions de donner du port l’image d’un lieu où tout le monde s’entendait à merveille. Et cette première image aura la vie longue. ¶ Je propose donc de partager les douze places entre des récits de la vie quotidienne, des parcours où plusieurs langues se croisent et des témoignages sur les transformations du travail, y compris des désaccords. Pour éviter que les souvenirs les plus délicats ne soient écartés d’emblée, deux des douze dossiers au moins seraient consacrés à des cas où une autre personne peut être reconnue. Les habitants pourraient proposer des passages, comme le souhaite leur cercle, et la bibliothèque expliquerait publiquement comment elle a composé cet échantillon. Aucun dossier retenu pour examen ne serait assuré d’une publication. ¶ Il faudrait enfin que chaque extrait voyage avec une notice. Demandons aux familles de repérer les expressions, les lieux et les gestes qui leur sont familiers. Aux bibliothécaires reviendrait le soin de dater les récits et de rappeler dans quelles circonstances ils ont été recueillis. Parler d’un entrepôt après sa fermeture, c’est déjà en faire mémoire. Cette parole ne nous livre pas nécessairement le jugement que portait sur lui un salarié au milieu de sa journée de travail. ¶ Dans un an, ouvrons la salle à une écoute collective, accessible aussi à distance pour les extraits autorisés. Invitons ceux qui reconnaissent une langue, un métier ou une histoire à nous dire ce que nos notices laissent dans l’ombre. La première collection de Port-Lys aura alors commencé à faire ce que fait une voix dans une conversation. Elle aura appelé une réponse.",
+        "Mở bài lấy chi tiết tiếng cười từ B làm lý do cho nhu cầu nghe xa. Giữa bài, số liệu A tách ý định, chữ ký và người chưa liên hệ. Biệt danh của C mở việc rà soát người thứ ba. Phản biện về thiên lệch chọn tư liệu dẫn đến phương án phân mười hai hồ sơ. Hai ca khó là kiến nghị của người viết. Không có đoạn nào viện luật ngoài hồ sơ.",
+        "Đủ 700–810 từ, giọng bài báo cư dân, có lập trường và câu kết.",
+        "Dùng đủ A, B, C, phân biệt điện thoại, xác nhận, im lặng và quyền nghe.",
+        "Giao đúng vai gia đình, thư viện, xử lý phản biện trong giới hạn mười hai hồ sơ."
+      ],
+      "speak": [
+        "Lượt luyện nghe gắn với nói bổ trợ trong 90–120 giây. Trình lại lập luận của nhà sản xuất bằng lời riêng, sau đó nêu quy tắc biên tập của bạn trước một nhóm làm phát thanh và trả lời “Autant tout diffuser, alors ?”.",
+        "Le producteur explique qu’il choisissait d’abord les séquences en fonction de leur potentiel comique. Une séance d’écoute avec un témoin lui a fait revoir ce critère. Dans l’extrait retenu, l’homme imitait un ancien directeur et semblait se moquer de lui. Or, un peu plus tôt, il racontait que ce même directeur lui avait donné sa première chance professionnelle. Une fois ce souvenir rétabli, le producteur a entendu de la tendresse dans la voix. Il en tire une leçon sur ce qu’il faut écouter avant de fixer la durée d’un extrait. ¶ J’en viens à notre propre pratique. Avant le montage définitif, je ferais entendre à une collègue deux versions, l’une courte, l’autre avec quelques phrases de part et d’autre. Je lui demanderais quelle relation elle perçoit entre les personnes. Si ses réponses changent du tout au tout, nous devrons revoir le découpage. ¶ Vous me dites que, dans ce cas, autant tout diffuser. Je comprends la tentation. Mais la place manque à l’antenne et un entretien contient parfois des répétitions sans incidence sur le sens. Ce que je défends, c’est la possibilité de raccourcir un récit tout en répondant de l’effet produit par chaque coupe.",
+        "Trình lại nguồn ở ngôi thứ ba rồi đánh dấu ranh giới bằng j’en viens à notre propre pratique. Câu hỏi về quan hệ giữa hai người kiểm tra tác động chỗ cắt. Phần đáp cuối biện hộ cho việc rút gọn bằng điều kiện có thể kiểm.",
+        "Thuật lại bước ngoặt mà không thêm động cơ.",
+        "Chuyển rõ sang quy trình do mình đề xuất.",
+        "Đáp phản biện bằng một tiêu chí áp dụng được."
+      ],
+      "links": {
+        "R": [
+          [
+            "dans la salle de lecture de la bibliothèque de Port-Lys",
+            "Phạm vi địa điểm trong giấy phép cũ",
+            "",
+            "Cụm chỉ nơi giới hạn hoạt động đã được cho phép, nên cần hỏi thêm trước khi đưa lên mạng."
+          ],
+          [
+            "elle se tourne vers l’autre et se met à rire",
+            "Phần lời kể khó lưu trọn bằng chữ",
+            "",
+            "L’autre chỉ ngôn ngữ thứ hai. Việc chuyển tiếng rồi bật cười là trải nghiệm gia đình muốn được nghe."
+          ],
+          [
+            "trois anecdotes suffiraient à l’identifier",
+            "Nguy cơ nhận diện dù chỉ dùng biệt danh",
+            "",
+            "Suffiraient là đánh giá của nhân chứng về khả năng người trong khu nhận ra đồng nghiệp qua chi tiết liên kết."
+          ]
+        ],
+        "L": [
+          [
+            "qu’il suffirait de prendre les passages les plus drôles",
+            "Tiêu chí cắt dựng ban đầu",
+            "",
+            "Suffirait cho thấy người làm chương trình từng tin tính hài hước đã đủ để chọn đoạn."
+          ],
+          [
+            "le directeur lui offrir son premier emploi",
+            "Tình tiết phục hồi sắc thái biết ơn",
+            "",
+            "Lui chỉ người kể, người từng được giám đốc trao công việc đầu tiên. Chi tiết này đổi cách nghe màn bắt chước."
+          ],
+          [
+            "j’attends d’avoir entendu ce qu’il y a juste avant",
+            "Nguyên tắc mới khi quyết định độ dài",
+            "",
+            "Infinitif passé avoir entendu đặt việc nghe phần liền trước làm bước phải hoàn tất rồi mới chọn chỗ cắt."
+          ]
+        ],
+        "W": [
+          [
+            "Sur leurs intentions, il ne nous apprend rien",
+            "Không suy ý nguyện từ việc mất liên lạc",
+            "",
+            "Il thay cho leur silence. Đặt sur leurs intentions lên đầu tách điều chưa biết khỏi tình trạng địa chỉ cũ."
+          ],
+          [
+            "les voix les plus faciles à présenter finiront seules par se faire entendre",
+            "Phản biện về thiên lệch chọn tư liệu",
+            "",
+            "Seules nêu nguy cơ chỉ hồ sơ ít khó khăn được công khai, khiến bức tranh đời sống cảng mất mâu thuẫn."
+          ],
+          [
+            "chaque extrait voyage avec une notice",
+            "Gắn bối cảnh vào từng đoạn công bố",
+            "",
+            "Voyage gợi đoạn âm thanh có thể được nghe ở xa. Notice giúp người nghe hiểu thời gian và hoàn cảnh ghi âm."
+          ]
+        ],
+        "S": [
+          [
+            "Le producteur explique qu’il choisissait d’abord",
+            "Quy cách lựa chọn cũ về đúng người kể",
+            "",
+            "Le producteur và imparfait choisissait giữ phần mở trong phạm vi thuật lại cách làm trước đây."
+          ],
+          [
+            "J’en viens à notre propre pratique",
+            "Đánh dấu chuyển từ nguồn sang đề xuất",
+            "",
+            "Notre propre pratique báo người nói sắp đưa ra cách thử cho nhóm của mình, không gán nó cho nhà sản xuất."
+          ],
+          [
+            "quelle relation elle perçoit entre les personnes",
+            "Tiêu chí so hai phiên bản dựng",
+            "",
+            "Hỏi người nghe cảm nhận quan hệ giữa nhân vật sẽ phát hiện liệu cắt câu có biến tình cảm thành chế giễu."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "chapter": 8,
+      "id": "FR-16",
+      "title": "Chợ ven biển nên ở lại hay dời lên đồi?",
+      "objective": "Biên soạn báo cáo kiến nghị C2 theo vai chuyên môn, đối chiếu các mốc chi phí, kiểm tra tính tương đương và nêu điều kiện thay đổi quyết định.",
+      "refs": [
+        "FR0027",
+        "FRX1507",
+        "FRY0300"
+      ],
+      "teach": [
+        [
+          "Đọc theo người sẽ hành động",
+          "Một báo cáo gửi hội đồng cần cho người đọc biết phải quyết định gì, dựa vào đâu, khi nào cần xem lại. Dùng Je recommande de để nhận trách nhiệm về phương án. Le rapport établit que giới hạn ở dữ kiện nguồn. Il conviendrait de vérifier báo việc còn thiếu. Khi hoàn tất, đánh dấu ba loại câu này bằng ba màu để phát hiện chỗ đánh tráo."
+        ],
+        [
+          "So hai chi phí trên cùng cơ sở",
+          "Ghi mốc bắt đầu, số năm, phần việc đã tính và khoản loại trừ. Trong un investissement de 240 000 euros assorti de frais annuels de 40 000 euros, cần cộng chi phí mỗi năm đúng một lần. À périmètre constant nghĩa là giữ nguyên các khoản và chức năng đang so. Nếu chưa cùng phạm vi, nêu chỗ lệch thay vì cố kết luận một bên luôn rẻ hơn."
+        ],
+        [
+          "Sắc thái của giả định và đảo ngữ",
+          "Trong Le coût serait-il identique que la question de l’accès resterait entière, đảo ngữ với conditionnel mở một giả định nhượng bộ kiểu “cho dù chi phí bằng nhau”. Trong văn bản hành chính ưu tiên cách rõ nghĩa Même à coût égal, la question de l’accès resterait entière. Dùng pour peu que kèm subjonctif khi một điều kiện nhỏ đã đủ làm thay đổi kết quả."
+        ]
+      ],
+      "vocab": [
+        [
+          "le recul du trait de côte",
+          "sự lùi của đường bờ biển",
+          "Le recul du trait de côte menace le marché.",
+          "Trait de côte là đường phân định bờ theo quy ước khảo sát, không đồng nhất với mực nước lúc quan sát."
+        ],
+        [
+          "une dépense récurrente",
+          "khoản chi lặp lại định kỳ",
+          "Une dépense récurrente figure dans le budget de fonctionnement.",
+          "Trong phép tính phải nêu tần suất, không mặc định mọi khoản đều theo năm."
+        ],
+        [
+          "une emprise au sol",
+          "diện tích mặt đất mà công trình chiếm",
+          "Une emprise au sol réduite laisse de la place aux étals.",
+          "Thuật ngữ quy hoạch. Emprise có nghĩa khác khi nói một người chi phối người khác."
+        ],
+        [
+          "un manque à gagner",
+          "khoản thu có thể mất đi",
+          "Un manque à gagner est à prévoir pendant les travaux.",
+          "Là chênh lệch so với khoản có thể thu, không đương nhiên là tiền đã chi ra."
+        ],
+        [
+          "à périmètre constant",
+          "khi giữ nguyên phạm vi so sánh",
+          "À périmètre constant, les deux devis restent proches.",
+          "Nói rõ hạng mục nào nằm trong phạm vi, nhất là khoản vận hành và bảo trì."
+        ],
+        [
+          "une clause de réexamen",
+          "điều khoản xem xét lại",
+          "Une clause de réexamen fixe la date du prochain bilan.",
+          "Điều khoản cho phép xét lại, không đồng nghĩa có quyết định hủy tự động."
+        ]
+      ],
+      "reading": [
+        "Hồ sơ quy hoạch hư cấu của thị trấn Anse-Claire",
+        "Document A. Avis du service du littoral. ¶ Le marché aux poissons occupe une halle de vingt-quatre étals sur le quai bas. Les jours où les vagues atteignent la chaussée, le maire ordonne la fermeture du bâtiment. Le registre fait état de six matinées perdues l’année dernière, dont quatre pendant les vacances de printemps. Cette seule année ne permet ni de calculer une fréquence moyenne ni de dater le moment où l’activité devrait quitter définitivement le quai. ¶ Un dispositif démontable réduirait l’entrée de l’eau dans la halle, mais ne protégerait pas la route d’accès. La procédure de fermeture resterait donc en vigueur. La parcelle haute envisagée pour un nouveau marché est située en dehors de la zone atteinte par les vagues dans les scénarios étudiés. Aucun des deux projets ne modifie le lieu de débarquement du poisson. ¶ Document B. Note financière pour les six prochains exercices. ¶ Option Quai. Les protections coûtent cent vingt mille euros à l’installation. Montage saisonnier, maintenance et stockage représentent ensuite trente mille euros par an, dès le premier exercice. La commune conserverait sa halle actuelle et ses vingt-quatre emplacements. Aucun devis n’a été demandé pour la remise en état de la route. ¶ Option Colline. Une halle de vingt-quatre places, livrée avant le début du premier exercice, coûterait deux cent soixante-dix mille euros, terrain compris. La liaison entre le débarcadère et le nouveau bâtiment nécessiterait un véhicule frigorifique avec chauffeur, facturé quinze mille euros par an, dès le premier exercice. Cette prestation ne transporte aucun client. Les deux estimations sont exprimées en euros constants, sans actualisation. Elles laissent de côté les charges identiques sur les deux sites et les recettes commerciales. ¶ Document C. Compte rendu d’une permanence du collectif des commerçants. ¶ Sur les vingt-quatre titulaires d’un étal, dix-sept ont participé à notre réunion. Douze accepteraient le déplacement si l’ouverture à sept heures était maintenue et si les clients sans voiture pouvaient rejoindre le marché. Les cinq autres souhaitent rester sur le quai. Aucun vote n’a eu lieu parmi les absents. ¶ Une marche d’essai depuis le débarcadère a pris dix-huit minutes à deux personnes sans charge. Un troisième participant, tirant un chariot de courses, a fait demi-tour au milieu de la pente. La commune dispose d’un minibus scolaire libre entre neuf heures et onze heures le samedi. Les jours de marché sont le mercredi et le samedi, de sept heures à midi. Aucune estimation du coût d’un service de voyageurs n’est disponible à ce jour."
+      ],
+      "listening": [
+        "Ý kiến trong buổi điều trần của một tiểu thương",
+        "On me cite parmi ceux qui ont accepté de monter sur la colline. J’ai dit que j’étais prêt à essayer, pourvu que mes clients du premier quart d’heure puissent venir. C’est justement à ce moment-là que les restaurateurs passent leurs commandes avant de rentrer en cuisine. On parle beaucoup de la pente. Moi, je pense aussi à l’heure à laquelle le poisson arrivera en haut. Un camion qui quitte le quai à sept heures, ce n’est pas un étal prêt à vendre à sept heures. La différence, je la verrai dans ma caisse."
+      ],
+      "guide": [],
+      "order": [
+        "Le véhicule prévu pour la colline serait réservé au transport du poisson.",
+        "Son coût annuel ne couvre donc aucun déplacement de clientèle.",
+        "Cette lacune conduit certains élus à envisager le minibus scolaire.",
+        "Or celui-ci ne serait disponible que pendant une partie du marché du samedi.",
+        "Son coût chỉ khoản thuê xe cá. Cette lacune chuyển từ khoản chưa tính sang phương án xe khách. Celui-ci quy chiếu minibus vừa nêu, or báo giới hạn lịch xe."
+      ],
+      "questions": [
+        [
+          "R",
+          "Tính đúng sáu năm và chỉ lấy khoản có giá ở B, chênh lệch là bao nhiêu?",
+          "Phương án đồi cao hơn 60.000 euro.",
+          "Phương án đồi thấp hơn 30.000 euro.",
+          "Phương án đồi cao hơn 150.000 euro.",
+          "Bến cũ là 120.000 cộng sáu lần 30.000, thành 300.000. Đồi là 270.000 cộng sáu lần 15.000, thành 360.000.",
+          "Tiết kiệm vận hành 15.000 mỗi năm chưa bù khoản đầu tư cao hơn trong sáu năm.",
+          "150.000 chỉ là chênh lệch chi phí ban đầu, chưa cộng vận hành từ năm thứ nhất."
+        ],
+        [
+          "R",
+          "Dữ kiện nào ngăn việc coi xe trường là lời giải đầy đủ cho điều kiện của 12 tiểu thương?",
+          "Xe chỉ rảnh 9–11 giờ thứ Bảy, chợ còn mở thứ Tư và từ 7 giờ.",
+          "Cả 24 tiểu thương đều đã bỏ phiếu bác phương án xe trường.",
+          "Xe trường đang được dùng để giao cá vào mỗi sáng thứ Tư.",
+          "Đối chiếu hai lịch của C cho thấy khoảng trống cả ngày thứ Tư và lúc chợ mở thứ Bảy.",
+          "Chỉ mười bảy người dự cuộc họp, cũng không có bỏ phiếu riêng về xe trường.",
+          "Giao cá thuộc xe lạnh ở B, không có thông tin xe trường đang vận chuyển cá."
+        ],
+        [
+          "L",
+          "Người nói đính chính cách người khác mô tả lập trường của mình như thế nào?",
+          "Chỉ sẵn lòng thử nếu nhóm khách đầu giờ đến được.",
+          "Đã đồng ý di dời vô điều kiện kể từ mùa tới.",
+          "Từ chối dời chợ ngay cả khi khách lên được đồi.",
+          "Prêt à essayer và pourvu que thu hẹp cả mức đồng ý lẫn điều kiện về khách.",
+          "On me cite là lời người khác gán, sau đó người nói chủ động sửa.",
+          "Sẵn lòng thử để ngỏ khả năng di dời nếu điều kiện được đáp ứng."
+        ],
+        [
+          "L",
+          "Cụm “je la verrai dans ma caisse” ám chỉ hệ quả nào?",
+          "Bán hàng muộn có thể khiến hụt doanh thu.",
+          "Xe lạnh có thể làm hỏng thùng đựng tiền.",
+          "Khách ăn sáng sẽ trực tiếp trả cước xe.",
+          "La thay la différence giữa xe xuất phát và quầy sẵn bán. Caisse là hình ảnh chỉ tiền thu từ khách đầu giờ.",
+          "Câu nói về thời điểm kinh doanh, không có hư hại vật chất của quầy.",
+          "Les restaurateurs là khách đặt hàng sớm. Không hề có nghĩa vụ trả cước xe."
+        ],
+        [
+          "V",
+          "Khoản nào là un manque à gagner theo cách dùng trong hồ sơ?",
+          "Khoản thu hụt do lỡ đợt khách đầu.",
+          "Tiền trả hằng năm cho xe lạnh và tài xế.",
+          "Giá mua đất đã tính vào xây nhà chợ mới.",
+          "Chênh lệch giữa khoản có thể thu và khoản thực nhận là khoản thu bị bỏ lỡ.",
+          "Tiền thuê xe là khoản chi thực hiện dịch vụ, không phải thu nhập hụt.",
+          "Giá đất là thành phần của chi phí đầu tư ban đầu."
+        ],
+        [
+          "G",
+          "Điền sau “Pour peu que le camion ... en retard, les premières ventes seraient compromises.”",
+          "arrive",
+          "arriverait",
+          "arrivera",
+          "Pour peu que đi với subjonctif présent. Arrive có cùng hình thức với présent de l’indicatif ở ngôi này.",
+          "Conditionnel có ở kết quả seraient, không thay subjonctif sau pour peu que.",
+          "Futur simple ở đây không đáp ứng thức do liên từ yêu cầu."
+        ],
+        [
+          "W",
+          "Cách ghi nào giúp hội đồng đọc chênh lệch chi phí mà không nhầm đó là tổng tác động kinh tế?",
+          "L’écart atteint 60 000 euros sur six ans pour les seuls postes chiffrés.",
+          "Le déplacement fait perdre exactement 60 000 euros aux commerçants.",
+          "Le quai économisera toujours 60 000 euros, quelle que soit la durée.",
+          "Sur six ans và seuls postes chiffrés cùng giới hạn thời gian và phạm vi tính.",
+          "Chênh lệch chi thành phố chưa đo thiệt hại doanh thu của người bán.",
+          "Chi vận hành hai bên khác nhau, thay kỳ tính sẽ đổi chênh lệch."
+        ],
+        [
+          "W",
+          "Kết luận nào diễn giải đúng sáu buổi đóng cửa trong A?",
+          "Un seul exercice ne suffit pas à établir une moyenne.",
+          "La halle fermera nécessairement six matinées chaque année.",
+          "Le dispositif supprimera les six fermetures saisonnières.",
+          "Nguồn A khẳng định một năm quan sát chưa cho phép lập tần suất trung bình.",
+          "Nécessairement biến một năm đã qua thành dự báo chắc chắn cho mọi năm.",
+          "Đường vào vẫn phơi trước sóng, quy trình đóng cửa vẫn tiếp tục."
+        ],
+        [
+          "S",
+          "Bạn muốn nhắc lại phản biện của tiểu thương bằng một cặp động từ chính xác. Chọn cặp nào?",
+          "Partir du quai et être prêt à vendre.",
+          "Acheter un camion et recruter un chauffeur.",
+          "Réserver une place et fermer le marché.",
+          "Người nói đối chiếu giờ xe rời bến với lúc quầy đã có thể bán, hai mốc khác nhau.",
+          "Thư dự toán mô tả dịch vụ xe có tài xế, nhưng lời nghe không bàn tuyển dụng.",
+          "Không đề cập đặt chỗ hoặc quyết định đóng chợ trong lời phản biện này."
+        ],
+        [
+          "S",
+          "Đáp “Pourquoi écouter une seule commerçante ou un seul commerçant ?” thế nào để giữ giá trị lẫn giới hạn của ví dụ?",
+          "Ce cas suggère un horaire à tester, sans mesurer la perte pour tous.",
+          "Cette personne parle nécessairement au nom des vingt-quatre étals.",
+          "Un témoignage individuel ne peut éclairer aucune décision.",
+          "Ví dụ giúp đặt ra phép thử giờ quầy mở, dù chưa đủ định lượng thiệt hại toàn chợ.",
+          "Một người không mặc nhiên đại diện cho 24 người bán.",
+          "Bỏ hết thông tin tình huống sẽ làm mất câu hỏi quan trọng về giờ giao thực tế."
+        ]
+      ],
+      "write": [
+        "Bài đọc gắn với viết C2. Là cố vấn độc lập, viết báo cáo 700–820 từ cho hội đồng thị trấn. Chỉ dùng ba nguồn đọc. Kiến nghị quyết định ở thời điểm hiện tại, so chi phí sáu năm, phân tích rủi ro còn lại và điều kiện tiếp cận, trả lời một ý kiến trái chiều. Nêu dữ kiện cần thu và tiêu chí khiến bạn đổi kiến nghị.",
+        "Avis au conseil municipal d’Anse-Claire sur l’avenir du marché aux poissons ¶ Décision proposée ¶ Je recommande au conseil de retenir la parcelle haute comme site à étudier en priorité, tout en différant le vote des crédits de construction jusqu’à la présentation d’un plan de transport complet. Dans l’intervalle, la halle du quai resterait en activité sous le régime actuel de fermeture. Le prochain vote devrait porter simultanément sur le bâtiment, sur la livraison du poisson et sur les moyens offerts aux acheteurs de rejoindre les étals. Décider du premier point aujourd’hui laisserait à la commune très peu de latitude pour négocier les deux autres. ¶ Ce que protège chaque projet ¶ La fermeture de la halle intervient quand les vagues atteignent la chaussée. Or les protections démontables envisagées sur le quai limiteraient les entrées d’eau dans le bâtiment sans modifier la situation de la voie d’accès. Il serait donc imprudent d’inscrire au bénéfice de cet investissement la récupération de toutes les matinées perdues. Les six fermetures du dernier exercice, dont quatre pendant les vacances de printemps, justifient que l’on examine la continuité du service. Elles ne permettent ni de prévoir les pertes d’une année ordinaire ni de fixer une date de départ impérative. ¶ La colline présente à cet égard un avantage tangible. Dans les situations étudiées par le service du littoral, les vagues n’atteignent pas la parcelle. Le déplacement introduit cependant une dépendance nouvelle. Le poisson continuerait à arriver sur le quai bas. Avant de tenir pour acquise la continuité des ventes en hauteur, il faudra vérifier si le véhicule frigorifique pourra quitter le débarcadère les matins où la chaussée actuelle devient impraticable. ¶ Un écart à interpréter sur six ans ¶ Sur la base des montants fournis par le service financier, le maintien sur le quai engage cent vingt mille euros au départ, auxquels s’ajoutent six dépenses annuelles de trente mille euros, soit trois cent mille euros au total. Pour la colline, les deux cent soixante-dix mille euros du terrain et du bâtiment sont majorés de quatre-vingt-dix mille euros de transport frigorifique sur la même période. Le total atteint trois cent soixante mille euros. À capacité égale de vingt-quatre étals, la colline coûte donc soixante mille euros de plus sur les seuls postes chiffrés, en euros constants et sans actualisation. ¶ Les partisans du quai feront valoir qu’une telle somme permettrait déjà de financer des travaux sur la route. C’est une raison sérieuse de demander un devis, nullement une garantie que la somme suffira. Symétriquement, le coût de la colline augmenterait si la commune devait financer une navette pour les acheteurs. Aucun tarif ne nous a été communiqué. J’invite le conseil à faire chiffrer ces deux prestations avant de conclure à la supériorité financière de l’une des options. ¶ L’accès au marché dès l’ouverture ¶ La réunion des commerçants révèle un accord conditionnel de douze participants sur dix-sept. Cinq préfèrent le quai et l’avis des sept absents demeure inconnu. Les deux exigences formulées par les douze intéressés sont liées. Ouvrir à sept heures apporte peu aux vendeurs si une partie de leur clientèle ne peut les rejoindre que deux heures plus tard. Le minibus scolaire, disponible de neuf à onze heures le samedi, laisserait en outre sans solution la totalité du marché du mercredi. ¶ Peut-on raisonnablement compter sur la marche ? Deux personnes ont effectué la montée en dix-huit minutes, sans rien porter. Une autre a renoncé à mi-chemin avec un chariot. L’expérience met en évidence une difficulté que masquerait la seule durée du trajet réussi. Elle invite à organiser des essais avec des acheteurs volontaires, à l’aller comme au retour, en incluant les personnes qui transportent leurs courses sur roulettes. ¶ Conditions du prochain vote ¶ Je propose de consacrer les huit prochaines semaines à deux vérifications parallèles. Le service technique présentera un devis pour la route et un relevé des itinéraires utilisables par le camion en cas de fermeture. Les commerçants et les services municipaux organiseront, un mercredi et un samedi, une répétition de l’ouverture sur la parcelle haute. Ils noteront l’heure à laquelle les vingt-quatre emplacements peuvent être approvisionnés et celle à laquelle arrivent les premiers clients dépourvus de voiture. Un devis de transport de voyageurs devra couvrir les deux jours de marché, retour compris. ¶ Si la desserte des clients et la livraison avant sept heures sont réalisables les deux jours pour un coût que le conseil accepte explicitement, je soutiendrai la construction sur la colline. Si le camion reste tributaire d’une route coupée et qu’un aménagement chiffré de cette route assure un accès satisfaisant au quai, je donnerai la priorité à cet aménagement. À défaut de réponse sur ces points, je maintiendrai la demande de report et présenterai au conseil les incertitudes qui empêchent encore de choisir.",
+        "Tựa phụ theo câu hỏi của người quyết định. Báo cáo ưu tiên khảo sát đồi nhưng hoãn chi xây dựng. Phép tính dùng sáu khoản mỗi bên và tách hẳn hai mục chưa định giá. Việc xe cá có rời được bến lúc sóng lớn là câu hỏi suy ra từ A và B, chưa phải dữ kiện đã xác nhận. Tám tuần và các buổi thử do cố vấn đề xuất.",
+        "Đủ 700–820 từ, hướng tới hội đồng, phân biệt khảo sát với phê duyệt.",
+        "Tính 300.000 và 360.000, nêu hạng mục thiếu và giới hạn của một năm.",
+        "Xét ý kiến thiểu số, điều kiện tiếp cận và nêu khi nào đổi quyết định."
+      ],
+      "speak": [
+        "Trong 90–120 giây, thuật lại dè dặt của người bán trong bài nghe. Sau đó đóng vai cố vấn trả lời “Không thể lấy một trường hợp làm căn cứ cho cả dự án”. Chuyển lời kể thành một phép thử cụ thể.",
+        "La personne que nous venons d’entendre revient sur une expression employée à son sujet. On la range parmi les partisans du déménagement, alors qu’elle a simplement accepté d’envisager un essai. Elle tient surtout à conserver les clients qui passent dans le premier quart d’heure. Les restaurateurs, notamment, viennent avant de retourner en cuisine. La question de la pente ne doit donc pas faire oublier celle de la livraison. Si le camion démarre à sept heures, la première vente aura nécessairement lieu plus tard. ¶ Vous avez raison, ce récit ne permet pas de calculer les pertes de tout le marché. Il nous apprend en revanche quoi observer. Je proposerais un essai en conditions réelles, depuis le déchargement du poisson jusqu’au moment où le premier client peut repartir avec sa commande. Demandons ensuite à chaque commerçant de relever, pendant quelques matinées sur le quai, l’heure des commandes et le temps nécessaire pour les préparer. ¶ Si les premières ventes se concentrent sur certains étals, on pourra envisager de livrer ceux-là en priorité. Si elles concernent presque tous les métiers, il faudra revoir l’horaire de départ du camion. Voilà comment une réserve individuelle peut orienter une vérification collective.",
+        "La personne ... elle thuật lại mà không đoán giới tính người nói. Vous avez raison nhượng bộ về quy mô bằng chứng, rồi en revanche giữ giá trị phát hiện vấn đề. Hai giả định cuối nêu trước cách ra quyết định theo kết quả thử.",
+        "Thuật đúng điều kiện của người bán và vai trò 15 phút đầu.",
+        "Phân biệt trường hợp gợi ý và kết quả toàn chợ.",
+        "Đề xuất phép thử có hai hướng xử lý."
+      ],
+      "links": {
+        "R": [
+          [
+            "ni de calculer une fréquence moyenne ni de dater le moment",
+            "Hai suy luận chưa thể rút từ một năm",
+            "",
+            "Ni ... ni cùng loại khả năng tính tần suất điển hình và ấn định lúc phải rời bến từ số buổi đóng chợ."
+          ],
+          [
+            "Cette prestation ne transporte aucun client",
+            "Giới hạn hạng mục xe đã được báo giá",
+            "",
+            "Cette prestation trỏ về xe lạnh có tài xế. Không thể dùng khoản này làm chi phí đưa khách lên đồi."
+          ],
+          [
+            "tirant un chariot de courses, a fait demi-tour",
+            "Trường hợp thử đi bộ không hoàn tất",
+            "",
+            "Người kéo xe hàng quay lại giữa dốc. Chỉ lấy thời gian của hai người đi hết sẽ bỏ qua trở ngại ấy."
+          ]
+        ],
+        "L": [
+          [
+            "j’étais prêt à essayer",
+            "Đồng ý ở mức thử nghiệm",
+            "",
+            "Essayer thu hẹp lập trường so với cách người khác xếp tiểu thương vào nhóm đã chấp thuận dời hẳn."
+          ],
+          [
+            "les restaurateurs passent leurs commandes avant de rentrer en cuisine",
+            "Giá trị kinh doanh của những phút mở cửa đầu tiên",
+            "",
+            "Avant de rentrer en cuisine cho biết vì sao nhóm khách nhà hàng khó đợi giao cá chậm."
+          ],
+          [
+            "La différence, je la verrai dans ma caisse",
+            "Từ độ trễ suy ra thiệt hại có thể thấy ở quầy",
+            "",
+            "La nhắc sự khác nhau giữa lúc xe đi và lúc hàng sẵn bán, caisse gợi số tiền thu được thực tế."
+          ]
+        ],
+        "W": [
+          [
+            "tout en différant le vote des crédits de construction",
+            "Tách ưu tiên khảo sát khỏi cam kết chi tiền",
+            "",
+            "Tout en ghép hai bước song song. Đề xuất nghiên cứu vị trí mới vẫn cho phép hoãn duyệt vốn."
+          ],
+          [
+            "sur les seuls postes chiffrés",
+            "Khoanh phạm vi chênh lệch 60.000 euro",
+            "",
+            "Seuls loại khỏi phép tính việc sửa đường và chở người vốn chưa có báo giá."
+          ],
+          [
+            "je donnerai la priorité à cet aménagement",
+            "Điều chỉnh kiến nghị nếu dữ kiện thay đổi",
+            "",
+            "Cet aménagement quay về sửa đường, phương án sẽ được ưu tiên nếu xe vẫn mắc kẹt và đường sửa đáp ứng nhu cầu."
+          ]
+        ],
+        "S": [
+          [
+            "La personne que nous venons d’entendre revient sur une expression",
+            "Mở phần thuật bằng hành động đính chính",
+            "",
+            "Revient sur báo người bán muốn xem lại cách người khác mô tả mức đồng thuận của mình."
+          ],
+          [
+            "Il nous apprend en revanche quoi observer",
+            "Giữ giá trị gợi ý của một trường hợp",
+            "",
+            "Il thay ce récit. En revanche chuyển từ việc chưa tính được tổn thất chung sang xác định điều cần đo."
+          ],
+          [
+            "on pourra envisager de livrer ceux-là en priorité",
+            "Phương án khi bán sớm tập trung ở vài quầy",
+            "",
+            "Ceux-là thay cho certains étals. Đề xuất ưu tiên giao cá phụ thuộc kết quả quan sát từng quầy."
+          ]
+        ]
+      }
+    }
+  ]
+}

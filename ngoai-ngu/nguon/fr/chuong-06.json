@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "C1",
+    "title": "Tổng hợp nguồn",
+    "action": "Nhóm các nguồn theo điểm chung và khác biệt. Viết synthèse không thêm quan điểm cá nhân rồi kiểm tra xem mỗi ý đến từ nguồn nào.",
+    "goal": "Bản tổng hợp đã truy ngược từng ý về nguồn và đoạn lập luận riêng.",
+    "anchor": [
+      "FR0021",
+      "FRX1508",
+      "FRX1065",
+      "FR0923",
+      "FR0023"
+    ],
+    "start": 36,
+    "end": 43
+  },
+  "lessons": [
+    {
+      "n": 11,
+      "chapter": 6,
+      "id": "FR-11",
+      "title": "Bữa ăn học đường theo mùa",
+      "objective": "Viết synthèse trung lập kết hợp hai văn bản về thực phẩm địa phương, rồi phát biểu ý kiến riêng trong một lượt nói tách biệt.",
+      "refs": [
+        "FR0021",
+        "FR0023",
+        "FRY0801"
+      ],
+      "teach": [
+        [
+          "Lập bảng chéo trước khi viết",
+          "Ở bài luyện DALF C1 này, nguồn cho synthèse là hai tài liệu trong bài đọc. Kẻ ba hàng về số lượng, lịch giao và bên chịu rủi ro. Mỗi hàng ghi ý của cả bếp và hợp tác xã nếu có. Ghép hai ý cùng hàng vào một đoạn thay vì kể hết tài liệu A rồi kể tài liệu B. Bài nghe bổ sung góc nhìn khác cho phần nói."
+        ],
+        [
+          "Trung lập nhưng vẫn chỉ rõ chủ thể",
+          "La cuisine signale une contrainte không phán xét. La cuisine avoue son échec tự thêm ý thất bại và miễn cưỡng. Chọn constate cho điều đã quan sát, estime cho nhận định và propose cho kiến nghị. Khi hai bên nêu hai hướng khác nhau, đặt tên bên đưa đề xuất ngay trong câu."
+        ],
+        [
+          "Nén thông tin mà giữ điều kiện",
+          "Từ Si un autre légume peut remplacer celui prévu, les producteurs livreront la quantité convenue, có thể viết La livraison du volume convenu dépend de la possibilité de substituer un légume à un autre. Cẩn thận với phụ ngữ của dépendre de. Nếu bỏ điều kiện, câu mới biến một cam kết có giới hạn thành bảo đảm tuyệt đối."
+        ]
+      ],
+      "vocab": [
+        [
+          "un approvisionnement de proximité",
+          "việc cung ứng từ khu vực lân cận",
+          "La cantine organise un approvisionnement de proximité.",
+          "Proximité nói về khoảng cách, không bảo đảm mọi khâu sản xuất đều diễn ra tại chỗ."
+        ],
+        [
+          "un cahier des charges",
+          "bản yêu cầu kỹ thuật và nghĩa vụ",
+          "Un cahier des charges précise les délais de livraison.",
+          "Có thể quy định cả khối lượng, chất lượng và lịch giao."
+        ],
+        [
+          "une marge de manœuvre",
+          "khoảng linh hoạt để điều chỉnh",
+          "Cette clause laisse une marge de manœuvre au cuisinier.",
+          "Dùng laisser, accorder hoặc disposer de tùy bên cấp hay bên có quyền linh hoạt."
+        ],
+        [
+          "se substituer à",
+          "thay thế cho một thứ khác",
+          "La courge peut se substituer à la carotte.",
+          "Trong A se substitue à B, A là cái được đưa vào, B là cái bị thay."
+        ],
+        [
+          "en amont",
+          "ở khâu trước, từ trước khi thực hiện",
+          "Les volumes sont négociés en amont de la récolte.",
+          "Nghĩa gốc là phía thượng nguồn. Ở đây chỉ giai đoạn trong quy trình."
+        ],
+        [
+          "sous réserve de",
+          "với điều kiện có, phụ thuộc vào",
+          "Le changement est possible sous réserve de validation.",
+          "Theo sau là danh từ hoặc động từ nguyên mẫu. Với chủ ngữ mới có thể dùng sous réserve que và subjonctif."
+        ]
+      ],
+      "reading": [
+        "Hồ sơ hai nguồn về hợp đồng rau củ cho trường",
+        "Document A. Note de la cuisine centrale de Belrive. ¶ Chaque matin, nos équipes servent mille huit cents repas dans six écoles. Quand nous achetions les légumes à un grossiste, nous commandions chaque espèce trois semaines à l’avance. La composition exacte des menus figurait alors sur le site des écoles dès la commande. Le passage à des producteurs voisins a rendu ce calendrier difficile à tenir. En octobre, un épisode de pluie a retardé la récolte des carottes. Des courges étaient disponibles, mais leur découpe aurait occupé deux agents supplémentaires. Nous avons finalement acheté des carottes au grossiste. ¶ Pour conserver une part de souplesse sans désorganiser les équipes, nous proposons de publier d’abord la catégorie du plat, par exemple une soupe de légumes. Sa composition précise serait communiquée deux jours avant le service aux familles et au personnel. Toute substitution resterait soumise à l’accord du chef, qui vérifierait le temps de préparation et les équipements nécessaires. ¶ Document B. Entretien avec la coopérative des maraîchers. ¶ Au printemps, nous devons savoir quelles surfaces réserver aux écoles. Or le contrat actuel ne garantit aucun achat au-delà des trois prochaines semaines. Un engagement sur une quantité annuelle de légumes nous permettrait de répartir les cultures entre les fermes. En échange, nous accepterions de livrer le poids convenu chaque semaine, à condition de pouvoir remplacer une espèce par une autre selon les récoltes. ¶ Le problème se pose aussi lorsque deux légumes demandent le même travail en cuisine. L’an dernier, des poireaux déjà arrachés sont restés dans nos caisses après le refus d’un changement de menu. Nous demandons donc que la cuisine établisse avec nous, avant les semis, une liste de substitutions autorisées. Pour les produits figurant sur cette liste, une nouvelle validation à chaque livraison risquerait de laisser les producteurs seuls face aux pertes."
+      ],
+      "listening": [
+        "Phát biểu của phụ huynh sau khi đọc hai tài liệu",
+        "Ce qui m’intéresse, ce n’est pas de savoir trois semaines à l’avance si mon fils mangera des poireaux ou des carottes. En revanche, quand la composition d’un plat change, je voudrais recevoir un message directement. La dernière fois, le site de l’école avait été mis à jour, mais le menu affiché à la porte était resté le même. Plusieurs parents se sont donc fiés à une information dépassée. Une alerte sur téléphone serait utile, à condition qu’une version imprimée correcte reste disponible à l’entrée."
+      ],
+      "guide": [],
+      "order": [
+        "La cuisine et les maraîchers envisagent des changements de légumes en cours de saison.",
+        "Reste à déterminer qui autoriserait ces substitutions.",
+        "Pour la cuisine, cette décision reviendrait au chef lors de chaque changement.",
+        "La coopérative souhaiterait, elle, que les cas admissibles soient définis au préalable par les deux parties.",
+        "Ces substitutions quy chiếu việc đổi rau. Câu Reste à déterminer đặt vấn đề về quyền cho phép. Cette décision nhắc quyền đó, còn elle chen sau coopérative đánh dấu chủ thể có phương án khác."
+      ],
+      "questions": [
+        [
+          "R",
+          "Hai bên cùng chấp nhận nguyên tắc nào nhưng chưa thống nhất cách làm?",
+          "Cho thay loại rau trong một số trường hợp.",
+          "Giao đầu bếp toàn quyền duyệt từng lần.",
+          "Cam kết ngay số lượng cả năm cho hợp tác xã.",
+          "Cả hai đều xét substitutions. Bếp muốn duyệt theo lần, hợp tác xã muốn duyệt trước danh sách.",
+          "Đầu bếp duyệt mọi lần là đề xuất của bếp. Hợp tác xã nêu rủi ro khi phải xin lại.",
+          "Cam kết năm mới là mong muốn của người trồng, chưa được bếp xác nhận."
+        ],
+        [
+          "R",
+          "Hai ví dụ bí và tỏi tây bổ sung cho nhau như thế nào?",
+          "Công sơ chế tăng và rủi ro tồn hàng.",
+          "Cả hai chứng minh mọi loại rau đều cần thêm hai người.",
+          "Cả hai đều là hậu quả trực tiếp của cùng một trận mưa.",
+          "Bí cần thêm hai người cắt, còn tỏi tây đã nhổ nằm lại trong thùng khi việc thay món bị bác.",
+          "Tài liệu B còn nêu trường hợp hai loại rau tốn cùng công sức.",
+          "Mưa gắn với vụ cà rốt tháng Mười. Tỏi tây xuất hiện trong ví dụ năm trước, không có nguyên nhân thời tiết."
+        ],
+        [
+          "L",
+          "Phụ huynh xác định lỗ hổng thông tin lần trước ở đâu?",
+          "Thông báo ở cửa khác nội dung mới trên mạng.",
+          "Nhà trường chưa bao giờ cập nhật trang web.",
+          "Nhà trường báo thành phần chính xác quá sớm.",
+          "Le site ... avait été mis à jour, mais le menu affiché ... était resté le même đối chiếu hai kênh không đồng bộ.",
+          "Plus-que-parfait avait été mis à jour xác nhận web đã được cập nhật.",
+          "Người nói không đòi biết chi tiết trước ba tuần. Vấn đề cụ thể là bản cũ vẫn treo."
+        ],
+        [
+          "L",
+          "Giải pháp nào đáp ứng đầy đủ quan điểm của người nói?",
+          "Báo trực tiếp và giữ bản in đúng ở lối vào.",
+          "Chỉ gửi thông tin qua điện thoại khi có đổi món.",
+          "Cố định mọi loại rau ba tuần trước bữa ăn.",
+          "Une alerte và à condition qu’une version imprimée correcte kết hợp thông báo chủ động với kênh tại chỗ.",
+          "Chỉ điện thoại bỏ điều kiện về bản in.",
+          "Ce n’est pas de savoir trois semaines à l’avance loại yêu cầu cố định sớm."
+        ],
+        [
+          "V",
+          "Trong “La courge se substitue à la carotte”, vai trò của la courge là gì?",
+          "Loại rau được đưa vào thay.",
+          "Loại rau bị rút khỏi thực đơn.",
+          "Tên của bên phê duyệt thay đổi.",
+          "Chủ ngữ của se substituer à là yếu tố nhận vị trí của yếu tố đứng sau à.",
+          "Cà rốt đứng sau à mới là thứ bị thay.",
+          "Courge chỉ quả bí, không phải chủ thể ra quyết định."
+        ],
+        [
+          "G",
+          "Chọn dạng phù hợp trong “La coopérative souhaite que les cas admis ... définis en amont.”",
+          "soient",
+          "sont",
+          "seront",
+          "Souhaiter que biểu thị mong muốn nên cần subjonctif. Les cas số nhiều đòi soient trong thể bị động.",
+          "Sont dùng khi khẳng định sự việc ở indicatif, không theo sau souhaite que ở đây.",
+          "Tương lai của sự việc không làm mất yêu cầu về thức sau souhaiter que."
+        ],
+        [
+          "W",
+          "Câu nào phù hợp nhất với giọng trung lập của synthèse?",
+          "La cuisine invoque le temps de préparation.",
+          "La cuisine se cache derrière un prétexte.",
+          "Les producteurs ont évidemment raison.",
+          "Invoque ghi nhận lý do bếp nêu mà chưa phán xét tính chân thật.",
+          "Se cache và prétexte gán động cơ né tránh không có trong tài liệu.",
+          "Évidemment raison là nhận xét bênh vực từ người tổng hợp."
+        ],
+        [
+          "W",
+          "Ý nào phải loại khỏi bản tổng hợp chỉ dựa trên hai tài liệu đọc?",
+          "Gửi tin nhắn điện thoại trực tiếp cho gia đình.",
+          "Thông tin món cụ thể có thể công bố trước hai ngày.",
+          "Duyệt danh sách thay thế trước khi gieo trồng.",
+          "Tin nhắn là ý kiến phụ huynh trong bài nghe, nằm ngoài hai văn bản được giao.",
+          "Deux jours avant le service xuất hiện trong đề xuất của bếp ở tài liệu A.",
+          "Avant les semis chính là mốc hợp tác xã nêu ở tài liệu B."
+        ],
+        [
+          "S",
+          "Sau phần trình bày trung lập, câu nào báo rõ đã chuyển sang ý kiến của chính bạn?",
+          "Pour ma part, je privilégierais un accord préalable.",
+          "La coopérative demande une liste commune.",
+          "Le chef vérifierait le temps de préparation.",
+          "Pour ma part đánh dấu đổi người chịu trách nhiệm cho lập trường, conditionnel giảm tính áp đặt.",
+          "Câu này tiếp tục thuật lại yêu cầu của một nguồn.",
+          "Vẫn đang mô tả đề xuất của bếp về vai trò đầu bếp."
+        ],
+        [
+          "S",
+          "Bị hỏi “Une liste suffit donc à régler tout le problème ?”, bạn muốn giới hạn hiệu lực của giải pháp. Chọn câu nào?",
+          "Elle réduit l’incertitude, sans garantir les volumes annuels.",
+          "Oui, elle garantit à elle seule la récolte et les achats.",
+          "Le site de l’école a déjà été actualisé.",
+          "Danh sách xử lý loại rau có thể đổi. Số lượng mua cả năm đòi một cam kết khác.",
+          "Không có quy định nào cho phép danh sách bảo đảm sản lượng và đầu ra.",
+          "Tình trạng cập nhật web không trả lời câu hỏi về phạm vi tác dụng của danh sách."
+        ]
+      ],
+      "write": [
+        "Luyện synthèse DALF C1 trong 205–235 từ. Chỉ dùng hai tài liệu đọc. Tổ chức theo vấn đề lịch, ràng buộc mỗi bên và quyền phê duyệt. Diễn đạt lại, không nêu ý kiến riêng hoặc lấy đề xuất của phụ huynh.",
+        "Le recours à des maraîchers proches de Belrive oblige les écoles et les exploitants à concilier des calendriers différents. Pour préparer les repas de six établissements, la cuisine centrale avait l’habitude de fixer le détail des commandes trois semaines avant le service. Cette échéance est à la fois trop lointaine pour prévoir la disponibilité de chaque légume et trop proche pour permettre aux agriculteurs de planifier leurs plantations. ¶ La coopérative demande ainsi une garantie annuelle sur les achats. Elle assurerait en retour des livraisons hebdomadaires du poids prévu si leur contenu pouvait varier selon la production. La cuisine envisage, de son côté, de différer l’annonce de la composition précise des plats jusqu’à deux jours avant leur consommation. ¶ Les deux parties divergent cependant sur les modalités de remplacement. Pour les équipes scolaires, deux produits ne sont pas nécessairement interchangeables, car leur préparation peut mobiliser des moyens humains et matériels différents. Le chef conserverait donc un pouvoir de décision au cas par cas. Les producteurs soulignent que même à travail égal, un refus tardif peut les laisser avec des légumes déjà récoltés. Ils proposent que les deux partenaires déterminent ensemble, avant la mise en culture, les échanges possibles afin de ne plus avoir à les faire approuver au moment de livrer.",
+        "Câu Cette échéance est à la fois trop lointaine... et trop proche kết hai nguồn bằng cùng một mốc nhưng hai nhu cầu khác nhau. Điều kiện si và các động từ ở conditionnel giữ tính đề xuất. Đoạn cuối đối chiếu cơ chế duyệt và rủi ro, không đứng về bên nào.",
+        "Đủ 205–235 từ, chỉ dùng A và B.",
+        "Ghép được hai ý quanh cùng mốc ba tuần.",
+        "Giữ điều kiện và chủ thể cho từng đề xuất."
+      ],
+      "speak": [
+        "Trong 75–95 giây trước hội phụ huynh, dành phần đầu thuật lại bất đồng trong hai nguồn đọc. Sau đó báo rõ quan điểm cá nhân, kết hợp mối lo từ bài nghe và trả lời câu hỏi liệu danh sách duyệt trước đã đủ chưa.",
+        "Du côté de la cuisine, on veut pouvoir vérifier à chaque changement que le personnel aura le temps de préparer le légume proposé. Les maraîchers, eux, craignent de se retrouver avec des produits impossibles à vendre si la réponse arrive après la récolte. Ils préféreraient donc une liste négociée avant même les semis. ¶ Pour ma part, je partirais de cette liste, en précisant pour chaque légume la quantité que les équipes peuvent traiter dans une matinée. Est-ce que cela suffirait ? Non, car on n’aurait encore garanti aux fermes aucun volume d’achat pour l’année. Il faudrait négocier ce point séparément. ¶ Enfin, j’ai retenu la remarque d’un parent sur le menu resté à la porte alors que le site avait changé. Si le plat est modifié, une personne devrait être chargée à la fois d’avertir les familles et de remplacer l’affiche. À qui pourrions-nous confier cette tâche dans chaque école ?",
+        "Les maraîchers, eux tạo đối chiếu nhẹ bằng đại từ nhấn. Sau nhịp nghỉ, pour ma part cho phép thêm giải pháp của mình. Câu tự hỏi giúp giới hạn tác dụng của danh sách trước khi chuyển sang mối lo thứ ba.",
+        "Phân biệt nguồn đọc, người nói trong bài nghe và bản thân.",
+        "Nêu điều danh sách xử lý được và việc còn thiếu.",
+        "Giao trách nhiệm thông tin rõ, có lời mời thảo luận."
+      ],
+      "links": {
+        "R": [
+          [
+            "leur découpe aurait occupé deux agents supplémentaires",
+            "Nguồn lực tăng thêm nếu bếp đổi sang bí",
+            "",
+            "Aurait occupé đặt công cắt bí ở phương án chưa thực hiện. Bếp cuối cùng vẫn mua cà rốt."
+          ],
+          [
+            "aucun achat au-delà des trois prochaines semaines",
+            "Giới hạn của cam kết mua hiện hành",
+            "",
+            "Au-delà giới hạn phần đầu ra chắc chắn. Nó không cấm bếp đặt thêm rau sau thời điểm đó."
+          ],
+          [
+            "avant les semis, une liste de substitutions autorisées",
+            "Thời điểm hợp tác xã muốn chốt loại thay thế",
+            "",
+            "Avant les semis đặt việc thống nhất trước gieo trồng, giảm nguy cơ bị bác khi rau đã thu hoạch."
+          ]
+        ],
+        "L": [
+          [
+            "je voudrais recevoir un message directement",
+            "Nhu cầu được báo chủ động",
+            "",
+            "Directement yêu cầu thông tin đi tới người nhận, thay vì buộc họ tự kiểm tra một trang web."
+          ],
+          [
+            "le menu affiché à la porte était resté le même",
+            "Kênh tại chỗ chưa được cập nhật",
+            "",
+            "Était resté diễn tả bản treo cửa vẫn mang nội dung cũ dù trên mạng đã đổi."
+          ],
+          [
+            "à condition qu’une version imprimée correcte reste disponible",
+            "Điều kiện kèm đề xuất gửi báo qua điện thoại",
+            "",
+            "Người nói chấp nhận báo qua điện thoại nếu vẫn có bản giấy chính xác cho người đến trường."
+          ]
+        ],
+        "W": [
+          [
+            "concilier des calendriers différents",
+            "Vấn đề chung để đan hai tài liệu",
+            "",
+            "Concilier đưa lịch đặt hàng của bếp và lịch canh tác của nhà vườn vào cùng một câu hỏi."
+          ],
+          [
+            "Elle assurerait en retour des livraisons hebdomadaires",
+            "Phần hợp tác xã hứa đổi lại",
+            "",
+            "Elle trỏ về la coopérative. En retour gắn cam kết giao hằng tuần với yêu cầu bảo đảm đầu ra cả năm."
+          ],
+          [
+            "Les deux parties divergent cependant sur les modalités de remplacement",
+            "Chuyển từ điểm cùng hướng sang bất đồng",
+            "",
+            "Cependant mở khác biệt về cách duyệt thay loại rau, dù hai bên đều có tính đến việc thay."
+          ]
+        ],
+        "S": [
+          [
+            "Les maraîchers, eux, craignent",
+            "Đặt nỗi lo nhà vườn đối diện nỗi lo của bếp",
+            "",
+            "Đại từ nhấn eux tách chủ thể mới ra khỏi phần trình bày về nhân viên bếp."
+          ],
+          [
+            "Pour ma part, je partirais de cette liste",
+            "Báo hiệu chuyển sang lập trường riêng",
+            "",
+            "Pour ma part kết thúc phần thuật lại, còn partirais báo phương án người nói muốn phát triển."
+          ],
+          [
+            "Il faudrait négocier ce point séparément",
+            "Tách cam kết sản lượng thành việc riêng",
+            "",
+            "Ce point quay về lượng mua cả năm. Danh sách rau có thể đổi chưa trả lời câu hỏi về khối lượng."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 12,
+      "chapter": 6,
+      "id": "FR-12",
+      "title": "Dự báo vùng núi và quyết định lên đường",
+      "objective": "Tổng hợp trung lập hai nguồn dùng thang đo khác nhau, sau đó giải thích một xác suất cho công chúng mà không biến nó thành lời bảo đảm.",
+      "refs": [
+        "FRX1508",
+        "FR0923",
+        "FRY0804"
+      ],
+      "teach": [
+        [
+          "Giữ bốn thành phần của một số liệu",
+          "Khi đọc une probabilité de 40 %, chép kèm sự kiện, địa bàn, khoảng thời gian và cách tạo số. Hãy thử biến số thành câu có chủ ngữ cụ thể. Nếu không biết đó là tỷ lệ kịch bản, diện tích hay thời lượng, giữ nguyên cách gọi của nguồn cho tới khi tìm được định nghĩa."
+        ],
+        [
+          "Chuyển đoạn bằng danh từ khái quát",
+          "Sau một đoạn kể cách bản tin được xây dựng, viết Cette échelle régionale laisse ouverte la question du sentier choisi. Échelle régionale tóm ý cũ, còn sentier choisi mở ý mới. Một từ nối như de plus không tự tạo ra quan hệ giữa hai quy mô này."
+        ],
+        [
+          "Tách lời mô tả khỏi lời khuyên",
+          "Il ressort des deux textes que nêu kết luận chung truy được về cả hai nguồn. Cụm Le guide recommande de quy lời khuyên cho hướng dẫn viên. Muốn đặt câu ở thế phủ định có giới hạn, dùng ne permet pas à lui seul de, nghĩa là riêng thông tin này chưa đủ để làm việc đó."
+        ]
+      ],
+      "vocab": [
+        [
+          "une échéance",
+          "một mốc thời gian cần tính đến",
+          "Le bulletin fournit une prévision à une échéance de six heures.",
+          "Trong dự báo, đây có thể là mốc tương lai được dự tính. Trong hợp đồng, thường là hạn phải thực hiện."
+        ],
+        [
+          "à l’échelle du massif",
+          "xét trên toàn vùng núi",
+          "À l’échelle du massif, les conditions varient rapidement.",
+          "Cụm này đặt giới hạn không gian rộng hơn một đường mòn."
+        ],
+        [
+          "un itinéraire de repli",
+          "một lộ trình dự phòng",
+          "Le groupe étudie un itinéraire de repli.",
+          "Repli chỉ giải pháp thay thế khi phương án ban đầu không còn phù hợp."
+        ],
+        [
+          "un faisceau d’indices",
+          "nhiều dấu hiệu kết hợp",
+          "La décision repose sur un faisceau d’indices.",
+          "Faisceau là hạt nhân số ít khi làm chủ ngữ như un faisceau d’indices suggère."
+        ],
+        [
+          "prendre au pied de la lettre",
+          "hiểu hoàn toàn theo nghĩa đen",
+          "Il serait trompeur de prendre au pied de la lettre cette image.",
+          "Dùng khi một cách nói rút gọn dễ bị hiểu quá sát mặt chữ."
+        ],
+        [
+          "lever une ambiguïté",
+          "làm rõ một chỗ có thể hiểu theo nhiều cách",
+          "Une légende peut lever une ambiguïté.",
+          "Lever ở đây là gỡ bỏ. Thường gặp với doute, obstacle và ambiguïté."
+        ]
+      ],
+      "reading": [
+        "Hồ sơ về cách đọc bản tin thời tiết ở vùng núi giả định",
+        "Document A. Fiche du service météorologique des Hautes-Cimes. ¶ Sur notre carte expérimentale, le nombre affiché à côté d’un massif correspond à la proportion de simulations dans lesquelles au moins un orage touche une partie de ce massif entre midi et dix-huit heures. Les simulations sont au nombre de cinquante et partent d’états légèrement différents de l’atmosphère. Ainsi, lorsque vingt d’entre elles font apparaître un orage, la carte affiche 40 %. Ce nombre ne décrit ni la surface qui sera touchée ni la durée des précipitations. Il ne renseigne pas davantage sur la force d’un éventuel orage. ¶ À l’origine, un pictogramme unique accompagnait chaque pourcentage. Des lecteurs y voyaient la description du temps prévu pour toute la journée. Nous expérimentons désormais une légende qui reprend l’événement, le territoire et les heures concernés. La carte est actualisée à six heures puis à onze heures. Nous ne disposons pas d’une résolution suffisante pour fournir le même indicateur à l’échelle d’un sentier. ¶ Document B. Chronique d’une accompagnatrice en montagne. ¶ Le soir, mes clients me demandent régulièrement à partir de quel pourcentage j’annule une sortie. Ma réponse les déçoit souvent. À prévision régionale identique, une promenade en forêt ponctuée d’abris et une traversée de crête sans possibilité de descendre pendant deux heures me posent des problèmes différents. Le groupe compte aussi. Une famille qui avance lentement et des marcheurs entraînés n’atteindront pas la crête au même moment. ¶ Je prépare donc deux parcours la veille. Le matin, je reprends le bulletin avec les participants et leur montre à quel endroit nous pourrons encore changer de chemin. Je préférerais que la carte précise davantage ce qu’elle ne permet pas de savoir. Pour autant, même un outil capable de situer très précisément un orage ne déciderait pas à notre place du temps nécessaire pour rejoindre un abri."
+      ],
+      "listening": [
+        "Lời kể của người hướng dẫn ở quầy thông tin",
+        "Nous avons essayé deux manières de présenter la carte au guichet. La première consistait à lire à haute voix la définition du pourcentage. Les visiteurs acquiesçaient, puis demandaient combien de minutes il allait pleuvoir. La seconde consistait à leur montrer deux trajets sur la carte et à leur demander ce que le chiffre permettait de dire sur chacun. Là, plusieurs ont remarqué eux-mêmes qu’il manquait une information locale. Nous n’avons pas suivi les groupes après leur départ. Je ne saurais donc pas dire si cet échange a changé leurs décisions sur le terrain."
+      ],
+      "guide": [],
+      "order": [
+        "La carte résume plusieurs simulations pour tout un massif.",
+        "Cette échelle ne permet pas de situer un orage sur un sentier précis.",
+        "Même si cette lacune disparaissait, une autre inconnue subsisterait.",
+        "Il resterait en effet à estimer le temps nécessaire au groupe pour rejoindre un abri.",
+        "Cette échelle gắn với tout un massif. Cette lacune trỏ về độ phân giải chưa đủ. Une autre inconnue báo trước câu cuối, nơi en effet giải thích yếu tố tốc độ của nhóm."
+      ],
+      "questions": [
+        [
+          "R",
+          "Chỉ số 40% có ý nghĩa nào trong đúng hệ thống ở tài liệu A?",
+          "20 trong 50 mô phỏng có dông trong vùng lúc 12–18 giờ.",
+          "Dông sẽ phủ 40% diện tích vùng núi trong buổi chiều.",
+          "Nhóm đi bộ sẽ gặp mưa trong 40% thời gian trên đường.",
+          "Mẫu số là cinquante simulations. Tử số là các mô phỏng có ít nhất một cơn dông trong vùng và khung giờ đã nêu.",
+          "Ni la surface loại cách hiểu phần trăm diện tích bị tác động.",
+          "Ni la durée loại cách hiểu theo thời lượng, càng không dự báo riêng cho nhóm."
+        ],
+        [
+          "R",
+          "Giả sử công cụ định vị được dông rất chính xác, theo tài liệu B vẫn thiếu yếu tố nào để quyết định?",
+          "Thời gian nhóm cần để tới chỗ trú.",
+          "Số mô phỏng khí quyển đã được chạy.",
+          "Thời điểm bản đồ được cập nhật lần hai.",
+          "Câu cuối B nêu trực tiếp le temps nécessaire pour rejoindre un abri và ví dụ tốc độ nhóm giải thích lý do.",
+          "A đã nêu năm mươi mô phỏng, B không coi đây là trở ngại còn lại.",
+          "A đã xác định lần hai lúc 11 giờ. B đặt vấn đề ở khả năng di chuyển."
+        ],
+        [
+          "L",
+          "Dấu hiệu nào cho thấy gật đầu chưa đồng nghĩa với hiểu định nghĩa?",
+          "Sau khi nghe, khách vẫn hỏi mưa kéo dài mấy phút.",
+          "Khách ngay lập tức chỉ đúng thông tin còn thiếu.",
+          "Các nhóm từ chối xem hai lộ trình trên bản đồ.",
+          "Hỏi số phút cho thấy họ vẫn liên hệ chỉ số với thời lượng dù vừa acquiesçaient.",
+          "Nhận ra thiếu thông tin địa phương xảy ra ở cách trình bày thứ hai.",
+          "Không có câu nào nói họ từ chối xem hai tuyến."
+        ],
+        [
+          "L",
+          "Người ở quầy chủ động tránh kết luận điều gì?",
+          "Trao đổi đã thay đổi quyết định ngoài thực địa.",
+          "Một số khách nhận ra thiếu dữ kiện tại chỗ.",
+          "Quầy đã thử hai cách giải thích khác nhau.",
+          "Nous n’avons pas suivi les groupes là giới hạn khiến người nói không thể đánh giá hành vi sau khi đi.",
+          "Plusieurs ont remarqué eux-mêmes là điều quan sát được ngay tại quầy.",
+          "Hai cách trình bày là nội dung chính người nói đang thuật lại, không phải hệ quả chưa đo."
+        ],
+        [
+          "V",
+          "Câu “La légende lève une ambiguïté” nói về thay đổi nào?",
+          "Người đọc hiểu rõ ý nghĩa tỷ lệ.",
+          "Độ chính xác vật lý của mô hình được tăng lên.",
+          "Nhóm có thêm một lộ trình mới để đi.",
+          "Légende là phần chú giải, có thể gỡ sự lẫn lộn về ý nghĩa chỉ số.",
+          "Giải thích rõ biểu đồ không tự cải thiện độ phân giải của mô hình.",
+          "Lộ trình thay thế là itinéraire de repli, không phải tác dụng của chú giải."
+        ],
+        [
+          "G",
+          "Chọn dạng cho hệ quả giả định ở hiện tại trong “Même si la précision augmentait, une incertitude ...”.",
+          "subsisterait",
+          "avait subsisté",
+          "subsiste",
+          "Imparfait augmentait đặt giả định ở hiện tại, kết quả giả định tương ứng là conditionnel présent subsisterait.",
+          "Plus-que-parfait đặt sự tồn tại vào mốc trước trong quá khứ, không tạo hệ quả giả định hiện tại.",
+          "Présent subsiste khẳng định một thực tế thay vì đánh dấu hệ quả có điều kiện theo giả định đã cho."
+        ],
+        [
+          "W",
+          "Câu chuyển nào nối trực tiếp phương pháp dự báo của A với nhu cầu của B?",
+          "Cette donnée régionale laisse ouverte la question du trajet précis.",
+          "En outre, l’accompagnatrice communique tous les jours avec ses clients.",
+          "Le chiffre est donc une erreur regrettable.",
+          "Donnée régionale tóm phạm vi A, trajet précis mở nhu cầu B. Từ vựng tạo liên kết ngay trong câu.",
+          "En outre thêm một chi tiết về giao tiếp, không đối chiếu hai quy mô.",
+          "Hai nguồn chỉ nêu giới hạn phạm vi, chưa xác định chỉ số sai hay đáng tiếc."
+        ],
+        [
+          "W",
+          "Câu nào tường thuật đúng thái độ của hướng dẫn viên mà vẫn trung lập?",
+          "Elle souhaite voir les limites mieux précisées.",
+          "Elle dénonce une manipulation volontaire des marcheurs.",
+          "Elle refuse par principe toute prévision régionale.",
+          "Je préférerais que ... précise davantage ce qu’elle ne permet pas de savoir là mong làm rõ giới hạn.",
+          "Manipulation volontaire gán động cơ cố tình đánh lừa, không có trong nguồn.",
+          "Cô vẫn xem lại dự báo sáng hôm sau cùng người đi, nên không bác bỏ công cụ."
+        ],
+        [
+          "S",
+          "Khách hỏi “Vậy 40% nghĩa là sẽ mưa 24 phút trong một giờ à?”. Cách đáp nào sửa đúng đơn vị ngay?",
+          "Ici, on compte des simulations, pas des minutes.",
+          "Oui, si vous marchez pendant une heure.",
+          "Cela signifie qu’il pleuvra sur deux sentiers sur cinq.",
+          "Đổi mẫu số từ phút sang số mô phỏng xử lý đúng chỗ hiểu nhầm mà không gán thời lượng.",
+          "Lấy 40% nhân 60 là phép toán với đơn vị không được định nghĩa ở đây.",
+          "Hai đường trong năm lại diễn giải tỷ lệ bằng không gian cục bộ, điều bản đồ không cho biết."
+        ],
+        [
+          "S",
+          "Bạn muốn kiểm tra người nghe đã hiểu giới hạn địa bàn thay vì chỉ hỏi họ hiểu chưa. Nói gì?",
+          "Que savons-nous de ce sentier précis avec cette carte ?",
+          "Vous êtes d’accord avec moi, n’est-ce pas ?",
+          "Préférez-vous marcher vite ou lentement ?",
+          "Yêu cầu áp dụng chỉ số cho một đường cụ thể sẽ cho thấy họ có nhận ra thiếu dữ kiện địa phương hay không.",
+          "Câu hỏi dẫn dắt dễ nhận cái gật đầu như cách thứ nhất ở quầy.",
+          "Tốc độ đi có liên quan quyết định, nhưng câu này không kiểm tra cách hiểu về độ phân giải."
+        ]
+      ],
+      "write": [
+        "Viết synthèse trung lập 205–235 từ theo hai tài liệu đọc. Nêu chỉ số đo gì, vì sao dễ hiểu lầm và những yếu tố tham gia quyết định trên từng tuyến. Giữ trường hợp giả định ở đúng mức, không thêm lời khuyên cá nhân.",
+        "Dans les Hautes-Cimes, la difficulté d’interpréter le risque orageux tient notamment à l’écart entre le territoire couvert par la prévision et le parcours envisagé par les marcheurs. Le service météorologique calcule la part des cinquante scénarios atmosphériques qui annoncent au moins un orage quelque part dans le massif entre douze et dix-huit heures. Le résultat ne mesure ni l’étendue de la zone touchée, ni la durée des pluies, ni la violence du phénomène. ¶ La présentation initiale pouvait laisser croire que la prévision valait pour la journée entière. Le service teste une légende détaillant les limites spatiales et temporelles de l’indicateur. Ce souci de clarification rejoint la demande d’une accompagnatrice, régulièrement interrogée sur le seuil qui justifierait une annulation. ¶ Or, à l’échelle d’un itinéraire, que la carte ne permet pas de traiter séparément, la décision dépend également des possibilités de trouver un abri ou de quitter les hauteurs. La vitesse du groupe détermine en outre son heure de passage dans les secteurs exposés. L’accompagnatrice prévoit donc deux options et examine le matin même les possibilités de modification avec ses clients à la lumière du bulletin. Selon elle, même une localisation plus fine des orages laisserait aux marcheurs le soin d’évaluer le temps nécessaire pour se mettre à couvert.",
+        "Mở bài định danh khoảng cách giữa vùng dự báo và tuyến đi. Ce souci de clarification ghép nỗ lực của cơ quan dự báo với yêu cầu của người dùng. Laisserait giữ nguyên tình huống giả định và selon elle giới hạn chủ thể nhận định.",
+        "Đủ 205–235 từ và giữ đúng mẫu số.",
+        "Tách điều chỉ số không đo với giới hạn của cách trình bày.",
+        "Đan hai nguồn, không thêm kinh nghiệm từ bài nghe."
+      ],
+      "speak": [
+        "Trong 75–95 giây, nhập vai nhân viên quầy thông tin. Giải thích con số 40% bằng ví dụ, mời khách áp dụng cho hai đường đi và đáp câu hỏi liệu người khác đã thay kế hoạch nhờ cách giải thích này chưa.",
+        "Quand vous voyez quarante pour cent ici, pensez à cinquante versions possibles de l’après-midi. Dans vingt de ces versions, un orage se forme quelque part dans le massif entre midi et six heures du soir. Le chiffre ne nous dit ni combien de temps il pleuvra ni sur quel chemin. ¶ Regardons maintenant vos deux parcours. À gauche, vous avez plusieurs abris en forêt. À droite, vous restez deux heures sur une crête. Est-ce que cette carte nous permet de dire lequel des deux sentiers recevra la pluie ? Justement, elle ne va pas jusque-là. Il faudrait aussi savoir à quelle heure votre groupe atteindrait la crête. ¶ Vous me demandez si les visiteurs ont changé de projet après cette explication. Plusieurs ont compris, en comparant les trajets, qu’il leur manquait une indication locale. Pour la suite, je préfère être prudent. Nous n’avons pas accompagné ces groupes et nous ignorons ce qu’ils ont finalement décidé.",
+        "Dùng cinquante versions possibles để chuyển ngôn ngữ kỹ thuật sang lời giải thích trực tiếp. Ngừng sau câu hỏi so hai tuyến để khách có lượt trả lời. Je préfère être prudent dẫn vào giới hạn do không theo nhóm.",
+        "Giải thích 20 trên 50 bằng ngôn ngữ đời thường.",
+        "Đặt câu hỏi áp dụng cho hai đường.",
+        "Không biến việc hiểu ở quầy thành thay đổi hành vi."
+      ],
+      "links": {
+        "R": [
+          [
+            "Les simulations sont au nombre de cinquante",
+            "Mẫu số để đọc phần trăm",
+            "",
+            "Cinquante đếm các kịch bản khí quyển. Không dùng diện tích vùng núi hay số phút làm mẫu số."
+          ],
+          [
+            "à six heures puis à onze heures",
+            "Hai mốc cập nhật bản đồ",
+            "",
+            "Puis xếp giờ cập nhật theo thứ tự. Đây không phải khung trưa đến chiều mà dự báo mô tả."
+          ],
+          [
+            "À prévision régionale identique",
+            "Giữ thông tin dự báo cố định để so tuyến",
+            "",
+            "Hướng dẫn viên cố ý lấy cùng một dự báo để làm nổi bật tác động của chỗ trú và lối xuống."
+          ]
+        ],
+        "L": [
+          [
+            "Les visiteurs acquiesçaient",
+            "Biểu hiện đồng tình bề ngoài",
+            "",
+            "Gật đầu khi nghe định nghĩa chưa cho biết họ phân biệt được xác suất và thời lượng."
+          ],
+          [
+            "plusieurs ont remarqué eux-mêmes",
+            "Tự phát hiện thiếu dữ kiện tại chỗ",
+            "",
+            "Eux-mêmes cho thấy khách nhận ra giới hạn khi phải áp dụng chỉ số vào hai hành trình."
+          ],
+          [
+            "Nous n’avons pas suivi les groupes après leur départ",
+            "Giới hạn của quan sát tại quầy",
+            "",
+            "Không theo nhóm sau lúc rời đi nên người nói không biết họ có thật sự đổi quyết định."
+          ]
+        ],
+        "W": [
+          [
+            "la part des cinquante scénarios atmosphériques",
+            "Diễn đạt lại cách tạo chỉ số",
+            "",
+            "Part des ... scénarios giữ đúng đơn vị được đếm trước khi mô tả sự kiện trong mỗi kịch bản."
+          ],
+          [
+            "Ce souci de clarification rejoint la demande d’une accompagnatrice",
+            "Nối quan điểm hai tài liệu",
+            "",
+            "Ce souci quay về việc viết lại chú giải, rejoint chỉ điểm gặp với mong muốn của người dùng."
+          ],
+          [
+            "Selon elle, même une localisation plus fine des orages",
+            "Giới hạn vẫn còn trong giả định công cụ tốt hơn",
+            "",
+            "Selon elle trả nhận định về hướng dẫn viên. Même giữ lực nhượng bộ của tình huống giả định."
+          ]
+        ],
+        "S": [
+          [
+            "pensez à cinquante versions possibles de l’après-midi",
+            "Giải thích mô phỏng bằng hình ảnh quen thuộc",
+            "",
+            "Versions possibles giúp hình dung các diễn biến thay thế của cùng một buổi chiều."
+          ],
+          [
+            "Regardons maintenant vos deux parcours",
+            "Mời người nghe chuyển sang áp dụng",
+            "",
+            "Mệnh lệnh ở ngôi nous đưa khách từ con số chung đến hai đường đi cụ thể của họ."
+          ],
+          [
+            "nous ignorons ce qu’ils ont finalement décidé",
+            "Khép lại ở đúng giới hạn bằng chứng",
+            "",
+            "Ignorons nói rõ phần chưa biết. Hiểu chỉ số trước khi đi chưa chứng minh hành động sau đó."
+          ]
+        ]
+      }
+    }
+  ]
+}

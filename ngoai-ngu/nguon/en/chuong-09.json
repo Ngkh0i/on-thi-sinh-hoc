@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "IELTS",
+    "title": "Thi thử và sửa theo tiêu chí",
+    "action": "Dùng hai bài cuối làm lượt luyện có giờ. Tự đối chiếu bản báo cáo và bài luận với tiêu chí chính thức trước khi sửa.",
+    "goal": "Hồ sơ năm lượt mới, gồm thời gian, lỗi lặp và bằng chứng đã sửa. Chỉ nâng mục tiêu khi chất lượng ổn định.",
+    "anchor": [
+      "EN20",
+      "EN22",
+      "EN02",
+      "EN04",
+      "EN05"
+    ],
+    "start": 59,
+    "end": 65
+  },
+  "lessons": [
+    {
+      "n": 17,
+      "chapter": 9,
+      "id": "EN-17",
+      "title": "Thi thử · Đọc điều khoản và so hai mặt bằng",
+      "objective": "Kiểm tra lỗi phạm vi dưới áp lực thời gian, hoàn thành một Academic Task 1 dạng bản đồ có số đo và tự sửa theo bốn tiêu chí.",
+      "refs": [
+        "ENY0602",
+        "EN0607",
+        "EN02"
+      ],
+      "teach": [
+        [
+          "Lập hồ sơ đề mới để theo dõi tiến bộ",
+          "Dành riêng năm lượt đề chưa từng xem đáp án. Mỗi lượt ghi ngày, mã đề, thời gian thực, điểm thô của Reading và Listening trên 40, dạng lỗi và dấu hiệu đã bỏ lỡ. Bài ngắn tại đây chỉ để tập quy trình. Với mục tiêu Reading và Listening 8–9, hãy xem cả các câu đoán đúng. Tự bảo vệ từng đáp án bằng một dòng bằng chứng rồi mới tra bảng điểm phù hợp với bài thi."
+        ],
+        [
+          "Đọc hai mặt bằng trên một hệ trục",
+          "Đánh dấu bắc ở trên, tây bên trái và một điểm cố định. Vẽ mỗi mặt bằng thành hai hàng ba ô theo đề. So từng ô theo ba nhóm còn nguyên, đổi công năng và chuyển vị trí. A café replaced the office cho biết quán xuất hiện ở chỗ văn phòng cũ. The office was relocated cần thêm bằng chứng cho thấy văn phòng có nơi mới. Không suy ra phá dỡ chỉ từ việc nhãn chức năng thay đổi."
+        ],
+        [
+          "Tự chữa theo tiêu chí Writing Task 1",
+          "Với Task Achievement, che số liệu rồi đọc riêng overview xem còn nhận ra biến đổi chủ đạo không. Với Coherence and Cohesion, vẽ mũi tên từ từng cụm như this area tới nơi nó chỉ. Với Lexical Resource, kiểm tra replaced và was replaced by có đảo vai không. Với Grammatical Range and Accuracy, so mốc quá khứ và chủ ngữ của mỗi bị động. Viết lại một câu sai rồi tra thang chính thức đính kèm."
+        ]
+      ],
+      "vocab": [
+        [
+          "be given over to",
+          "được dành cho một mục đích sử dụng",
+          "The eastern strip will be given over to housing.",
+          "Nêu công năng của diện tích. Sau to có thể dùng danh từ chỉ hoạt động."
+        ],
+        [
+          "make up one third of",
+          "chiếm một phần ba của tổng",
+          "Two equally sized plots make up one third of the six-plot site.",
+          "Cần cùng đơn vị và đúng mẫu số. Không suy từ số ô nếu diện tích các ô khác nhau."
+        ],
+        [
+          "on either side of",
+          "ở hai phía của một mốc",
+          "The plans show trees on either side of the gate.",
+          "Trong mô tả có vật ở cả hai phía, either side thường mang nghĩa mỗi bên."
+        ],
+        [
+          "in place of",
+          "thay vào chỗ của",
+          "A garden appeared in place of the loading bay.",
+          "Phía sau of là yếu tố cũ bị thay thế."
+        ],
+        [
+          "retain its original function",
+          "giữ công năng ban đầu",
+          "The courtyard was the only plot to retain its original function.",
+          "Khẳng định về cách sử dụng không đòi hình dáng từng chi tiết giữ nguyên."
+        ],
+        [
+          "adjoin",
+          "nằm sát cạnh, tiếp giáp",
+          "The two studios adjoin the central hall.",
+          "Adjoin nhận tân ngữ trực tiếp. Với tính từ adjacent thì dùng adjacent to."
+        ]
+      ],
+      "reading": [
+        "Quyền sử dụng các gian ở bến cũ",
+        "The lease for the converted dock buildings reserves the central hall for public use on the first Saturday of each month. A commercial booking may displace that session only if the operator offers an alternative Saturday in the same month and the residents’ committee accepts the change in writing. Silence does not constitute consent. The operator made two such requests in May. One concerned the June session. The committee agreed to move it to the third Saturday in June, recording its approval in an email. The other concerned the July session. Committee members expressed support at a meeting, but no written response followed before the proposed event. The operator kept the original July date. A separate clause allows the courtyard to be hired on any weekday except when it is needed for emergency access. The hall arrangements do not extend to the courtyard."
+      ],
+      "listening": [
+        "Quản lý tòa nhà giải thích thay đổi quyền ra vào",
+        "If you’re looking at the plan we circulated in March, you’ll notice that the west door is marked as the entrance for stallholders. That was to prevent people unloading goods in the courtyard. The west door is wide enough, as we’d hoped, but getting a trolley round the corner just inside it has proved almost impossible. So deliveries will now come through the north door. The courtyard remains off limits to vehicles. Stallholders arriving on foot without stock should still use the west door. As for the small gate by the river, we considered opening it during deliveries, but residents have asked us to keep that route clear for children walking to school."
+      ],
+      "guide": [],
+      "order": [
+        "In 2005 the eastern third of the dock site was a car park.",
+        "By 2025, flats occupied both plots in that strip.",
+        "The conversion left the site with no designated parking area.",
+        "In contrast to this change in the east, the south-western plot retained its original use.",
+        "That strip xác định bằng eastern third. The conversion chỉ việc chỗ đỗ xe chuyển sang căn hộ, từ đó mới kết luận diện tích đỗ xe không còn trên sơ đồ. This change in the east tạo đối chiếu với góc tây nam."
+      ],
+      "questions": [
+        [
+          "R",
+          "TRUE, FALSE or NOT GIVEN? The operator was entitled to move the July session on the strength of the committee’s verbal support alone.",
+          "FALSE",
+          "TRUE",
+          "NOT GIVEN",
+          "Only if… accepts the change in writing loại khả năng chỉ dựa vào ủng hộ bằng lời. Tháng Bảy chưa có xác nhận viết.",
+          "Support at a meeting đúng là đã xảy ra, song điều kiện văn bản chưa được thỏa mãn.",
+          "Hợp đồng có nêu rõ hình thức chấp thuận, nên đủ căn cứ để bác nhận định."
+        ],
+        [
+          "R",
+          "Summary completion. The courtyard may be hired on weekdays unless it is required for ___. NO MORE THAN TWO WORDS from the passage.",
+          "emergency access",
+          "public use",
+          "commercial booking",
+          "Needed for emergency access khớp với required for và có đúng hai từ.",
+          "Public use mô tả lịch giữ hội trường thứ Bảy, không phải ngoại lệ của sân.",
+          "Commercial booking là lý do đề nghị chuyển lịch hội trường, chưa phải lý do chặn thuê sân."
+        ],
+        [
+          "L",
+          "Match the entrance to the user. A stallholder arriving on foot with nothing to deliver should use…",
+          "the west door.",
+          "the north door.",
+          "the riverside gate.",
+          "Without stock và should still use giữ cổng tây cho người đi bộ không mang hàng.",
+          "Cửa bắc là lối mới dành cho hàng giao, không áp dụng mọi chủ quầy.",
+          "Cổng bờ sông là phương án từng cân nhắc nhưng lối đi được giữ cho trẻ tới trường."
+        ],
+        [
+          "L",
+          "What prompted the revised delivery route?",
+          "The manoeuvre just beyond an entrance",
+          "The width of the west doorway itself",
+          "A new ban on vehicles in the courtyard",
+          "Xe đẩy khó vòng qua góc ngay bên trong cửa. Manoeuvre chỉ thao tác đổi hướng này.",
+          "Wide enough xác nhận bề rộng cửa tây không phải trở ngại.",
+          "Courtyard remains off limits cho thấy đây là hạn chế đã có, không phải nguyên nhân mới đổi đường."
+        ],
+        [
+          "V",
+          "A building has been put up “in place of the old yard”. What can safely be inferred?",
+          "The building occupies the yard’s former site.",
+          "The yard has been relocated behind the building.",
+          "The building extends onto both sides of the yard.",
+          "In place of cho quan hệ thay thế ở vị trí cũ, phù hợp với former site.",
+          "Không có bằng chứng sân cũ được dựng lại ở phía sau.",
+          "Cụm này không có nghĩa on either side of và không khẳng định sân còn ở giữa."
+        ],
+        [
+          "G",
+          "Năm đầu có nhà kho, năm sau cùng chỗ đó là chợ. Chọn câu giữ đúng vai của hai chủ thể.",
+          "The warehouse was replaced by a market.",
+          "The warehouse replaced a market.",
+          "A market was replaced by the warehouse.",
+          "Trong bị động, chủ ngữ là thứ cũ mất đi, còn danh từ sau by chỉ thứ mới.",
+          "Ở chủ động, chủ ngữ là thứ mới. Câu biến nhà kho thành công trình đến sau.",
+          "Câu bị động này đưa chợ vào vị trí cũ và nhà kho thành yếu tố thay thế, đảo niên đại."
+        ],
+        [
+          "W",
+          "Sáu ô bằng nhau, mỗi ô 500 m². Hai ô đông là căn hộ năm cuối. Câu nào vừa đúng diện tích vừa đúng tỷ trọng?",
+          "Housing occupied 1,000 m², a third of the site.",
+          "Housing covered 500 m², a sixth of the whole site.",
+          "Housing occupied the entire eastern half of the site.",
+          "Hai ô có diện tích 1.000 trên 3.000 m², chiếm một phần ba.",
+          "Năm trăm mét vuông chỉ tương ứng một ô, còn nhà ở dùng cả hai ô.",
+          "Hai ô tạo dải một phần ba phía đông. Mô tả ranh giới thành nửa mặt bằng không phản ánh cách chia ba cột trong đề."
+        ],
+        [
+          "W",
+          "Sơ đồ cho thấy văn phòng đổi thành quán cà phê và không ghi văn phòng ở nơi nào khác. Chọn diễn đạt chắc chắn nhất.",
+          "A café occupied the former office plot.",
+          "The office moved to a larger building nearby.",
+          "The office was demolished because rents rose.",
+          "Former office plot chỉ vị trí cũ đổi công năng và không khẳng định cách xây dựng.",
+          "Không có văn phòng mới hoặc thông tin diện tích, nên cả moved và larger đều thêm dữ kiện.",
+          "Nhãn công năng thay đổi không chứng minh đã phá dỡ, càng không ghi giá thuê."
+        ],
+        [
+          "S",
+          "“Does a new library prove the area is more accessible?” Câu nào tách được sự hiện diện và khả năng sử dụng?",
+          "It’s there, but we’d need to know when it opens and who can use it.",
+          "Yes, because a library automatically makes every other service accessible.",
+          "No, because a library occupies less space than the old car park.",
+          "Giờ mở cửa và đối tượng phục vụ là hai dữ kiện cần thêm để suy từ công trình tới tiếp cận.",
+          "Automatically và every other service mở rộng tác dụng không có căn cứ.",
+          "Diện tích tương đối không trực tiếp trả lời ai có thể sử dụng hoặc vào lúc nào."
+        ],
+        [
+          "S",
+          "Người hỏi muốn biết khác biệt giữa “replaced” và “relocated”. Câu nào giải thích chính xác nhất bằng lời thường?",
+          "One thing took its place. We don’t know that the old one moved elsewhere.",
+          "Both words tell us the old service is now available somewhere nearby.",
+          "Relocated means the old service closed permanently when a new one opened.",
+          "Took its place giải nghĩa replaced, còn câu sau nói rõ chưa đủ bằng chứng chuyển đi nơi khác.",
+          "Chỉ relocated chỉ ra di chuyển. Ngay cả từ ấy cũng không bắt buộc địa điểm mới phải ở gần.",
+          "Relocated mô tả đổi địa điểm chứ không hàm ý đóng cửa vĩnh viễn."
+        ]
+      ],
+      "write": [
+        "IELTS Academic Writing Task 1. Khoảng 20 phút, ít nhất 150 từ. The plans show the use of a former dock site in 2005 and 2025. Summarise the main features and make comparisons where relevant. North is at the top. Each plan has six equal plots of 500 square metres. Read each row from west to east. The main gate remained on the southern boundary beside the courtyard.¶2005, north row — Warehouse A — Warehouse B — Car park.¶2005, south row — Courtyard — Office — Car park.¶2025, north row — Market hall — Library — Flats.¶2025, south row — Courtyard — Café — Flats.",
+        "The plans show how land was used at a former dock in 2005 and 2025. The site comprised six plots of equal size, covering 3,000 square metres in total.¶Overall, storage and parking gave way to housing and a range of public and commercial facilities. The courtyard was the only plot to retain its original function, and the main entrance remained beside it on the southern boundary.¶In 2005, the two warehouses together occupied 1,000 square metres along the northern edge. By 2025, the site of Warehouse A in the north-west corner had become a market hall. A library occupied the adjoining plot to the east, formerly the location of Warehouse B. Directly south of the library, a café had replaced the office.¶The entire eastern third of the site was used for parking in 2005. Twenty years later, both the northern and southern sections of this strip were occupied by flats. Housing thus covered the same area as the two original warehouses combined.",
+        "Bản đồ được đọc theo điểm cố định ở cổng và sân. Đoạn giữa đi từ tây sang đông rồi xuống phía nam thư viện. Đoạn cuối gộp dải đông và so diện tích căn hộ với hai kho cũ. Had replaced đi cùng mốc By 2025 đã mở ở câu trước. Không suy ra số căn, số dân hoặc lý do thay đổi.",
+        "Có tổng quan đổi công năng và vị trí không đổi",
+        "Đọc đúng hướng, tính đúng 3.000 m² và phần ba phía đông",
+        "Ít nhất 150 từ, kiểm lại từng chủ thể của replace"
+      ],
+      "speak": [
+        "Part 3. Nói 50–65 giây với giám khảo. How could planners tell whether the redevelopment of an old industrial area had benefited local residents? Đưa ra thước đo và một cách nó có thể gây hiểu nhầm.",
+        "I’d start by asking people who lived there before the work began what they actually use now. A busy market hall looks encouraging, but if most of the shoppers come in from elsewhere and the stalls are too expensive for local families, the number of sales won’t tell us much about those families. I’d also try to contact people who’ve moved away. Some may simply have found a job in another town, of course. Others may have been priced out of the area. Leaving them out of the survey could give us a very flattering picture of a project that made life difficult for some of the original residents.",
+        "Câu đầu xác định nhóm dân từ trước dự án. Nhấn who’ve moved away khi mở nhóm dễ bị bỏ sót. Some… Others… tách hai lý do chuyển nhà, rồi could giới hạn kết luận về sai lệch khảo sát.",
+        "Chọn nhóm cư dân và chỉ dấu cụ thể",
+        "Chỉ ra vì sao doanh số có thể đánh lừa",
+        "Xét cả người chuyển đi mà không mặc định nguyên nhân"
+      ],
+      "links": {
+        "R": [
+          [
+            "the residents’ committee accepts the change in writing",
+            "Điều kiện về hình thức chấp thuận",
+            "",
+            "Ngoài việc đề xuất một thứ Bảy khác cùng tháng, bên vận hành còn phải có xác nhận bằng văn bản của ban cư dân. Im lặng chưa đủ để đổi lịch."
+          ],
+          [
+            "recording its approval in an email",
+            "Bằng chứng cho phép đổi lịch tháng Sáu",
+            "",
+            "Ban cư dân đồng ý chuyển sang thứ Bảy thứ ba của tháng Sáu và ghi lại quyết định qua email, đáp ứng yêu cầu về văn bản."
+          ],
+          [
+            "expressed support at a meeting, but no written response followed",
+            "Lý do giữ lịch cũ tháng Bảy",
+            "",
+            "Các thành viên đã ủng hộ tại cuộc họp, nhưng trước sự kiện vẫn chưa có văn bản trả lời nên bên vận hành giữ nguyên ngày ban đầu."
+          ]
+        ],
+        "L": [
+          [
+            "getting a trolley round the corner just inside it has proved almost impossible",
+            "Trở ngại thật sự ở cửa tây",
+            "",
+            "Cửa đủ rộng như dự tính. Xe đẩy gần như không thể rẽ ở khúc ngoặt ngay phía trong, khiến lối này bất tiện cho việc giao hàng."
+          ],
+          [
+            "deliveries will now come through the north door",
+            "Lối giao hàng sau khi đổi kế hoạch",
+            "",
+            "Từ “now” báo hiệu thay đổi so với sơ đồ tháng Ba. Hàng giao sẽ đi qua cửa bắc và xe vẫn bị cấm vào sân."
+          ],
+          [
+            "Stallholders arriving on foot without stock should still use the west door",
+            "Nhóm vẫn đi theo sơ đồ cũ",
+            "",
+            "Từ “still” giữ lại chỉ dẫn về cửa tây cho người bán đáp ứng cả hai điều kiện là đi bộ và không mang theo hàng."
+          ]
+        ],
+        "W": [
+          [
+            "storage and parking gave way to housing and a range of public and commercial facilities",
+            "Khái quát chuyển đổi công năng",
+            "",
+            "“Gave way to” đặt kho bãi và chỗ đỗ xe ở phía công năng cũ, rồi gom các mục đích sử dụng mới trước khi mô tả từng lô."
+          ],
+          [
+            "The courtyard was the only plot to retain its original function",
+            "Ngoại lệ duy nhất trong sáu lô đất",
+            "",
+            "Sân vẫn phục vụ mục đích cũ suốt hai mốc so sánh. Chi tiết lối vào chính giữ nguyên nói về vị trí, không tính thêm một lô đất."
+          ],
+          [
+            "Housing thus covered the same area as the two original warehouses combined",
+            "So diện tích nhà ở với tổng hai kho cũ",
+            "",
+            "Khu căn hộ chiếm một phần ba của 3.000 m², tức 1.000 m². Hai kho cũ cũng rộng từng ấy nhưng nằm ở phần đất khác."
+          ]
+        ],
+        "S": [
+          [
+            "what they actually use now",
+            "Khảo sát lợi ích với cư dân ban đầu",
+            "",
+            "Người nói muốn hỏi những người đã sống ở đó trước khi cải tạo xem hiện họ dùng tiện ích nào, qua đó đánh giá thay đổi trong đời sống của họ."
+          ],
+          [
+            "the number of sales won’t tell us much about those families",
+            "Chỉ ra giới hạn của số liệu bán hàng",
+            "",
+            "Chợ có thể đông nhờ khách nơi khác đến mua, trong khi giá cả vẫn quá cao với các gia đình địa phương."
+          ],
+          [
+            "Leaving them out of the survey could give us a very flattering picture",
+            "Cảnh báo thiên lệch khi bỏ sót người đã rời đi",
+            "",
+            "Một số cư dân cũ có thể phải chuyển đi vì chi phí tăng. Nếu chỉ hỏi người ở lại, kết quả dễ khiến dự án có vẻ thành công hơn thực tế."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 18,
+      "chapter": 9,
+      "id": "EN-18",
+      "title": "Thi thử · Làm việc từ xa và lựa chọn nơi sống",
+      "objective": "Cân lợi hại trong Task 2, nối một lượt nói qua cả ba phần, đọc và nghe bằng chứng trái chiều rồi lập kế hoạch sửa từ năm lần thi thử.",
+      "refs": [
+        "ENY1004",
+        "EN20",
+        "EN05"
+      ],
+      "teach": [
+        [
+          "Phân bổ một lượt thi đủ kỹ năng",
+          "Dùng đề mới đủ độ dài để thi thử ngoài các đoạn ngắn ở đây. Listening nghe một lần và làm đủ 40 câu theo thời gian của hình thức thi. Academic Reading có 60 phút cho 40 câu. Writing có 60 phút cho cả hai bài, thường dành khoảng 20 phút cho Task 1 tối thiểu 150 từ và 40 phút cho Task 2 tối thiểu 250 từ. Task 2 có trọng số gấp đôi Task 1. Speaking kéo dài 11–14 phút, nên nhờ một người hỏi tiếp theo câu trả lời thay vì đọc thuộc một kịch bản."
+        ],
+        [
+          "Outweigh đòi hỏi phép cân thật sự",
+          "Không thể kết luận lợi nhiều hơn chỉ vì liệt kê ba lợi và hai hại. Chọn thước so như số người chịu tác động, độ kéo dài và khả năng khắc phục. A recurring saving may outweigh a one-off expense đặt lợi ích lặp lại cạnh chi phí một lần. Xét trường hợp chi phí cũng lặp lại rồi điều chỉnh kết luận. Khi dùng Even if…, phân biệt nhượng bộ điều có thể đúng với khẳng định chắc chắn nó sẽ xảy ra."
+        ],
+        [
+          "Sửa đến mức ổn định thay vì tự gán band",
+          "Sau mỗi lượt, tìm câu mà chỉ một từ đổi nghĩa toàn bộ đáp án, chép lại nguyên cụm và viết một phương án sai gần đúng để tự kiểm. Giữ bản Writing và bản ghi âm đầu cùng bản sửa sau 48 giờ. Với mục tiêu Writing và Speaking 8.5+, nhờ người hiểu thang chính thức nhận xét từng tiêu chí bằng câu trích hoặc mốc âm thanh. So năm lượt mới để tìm lỗi còn lặp. Bài mẫu tự soạn, số câu đúng trong bài ngắn và nhãn trên video đều không bảo đảm band."
+        ]
+      ],
+      "vocab": [
+        [
+          "a wider pool of",
+          "một tập hợp ứng viên hoặc lựa chọn rộng hơn",
+          "Employers can recruit from a wider pool of applicants.",
+          "Pool ở đây là nguồn người có thể lựa chọn. Nêu rõ nhóm sau of."
+        ],
+        [
+          "be tied to",
+          "bị ràng buộc với",
+          "Some roles will always be tied to a particular location.",
+          "Ràng buộc có thể do công việc hoặc hợp đồng, cần đọc bối cảnh."
+        ],
+        [
+          "offset the savings",
+          "làm giảm hoặc bù hết khoản tiết kiệm",
+          "Higher heating bills could offset the savings on travel.",
+          "Động từ offset chưa khẳng định tác động lớn hơn. Có thể dùng partly hoặc fully để làm rõ."
+        ],
+        [
+          "on the assumption that",
+          "dựa trên giả định rằng",
+          "The plan was drawn up on the assumption that staff would move house.",
+          "Giới thiệu tiền đề cần kiểm tra, chưa phải một sự kiện đã xác nhận."
+        ],
+        [
+          "price someone out of",
+          "khiến ai không còn đủ tiền ở hoặc tham gia",
+          "A sudden rent increase can price someone out of an area.",
+          "Thay someone bằng nhóm chịu tác động, chẳng hạn price young families out of town."
+        ],
+        [
+          "weigh against",
+          "cân nhắc trong tương quan với",
+          "There are practical drawbacks to weigh against the financial benefits.",
+          "Khi dùng động từ trực tiếp, viết weigh the costs against the gains. Outweigh mang nghĩa có sức nặng lớn hơn."
+        ]
+      ],
+      "reading": [
+        "Một phép thử thu hút lao động đến thị trấn nhỏ",
+        "A. A county offered a relocation grant to workers whose employers allowed them to work entirely from home. The county’s annual review reported that 84 of the 100 recipients were still living locally a year after payment. It described all 84 as households the scheme had retained. The application form, however, had required each applicant to sign a local tenancy agreement before applying.¶B. An independent analyst obtained permission to interview unsuccessful applicants who had met every eligibility condition but had applied after the fund ran out. Of the 50 who agreed to be interviewed, 40 were still living in the county a year after applying. The analyst noted that these households had moved later in the year, just as a major employer across the county boundary began recruiting. Their prospects of staying might therefore have differed even in the absence of a grant.¶C. The analyst recommended selecting future recipients by lottery whenever eligible applications outnumbered grants. She also suggested recording whether household members had been living in the county before the scheme was announced. The review’s most serious omission, in her view, was its failure to distinguish helping people meet the cost of a move from persuading them to make one."
+      ],
+      "listening": [
+        "Chuyên viên nhân sự sửa cách diễn giải khảo sát làm việc từ xa",
+        "Before we call the trial a success, I’d like to separate two figures that have been circulating. Four in five respondents said they would like to retain the option of working from home. Barely a third wanted to do so every day. And that first figure, high as it is, leaves out the night team. We emailed the survey link just as their shift ended and, by the time they came back on duty, the link had expired. We initially considered weighting the replies by shift size. With no replies at all from that team, though, there was nothing to weight. The survey will be reopened for them tomorrow. We’ll use the extra week to check whether the questions distinguish working alone at home from working at a shared site closer to home."
+      ],
+      "guide": [],
+      "order": [
+        "The employer first offered staff the option of working from home.",
+        "Several employees used that flexibility to move beyond commuting distance.",
+        "A subsequent requirement to attend twice a week left those employees facing costly journeys.",
+        "Their experience shows why a policy’s durability matters as much as its initial appeal.",
+        "That flexibility nhắc quyền làm ở nhà. Those employees xác định nhóm đã dọn xa. A subsequent requirement tạo chi phí sau quyết định ấy, và their experience khái quát vấn đề độ bền chính sách."
+      ],
+      "questions": [
+        [
+          "R",
+          "Which comparison is justified by the figures alone?",
+          "The observed retention rates differed by four percentage points.",
+          "The grant caused four additional households in every hundred to stay.",
+          "The unsuccessful group was half as likely to stay as the recipient group.",
+          "84 trên 100 là 84%, còn 40 trên 50 là 80%. Chênh quan sát là 4 điểm phần trăm.",
+          "Caused vượt quá phép so mô tả vì thời điểm chuyển tới, thị trường việc làm và cả mốc theo dõi khác nhau.",
+          "Số người ở lại nhóm sau gần nửa nhóm đầu vì tổng mẫu nhỏ hơn. Xác suất quan sát 80% không bằng nửa 84%."
+        ],
+        [
+          "R",
+          "Which limitation would remain if a lottery were introduced only after applicants had signed a local tenancy?",
+          "It would not by itself establish whether the grant induced the initial commitment to rent.",
+          "It would make it impossible to compare recipients with eligible non-recipients.",
+          "It would guarantee that all applicants had lived locally before the announcement.",
+          "Hợp đồng có trước bốc thăm, nên so kết quả được cấp tiền sau đó không tự cho biết lời hứa cấp tiền có thúc đẩy quyết định thuê ban đầu hay không.",
+          "Bốc thăm khi thiếu suất tạo cả người được và không được nhận trong nhóm đủ điều kiện, hỗ trợ phép so.",
+          "Ký hợp đồng trước khi nộp không chứng minh đã sống ở đó trước khi chương trình được công bố."
+        ],
+        [
+          "L",
+          "What did four in five respondents actually support?",
+          "Keeping a choice about where to work",
+          "Working from home on every shift",
+          "Using a shared workplace nearer home",
+          "Retain the option chỉ mong giữ lựa chọn, chưa xác định số ngày sẽ dùng.",
+          "Barely a third mới là nhóm muốn ở nhà mọi ngày, thấp hơn nhiều so với bốn phần năm.",
+          "Địa điểm làm việc chung gần nhà là điều nhóm dự định kiểm tra cách hỏi sau đó."
+        ],
+        [
+          "L",
+          "Why was weighting by shift size set aside?",
+          "One shift produced no observations to weight.",
+          "Several shifts submitted responses under the wrong link.",
+          "The number of workers on each shift was unknown.",
+          "No replies at all from that team khiến không có quan sát nào để gán trọng số cho ca đêm.",
+          "Liên kết hết hạn trước khi ca đêm quay lại. Không có chuyện nhiều ca dùng nhầm liên kết.",
+          "Không có thông tin thiếu quy mô ca. Trở ngại được nêu là thiếu hoàn toàn phản hồi ở một ca."
+        ],
+        [
+          "V",
+          "“Extra energy bills partly offset the savings on travel.” What follows?",
+          "Some of the travel savings remained.",
+          "The extra bills exceeded the money saved.",
+          "The money saved was exactly equal to the bills.",
+          "Partly giới hạn mức bù trừ nên sau khi trả phần điện tăng thêm vẫn còn một phần tiền tiết kiệm.",
+          "Exceeded cho thấy chi thêm vượt lợi ích, trái với mức bù một phần.",
+          "Bằng nhau nghĩa là fully offset, không phải partly."
+        ],
+        [
+          "G",
+          "Chọn câu nhượng bộ giữ việc tiền thuê tăng ở mức giả định. ___ rents were to rise, some staff might still prefer to move.",
+          "Even if",
+          "Even though",
+          "Despite",
+          "Even if cộng were to rise mở giả định rồi nói lựa chọn có thể vẫn giữ nguyên.",
+          "Even though thường nhượng bộ một điều được xem là thực, không phù hợp ý giả định và dạng were to rise ở đây.",
+          "Despite không đi thẳng với mệnh đề rents were to rise trong cấu trúc này."
+        ],
+        [
+          "W",
+          "Đề hỏi lợi ích của chuyển khỏi thành phố có lớn hơn bất lợi không. Câu nào thực sự cân bằng một tiêu chí chung?",
+          "A weekly saving in travel time can outweigh the occasional trip back to the office.",
+          "The arrangement has several advantages and also creates problems for many different people.",
+          "There are two financial gains and only one disadvantage, so the gains must be greater.",
+          "Weekly và occasional đặt hai chi phí thời gian trên cùng cơ sở tần suất, cho phép giải thích phép cân.",
+          "Câu công nhận hai mặt nhưng không kết luận về tương quan hoặc thước đo.",
+          "Đếm ý không phản ánh độ lớn. Chỉ một bất lợi kéo dài vẫn có thể lấn át nhiều lợi nhỏ."
+        ],
+        [
+          "W",
+          "Người viết vừa nêu thiếu nhà ở có thể đẩy giá thuê lên. Câu nào làm lập luận ủng hộ việc di chuyển có điều kiện thuyết phục hơn?",
+          "The balance is more favourable where vacant homes can absorb demand.",
+          "Workers who move would presumably enjoy better views of the countryside.",
+          "Since rent is only one issue, its impact on residents can safely be ignored.",
+          "Vacant homes nêu điều kiện nguồn cung có thể tiếp nhận nhu cầu mới, trực tiếp xử lý phản đối.",
+          "Tầm nhìn đẹp không giải quyết áp lực giá thuê cho người đang sống tại chỗ.",
+          "Bỏ qua tác động vì chỉ là một vấn đề chính là lỗi đếm ý thay cho cân sức nặng."
+        ],
+        [
+          "S",
+          "Giám khảo hỏi “Would you move if your employer allowed remote work?” Câu nào phân biệt sự cho phép và độ bền của chính sách?",
+          "Only if I knew the arrangement would last beyond the next few months.",
+          "Of course, since any permission to work remotely is permanent by definition.",
+          "I’d move somewhere with better weather and a shorter journey to the shops.",
+          "Only if gắn quyết định với độ dài dự kiến của thỏa thuận, vượt ra ngoài việc được phép lúc này.",
+          "Permission không bảo đảm vĩnh viễn. Chính sách có thể thay đổi sau khi cấp.",
+          "Câu nói nơi muốn dọn tới nhưng chưa xét thời hạn của quyền làm từ xa."
+        ],
+        [
+          "S",
+          "Câu hỏi tiếp “Whose interests might your answer overlook?” Cách nào tự điều chỉnh từ góc người chuyển đi sang nhóm chịu thiệt?",
+          "I was thinking of newcomers. Local tenants could face higher rents.",
+          "I meant people who could live anywhere their employers permitted.",
+          "I’d repeat that a shorter commute is an advantage for remote staff.",
+          "Newcomers ghi nhận góc nhìn cũ, local tenants mở nhóm khác và higher rents nêu thiệt hại.",
+          "Câu làm rõ cùng một nhóm nhân viên, chưa mở sang bên bị bỏ qua.",
+          "Lặp lợi ích đi lại không nhận diện được nhóm chịu chi phí."
+        ]
+      ],
+      "write": [
+        "IELTS Writing Task 2. Khoảng 40 phút, ít nhất 250 từ. As more people can work from home, some are moving from large cities to smaller towns. Do the advantages of this development outweigh the disadvantages? Give reasons and include relevant examples.",
+        "The freedom to keep a city job while living in a small town gives households a choice that used to involve a considerable financial risk. On balance, I think the benefits of this movement outweigh the drawbacks where towns have room to grow. In places with an acute housing shortage, the same judgement is harder to defend.¶The clearest gain is that people can live near those who depend on them without sacrificing a career. Someone whose parents need help with shopping and appointments might previously have faced a choice between a long journey every weekend and a poorly paid local job. Working remotely from a nearby town makes it possible to help throughout the week while retaining a steady income. Local businesses may also gain regular customers who previously spent much of their working week in the city.¶The strongest objection concerns people who already rent in the town. A small number of new arrivals on city salaries can compete for a large share of the homes available in a tight rental market. A shop assistant forced to move further away may face a longer commute precisely because other workers have been freed from theirs. That recurring burden deserves as much weight as the time the newcomers save.¶The balance therefore depends partly on the supply of housing. Where empty properties can be brought back into use, towns can gain spending power and families can provide care without displacing existing tenants. These benefits can last for years. I would encourage the move in such places, while giving priority to expanding the rental supply in towns where even a modest increase in demand would put local households under pressure.",
+        "Mở bài trả lời outweigh kèm điều kiện. Đoạn hai theo một gia đình từ lựa chọn việc làm tới khả năng chăm sóc bố mẹ. Đoạn ba dùng cùng thước đo thời gian đi lại cho người mới và người thuê cũ. Đoạn kết giải thích vì sao nguồn cung nhà làm thay đổi cán cân. Sau khi tự viết đủ hai task, nhờ người chấm đánh dấu câu thiếu phát triển và câu vượt bằng chứng, rồi viết lại sau 48 giờ.",
+        "Có phán đoán rõ về bên nặng hơn và hoàn cảnh ngoại lệ",
+        "Đặt lợi và hại lên cùng tiêu chí, có ví dụ phát triển",
+        "Ít nhất 250 từ, soát từng đoạn theo bốn tiêu chí Writing"
+      ],
+      "speak": [
+        "Lượt nối ba phần rút gọn với giám khảo. Part 1, khoảng 20 giây. Where do you work or study best? Part 2, chuẩn bị 1 phút rồi nói 1–2 phút. Describe a place away from home where you got something important done. Say where it was, what you did there, why you chose it and how you felt afterwards. Part 3, khoảng 45 giây. Should small towns provide places for people to work remotely? Sau đó luyện đủ 11–14 phút với bộ đề mới và người hỏi tiếp.",
+        "I work best somewhere with a bit of background noise. A completely silent room makes me very conscious of every little sound I make, especially if I’m typing.¶A place that comes to mind is a room above a flower shop in my parents’ town. I was staying with them last spring and I had to finish an application for a design course. The deadline was that evening. Dad was having the kitchen floor replaced, so every few minutes someone needed me to move a chair or answer the door.¶My mum remembered that the florist rented desks by the hour. I went up there with my laptop, stepped round a bucket of roses and found a desk by a tall window. I could hear the customers downstairs, but nobody needed anything from me. That was the difference. I spent the first hour cutting six pages of notes down to one and the second choosing photographs to go with it.¶When I finally pressed send, I was relieved, obviously, but I was also a bit surprised. I’d been telling myself I needed another day. What I’d actually needed was two hours without interruptions.¶I think there’s a case for providing shared desks, especially for people who don’t have a room to themselves. I’d be wary of building an expensive new centre straight away, though. A town could try opening a spare room in its library a couple of mornings a week and see who turns up. If it’s full of visitors while local residents can’t get a seat, I’d set aside some bookable hours for people who live there. That would give the council a better idea of the demand it’s trying to meet.",
+        "Đoạn đầu trả lời Part 1. Ba đoạn tiếp kể một lượt Part 2 với hạn nộp, nơi làm việc và nhận ra vấn đề là gián đoạn. Nhấn another day rồi two hours. Đoạn cuối chuyển sang Part 3 bằng chính sách thử trước khi đầu tư. Chấm riêng độ trôi chảy và mạch lạc, vốn từ, ngữ pháp, phát âm dựa trên bản thu thật. Mẫu rút gọn chưa thay được phỏng vấn đầy đủ.",
+        "Thay câu chuyện bằng trải nghiệm của mình và giữ Part 2 trong 1–2 phút",
+        "Part 3 mở từ cá nhân sang lợi ích công và điều kiện sử dụng",
+        "Lưu hai bản thu, một phút bản chép và ví dụ sửa ở từng tiêu chí"
+      ],
+      "links": {
+        "R": [
+          [
+            "sign a local tenancy agreement before applying",
+            "Cam kết thuê nhà có trước đơn xin trợ cấp",
+            "",
+            "Người xin hỗ trợ đã ký hợp đồng thuê nhà tại địa phương. Trình tự này khiến ta khó biết khoản tiền có thực sự thúc đẩy họ quyết định chuyển đến hay không."
+          ],
+          [
+            "just as a major employer across the county boundary began recruiting",
+            "Yếu tố làm hai nhóm khó so sánh",
+            "",
+            "Nhóm không nhận trợ cấp chuyển đến muộn hơn, đúng lúc bên kia địa giới có đợt tuyển dụng lớn. Cơ hội việc làm ấy có thể ảnh hưởng đến quyết định ở lại."
+          ],
+          [
+            "selecting future recipients by lottery whenever eligible applications outnumbered grants",
+            "Đề xuất chọn ngẫu nhiên khi thiếu suất",
+            "",
+            "Bốc thăm giữa những người đủ điều kiện giúp giảm khác biệt có sẵn giữa nhóm được hỗ trợ và nhóm còn lại khi so sánh kết quả về sau."
+          ]
+        ],
+        "L": [
+          [
+            "Four in five respondents said they would like to retain the option",
+            "Số đông muốn giữ quyền lựa chọn",
+            "",
+            "Bốn trong năm người trả lời muốn có thể làm ở nhà khi cần. Chỉ khoảng một phần ba muốn làm như vậy mỗi ngày."
+          ],
+          [
+            "by the time they came back on duty, the link had expired",
+            "Lý do ca đêm vắng mặt trong khảo sát",
+            "",
+            "Email đến đúng lúc họ tan ca và liên kết đã hết hạn khi họ quay lại làm việc, nên họ bỏ lỡ cơ hội trả lời."
+          ],
+          [
+            "With no replies at all from that team, though, there was nothing to weight",
+            "Vì sao phải mở lại khảo sát",
+            "",
+            "Điều chỉnh trọng số theo quy mô từng ca cần có câu trả lời để tính. Ca đêm không có lấy một phản hồi nên nhóm khảo sát phải thu thập thêm."
+          ]
+        ],
+        "W": [
+          [
+            "the benefits of this movement outweigh the drawbacks where towns have room to grow",
+            "Giới hạn phạm vi của luận điểm chính",
+            "",
+            "Mệnh đề bắt đầu bằng “where” gắn nhận định lợi nhiều hơn hại với những thị trấn còn khả năng mở rộng. Nơi khan hiếm nhà ở cần được cân nhắc riêng."
+          ],
+          [
+            "a longer commute precisely because other workers have been freed from theirs",
+            "Nêu nghịch lý về thời gian đi làm",
+            "",
+            "Người mới đến được làm từ xa, nhưng sức ép lên thị trường thuê nhà có thể đẩy nhân viên cửa hàng ra xa nơi làm việc."
+          ],
+          [
+            "giving priority to expanding the rental supply",
+            "Đề xuất cho thị trấn thiếu nhà",
+            "",
+            "Ở nơi nhu cầu chỉ tăng nhẹ cũng gây sức ép cho cư dân, tác giả ưu tiên tăng số nhà cho thuê trước khi khuyến khích thêm người chuyển đến."
+          ]
+        ],
+        "S": [
+          [
+            "I could hear the customers downstairs, but nobody needed anything from me",
+            "Phân biệt tiếng nền với sự gián đoạn",
+            "",
+            "Tiếng khách ở cửa hàng hoa vẫn vọng lên. Khác với lúc ở nhà, người kể có thể làm việc liên tục vì chẳng ai nhờ dời ghế hay mở cửa."
+          ],
+          [
+            "What I’d actually needed was two hours without interruptions",
+            "Khép câu chuyện bằng một nhận ra bất ngờ",
+            "",
+            "Người kể từng nghĩ phải có thêm cả ngày. Việc kịp rút gọn ghi chú và chọn ảnh trong hai giờ khiến người kể hiểu mình thực sự thiếu gì."
+          ],
+          [
+            "try opening a spare room in its library a couple of mornings a week",
+            "Thử nhu cầu trước khi đầu tư lớn",
+            "",
+            "Mở phòng trống ở thư viện vài buổi sáng giúp hội đồng quan sát ai đến dùng và liệu cư dân có tìm được chỗ trước khi bỏ tiền xây trung tâm mới."
+          ]
+        ]
+      }
+    }
+  ]
+}

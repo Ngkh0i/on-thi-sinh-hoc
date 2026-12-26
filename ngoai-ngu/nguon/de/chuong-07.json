@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "C1",
+    "title": "Viết lại và rà lập luận",
+    "action": "Viết lại công văn và lời kể cho hai nhóm độc giả. Kiểm tra xem việc đơn giản hóa có làm biến mất điều kiện nào.",
+    "goal": "Bản nháp, bản đã sửa và một bảng ghi thay đổi về logic, sắc thái và cấu trúc.",
+    "anchor": [
+      "DE1640",
+      "DE1652",
+      "DEX0008",
+      "DE0015"
+    ],
+    "start": 44,
+    "end": 51
+  },
+  "lessons": [
+    {
+      "n": 13,
+      "chapter": 7,
+      "id": "DE-13",
+      "title": "Từ công văn đến thông báo dễ làm theo",
+      "objective": "Viết lại văn bản nặng danh từ cho hai nhóm độc giả mà vẫn giữ người phụ trách, điều kiện và mức bắt buộc.",
+      "refs": [
+        "DE1126",
+        "DE1141",
+        "DEY0103"
+      ],
+      "teach": [
+        [
+          "Dựng lại động từ từ danh từ",
+          "Ở cụm nach Prüfung des Antrags durch das Bauamt, des Antrags là vật được xét và durch das Bauamt nêu bên xét. Viết thành nachdem das Bauamt den Antrag geprüft hat. Nhưng trong die Zustimmung des Eigentümers, Eigentümer lại là người đồng ý. Đừng gán mọi Genitiv cho cùng một vai. Thử đặt câu hỏi Wer tut was? trước khi đổi từng cụm."
+        ],
+        [
+          "Bị động và mức độ ràng buộc",
+          "Die Rampe muss gesperrt werden diễn tả bắt buộc khóa lối dốc. Die Rampe könnte gesperrt werden nêu một khả năng. Hồi tưởng cơ hội đã qua dùng Die Rampe hätte früher gesperrt werden können, với hätte và cụm ba động từ ở cuối. Phân biệt Die Rampe wird gesperrt nói hành động khóa với Die Rampe ist gesperrt nói trạng thái. Khi biên tập, khoanh cả muss, darf, kann lẫn từ phủ định đứng cạnh."
+        ],
+        [
+          "Lập bảng rà soát sau lần viết thứ nhất",
+          "Chia giấy thành ba cột Entwurf, Fassung và Grund. Ghi mỗi hàng một đổi khác như nach Freigabe thành sobald die Bauleitung den Weg freigibt vì bản mới gọi tên người quyết định. Trong thư nội bộ, giữ thuật ngữ cần để xử lý hồ sơ. Trên bảng cho khách, đưa đường đi thay thế lên trước, kiểm tra ngày có lệnh và ngày có thể mở lại có thực sự giống nhau không."
+        ]
+      ],
+      "vocab": [
+        [
+          "eine Sperrung veranlassen",
+          "chỉ đạo thực hiện việc phong tỏa",
+          "Die Bauleitung muss eine Sperrung veranlassen.",
+          "Veranlassen nêu bên ra chỉ thị, có thể khác người đặt rào."
+        ],
+        [
+          "nach erfolgter Prüfung",
+          "sau khi đã kiểm tra xong",
+          "Wir melden uns nach erfolgter Prüfung der Unterlagen.",
+          "Trong lời nhắn trực tiếp, sobald wir die Unterlagen geprüft haben thường dễ đọc hơn."
+        ],
+        [
+          "unter Vorbehalt",
+          "kèm bảo lưu, chưa chắc chắn",
+          "Der Termin gilt nur unter Vorbehalt.",
+          "Hãy nêu rõ điều kiện có thể làm thay đổi mốc vừa công bố."
+        ],
+        [
+          "den Zugang freigeben",
+          "cho phép sử dụng lại lối vào",
+          "Nur die Bauleitung darf den Zugang freigeben.",
+          "Freigeben tách thành gibt … frei, phân từ là freigegeben."
+        ],
+        [
+          "auf etwas angewiesen sein",
+          "phải dựa vào hoặc cần đến điều gì",
+          "Niemand sollte auf etwas angewiesen sein, das nur zeitweise funktioniert.",
+          "Auf đi với Akkusativ trong auf einen Aufzug angewiesen sein."
+        ],
+        [
+          "Abhilfe schaffen",
+          "khắc phục một trở ngại cụ thể",
+          "Ein zusätzlicher Wegweiser könnte hier Abhilfe schaffen.",
+          "Thường đi với bei einem Problem để nêu tình huống. Chọn biện pháp xử lý đúng nguyên nhân."
+        ]
+      ],
+      "reading": [
+        "Dự thảo thông báo tại trung tâm hội nghị",
+        "„Aufgrund der Durchführung von Arbeiten am Bodenbelag ist ab Montag eine Sperrung der westlichen Rampe erforderlich. Nach erfolgter Prüfung der Oberfläche durch die Bauleitung kann eine Wiederfreigabe in Aussicht genommen werden. Die Beendigung der Arbeiten ist für Mittwoch vorgesehen. Zur Gewährleistung des Zugangs für Personen mit eingeschränkter Mobilität wird auf die Benutzung des Aufzugs am Osteingang verwiesen.“¶Unter diesem Entwurf hat die Bauleitung handschriftlich ergänzt, der Aufzug sei nur während der regulären Öffnungszeiten von acht bis achtzehn Uhr ohne Begleitung erreichbar. Für Abendveranstaltungen müsse der Empfang den Seiteneingang öffnen und die Gäste zum Aufzug begleiten. Eine telefonische Anmeldung am Vortag erleichtere die Planung, sei jedoch keine Bedingung. Über die Freigabe der Rampe entscheide ausschließlich die Bauleitung nach der Prüfung. Ein Termin für diese Prüfung stehe noch aus. Für den Aushang liegt schon eine Kurzfassung mit der Überschrift „Ab Mittwoch wieder geöffnet“ und dem Satz „Sie müssen sich anmelden“ vor. Die Veranstalter wollen sie vor dem Wochenende drucken lassen."
+      ],
+      "listening": [
+        "Lời nhắn của trưởng lễ tân khi rà bản in",
+        "Im neuen Text steht, unsere Gäste müssten sich bis zum Vorabend anmelden. Das war als Bitte gedacht. Wer ohne Anmeldung zur Abendlesung kommt, soll am Seiteneingang klingeln. Wir holen die Person dort ab und begleiten sie zum Aufzug. Außerdem würde ich den Mittwoch aus der Überschrift nehmen. Der Handwerker rechnet zwar damit, dann fertig zu sein. Ob die Oberfläche sofort belastbar ist, kann aber erst die Bauleitung beurteilen. Einen Hinweis zur Klingel hätten wir übrigens schon auf dem ersten Entwurf anbringen können."
+      ],
+      "guide": [],
+      "order": [
+        "Der erste Entwurf nennt Mittwoch als voraussichtliches Ende der Arbeiten.",
+        "Im gekürzten Aushang ist daraus eine verbindliche Öffnung am Mittwoch geworden.",
+        "Diese Verschiebung von einer Prognose zu einer Zusage fiel der Empfangsleiterin auf.",
+        "Auf ihren Hinweis hin trennt die Redaktion nun das Ende der Arbeiten von der Freigabe der Rampe.",
+        "Daraus cần dự kiến về ngày hoàn công. Diese Verschiebung gọi tên việc đổi dự kiến thành cam kết trong bản rút gọn. Ihren Hinweis nhắc lại phát hiện của trưởng lễ tân, tạo lý do cho bước sửa."
+      ],
+      "questions": [
+        [
+          "R",
+          "Welche Information müsste auch nach einer Kürzung erhalten bleiben, damit Abendgäste den Aufzug erreichen?",
+          "Der Empfang öffnet abends den Seiteneingang und begleitet die Gäste.",
+          "Die Gäste können den Aufzug am Osteingang jederzeit allein erreichen.",
+          "Der Empfang begleitet nur Gäste, die sich am Vortag angemeldet haben.",
+          "Phần bổ sung giao cho lễ tân mở cửa bên và đi cùng khách buổi tối. Đây là đường tiếp cận thực tế sau giờ thường.",
+          "Ohne Begleitung chỉ áp dụng từ tám tới mười tám giờ, không phải bất kỳ lúc nào.",
+          "Gọi ngày hôm trước giúp thu xếp công việc, nhưng người không gọi trước cũng có thể được lễ tân dẫn đi."
+        ],
+        [
+          "R",
+          "Welche Aussage zum Mittwoch ist durch den Entwurf gedeckt?",
+          "Für Mittwoch ist das Ende der Arbeiten vorgesehen.",
+          "Die Bauleitung hat für Mittwoch eine Prüfung angesetzt.",
+          "Spätestens am Mittwoch wird die Sperrung aufgehoben.",
+          "Vorgesehen gắn thứ Tư với Beendigung der Arbeiten và đánh dấu đây là kế hoạch.",
+          "Ein Termin für diese Prüfung stehe noch aus xác nhận chưa ấn định lịch kiểm tra.",
+          "Chỉ sau kiểm tra mới có thể mở lại. Hoàn công vào thứ Tư không ấn định hạn mở cửa."
+        ],
+        [
+          "L",
+          "Was beanstandet die Empfangsleiterin an der Anmeldung im neuen Text?",
+          "Aus einer Bitte ist eine Pflicht geworden.",
+          "Eine bestehende Frist wurde um einen Tag verkürzt.",
+          "Eine telefonische Anmeldung wurde vollständig gestrichen.",
+          "Müssten sich … anmelden biến đề nghị hỗ trợ thành nghĩa vụ, điều người nói sửa bằng Das war als Bitte gedacht.",
+          "Lời nhắn không so hai hạn bắt buộc. Chính tính bắt buộc mới là điểm sai.",
+          "Bản in vẫn đề cập đăng ký, thậm chí gán mức ràng buộc quá cao."
+        ],
+        [
+          "L",
+          "Einen Hinweis … hätten wir … anbringen können hàm ý gì ở đây?",
+          "Đã có thể ghi chỉ dẫn chuông từ bản đầu nhưng bỏ lỡ.",
+          "Người nói yêu cầu lắp thêm chiếc chuông trước thứ Tư.",
+          "Bản cũ đã ghi rõ cách bấm chuông và không cần đổi.",
+          "Hätten cùng anbringen können nhìn lại một cơ hội trước đó mà nhóm chưa tận dụng.",
+          "Tân ngữ là einen Hinweis, tức chỉ dẫn về chuông, không phải vật cần lắp.",
+          "Dạng giả định quá khứ thể hiện khả năng bị bỏ qua chứ không xác nhận đã hoàn thành."
+        ],
+        [
+          "V",
+          "Dùng cụm nào để nhân viên hiểu lịch hoàn công hiện chưa chắc chắn?",
+          "Der Termin gilt unter Vorbehalt.",
+          "Der Termin steht endgültig fest.",
+          "Der Termin ist ersatzlos gestrichen.",
+          "Unter Vorbehalt cho phép còn thay đổi tùy điều kiện, vẫn duy trì mốc dự kiến.",
+          "Endgültig fest xóa mọi bảo lưu của lịch dự kiến.",
+          "Ersatzlos gestrichen hủy hẳn mốc mà chưa đặt mốc khác."
+        ],
+        [
+          "G",
+          "Đổi cụm nach Prüfung der Oberfläche durch die Bauleitung thành vế chủ động, giữ hành động đã hoàn tất trước khi quyết định.",
+          "nachdem die Bauleitung die Oberfläche geprüft hat",
+          "bevor die Bauleitung die Oberfläche prüfen lässt",
+          "nachdem sich die Bauleitung über die Prüfung informiert hat",
+          "Nachdem và geprüft hat đặt việc kiểm tra trước bước quyết định, đúng vai Bauleitung thực hiện.",
+          "Bevor đảo quan hệ thời gian và prüfen lässt còn chuyển việc kiểm tra sang người khác.",
+          "Sich informieren chỉ việc nắm thông tin về một cuộc kiểm tra. Bên phụ trách phải trực tiếp kiểm tra bề mặt theo cụm gốc."
+        ],
+        [
+          "W",
+          "Dòng nào trên bảng hướng dẫn khách tối chưa đăng ký thực hiện đúng bước đầu?",
+          "Abends klingeln Sie bitte am Seiteneingang.",
+          "Abends melden Sie sich zunächst telefonisch für morgen an.",
+          "Gehen Sie bitte direkt zum Aufzug am Osteingang und warten Sie dort.",
+          "Klingeln và Seiteneingang là đúng hành động và địa điểm trong lời trưởng lễ tân.",
+          "Khách cần vào xem tối nay, chưa đăng ký vẫn được hỗ trợ ngay.",
+          "Lối tự đi thẳng đến thang máy chỉ dùng trong giờ thường. Khách tối cần được đón từ cửa bên."
+        ],
+        [
+          "W",
+          "Dòng rà sửa nào phân biệt đúng quyền quyết định với công việc thi công?",
+          "„Firma öffnet“ wird „Bauleitung gibt frei“. So stimmt die Zuständigkeit.",
+          "„Kann öffnen“ wird „muss öffnen“. So bleibt die Verbindlichkeit gleich.",
+          "„Ab Montag“ wird „nur am Montag“. So bleibt die Dauer unverändert.",
+          "Đổi bên thực hiện từ công ty thi công sang ban có thẩm quyền sửa đúng thông tin trách nhiệm.",
+          "Muss biến khả năng thành nghĩa vụ, làm thay đổi mức ràng buộc.",
+          "Ab đặt điểm khởi đầu, còn nur am giới hạn vào một ngày."
+        ],
+        [
+          "S",
+          "Một khách hỏi trước quầy Tôi chưa gọi hôm qua, bây giờ vào bằng cách nào? Nên trả lời thế nào?",
+          "Das ist kein Problem. Bitte klingeln Sie am Seiteneingang, wir holen Sie dort ab.",
+          "Rufen Sie bitte morgen früh an, heute ist es für eine Anmeldung zu spät.",
+          "Klingeln Sie bei der Bauleitung, sie muss den Aufzug für Sie freigeben.",
+          "Câu đầu gỡ lo về thủ tục, sau đó nói rõ cách báo và ai ra đón.",
+          "Lời này áp đặt điều kiện đặt trước đã được trưởng lễ tân bác bỏ.",
+          "Đơn vị thi công không phụ trách đón khách hay mở thang máy."
+        ],
+        [
+          "S",
+          "Trưởng nhóm hỏi tại sao bỏ thứ Tư khỏi tiêu đề. Cách giải trình nào giữ nguyên giá trị của dự báo?",
+          "Der Mittwoch betrifft die Arbeiten. Die Freigabe setzt eine eigene Prüfung voraus.",
+          "Weil die Arbeiten am Mittwoch auf keinen Fall beendet werden können.",
+          "Weil der Empfang selbst entscheidet, wann die Oberfläche trocken ist.",
+          "Câu trả lời vẫn thừa nhận kế hoạch hoàn công và nêu bước kiểm tra tách biệt.",
+          "Auf keinen Fall phủ nhận một dự báo vẫn có thể đúng.",
+          "Lễ tân không phải bên đánh giá bề mặt hoặc quyết định cho dùng lối dốc."
+        ]
+      ],
+      "write": [
+        "Viết 155–190 từ gồm bảng thông báo đã sửa cho khách và ghi chú nội bộ cho biên tập viên. Trong ghi chú đối chiếu ba cụm cũ với cách sửa về tác nhân, mức bắt buộc và thời gian.",
+        "Westliche Rampe ab Montag gesperrt¶Bitte nutzen Sie den Aufzug am Osteingang. Zwischen acht und achtzehn Uhr erreichen Sie ihn ohne Begleitung. Kommen Sie zu einer Abendveranstaltung, klingeln Sie bitte am Seiteneingang. Wir holen Sie dort ab und begleiten Sie zum Aufzug. Ein Anruf am Vortag hilft uns bei der Planung. Sie sind auch ohne Anmeldung willkommen.¶Die Arbeiten an der Rampe enden voraussichtlich am Mittwoch. Wann Sie die Rampe wieder nutzen können, teilen wir Ihnen mit, sobald die Bauleitung die Oberfläche geprüft und den Weg freigegeben hat.¶Anmerkungen für die Redaktion¶Aus „kann eine Wiederfreigabe in Aussicht genommen werden“ geht nicht hervor, wer entscheidet. In der neuen Fassung gibt die Bauleitung den Weg frei. Aus „Sie müssen sich anmelden“ wurde „Ein Anruf am Vortag hilft uns“. So bleibt der spontane Besuch ausdrücklich möglich. Schließlich habe ich „ab Mittwoch wieder geöffnet“ aus der Überschrift entfernt. Der Mittwoch steht jetzt nur noch beim voraussichtlichen Ende der Bauarbeiten. Ein Termin für die Prüfung liegt uns bisher nicht vor.",
+        "Thông báo dùng mệnh lệnh lịch sự, tách rõ giờ thường với buổi tối. Phần ghi chú đối chiếu ba loại lỗi, chuyển danh từ trừu tượng sang người làm cụ thể, sửa nghĩa vụ thành lời nhờ và trả dự kiến về đúng sự kiện. Chép ba cặp đó thành ba hàng để tự kiểm bản nháp.",
+        "Có lối đi và thao tác cho hai khung giờ",
+        "Ghi chú chỉ ra ba đổi khác cũ và mới",
+        "Không bảo đảm ngày mở lại hoặc đặt điều kiện gọi trước"
+      ],
+      "speak": [
+        "Trong khoảng 90–120 giây, báo cáo cho ban tổ chức về hai lỗi dễ gây hậu quả ở bản rút gọn. Nói một câu mẫu trực tiếp với khách và đề nghị cách duyệt bản cuối.",
+        "Wenn wir den Aushang heute drucken lassen, sollten wir vorher zwei Formulierungen ändern. Stellen Sie sich vor, eine Besucherin liest auf dem Weg zur Abendveranstaltung, sie müsse sich am Vortag angemeldet haben. Wahrscheinlich fährt sie wieder nach Hause, obwohl der Empfang sie ohne Weiteres zum Aufzug begleiten könnte. Ich würde sie direkt ansprechen. „Auch ohne Anmeldung können Sie heute teilnehmen. Klingeln Sie bitte am Seiteneingang. Wir holen Sie dort ab.“¶Der zweite Punkt betrifft die Überschrift. Wer dort Mittwoch als Öffnungstermin liest, plant seinen Besuch vielleicht über die westliche Rampe. Der Handwerker hat uns aber nur gesagt, wann er voraussichtlich fertig wird. Die Freigabe setzt eine Prüfung voraus, für die noch gar kein Termin feststeht.¶Mein Vorschlag wäre folgender. Der Empfang geht den Weg eines unangemeldeten Abendgastes noch einmal durch und prüft dabei die Beschilderung. Die Bauleitung liest die beiden Sätze zur Rampe gegen. Sobald beide Rückmeldungen vorliegen, kann die Redaktion die endgültige Fassung in den Druck geben. Wer übernimmt die Abstimmung mit der Bauleitung?",
+        "Stellen Sie sich vor chuyển lỗi ngôn ngữ thành hậu quả có thể hình dung. Khi chuyển sang lời dành cho khách, đổi nhịp và dùng Sie. Phân công duyệt theo phạm vi của mỗi bên giúp câu hỏi kết thúc dẫn tới hành động.",
+        "Nêu hậu quả của hai lỗi khác nhau",
+        "Có câu trực tiếp để khách làm theo",
+        "Phân vai duyệt và hỏi người điều phối"
+      ],
+      "links": {
+        "R": [
+          [
+            "ab Montag eine Sperrung der westlichen Rampe erforderlich",
+            "Điểm bắt đầu lệnh đóng lối dốc",
+            "",
+            "Ab Montag xác định bắt đầu từ thứ Hai. Erforderlich nói việc phong tỏa là cần thiết, chưa nêu lúc kết thúc."
+          ],
+          [
+            "Eine telefonische Anmeldung am Vortag erleichtere die Planung",
+            "Lợi ích của cuộc gọi tự nguyện",
+            "",
+            "Erleichtere chỉ tác dụng giúp lễ tân chuẩn bị trước. Câu còn nói rõ gọi điện không phải điều kiện vào cửa."
+          ],
+          [
+            "Über die Freigabe der Rampe entscheide ausschließlich die Bauleitung",
+            "Thẩm quyền cho mở trở lại",
+            "",
+            "Ausschließlich giới hạn quyền quyết định ở ban phụ trách công trình, tách họ khỏi bên thi công và lễ tân."
+          ]
+        ],
+        "L": [
+          [
+            "Das war als Bitte gedacht.",
+            "Sửa mức ràng buộc của lời dặn",
+            "",
+            "Das trỏ lại việc gọi trước. Bitte hạ mức từ nghĩa vụ do bản in dùng müssten thành lời nhờ."
+          ],
+          [
+            "Wir holen die Person dort ab und begleiten sie zum Aufzug.",
+            "Trách nhiệm lễ tân khi khách bấm chuông",
+            "",
+            "Dort quy về cửa bên vừa nhắc. Holen … ab và begleiten xác định hai hành động người trực phải làm."
+          ],
+          [
+            "Einen Hinweis zur Klingel hätten wir übrigens schon auf dem ersten Entwurf anbringen können.",
+            "Cơ hội bị bỏ lỡ ở bản nháp đầu",
+            "",
+            "Hätten … anbringen können nhìn lại việc lẽ ra có thể thêm chỉ dẫn chuông sớm hơn."
+          ]
+        ],
+        "W": [
+          [
+            "Sie sind auch ohne Anmeldung willkommen.",
+            "Gỡ trở ngại cho khách đến đột xuất",
+            "",
+            "Auch ohne xác nhận quyền vào cửa ngay cả khi khách chưa gọi, loại cách hiểu phải báo trước."
+          ],
+          [
+            "sobald die Bauleitung die Oberfläche geprüft und den Weg freigegeben hat",
+            "Điều kiện để thông báo sử dụng lại",
+            "",
+            "Hai phân từ geprüft và freigegeben cho thấy cả kiểm tra và cho phép đều phải xong mới tới bước thông báo."
+          ],
+          [
+            "Der Mittwoch steht jetzt nur noch beim voraussichtlichen Ende der Bauarbeiten.",
+            "Giải thích vì sao sửa tiêu đề",
+            "",
+            "Nur noch đặt thứ Tư cạnh dự kiến hoàn công, tránh để ngày ấy bị đọc thành cam kết mở lối."
+          ]
+        ],
+        "S": [
+          [
+            "Wahrscheinlich fährt sie wieder nach Hause",
+            "Hậu quả có thể có của bản in sai",
+            "",
+            "Wahrscheinlich nêu tình huống giả định khách quay về vì tưởng lỡ hạn, cho thấy tác động của chữ müsse."
+          ],
+          [
+            "Die Bauleitung liest die beiden Sätze zur Rampe gegen.",
+            "Giao người đúng chuyên môn duyệt nội dung",
+            "",
+            "Gegenlesen là đọc kiểm lại. Ban phụ trách công trình chỉ rà phần đường dốc, lễ tân kiểm lối vào cho khách."
+          ],
+          [
+            "Sobald beide Rückmeldungen vorliegen",
+            "Mốc cho phép đưa đi in",
+            "",
+            "Beide yêu cầu đủ hai phản hồi. Sobald liên kết việc nhận đủ với quyết định đưa bản cuối đi in."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "chapter": 7,
+      "id": "DE-14",
+      "title": "Ký ức về chuyến phà cuối",
+      "objective": "So sánh hồi ức với hồ sơ hành chính, sửa một kết luận quá rộng và bảo toàn giọng người kể khi biên tập.",
+      "refs": [
+        "DE1139",
+        "DEX0110",
+        "DEY0900"
+      ],
+      "teach": [
+        [
+          "Định nghĩa chung một sự kiện trước khi kết luận",
+          "Mit dem Ende der Fähre có thể chỉ ngày ngừng bán vé thường lệ, chuyến cuối chở người hoặc lần tháo cầu tàu. Gạch chân thuộc tính giới hạn như fahrplanmäßig và öffentlich. Khi một hồ sơ ghi den Betrieb einstellen, hỏi cụ thể loại hoạt động nào thuộc phạm vi hồ sơ. Trước khi tuyên bố hai nguồn mâu thuẫn, thử viết một dòng thời gian có chỗ cho cả hai."
+        ],
+        [
+          "Lùi giọng người biên tập khi dẫn ký ức",
+          "Die Zeugin erinnert sich, sie sei damals noch zur Schule gegangen dùng Konjunktiv I Perfekt cho trải nghiệm xưa. Với động từ có tân ngữ, viết sie habe den Fährmann gekannt. Trong Der Autor meint, sie müsse sich geirrt haben, chính tác giả cho rằng bà hẳn đã nhớ nhầm. Nếu đó là ý của bạn, nêu căn cứ rồi dùng có mức độ như Möglicherweise bezieht sie sich auf … Tránh đặt suy luận trong ngoặc kép như lời nguyên văn."
+        ],
+        [
+          "Sửa ba tầng ở bản nháp",
+          "Với bản nháp Die Akte widerlegt die Zeugin, sửa ở tầng logic bằng cách nêu hồ sơ bao quát sự kiện nào. Sửa sắc thái bằng cách tách lời người kể khỏi lời biên tập. Sửa cấu trúc bằng cách chuyển một mệnh đề dài thành hai câu có chủ thể riêng. Đọc thử chỉ tiêu đề với câu kết. Nếu tiêu đề khẳng định điều mà kết bài còn để ngỏ, phải sửa tiêu đề."
+        ]
+      ],
+      "vocab": [
+        [
+          "den Linienverkehr einstellen",
+          "ngừng dịch vụ chạy theo tuyến và lịch cố định",
+          "Zum Monatsende musste die Reederei den Linienverkehr einstellen.",
+          "Cụm hẹp hơn den Betrieb einstellen vì vẫn có thể còn các chuyến đặc biệt."
+        ],
+        [
+          "aus einer Akte hervorgehen",
+          "được thể hiện trong một hồ sơ",
+          "Was kann aus einer Akte hervorgehen, die nur Einnahmen erfasst?",
+          "Có thể đảo thành Aus der Akte geht hervor, dass … để nêu nội dung."
+        ],
+        [
+          "sich auf etwas beziehen",
+          "đề cập hoặc quy chiếu tới một việc",
+          "Der Ausdruck könnte sich auf etwas beziehen, das nur im Dorf bekannt war.",
+          "Dùng auf kèm Akkusativ, như auf die letzte reguläre Fahrt."
+        ],
+        [
+          "in Einklang bringen",
+          "làm cho các chi tiết có thể giải thích nhất quán",
+          "Wie lässt sich der Brief mit dem Fahrplan in Einklang bringen?",
+          "Một nguồn là tân ngữ, nguồn đem so đi sau mit và Dativ."
+        ],
+        [
+          "eine Lücke schließen",
+          "bổ sung phần thông tin còn thiếu",
+          "Ein datiertes Foto könnte eine Lücke schließen.",
+          "Không nhất thiết mọi điểm chưa rõ đều cùng được giải đáp."
+        ],
+        [
+          "offenlassen",
+          "để ngỏ một câu hỏi",
+          "Der Begleittext darf diese Frage offenlassen.",
+          "Viết hai phần trong Der Bericht lässt offen, ob … Phân từ là offengelassen."
+        ]
+      ],
+      "reading": [
+        "Tư liệu cho phòng trưng bày lịch sử bến sông",
+        "Im Entwurf für die Ausstellung heißt es, die letzte Fähre habe den Ort am dreißigsten September 1968 verlassen. Danach sei niemand mehr übergesetzt worden. Als Beleg dient ein Beschluss der Gemeinde, „den fahrplanmäßigen Personenverkehr mit Ablauf des Monats September einzustellen“. Im Kassenbuch endet der Verkauf von Einzelfahrscheinen am selben Tag.¶Die ehemalige Schülerin Ruth Berger erinnert sich dagegen an eine Überfahrt kurz nach den Herbstferien. „Die neue Brücke war schon offen. Der Lehrer stand mit uns am Ufer, und der Fährmann holte die ganze Klasse noch einmal ab.“ Bezahlt hätten die Kinder nichts. Ob es eine Abschiedsfahrt gewesen sei, wisse sie nicht.¶Zwischen den Seiten eines alten Klassenbuchs liegt außerdem ein undatiertes Foto. Es zeigt Schulkinder auf einem Boot vor der fertigen Brücke. Auf der Rückseite steht in fremder Handschrift „Unsere letzte Fahrt“. Wer die Notiz verfasst hat und auf welches Schuljahr sie sich bezieht, ist bislang ungeklärt."
+      ],
+      "listening": [
+        "Ghi âm của người phụ trách kho lưu trữ",
+        "Gestern ist uns noch ein Schreiben des Fährmanns begegnet. Er bittet die Gemeinde darin, ihm das Boot für einen Schulausflug im Oktober zu überlassen. Der Bürgermeister hat an den Rand geschrieben, er habe keine Einwände, sofern die Schule die Kosten für den Treibstoff übernehme. Ob die Schule darauf eingegangen ist, geht aus der Mappe nicht hervor. Ein Kollege sucht jetzt nach den damaligen Ausgabenbelegen. Selbst wenn wir eine Rechnung finden, müssten wir noch klären, ob sie sich auf genau diesen Ausflug bezieht. Auf dem Brief fehlt nämlich der Name der Klasse."
+      ],
+      "guide": [],
+      "order": [
+        "Der Ausstellungstext setzt die letzte Überfahrt mit dem Ende des Fahrplans gleich.",
+        "Gegen diese Gleichsetzung spricht der Hinweis auf einen möglichen Schulausflug im Oktober.",
+        "Dessen tatsächliche Durchführung ist jedoch bislang nicht belegt.",
+        "Die neue Fassung sollte daher zwischen dem gesicherten Ende des Linienverkehrs und einer möglichen Sonderfahrt unterscheiden.",
+        "Diese Gleichsetzung nhắc lại phép đồng nhất ở bản nháp. Dessen chỉ chuyến đi tháng Mười. Jedoch hạ mức chắc chắn của phản chứng. Daher kết luận cần tách sự kiện đã biết khỏi khả năng còn mở."
+      ],
+      "questions": [
+        [
+          "R",
+          "Welche Aussage stützen Gemeindebeschluss und Kassenbuch gemeinsam am ehesten?",
+          "Ende September endete der reguläre Fahrgastbetrieb.",
+          "Im Oktober durfte das Boot nicht mehr benutzt werden.",
+          "Die Gemeinde beendete den Verkehr unmittelbar nach Eröffnung der Brücke.",
+          "Beschluss giới hạn ở fahrplanmäßiger Personenverkehr. Việc kết thúc bán vé lẻ cùng ngày củng cố phạm vi hoạt động thường lệ.",
+          "Không có lệnh cấm mọi hình thức sử dụng thuyền sau tháng Chín.",
+          "Ruth nhắc cầu đã mở vào lúc lớp đi phà. Hai hồ sơ không cho biết khoảng cách thời gian giữa lễ mở cầu và dừng tuyến."
+        ],
+        [
+          "R",
+          "Weshalb datiert die Aufschrift „Unsere letzte Fahrt“ die von Ruth geschilderte Fahrt nicht eindeutig?",
+          "Urheberschaft und Schuljahr der Notiz sind unbekannt.",
+          "Auf dem Foto ist die Brücke noch im Bau.",
+          "Ruth hat die Aufschrift später ausdrücklich zurückgenommen.",
+          "Câu cuối để ngỏ ai ghi và nhắc năm học nào. Unsere cũng chỉ phạm vi một nhóm chưa xác định.",
+          "Ảnh cho thấy fertige Brücke, tức cây cầu đã hoàn thành.",
+          "Hồi ức không nhận mình là người ghi và không hề rút lời chú thích."
+        ],
+        [
+          "L",
+          "Was belegt der Randvermerk des Bürgermeisters?",
+          "Er knüpft sein Einverständnis an die Übernahme der Treibstoffkosten.",
+          "Er bestätigt den Eingang einer Zahlung für die Fahrt der Klasse.",
+          "Er untersagt die Benutzung des Bootes nach den Herbstferien.",
+          "Keine Einwände đi kèm sofern die Schule … übernehme, thể hiện đồng thuận có điều kiện.",
+          "Đoạn sau còn chưa biết nhà trường có nhận điều kiện hay trả tiền hay không.",
+          "Ông không phản đối nếu trường trang trải phí nhiên liệu, khác lệnh cấm."
+        ],
+        [
+          "L",
+          "Warum wäre auch ein gefundener Ausgabenbeleg weiter zu prüfen?",
+          "Dem Brief fehlt eine eindeutige Zuordnung zur Klasse.",
+          "Der Brief nennt einen anderen Monat als der geplante Ausflug.",
+          "Der Bürgermeister setzte für die Fahrt einen festen Fahrpreis voraus.",
+          "Tên lớp thiếu trong thư, nên vẫn cần đối chiếu hóa đơn với đúng chuyến đi đang nghiên cứu.",
+          "Der Brief nêu chính chuyến dã ngoại tháng Mười. Vấn đề là chưa gắn với lớp nào, không phải hai tháng lệch nhau.",
+          "Điều kiện liên quan việc trường chi trả tiền nhiên liệu. Không có mức giá vé ấn định cho chuyến đi."
+        ],
+        [
+          "V",
+          "Wählen Sie die Formulierung, die eine Vereinbarkeit als offene Frage behandelt.",
+          "Lassen sich die beiden Angaben in Einklang bringen?",
+          "Wann hat Ruth ihre Angaben endgültig widerrufen?",
+          "Wodurch ist die Erinnerung bereits widerlegt?",
+          "In Einklang bringen hỏi hai thông tin có thể cùng đúng trong cách hiểu nào đó không.",
+          "Wann … widerrufen mặc định Ruth đã rút lời, chưa có căn cứ.",
+          "Bereits widerlegt coi hồi ức đã bị bác bỏ trước khi đối chiếu."
+        ],
+        [
+          "G",
+          "Ruth nói Wir haben nichts bezahlt. Đổi sang lời gián tiếp có dấu hiệu hình thái rõ và dùng die Kinder làm chủ ngữ.",
+          "Ruth erinnert sich, die Kinder hätten nichts bezahlt.",
+          "Ruth erinnert sich, die Kinder seien nichts bezahlt.",
+          "Ruth erinnert sich, die Kinder habe nichts bezahlt.",
+          "Haben số nhiều trùng dạng trần thuật nên có thể dùng hätten. Bezahlt giữ nghĩa các em không trả tiền.",
+          "Seien đi với bezahlt dễ thành bị động trạng thái và không diễn đạt hành động trẻ trả tiền ở đây.",
+          "Habe là ngôi ba số ít, không hợp chủ ngữ die Kinder."
+        ],
+        [
+          "W",
+          "Tiêu đề nào giữ đúng mức chắc chắn của cả hai nguồn?",
+          "Ende des Fahrplans, offene Fragen zur letzten Überfahrt",
+          "Schulausflug im Oktober trotz ausdrücklichen Verbots",
+          "Letzte Fahrt der Klasse durch Rechnung zweifelsfrei datiert",
+          "Nửa đầu tóm điều đã biết, nửa sau đặt đúng phần chưa xác định về chuyến cuối cùng.",
+          "Không có lệnh cấm tuyệt đối, chuyến đi tháng Mười cũng chưa được chứng minh.",
+          "Đồng nghiệp còn tìm chứng từ. Dù thấy vẫn phải kiểm tra liên hệ với lớp."
+        ],
+        [
+          "W",
+          "Chọn cách đưa lời Ruth vào chú thích mà không gán thêm ý.",
+          "Ruth zufolge holte der Fährmann die Klasse noch einmal ab.",
+          "Ruth nannte die Fahrt ausdrücklich eine offizielle Abschiedsfeier.",
+          "„Wir fuhren am dritten Oktober“, erklärte Ruth später.",
+          "Zufolge đánh dấu nguồn và giữ chi tiết ông lái phà tới đón cả lớp trong lời kể.",
+          "Ruth nói không biết đó có phải chuyến chia tay, không thể gán lời xác quyết ấy.",
+          "Ngày mùng ba chưa có trong ký ức được ghi. Dùng ngoặc kép còn làm người đọc tưởng đây là nguyên văn."
+        ],
+        [
+          "S",
+          "Một đồng nghiệp bảo không bán vé thì không có chuyến. Câu hỏi nào kiểm tra tiền đề của suy luận?",
+          "Erfasst das Kassenbuch auch unentgeltliche Fahrten?",
+          "Wie teuer war damals ein Fahrschein für Erwachsene?",
+          "An welchem Tag im September wurde der letzte Einzelfahrschein verkauft?",
+          "Nếu sổ chỉ ghi giao dịch có tiền, việc không có dòng bán vé chưa loại được chuyến miễn phí.",
+          "Giá vé người lớn không quyết định sổ có ghi các chuyến miễn phí hay không.",
+          "Ngay cả khi xác định được ngày bán vé cuối cùng, câu hỏi liệu mọi chuyến đều có bán vé vẫn chưa được kiểm tra."
+        ],
+        [
+          "S",
+          "Bạn muốn đề nghị một bước xác minh tiếp theo có thể nối đúng lớp với chuyến đi. Chọn lời nào?",
+          "Könnten wir das Klassenbuch nach einem datierten Ausflugsvermerk durchsuchen?",
+          "Könnten wir den Monat der Brückeneröffnung in der Gemeindechronik prüfen?",
+          "Wollen wir uns zunächst die alten Fahrpläne für den September zeigen lassen?",
+          "Ghi chú chuyến đi có ngày trong sổ của lớp có thể nối trường, nhóm và thời điểm.",
+          "Ngày khánh thành có thể giới hạn khoảng thời gian chụp ảnh, nhưng chưa nối được chuyến đi với một lớp cụ thể.",
+          "Lịch tháng Chín cho biết giờ chạy thường lệ, ít khả năng xác định lớp của chuyến đặc biệt vào tháng Mười."
+        ]
+      ],
+      "write": [
+        "Soạn 155–195 từ gồm chú thích triển lãm đã sửa và ghi chú biên tập. Dùng hồ sơ, lời Ruth và phát hiện trong bài nghe. Chỉ ra hai thay đổi so với bản nháp và một tư liệu còn cần tìm.",
+        "Als der Fahrplan endete¶Ende September 1968 stellte die Gemeinde den fahrplanmäßigen Personenverkehr ein. Am letzten Tag des Monats wurden laut Kassenbuch die letzten Einzelfahrscheine verkauft. Ob damals auch zum letzten Mal Menschen mit dem Boot über den Fluss fuhren, ist eine andere Frage.¶Ruth Berger erinnert sich an eine kostenlose Überfahrt mit ihrer Klasse nach den Herbstferien. Dazu passt ein Brief, in dem der Fährmann um das Boot für einen Schulausflug im Oktober bittet. Der Bürgermeister hatte keine Einwände, sofern die Schule den Treibstoff bezahlte. Ob der Ausflug stattfand und ob Ruths Klasse gemeint war, wissen wir bislang nicht.¶Für die Redaktion¶Im ersten Satz habe ich „letzte Fähre“ durch „fahrplanmäßigen Personenverkehr“ ersetzt. Nur dafür nennt der Beschluss einen Endtermin. Die Behauptung, nach September sei niemand mehr übergesetzt worden, ist einer offenen Frage gewichen. So bleibt Ruths Erinnerung als eigene Quelle erkennbar. Ein datierter Eintrag im Klassenbuch könnte helfen, den Brief einer bestimmten Klasse zuzuordnen. Das Foto allein erlaubt diese Zuordnung nicht.",
+        "Dùng eine andere Frage để mở giới hạn của khái niệm chuyến cuối. Dazu passt nêu tính tương thích mà không khẳng định trùng khớp. Ghi chú chỉ ra chính xác một thay đổi từ vựng, một thay đổi về mức chắc chắn và cách xác minh.",
+        "Có ba nguồn với vai trò khác nhau",
+        "Chỉ rõ hai chỗ sửa và lý do",
+        "Đề nghị tư liệu có thể nối thời gian với lớp"
+      ],
+      "speak": [
+        "Trong 100–125 giây, bảo vệ trước giám tuyển việc giữ hồi ức chưa xác minh. Trình bày phản đối mạnh nhất, trả lời bằng giới hạn của từng nguồn và đề nghị một câu hỏi phỏng vấn tiếp theo.",
+        "Ich verstehe den Einwand, eine Ausstellung müsse den Besuchern eine verlässliche Auskunft geben. Wenn wir die Erinnerung an die Klassenfahrt direkt neben den Gemeindebeschluss stellen, könnte tatsächlich der Eindruck entstehen, beide Quellen belegten dasselbe Ereignis mit gleicher Sicherheit. Genau deshalb würde ich die Erinnerung behalten und den Unterschied sichtbar machen.¶Der Beschluss regelt den Verkehr nach Fahrplan. Das Kassenbuch ergänzt ihn um den letzten Verkauf von Einzelfahrscheinen. Ruth spricht dagegen von einer Fahrt, für die die Kinder nach ihrer Erinnerung nichts bezahlten. Eine solche Fahrt müsste im Kassenbuch für den Fahrscheinverkauf gar nicht auftauchen.¶Nun haben wir den Brief des Fährmanns. Er macht eine Sonderfahrt im Oktober vorstellbar, aber aus einer Bitte und einem Einverständnis unter Vorbehalt wird noch keine tatsächlich durchgeführte Fahrt. Nicht einmal die Klasse wird genannt.¶Ich würde Ruth deshalb gern eine offene Frage stellen. „Woran erinnern Sie sich noch, wenn Sie an den Unterricht unmittelbar vor oder nach der Überfahrt denken?“ Vielleicht nennt sie einen Lehrer oder einen Anlass, den wir im Klassenbuch wiederfinden. Die Frage nach einer Abschiedsfeier würde ich zunächst vermeiden, weil wir damit schon eine bestimmte Deutung vorgeben würden.",
+        "Mở đầu bằng cách công nhận nguy cơ trưng hai nguồn như có giá trị chứng minh ngang nhau. Chuyển lần lượt từ hồ sơ đến ký ức và thư. Câu hỏi hướng vào chi tiết có thể truy lại, tránh gợi sẵn câu trả lời về chuyến chia tay.",
+        "Trình bày trung thực phản đối của giám tuyển",
+        "Nêu giới hạn riêng của hồ sơ, ký ức và lá thư",
+        "Đặt câu hỏi mở có khả năng dẫn tới chứng cứ mới"
+      ],
+      "links": {
+        "R": [
+          [
+            "den fahrplanmäßigen Personenverkehr mit Ablauf des Monats September einzustellen",
+            "Phạm vi chính xác của quyết định hành chính",
+            "",
+            "Fahrplanmäßig giới hạn dịch vụ theo lịch thường lệ. Cụm này còn để ngỏ khả năng có chuyến đặc biệt sau tháng Chín."
+          ],
+          [
+            "Bezahlt hätten die Kinder nichts.",
+            "Chi tiết khiến hồ sơ bán vé có thể bỏ lọt chuyến",
+            "",
+            "Lời kể các em không trả tiền giúp giải thích vì sao có thể có chuyến đi không xuất hiện trong sổ vé lẻ."
+          ],
+          [
+            "auf welches Schuljahr sie sich bezieht",
+            "Điểm chưa biết của dòng chữ sau ảnh",
+            "",
+            "Sie chỉ die Notiz. Dòng ghi chuyến cuối không nói rõ năm học, nên chưa xác định được thời điểm chỉ qua ảnh."
+          ]
+        ],
+        "L": [
+          [
+            "ihm das Boot für einen Schulausflug im Oktober zu überlassen",
+            "Nội dung lời đề nghị của người lái phà",
+            "",
+            "Ihm chỉ người viết thư. Câu nêu yêu cầu được dùng thuyền vào tháng Mười, chưa xác nhận chuyến đi thực sự diễn ra."
+          ],
+          [
+            "sofern die Schule die Kosten für den Treibstoff übernehme",
+            "Điều kiện gắn với sự đồng thuận của thị trưởng",
+            "",
+            "Sofern đặt khoản nhiên liệu vào trách nhiệm của trường. Hồ sơ còn thiếu xác nhận nhà trường đã nhận điều kiện."
+          ],
+          [
+            "Auf dem Brief fehlt nämlich der Name der Klasse.",
+            "Vì sao tìm thấy hóa đơn vẫn cần đối chiếu",
+            "",
+            "Nämlich giải thích việc phải xác định quan hệ giữa chứng từ tìm thấy và chuyến đi. Thư chưa có tên lớp để ghép ngay."
+          ]
+        ],
+        "W": [
+          [
+            "Dazu passt ein Brief",
+            "Nối hai nguồn ở mức tương thích",
+            "",
+            "Dazu quay về ký ức Ruth. Passt cho thấy thư phù hợp với khả năng có chuyến học sinh, chưa chứng minh cùng sự kiện."
+          ],
+          [
+            "ist einer offenen Frage gewichen",
+            "Chuyển khẳng định rộng thành câu hỏi",
+            "",
+            "Gewichen nêu điều tác giả đã sửa, thay khẳng định không chở thêm ai bằng việc để ngỏ thời điểm chuyến thực sự cuối cùng."
+          ],
+          [
+            "Ein datierter Eintrag im Klassenbuch könnte helfen",
+            "Con đường xác minh được đề xuất",
+            "",
+            "Eintrag có ngày tháng có thể nối bức thư với đúng một lớp. Könnte giữ khả năng tìm được ở mức chưa chắc chắn."
+          ]
+        ],
+        "S": [
+          [
+            "beide Quellen belegten dasselbe Ereignis mit gleicher Sicherheit",
+            "Rủi ro khi trưng hai nguồn cạnh nhau",
+            "",
+            "Người nói thừa nhận khách có thể đánh đồng giá trị chứng minh của hồi ức và hồ sơ nếu thiếu lời dẫn phân biệt."
+          ],
+          [
+            "Eine solche Fahrt müsste im Kassenbuch für den Fahrscheinverkauf gar nicht auftauchen.",
+            "Phản hồi dựa vào giới hạn sổ thu",
+            "",
+            "Eine solche Fahrt là chuyến miễn phí vừa được nhắc. Sổ bán vé không bắt buộc để lại dấu vết loại chuyến đó."
+          ],
+          [
+            "weil wir damit schon eine bestimmte Deutung vorgeben würden",
+            "Lý do tránh gợi ý sẵn chuyến chia tay",
+            "",
+            "Vorgeben cho thấy nguy cơ câu hỏi áp đặt sẵn cách hiểu của người phỏng vấn lên ký ức nhân chứng."
+          ]
+        ]
+      }
+    }
+  ]
+}

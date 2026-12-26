@@ -1,0 +1,580 @@
+{
+  "stage": {
+    "level": "C2",
+    "title": "Goethe-Zertifikat C2",
+    "action": "Biến đổi cấu trúc mà vẫn giữ sắc thái. Hoàn thành bài nghị luận và trình bày tiêu chí phân bổ hỗ trợ trước một người phản đối.",
+    "goal": "Một lượt đầy đủ với phần sản sinh ngôn ngữ có phản hồi độc lập. Đề trực tuyến và PDF có thể trùng.",
+    "anchor": [
+      "DE0013",
+      "DE0014",
+      "DEX0001",
+      "DEX0002",
+      "DEX0003",
+      "DEX0004"
+    ],
+    "start": 59,
+    "end": 65
+  },
+  "lessons": [
+    {
+      "n": 17,
+      "chapter": 9,
+      "id": "DE-17",
+      "title": "Giữ nguyên nghĩa khi đổi cấu trúc",
+      "objective": "Luyện đọc và nghe C2 bằng cách xác định phạm vi phủ định, rồi viết lại câu theo từ gợi ý mà vẫn giữ điều kiện, tác nhân và mức chắc chắn.",
+      "refs": [
+        "DEX0001",
+        "DEX0002",
+        "DEY0302"
+      ],
+      "teach": [
+        [
+          "Khoanh vùng phủ định và lượng từ",
+          "Nicht jeder Entwurf wurde prämiert nghĩa là có ít nhất một bản thiết kế không được trao giải. Câu ấy tự nó chưa cho biết có ai được trao hay không. Kein Entwurf wurde prämiert lại phủ định toàn bộ. Trong Die Namen waren der Jury nicht bekannt, kiểm tra xem tên không được cung cấp, hay không thể bị suy ra từ dữ kiện khác. Hai điều này khác nhau về mặt bằng chứng."
+        ],
+        [
+          "Biến đổi có từ khóa mà vẫn giữ nghĩa",
+          "Thử đổi Nur wenn der Rat zustimmt, darf gebaut werden với từ Zustimmung. Kết quả Ohne Zustimmung des Rates darf nicht gebaut werden giữ điều kiện cần. Mit Zustimmung des Rates muss gebaut werden đổi quyền thành nghĩa vụ. Với Es ist nicht auszuschließen, dass …, dùng Möglicherweise … thay vì Zweifellos …. Tự lập bốn cột tác nhân, thời, giá trị tình thái và phạm vi trước khi so câu mới với câu gốc."
+        ],
+        [
+          "Tách luyện mô-đun khỏi kiểm tra tiến bộ",
+          "Trong lượt đọc, đánh dấu câu làm mất hiệu lực của một phương án tưởng gần đúng. Khi nghe, ghi đúng chỗ người nói tự sửa hoặc giới hạn lời vừa nói. Sau đó mới thử biến đổi từng câu bằng từ khóa cố định. Với bộ đề Goethe liên kết, dùng chỉ dẫn và thời lượng của từng mô-đun. Một đề đã làm trên giấy rồi mở trực tuyến là lượt ôn nếu nội dung trùng."
+        ]
+      ],
+      "vocab": [
+        [
+          "unter Ausschluss der Öffentlichkeit",
+          "không cho công chúng tham dự",
+          "Die Beratung fand unter Ausschluss der Öffentlichkeit statt.",
+          "Đây là giới hạn người dự họp, khác với ẩn danh người nộp thiết kế."
+        ],
+        [
+          "auf die Urheberschaft schließen",
+          "suy ra ai là tác giả",
+          "Kann man aus der Linienführung auf die Urheberschaft schließen?",
+          "Xuất phát từ dấu hiệu dùng aus với Dativ, kết luận dùng auf với Akkusativ."
+        ],
+        [
+          "keinen Aufschluss geben",
+          "không cung cấp manh mối để làm rõ",
+          "Die Nummer kann darüber keinen Aufschluss geben.",
+          "Có thể dùng über die Herkunft hoặc darüber, wer … để bổ sung nội dung chưa rõ."
+        ],
+        [
+          "einer Prüfung standhalten",
+          "đứng vững qua kiểm tra",
+          "Kann diese Vermutung einer Prüfung standhalten?",
+          "Standhalten đi với Dativ, tách thành hält der Prüfung stand."
+        ],
+        [
+          "in Kenntnis setzen",
+          "thông báo chính thức cho ai",
+          "Die Geschäftsstelle muss die Jury in Kenntnis setzen.",
+          "Thông báo cho người ở Akkusativ, về việc gì dùng von với Dativ."
+        ],
+        [
+          "den Ausschlag geben",
+          "là yếu tố quyết định",
+          "Am Ende könnte die Zugänglichkeit den Ausschlag geben.",
+          "Tách ảnh hưởng có thể có khỏi yếu tố mang tính quyết định khi chọn phương án."
+        ]
+      ],
+      "reading": [
+        "Thể lệ và bình luận về cuộc thi thiết kế cầu đi bộ",
+        "„Die Namen der Verfasser werden dem Preisgericht erst nach Abschluss der Abstimmung mitgeteilt. Die Entwürfe sind ausschließlich mit der zugeteilten Kennzahl zu versehen.“ So weit die Auslobung für den neuen Fußgängersteg. Aus dieser Bestimmung folgert die Stadt in ihrer Pressemitteilung, die Jury habe beim Abstimmen unmöglich wissen können, von wem die Arbeiten stammten.¶Nun bedarf es keiner besonderen Bosheit, um in einem ungewöhnlich geführten Handlauf die Handschrift eines Büros wiederzuerkennen, dessen jüngste Brücke man täglich überquert. Man kann sich dabei gründlich täuschen. Eben deshalb wäre es ebenso voreilig, aus der Ähnlichkeit auf eine gezielte Kennzeichnung zu schließen, wie aus dem Fehlen einer Unterschrift auf die Unmöglichkeit einer Vermutung.¶Der Vorzug des Verfahrens liegt bescheidenerweise darin, dass niemand den Mitgliedern des Preisgerichts vor der Entscheidung Gewissheit verschaffen soll. Ob ein Mitglied eine Urheberschaft zu erkennen meinte und was es mit dieser Vermutung anfing, wäre eine eigene Frage an die Jury."
+      ],
+      "listening": [
+        "Người điều hành hội đồng tự sửa phát biểu trên sóng",
+        "Ich habe eben gesagt, die Herkunft der Entwürfe sei in unseren Beratungen kein Thema gewesen. Das muss ich präzisieren. Ein Mitglied hat bei der dritten Arbeit angemerkt, eine sehr ähnliche Lösung schon an einem anderen Steg gesehen zu haben. Einen Namen hat es dabei nicht genannt. Ich habe die Runde gebeten, sich auf die eingereichten Unterlagen zu beschränken. Ob sich jemand im Stillen bereits auf ein Büro festgelegt hatte, entzieht sich meiner Kenntnis. Den Ausschlag für die dritte Arbeit gab laut Protokoll schließlich die geringe Steigung der Rampe, auf der zwei Rollstühle bequem aneinander vorbeikommen."
+      ],
+      "guide": [],
+      "order": [
+        "Die Auslobung sieht eine Mitteilung der Namen erst nach der Abstimmung vor.",
+        "Aus diesem zeitlichen Vorbehalt leitet die Stadt die Unmöglichkeit jeder früheren Zuordnung ab.",
+        "Eine solche Zuordnung könnte jedoch bereits durch ein vertrautes Konstruktionsdetail nahegelegt werden.",
+        "Ob die dadurch geweckte Vermutung auch zuträfe, stünde freilich auf einem anderen Blatt.",
+        "Diesem zeitlichen Vorbehalt quy về quy định công bố muộn. Eine solche Zuordnung nhắc điều thành phố cho là bất khả rồi đặt phản ví dụ. Dadurch nối chi tiết quen thuộc với dự đoán và câu kết tách khả năng đoán khỏi độ chính xác."
+      ],
+      "questions": [
+        [
+          "R",
+          "Welchen Schluss der Stadt hält der Verfasser für nicht gedeckt?",
+          "Die vorgeschriebene Anonymisierung schließe jede frühere Zuordnung aus.",
+          "Die Kennzahl solle die Unterschrift auf den eingereichten Arbeiten ersetzen.",
+          "Die Geschäftsstelle dürfe die Namen erst nach Abschluss der Abstimmung mitteilen.",
+          "Bài bình luận phản bác bước nhảy từ quy tắc giấu tên tới khẳng định không thể suy đoán qua chi tiết thiết kế.",
+          "Chỉ ghi Kennzahl thay cho chữ ký phù hợp điều khoản được trích, không phải suy diễn bị phê bình.",
+          "Giới hạn thời điểm thông báo chính là nội dung văn bản quy định, không bị tác giả phản đối."
+        ],
+        [
+          "R",
+          "Warum ergänzt der Verfasser das Beispiel vom Handlauf um „Man kann sich dabei gründlich täuschen“?",
+          "Er begrenzt die Beweiskraft einer stilistischen Ähnlichkeit in beide Richtungen.",
+          "Er räumt ein, dass die Jury den genannten Handlauf tatsächlich falsch zugeordnet hat.",
+          "Er erklärt damit den späteren Nachweis einer absichtlichen Kennzeichnung für entbehrlich.",
+          "Tương tự về kiểu dáng cho phép nảy sinh phỏng đoán nhưng không chứng minh đúng tác giả hay cố ý đánh dấu.",
+          "Tay vịn là ví dụ minh họa. Không có sự kiện hội đồng đã nhận nhầm tay vịn cụ thể.",
+          "Khả năng nhận nhầm đòi thận trọng hơn khi quy kết cố ý đánh dấu. Nó không cho phép bỏ qua bước chứng minh."
+        ],
+        [
+          "L",
+          "Was nimmt die Sitzungsleitung mit ihrer Präzisierung zurück?",
+          "Die uneingeschränkte Behauptung, die Herkunft sei überhaupt nicht zur Sprache gekommen.",
+          "Die Feststellung, dass ein Mitglied die Urheber ausdrücklich beim Namen genannt habe.",
+          "Die protokollierte Begründung für die Auswahl der dritten Arbeit.",
+          "Sau Das muss ich präzisieren, người nói thừa nhận có nhận xét so sánh với cầu khác, thu hẹp tuyên bố ban đầu.",
+          "Người nói khẳng định không ai nêu tên trong nhận xét ấy. Trước đó cũng chưa nói có người nêu đích danh.",
+          "Lý do trong biên bản chỉ được dẫn cuối đoạn và vẫn giữ nguyên."
+        ],
+        [
+          "L",
+          "Welches Kriterium war dem Protokoll zufolge ausschlaggebend?",
+          "Die geringe Steigung der Rampe.",
+          "Die Ähnlichkeit mit einem bekannten Steg.",
+          "Der Verzicht auf eine namentliche Zuordnung.",
+          "Den Ausschlag … gab đặt geringe Steigung làm tiêu chí quyết định. Phần sau bổ sung chi tiết xe lăn có thể tránh nhau.",
+          "Điểm giống cầu khác là nhận xét trong lúc trao đổi, không phải lý do chọn được ghi trong biên bản.",
+          "Việc không nêu tên thuộc cách điều hành thảo luận, không phải phẩm chất của thiết kế."
+        ],
+        [
+          "V",
+          "Welche Wendung drückt aus, dass ein Merkmal die Wahl entschieden und nicht nur mitbeeinflusst hat?",
+          "Das Merkmal gab den Ausschlag.",
+          "Das Merkmal kam zur Sprache.",
+          "Das Merkmal wurde zur Kenntnis genommen.",
+          "Den Ausschlag geben chỉ yếu tố làm nghiêng quyết định cuối cùng.",
+          "Zur Sprache kommen chỉ được đưa ra bàn, chưa nói tác động đến lá phiếu.",
+          "Zur Kenntnis nehmen chỉ ghi nhận thông tin, thậm chí có thể không dùng khi chọn."
+        ],
+        [
+          "G",
+          "Formulieren Sie „Nicht jedes Mitglied erkannte das Büro“ mit mindestens um. Welche Fassung ist logisch gleichwertig?",
+          "Mindestens ein Mitglied erkannte das Büro nicht.",
+          "Mindestens ein Mitglied erkannte das Büro.",
+          "Mindestens zwei Mitglieder erkannten das Büro nicht.",
+          "Phủ định mọi người đều nhận ra tương đương tồn tại ít nhất một người không nhận ra. Câu mới không ép có người đã nhận ra.",
+          "Đây là khẳng định có ít nhất một người nhận ra, không xác định có ai không nhận ra.",
+          "Hai người là mức tối thiểu mạnh hơn câu gốc. Chỉ một ngoại lệ đã đủ làm câu gốc đúng."
+        ],
+        [
+          "W",
+          "Ersetzen Sie „Die Namen dürfen frühestens nach der Abstimmung mitgeteilt werden“ durch eine Fassung mit vor.",
+          "Vor Abschluss der Abstimmung dürfen die Namen nicht mitgeteilt werden.",
+          "Vor Abschluss der Abstimmung müssen die Namen nicht mitgeteilt werden.",
+          "Vor Abschluss der Abstimmung sollten die Namen möglichst mitgeteilt werden.",
+          "Dürfen nicht giữ lệnh cấm trước thời điểm cho phép, đúng lực của frühestens.",
+          "Müssen nicht chỉ miễn nghĩa vụ thông báo, vẫn có thể cho phép tiết lộ sớm.",
+          "Sollten … möglichst lại khuyến nghị công bố sớm, đảo hướng quy định."
+        ],
+        [
+          "W",
+          "„Es lässt sich nicht ausschließen, dass jemand das Büro erkannt hat.“ Wählen Sie eine gleichwertige Fassung mit möglicherweise.",
+          "Möglicherweise hat jemand das Büro erkannt.",
+          "Möglicherweise konnte niemand das Büro erkennen.",
+          "Möglicherweise hat das Büro die Jury erkannt.",
+          "Câu giữ một khả năng về hành động nhận ra đã xảy ra với chủ thể jemand.",
+          "Đổi sang niemand và konnte diễn đạt khả năng không ai có năng lực nhận diện, khác phạm vi ban đầu.",
+          "Büro trở thành người nhận ra hội đồng, đảo chủ thể với đối tượng."
+        ],
+        [
+          "S",
+          "Bạn muốn buộc bên bảo vệ quy chế phân biệt bảo mật hồ sơ với nhận ra phong cách. Câu hỏi nào làm được điều đó?",
+          "Was verhindert neben der Namenssperre eine Zuordnung anhand des Entwurfs selbst?",
+          "Wie wird sichergestellt, dass die Liste der Kennzahlen unter Verschluss bleibt?",
+          "Wann genau werden die Namen nach der Abstimmung an die Jury weitergegeben?",
+          "Neben der Namenssperre thừa nhận cơ chế giấu tên và hỏi riêng kênh nhận biết qua bản vẽ.",
+          "Giữ kín danh sách là biện pháp bảo mật hồ sơ. Câu hỏi chưa chạm đến khả năng nhận diện qua phong cách bản vẽ.",
+          "Giờ thông báo chính thức cũng chỉ thuộc phạm vi thủ tục, chưa xem một thành viên có thể suy ra trước đó từ đường nét nào."
+        ],
+        [
+          "S",
+          "Khi điều phối viên nói không biết suy nghĩ riêng của thành viên, cách thuật lại nào bảo toàn ranh giới ấy?",
+          "Über private Vermutungen könne die Sitzungsleitung keine Auskunft geben.",
+          "Kein Mitglied habe sich je eine Vorstellung von der Urheberschaft gemacht.",
+          "Die Sitzungsleitung habe einzelne Mitglieder zur Geheimhaltung ihrer Vermutungen verpflichtet.",
+          "Könne … keine Auskunft geben thuật giới hạn hiểu biết của người phát ngôn mà không đoán thay cả nhóm.",
+          "Không biết họ có đoán hay không không đủ để khẳng định chưa ai từng đoán.",
+          "Đề nghị bám tài liệu nộp không phải lệnh phải giấu những gì từng nghĩ."
+        ]
+      ],
+      "write": [
+        "Viết 175–215 từ bằng tiếng Đức gồm ba câu biến đổi, mỗi câu dùng đúng từ gợi ý, rồi một bản đính chính cho báo. Đổi Die Namen werden erst nach der Abstimmung mitgeteilt với vorher, Der Verdacht ist nicht bewiesen với Beweis và Es ist möglich, dass die Ähnlichkeit aufgefallen ist với könnte. Trong đính chính, dùng cả bài đọc và bài nghe để nêu phạm vi biết được.",
+        "Die Namen werden nach der Abstimmung mitgeteilt, vorher werden sie nicht bekannt gegeben. Ein Beweis für den Verdacht steht aus. Die Ähnlichkeit könnte aufgefallen sein.¶Klarstellung zum Wettbewerb für den Fußgängersteg¶In unserer Meldung hieß es, das Preisgericht habe die Arbeiten vor der Abstimmung unmöglich einzelnen Büros zuordnen können. Damit haben wir der Auslobung eine weiter reichende Garantie zugeschrieben, als sie enthält. Sie regelt, wann die Namen mitgeteilt werden, und verlangt auf den Entwürfen die Verwendung einer Kennzahl. Wiedererkennbare Merkmale eines Entwurfs schließt sie dadurch keineswegs aus.¶Nach Auskunft der Sitzungsleitung erwähnte ein Mitglied bei der dritten Arbeit eine ähnliche Lösung an einer anderen Brücke. Ein Büro nannte es dabei nicht. Die Leitung bat die Anwesenden, sich an die eingereichten Unterlagen zu halten. Ob jemand für sich einen Zusammenhang mit einem bestimmten Büro hergestellt hat, konnte sie nicht sagen.¶Als entscheidenden Vorzug des ausgewählten Entwurfs nennt das Protokoll die geringe Steigung der Rampe. Für die Behauptung, eine Vermutung über die Urheberschaft habe die Entscheidung bestimmt, liegt uns kein Beleg vor. Künftig werden wir die Verfahrensregeln und die Einschätzungen der Beteiligten auch in kurzen Meldungen getrennt ausweisen. Wir bedauern die ungenaue Darstellung.",
+        "Ba câu đầu lần lượt giữ giới hạn thời gian, trạng thái chưa chứng minh và khả năng trong quá khứ. Bản đính chính nhận trách nhiệm bằng wir, rồi dùng động từ gắn đúng vai cho điều khoản, người điều hành và biên bản. Câu cuối bác việc khẳng định thiếu chứng cứ, vẫn để ngỏ suy nghĩ riêng.",
+        "Có đúng vorher, Beweis và könnte trong ba câu tương ứng",
+        "Đính chính đúng phần bảo đảm bị phóng đại",
+        "Giữ ranh giới giữa điều phát biểu, điều ghi biên bản và suy nghĩ riêng"
+      ],
+      "speak": [
+        "Phát biểu khoảng 2–3 phút trong phiên luyện thảo luận C2. Một thành viên muốn bỏ ẩn danh vì vẫn có thể đoán tác giả. Thừa nhận điểm có lý, phản bác kết luận, đề xuất quy trình khi có phỏng đoán và đặt câu hỏi kiểm tra.",
+        "Ihr Einwand trifft einen wunden Punkt. Wer seit Jahren mit Brückenbau zu tun hat, erkennt womöglich eine bestimmte Art, einen Handlauf zu führen. Ein Kennzeichen auf einem Umschlag kann solche Erfahrungen im Kopf eines Jurymitglieds kaum auslöschen. Daraus würde ich allerdings einen anderen Schluss ziehen als Sie.¶Für mich hat das Verfahren schon dann einen Wert, wenn ein Mitglied seine Vermutung nicht einfach auf der nächsten Seite bestätigt findet. Es muss zunächst begründen, weshalb der Handlauf für die Menschen, die den Steg benutzen, gut oder schlecht gelöst ist. Ein bekannter Name ersetzt diese Begründung nicht.¶Im geschilderten Wettbewerb gab es tatsächlich eine Bemerkung über eine ähnliche Lösung. Die Sitzungsleitung bat darum, bei den Unterlagen zu bleiben. Im Protokoll steht schließlich die geringe Steigung der Rampe als Grund für die Wahl. Das macht die offizielle Entscheidung nachvollziehbar. Es erlaubt uns keinen Blick in die Köpfe der Beteiligten.¶Ich würde deshalb die Kennzahlen beibehalten und das Verfahren an einer anderen Stelle ergänzen. Wer eine geschäftliche Verbindung zu einem vermuteten Urheber für möglich hält, sollte sich vertraulich an die Sitzungsleitung wenden können. Diese müsste dann klären, ob das Mitglied an der Bewertung mitwirken sollte, ohne den übrigen Personen einen möglichen Namen zu nennen.¶Wie würden Sie in einem offenen Verfahren verhindern, dass der Ruf eines Büros schon das erste Gespräch über seinen Entwurf bestimmt?",
+        "Ihr Einwand trifft einen wunden Punkt tiếp nhận đúng điểm yếu. Mệnh đề wenn giới hạn tiêu chuẩn thành công của quy chế. Ich würde … ergänzen đánh dấu quy trình là đề xuất cá nhân chứ chưa phải quy định hiện hành. Câu cuối đặt gánh nặng giải thích lên phương án bỏ ẩn danh.",
+        "Tách khả năng đoán khỏi xác nhận tác giả",
+        "Dẫn biên bản mà không suy đoán nội tâm",
+        "Có quy trình đề nghị và câu hỏi trực tiếp cho người phản biện"
+      ],
+      "links": {
+        "R": [
+          [
+            "erst nach Abschluss der Abstimmung mitgeteilt",
+            "Giới hạn thời điểm chính thức công bố tên",
+            "",
+            "Erst nach đặt lúc cung cấp danh tính sau biểu quyết. Điều khoản chỉ quy định thời điểm của hành động thông báo."
+          ],
+          [
+            "die Jury habe beim Abstimmen unmöglich wissen können",
+            "Kết luận của thành phố vượt quá quy định",
+            "",
+            "Unmöglich mở rộng từ việc chưa thông báo sang khẳng định hội đồng không thể biết tác giả bằng bất cứ cách nào."
+          ],
+          [
+            "Man kann sich dabei gründlich täuschen.",
+            "Cảnh báo không coi nhận dạng phong cách là bằng chứng",
+            "",
+            "Dabei nối với việc nhận ra nét thiết kế tay vịn. Cảm giác quen có thể sai nên chưa đủ chứng minh người thiết kế."
+          ]
+        ],
+        "L": [
+          [
+            "Das muss ich präzisieren.",
+            "Dấu hiệu tự sửa lời trên sóng",
+            "",
+            "Das trỏ tới khẳng định xuất xứ chưa bao giờ được bàn. Câu tiếp theo kể một nhận xét khiến lời ấy cần thu hẹp."
+          ],
+          [
+            "Einen Namen hat es dabei nicht genannt.",
+            "Giới hạn điều thành viên đã phát biểu",
+            "",
+            "Es thay ein Mitglied. Người đó nói đến giải pháp tương tự mà chưa nêu tên văn phòng nào."
+          ],
+          [
+            "laut Protokoll schließlich die geringe Steigung der Rampe",
+            "Lý do chọn thiết kế được ghi nhận",
+            "",
+            "Laut Protokoll gắn nguồn cho độ dốc nhỏ của đường lên, giúp tách kết luận chính thức khỏi phỏng đoán riêng tư."
+          ]
+        ],
+        "W": [
+          [
+            "Ein Beweis für den Verdacht steht aus.",
+            "Giữ trạng thái chưa được chứng minh khi danh từ hóa",
+            "",
+            "Beweis thay động từ beweisen. Steht aus giữ phần phủ định mà chưa đi đến kết luận nghi vấn sai."
+          ],
+          [
+            "Die Ähnlichkeit könnte aufgefallen sein.",
+            "Giữ khả năng về một sự việc quá khứ",
+            "",
+            "Könnte giữ mức phỏng đoán còn aufgefallen sein là nguyên mẫu hoàn thành, đặt lúc nhận ra trước lúc viết."
+          ],
+          [
+            "Damit haben wir der Auslobung eine weiter reichende Garantie zugeschrieben, als sie enthält.",
+            "Nhận trách nhiệm về việc nói quá phạm vi quy chế",
+            "",
+            "Wir chỉ ban biên tập. Als sie enthält đối chiếu mức bảo đảm đã gán với mức thật có trong thể lệ."
+          ]
+        ],
+        "S": [
+          [
+            "Ihr Einwand trifft einen wunden Punkt.",
+            "Ghi nhận phản bác chạm đúng điểm yếu",
+            "",
+            "Wunden Punkt công nhận khả năng đoán tác giả qua tay vịn đáng được xét, tạo khoảng cho kết luận khác sau đó."
+          ],
+          [
+            "Ein bekannter Name ersetzt diese Begründung nicht.",
+            "Giữ yêu cầu đánh giá bằng công năng",
+            "",
+            "Diese Begründung là lý do tay vịn phục vụ tốt hay kém cho người đi cầu, điều danh tiếng tác giả không thể thay thế."
+          ],
+          [
+            "sollte sich vertraulich an die Sitzungsleitung wenden können",
+            "Cách xử lý xung đột lợi ích có thể xảy ra",
+            "",
+            "Vertraulich giới hạn trao đổi với điều phối viên, cho phép kiểm tra liên hệ nghề nghiệp mà chưa lộ tên cho cả hội đồng."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 18,
+      "chapter": 9,
+      "id": "DE-18",
+      "title": "Trợ cấp sửa đồ thế nào cho công bằng?",
+      "objective": "Tổng hợp ba lập trường trong một bài nghị luận dài, bảo vệ đề xuất trước phản biện và tự đánh giá riêng từng kỹ năng theo định hướng Goethe C2.",
+      "refs": [
+        "DEX0003",
+        "DEX0004",
+        "DE29"
+      ],
+      "teach": [
+        [
+          "Tách mục tiêu trước khi ghép nguồn",
+          "Dựng bảng có ba hàng Abfall vermeiden, Haushalte entlasten và Werkstätten erhalten. Một hóa đơn được hỗ trợ có thể làm nhẹ gánh cho hộ gia đình dù họ vốn đã định sửa. Muốn nói chương trình thực sự ngăn một lần bỏ đồ, phải xét điều có thể xảy ra nếu thiếu hỗ trợ. Trong bài đọc và nghe, ghi ai hưởng lợi, ai phải ứng tiền và ai gánh rủi ro chậm thanh toán. Phân định nguồn bằng dem Verband zufolge, die Beraterin wendet ein và meines Erachtens."
+        ],
+        [
+          "Điều kiện trái thực và phạm vi kết luận",
+          "Ohne Zuschuss hätte ich die Maschine ersetzt đặt một tình huống không xảy ra trong quá khứ. Với bị động, nói Ohne Zuschuss wäre das Gerät entsorgt worden. Phân biệt Falls der Zuschuss entfällt, wird … dùng cho tương lai còn mở. Khi trả lời phản biện, dùng Selbst wenn …, bliebe zu klären, ob … để tạm nhận tiền đề rồi giữ lại câu hỏi chưa được giải đáp. Trong văn viết, insofern …, als … giới hạn khía cạnh mà một nhận định đúng."
+        ],
+        [
+          "Một vòng tự luyện bốn mô-đun",
+          "Đọc riêng hai ý kiến rồi tắt bản chữ khi nghe. Khi viết, dành một đoạn cho phản biện có thể thay đổi chính phương án của mình. Khi nói, luyện một lượt trình bày liền mạch rồi nhờ người khác chất vấn theo vai. Dùng học liệu Goethe gắn trong bài để xem đúng hướng dẫn mô-đun. Đây là bài tự soạn. Độ dài và tiêu chí dưới đây dành cho luyện tập. Khi tự rà, ghi lỗi dẫn chứng tách khỏi lỗi câu và nhờ người nghe độc lập thuật lại lập trường họ hiểu được."
+        ]
+      ],
+      "vocab": [
+        [
+          "in Vorleistung treten",
+          "ứng tiền hoặc công sức trước khi được hoàn trả",
+          "Kleine Betriebe können nur begrenzt in Vorleistung treten.",
+          "Xác định bên nào phải trả ngay, bên nào thanh toán sau và khoảng chờ."
+        ],
+        [
+          "einen Zuschuss gewähren",
+          "cấp một khoản hỗ trợ chi phí",
+          "Die Stadt könnte Haushalten einen Zuschuss gewähren.",
+          "Bên nhận ở Dativ, khoản cấp ở Akkusativ. Zuschuss thường chỉ bù một phần."
+        ],
+        [
+          "an der Sache vorbeigehen",
+          "không giải quyết đúng trọng tâm",
+          "Der Verweis auf den Durchschnittspreis könnte an der Sache vorbeigehen.",
+          "Trong câu chính tách thành Das geht an der Sache vorbei. Cần nói rõ câu hỏi trọng tâm bị bỏ sót."
+        ],
+        [
+          "ohnehin angefallen wären",
+          "đằng nào cũng đã phát sinh trong giả định ấy",
+          "Der Fonds deckt Kosten, die ohnehin angefallen wären.",
+          "Dùng trong vế phụ nhìn lại chi phí ở tình huống giả định. Anfallen tạo Perfekt với sein."
+        ],
+        [
+          "den Nutzen gegen die Kosten abwägen",
+          "cân nhắc lợi ích trong tương quan với chi phí",
+          "Vor der Entscheidung sollten wir den Nutzen gegen die Kosten abwägen.",
+          "Hai yếu tố đem cân nhắc đều ở Akkusativ. Phân từ là abgewogen."
+        ],
+        [
+          "Rechenschaft ablegen",
+          "giải trình về trách nhiệm và cách thực hiện",
+          "Der Vorstand muss über die Verwendung der Mittel Rechenschaft ablegen.",
+          "Trước ai dùng vor dem Rat hoặc gegenüber dem Rat, về việc gì dùng über với Akkusativ."
+        ]
+      ],
+      "reading": [
+        "Hai thư gửi tòa soạn về phiếu hỗ trợ sửa đồ",
+        "Die Stadt erwägt, die Hälfte der Reparaturkosten für Haushaltsgeräte zu erstatten, höchstens jedoch achtzig Euro je Auftrag. Nach dem Entwurf reichen die Kunden die bezahlte Rechnung ein.¶Aus einem Brief des Werkstattverbands¶„Eine Erstattung an die Kunden hat den Vorzug, dass kein Betrieb auf Zahlungen der Stadt warten muss. Gerade wer ein seltenes Ersatzteil bestellt, hat längst Geld ausgegeben, bevor er die erste Schraube löst. Sollen wir künftig auch den städtischen Anteil über Wochen vorstrecken, werden sich ausgerechnet die kleinen Werkstätten überlegen, ob sie überhaupt teilnehmen können.“¶Aus einem Brief der Verbraucherberatung¶„Wer zweihundert Euro für eine Reparatur aufbringen kann, freut sich über achtzig Euro zurück. Wer heute nur hundertzwanzig Euro zur Verfügung hat, kommt womöglich gar nicht bis zur Rechnung. Wir schlagen vor, den Zuschuss schon bei der Auftragserteilung verbindlich zu reservieren und direkt mit dem Betrieb abzurechnen. Eine Obergrenze für die Bearbeitungszeit gehört dann allerdings ebenfalls in die Vereinbarung.“"
+      ],
+      "listening": [
+        "Bình luận của nhà nghiên cứu đánh giá thí điểm ở địa phương khác",
+        "Bei uns wurden im ersten Halbjahr fast tausend Rechnungen bezuschusst. In der Zeitung war von ebenso vielen geretteten Geräten die Rede. Als wir nachfragten, sagten allerdings zahlreiche Befragte, sie hätten den Auftrag auch ohne die Förderung erteilt. Für diese Haushalte war die Entlastung durchaus real. Ob das Gerät ohne Zuschuss im Müll gelandet wäre, ist eine andere Frage. Wir haben deshalb bei der zweiten Runde schon vor der Entscheidung nach den Alternativen gefragt und ein halbes Jahr später noch einmal angerufen. Von denjenigen, die gar keinen Kostenvoranschlag eingeholt hatten, erreichten wir auch auf diesem Weg niemanden."
+      ],
+      "guide": [],
+      "order": [
+        "Der Entwurf sieht vor, dass der Kunde zunächst die gesamte Rechnung begleicht.",
+        "An dieser Vorleistung scheitert womöglich gerade der Haushalt, dem der Zuschuss die Reparatur erst ermöglichen soll.",
+        "Eine direkte Abrechnung mit der Werkstatt würde dieses Hindernis verringern, die Wartezeit aber auf den Betrieb verlagern.",
+        "Wie lange dieser auf sein Geld warten müsste, ist daher eine entscheidende Frage bei der Vertragsgestaltung.",
+        "Dieser Vorleistung quy về khách thanh toán toàn bộ trước. Dieses Hindernis gọi lại khó khăn tiền mặt, rồi auf den Betrieb chuyển phía phải chờ. Dieser ở câu cuối chỉ Betrieb, dẫn tới nội dung cần quy định trong hợp đồng."
+      ],
+      "questions": [
+        [
+          "R",
+          "Warum hilft der geplante Zuschuss dem Haushalt mit hundertzwanzig Euro möglicherweise nicht, obwohl der Eigenanteil rechnerisch gedeckt wäre?",
+          "Er müsste zunächst die vollen zweihundert Euro bezahlen.",
+          "Er erhielte wegen der Obergrenze lediglich vierzig Euro zurück.",
+          "Er müsste der Werkstatt zusätzlich achtzig Euro als Kaution hinterlegen.",
+          "Một nửa của 200 là 100 nhưng trần 80 làm phần tự trả cuối cùng còn 120. Cơ chế hoàn sau vẫn yêu cầu có 200 ngay từ đầu.",
+          "Trần áp cho khoản hỗ trợ sau khi tính một nửa hóa đơn, không lấy một nửa của trần thành 40.",
+          "Văn bản không nêu tiền bảo đảm riêng. Vấn đề là thời điểm thanh toán hóa đơn."
+        ],
+        [
+          "R",
+          "Welcher Bestandteil des Vorschlags der Verbraucherberatung greift die Sorge des Werkstattverbands unmittelbar auf?",
+          "Eine verbindliche Höchstdauer für die Bearbeitung.",
+          "Die Erstattung von exakt der Hälfte jedes Ersatzteilpreises.",
+          "Die Beschränkung der Teilnahme auf größere Werkstätten.",
+          "Quy định hạn tối đa xử lý làm giảm bất định về thời gian xưởng phải chờ khoản chi của thành phố.",
+          "Chính sách dựa trên tổng hóa đơn và có trần, chưa có cơ chế hoàn riêng đúng nửa giá từng phụ tùng.",
+          "Hiệp hội lo xưởng nhỏ tự rút lui chứ không đề nghị chỉ cho cơ sở lớn tham gia."
+        ],
+        [
+          "L",
+          "Welche Unterscheidung geht in der Zeitungsmeldung verloren?",
+          "Eine bezuschusste Reparatur wäre womöglich auch ohne Förderung erfolgt.",
+          "Eine bewilligte Rechnung kann später als die Reparatur bezahlt werden.",
+          "Ein Kostenvoranschlag kann niedriger ausfallen als die endgültige Rechnung.",
+          "Nhiều người nói họ vẫn sẽ đặt sửa dù không có trợ cấp. Đếm hóa đơn không cho biết có bao nhiêu quyết định sửa phát sinh nhờ tiền hỗ trợ.",
+          "Thời điểm thanh toán là khó khăn được nêu trong thư, còn bản tin đài bàn về quan hệ giữa số đơn và số máy thực sự được cứu.",
+          "Chênh lệch báo giá và hóa đơn là khả năng có thật trong giao dịch nhưng không giải thích vì sao số đơn được báo đồng nhất với số máy được cứu."
+        ],
+        [
+          "L",
+          "Welche Gruppe entzieht sich auch dem überarbeiteten Erhebungsverfahren?",
+          "Menschen, die auf einen Kostenvoranschlag ganz verzichtet haben.",
+          "Menschen, die trotz Förderung selbst etwas bezahlen mussten.",
+          "Menschen, die bereits vor der Entscheidung Alternativen genannt haben.",
+          "Câu cuối nói gar keinen Kostenvoranschlag eingeholt và niemanden erreicht. Những người chưa lấy báo giá nằm ngoài lối tuyển này.",
+          "Không có dữ liệu loại người đồng chi trả ra khỏi khảo sát.",
+          "Những người đã nêu phương án trước quyết định chính là người nhóm nghiên cứu tiếp cận được."
+        ],
+        [
+          "V",
+          "In welchem Satz bezeichnet in Vorleistung treten genau das Risiko, das bei direkter Abrechnung entsteht?",
+          "Die Werkstatt müsste bis zur Überweisung der Stadt in Vorleistung treten.",
+          "Die Stadt müsste noch vor der Reparatur den vollen Kaufpreis ersetzen.",
+          "Der Kunde wäre nach der Bewilligung von jeder Zahlung befreit.",
+          "Xưởng làm việc nhưng chờ phần tiền thành phố chuyển sau, đúng vai bên ứng trước nguồn lực.",
+          "Không có hoàn giá mua toàn bộ thiết bị trước khi sửa. Cơ chế nói về một phần tiền sửa.",
+          "Trợ cấp có trần và khách vẫn trả phần của mình, không được miễn tất cả."
+        ],
+        [
+          "G",
+          "Der Kunde hat sein Gerät mit Förderung reparieren lassen. Welche Passivfassung drückt eine unterstellte, nicht eingetretene Entsorgung in der Vergangenheit aus?",
+          "Ohne Zuschuss wäre das Gerät entsorgt worden.",
+          "Ohne Zuschuss würde das Gerät entsorgt werden.",
+          "Ohne Zuschuss ist das Gerät entsorgt worden.",
+          "Wäre … entsorgt worden kết hợp Konjunktiv II quá khứ với bị động diễn tiến, phù hợp kết quả giả định trái thực tế.",
+          "Würde … entsorgt werden diễn tả khả năng giả định ở hiện tại hoặc tương lai.",
+          "Ist … entsorgt worden là bị động Perfekt trần thuật, báo việc đã xảy ra."
+        ],
+        [
+          "W",
+          "Welche Überleitung lässt den Nutzen für Haushalte gelten und hält die Umweltwirkung ausdrücklich offen?",
+          "So real die Entlastung ist, über vermiedenen Abfall sagt sie allein wenig aus.",
+          "Sobald ein Haushalt weniger zahlt, sinkt der Abfall im selben Verhältnis.",
+          "Da die Abfallmenge ungeklärt ist, hat kein Haushalt finanziell profitiert.",
+          "So real … ist thừa nhận tác động tiền bạc trước khi giới hạn suy luận sang lượng rác tránh được.",
+          "Câu này tự đặt tỷ lệ biến đổi song song giữa tiền trả và rác, không có dữ kiện làm cơ sở.",
+          "Thiếu thông tin môi trường không hủy lợi ích tài chính mà người nghiên cứu đã xác nhận."
+        ],
+        [
+          "W",
+          "Bạn đề xuất thành phố trả xưởng trong năm ngày. Câu nào phân biệt kiến nghị cá nhân với văn bản nguồn?",
+          "Die Beratung fordert eine Frist. Ich würde sie auf fünf Werktage festlegen.",
+          "Der Verband garantiert die Erstattung binnen fünf Tagen bereits heute.",
+          "Die Studie weist fünf Werktage als einzig vertretbare Frist nach.",
+          "Nguồn đòi giới hạn thời gian nhưng không ấn định số ngày. Ich würde đánh dấu con số tự đề xuất.",
+          "Hiệp hội nêu khó khăn ứng vốn, không có quyền hoặc lời bảo đảm chi trả của thành phố.",
+          "Bài nghe tập trung đánh giá hành vi sửa đồ, không nghiên cứu thời hạn tối ưu."
+        ],
+        [
+          "S",
+          "Một đại biểu nói báo đã chứng minh cứu gần nghìn máy. Câu hỏi phản biện nào nhắm đúng phép suy từ hóa đơn?",
+          "Was wäre mit diesen Geräten ohne Zuschuss geschehen?",
+          "Wie hoch war der durchschnittliche Zuschuss pro eingereichter Rechnung?",
+          "Welcher Anteil der eingereichten Rechnungen wurde vollständig erstattet?",
+          "Tình huống không có trợ cấp là đối chứng cần biết để phân biệt sửa vốn sẽ xảy ra với tránh vứt nhờ chương trình.",
+          "Mức chi trung bình giúp kiểm tra ngân sách, chưa cho biết người nhận sẽ sửa hay bỏ đồ nếu thiếu trợ cấp.",
+          "Tỷ lệ hoàn đủ tiền cho biết độ bao phủ chi phí. Nó không xác định quyết định sửa có thay đổi nhờ khoản hoàn hay không."
+        ],
+        [
+          "S",
+          "Người thợ nói hạn năm ngày trên giấy vẫn không đủ nếu thành phố trả trễ. Phản hồi nào trực tiếp xử lý rủi ro thực hiện?",
+          "Wir könnten eine Abschlagszahlung vorsehen, sobald die Frist überschritten ist.",
+          "Wir könnten den Zuschuss schon beim ersten Kostenvoranschlag verbindlich reservieren.",
+          "Wir könnten die durchschnittliche Wartezeit einmal im Monat veröffentlichen.",
+          "Khoản tạm ứng khi quá hạn nhằm giảm thiếu hụt tiền mặt của xưởng, đúng tình huống người thợ nêu.",
+          "Đặt trước tiền trong ngân sách giúp biết sẽ có khoản trợ cấp, còn người thợ đang hỏi cách có tiền mặt nếu giải ngân trễ.",
+          "Công bố số liệu giúp giám sát việc trả trễ, chưa cho xưởng nguồn tiền để trả nhân công trong lúc chờ."
+        ]
+      ],
+      "write": [
+        "Viết bài nghị luận 350–400 từ cho chuyên mục tranh luận của báo thành phố. Dùng cả hai thư và bài nghe. Tính trường hợp hóa đơn 200 euro, giải quyết phản đối mạnh nhất đối với đề xuất của bạn và nêu cách đánh giá riêng lợi ích xã hội với môi trường. Các điều kiện tự đề xuất cần có dấu hiệu nhận biết.",
+        "Wer kann es sich leisten, auf eine Erstattung zu warten?¶Die Waschmaschine ist kaputt, die Reparatur kostet zweihundert Euro, und auf dem Konto liegen noch hundertzwanzig. Nach dem Entwurf der Stadt passt das auf den Cent genau. Zwar übersteigt die Hälfte der Rechnung den vorgesehenen Höchstbetrag, doch nach Abzug der achtzig Euro Förderung bleiben genau jene hundertzwanzig Euro übrig. Für den Haushalt hat die Rechnung nur einen Schönheitsfehler. Um das Geld zurückzubekommen, müsste er es erst einmal haben.¶Die Verbraucherberatung schlägt deshalb vor, den Zuschuss bei der Auftragserteilung zu reservieren und den städtischen Anteil direkt mit der Werkstatt abzurechnen. Diesen Vorschlag unterstütze ich. Ob eine Familie ihr Gerät reparieren lassen kann, sollte möglichst wenig davon abhängen, wann ihr nächstes Gehalt eingeht.¶Der Werkstattverband benennt allerdings die Schwachstelle einer solchen Lösung. Wer ein Ersatzteil bestellt und anschließend wochenlang auf einen Teil seines Lohns wartet, finanziert das Programm aus der eigenen Kasse mit. Gerade kleine Betriebe könnten sich zurückziehen. Dann wäre einer Familie, die auf die einzige Werkstatt im Ort angewiesen ist, mit dem schönsten Gutschein wenig gedient.¶Meines Erachtens sollte die Stadt deshalb zunächst einen begrenzten Betrag für einen Versuch bereitstellen. Sobald ein Betrieb eine vollständige Rechnung einreicht, müsste die Überweisung innerhalb von fünf Werktagen erfolgen. Bei Fristüberschreitung sollte eine vorab vereinbarte Abschlagszahlung fällig werden. Monatlich wäre offenzulegen, wie lange die Betriebe tatsächlich gewartet haben. Eine eigene Sprechstunde könnte kleinen Werkstätten helfen, Fehler bei der ersten Abrechnung zu vermeiden.¶Bleibt die Frage, woran wir den Erfolg messen. In einer anderen Gemeinde wurden fast tausend geförderte Rechnungen öffentlich als ebenso viele gerettete Geräte gefeiert. Zahlreiche Befragte hätten den Auftrag jedoch auch ohne Zuschuss erteilt. Ihnen blieb mehr Geld für andere Ausgaben. Das ist ein sozialer Gewinn, selbst wenn die Entscheidung zur Reparatur längst gefallen war.¶Ich würde daher getrennt berichten, wie viel Geld den Haushalten jeweils erspart blieb und bei wie vielen Geräten eine Entsorgung wahrscheinlich vermieden wurde. Dafür sollten wir vor der Entscheidung nach den Alternativen fragen und später prüfen, ob die Maschine noch läuft. Über die Schuldnerberatung könnten wir zusätzlich Menschen ansprechen, die bisher nicht einmal einen Kostenvoranschlag eingeholt haben. Gerade ihre Erfahrungen würden zeigen, ob der Gutschein dort ankommt, wo die erste Rechnung noch gar nicht geschrieben wurde.",
+        "Hình ảnh số dư tài khoản mở và khép bài theo cùng một vấn đề. Phép tính tách trần trợ cấp khỏi phần tự trả. Đoạn phản biện theo sát hệ quả xưởng nhỏ rút lui, rồi Meines Erachtens đánh dấu quy tắc năm ngày do tác giả đưa ra. Phần sau quy dữ kiện cho địa phương khác, tách giá trị hỗ trợ thực tế khỏi ước lượng cần giả định về việc bỏ máy.",
+        "Có 350–400 từ, đủ ba tiếng nói và phép tính trần hỗ trợ",
+        "Phản biện dẫn tới thay đổi cụ thể trong cơ chế thanh toán",
+        "Có hai thước đo và một cách tìm người trước đây bị bỏ sót"
+      ],
+      "speak": [
+        "Luyện trình bày khoảng 4–5 phút trước hội đồng thành phố rồi chuyển sang đối thoại. Phân biệt mục tiêu chương trình, đề xuất cơ chế, trả lời phản đối về chi phí và kết bằng câu hỏi tranh luận. Sau lượt mẫu, nhờ bạn đóng vai chủ xưởng hỏi thêm về thanh toán trễ.",
+        "Stellen Sie sich bitte vor, Sie stehen mit einem Kostenvoranschlag in der Hand vor einer Werkstatt. Der Techniker sagt Ihnen, die Reparatur koste zweihundert Euro. Sie haben hundertzwanzig. Die Stadt verspricht Ihnen die fehlenden achtzig, sobald Sie nachweisen, dass Sie zweihundert bezahlt haben. Was würden Sie in diesem Augenblick tun?¶An dieser kleinen Rechnung entscheidet sich für mich, welchen Zweck das Programm erfüllen kann. Ich sehe zwei Ziele. Wir wollen Menschen helfen, die eine notwendige Reparatur kaum bezahlen können. Und wir möchten erreichen, dass funktionstüchtige Teile eines Geräts länger genutzt werden, statt auf dem Müll zu landen. Beide Ziele können sich ergänzen. Sie fallen allerdings keineswegs immer zusammen.¶Nehmen wir die Erfahrung aus der anderen Gemeinde. Dort wurden im ersten Halbjahr fast tausend Rechnungen bezuschusst. Eine eindrucksvolle Zahl. Viele der Befragten sagten aber, sie hätten ihr Gerät ohnehin reparieren lassen. Wer deswegen die ganze Förderung für sinnlos erklärt, übersieht die finanzielle Entlastung dieser Menschen. Wer umgekehrt jede Rechnung als vermiedenen Abfall verbucht, übersieht, dass manche Geräte auch ohne die Stadt noch jahrelang gelaufen wären.¶Wie kommen wir nun an die Menschen heran, die vor der Werkstatt stehen und umkehren? Die Verbraucherberatung hat vorgeschlagen, den städtischen Anteil bei der Auftragserteilung zu reservieren. Dann könnte der Kunde seine hundertzwanzig Euro zahlen und die Werkstatt den Rest direkt bei der Stadt anfordern. Für diesen Weg möchte ich werben.¶Ich höre allerdings schon die Frage aus den Betrieben. Wer bezahlt in der Zwischenzeit die Ersatzteile und die Mitarbeiter? Der Werkstattverband hat völlig recht, wenn er darauf hinweist, dass ein kleiner Betrieb mehrere offene Rechnungen schwer verkraftet. Und wenn die einzige Werkstatt im Viertel aussteigt, steht unser Kunde wieder dort, wo er angefangen hat.¶Lassen Sie uns deshalb mit einem begrenzten Versuch beginnen. Ich schlage vor, die Zahl der ausgegebenen Gutscheine zunächst an dem Betrag auszurichten, den die Stadt kurzfristig auszahlen kann. Die Betriebe sollten spätestens fünf Werktage nach Eingang der vollständigen Rechnung ihr Geld erhalten. Falls eine Prüfung länger dauert, brauchen wir eine vertraglich geregelte Abschlagszahlung. Das kostet Verwaltungszeit. Ich wäre bereit, dafür anfangs weniger Gutscheine auszugeben, sofern wir die Wartezeiten offenlegen und nach drei Monaten gemeinsam nachbessern.¶Für die Auswertung sollten wir den Haushalten schon vor der Entscheidung eine Frage stellen. Was würden Sie tun, wenn es diesen Gutschein heute nicht gäbe? Ein halbes Jahr später könnten wir nachfragen, ob das Gerät noch benutzt wird. Solche Antworten bleiben Schätzungen. Deshalb möchte ich auch diejenigen zu Wort kommen lassen, die sich bisher gar nicht bis in eine Werkstatt gewagt haben, etwa über eine unabhängige Beratungsstelle.¶Zum Schluss interessiert mich Ihre Priorität. Wenn das Geld im ersten Jahr knapp wird, würden Sie lieber mehr Gutscheine anbieten oder zunächst eine verlässliche Auszahlung an alle teilnehmenden Betriebe sichern? Und unter welchen Bedingungen wären Sie bereit, Ihre Wahl zu ändern?",
+        "Ví dụ mở bài thiết lập vấn đề tiền mặt trước thuật ngữ. Dừng sau từng cặp Wer … übersieht để người nghe nhận ra hai cách đánh giá sai ngược chiều. Đặt mình vào vai thợ rồi nêu cái giá của phương án, ít phiếu ban đầu để có nguồn thanh toán. Hai câu cuối mở đối thoại về sự đánh đổi. Ở lượt sau, trả lời câu hỏi phát sinh bằng cách nêu điều kiện và bên chịu trách nhiệm.",
+        "Nói rõ hai mục tiêu bằng ví dụ rồi quay lại ví dụ khi đề xuất",
+        "Tự nêu phản đối có sức nặng và chi phí mình chấp nhận",
+        "Kết bằng lựa chọn thật và đáp được câu hỏi ngoài kịch bản"
+      ],
+      "links": {
+        "R": [
+          [
+            "höchstens jedoch achtzig Euro je Auftrag",
+            "Trần của khoản hoàn trả",
+            "",
+            "Höchstens giới hạn số hỗ trợ mỗi lần sửa ở tám mươi euro, dù một nửa hóa đơn có thể lớn hơn."
+          ],
+          [
+            "ob sie überhaupt teilnehmen können",
+            "Nguy cơ xưởng nhỏ rời chương trình",
+            "",
+            "Sie trỏ về die kleinen Werkstätten. Überhaupt cho thấy sức ép ứng tiền có thể đặt cả khả năng tham gia thành vấn đề."
+          ],
+          [
+            "den Zuschuss schon bei der Auftragserteilung verbindlich zu reservieren",
+            "Giải pháp bảo đảm trợ cấp trước lúc thanh toán",
+            "",
+            "Schon bei der Auftragserteilung dời cam kết hỗ trợ tới lúc đặt sửa, để khách biết chắc số tiền được trừ."
+          ]
+        ],
+        "L": [
+          [
+            "In der Zeitung war von ebenso vielen geretteten Geräten die Rede.",
+            "Phép đồng nhất của báo địa phương",
+            "",
+            "Ebenso vielen chuyển nguyên số hóa đơn được bù sang số máy được cứu, bước suy luận người nghiên cứu chất vấn."
+          ],
+          [
+            "sie hätten den Auftrag auch ohne die Förderung erteilt",
+            "Thông tin về quyết định giả định khi không hỗ trợ",
+            "",
+            "Auch ohne và hätten … erteilt thuật lại những người nói họ vốn sẽ đặt sửa, nên không thể quy toàn bộ lượt sửa cho trợ cấp."
+          ],
+          [
+            "die gar keinen Kostenvoranschlag eingeholt hatten",
+            "Nhóm vẫn nằm ngoài mẫu khảo sát",
+            "",
+            "Gar keinen nêu những người chưa hề lấy báo giá. Hỏi trước rồi gọi lại sau vẫn chưa đưa nhóm đó vào nghiên cứu."
+          ]
+        ],
+        "W": [
+          [
+            "Um das Geld zurückzubekommen, müsste er es erst einmal haben.",
+            "Nghịch lý của việc hoàn tiền sau",
+            "",
+            "Er chỉ hộ gia đình. Phần cuối câu đưa người đọc từ phép tính chi phí ròng về trở ngại thiếu tiền ứng trước."
+          ],
+          [
+            "Bei Fristüberschreitung sollte eine vorab vereinbarte Abschlagszahlung fällig werden.",
+            "Biện pháp bảo vệ xưởng nếu thành phố trễ hạn",
+            "",
+            "Bei Fristüberschreitung là điều kiện kích hoạt khoản tạm trả. Sollte đánh dấu đây là kiến nghị bổ sung của tác giả."
+          ],
+          [
+            "Über die Schuldnerberatung könnten wir zusätzlich Menschen ansprechen",
+            "Mở rộng cách tiếp cận người chưa lấy báo giá",
+            "",
+            "Dùng kênh tư vấn nợ có thể tìm thêm những người không xuất hiện trong hồ sơ xưởng, nhằm bù khoảng trống của khảo sát."
+          ]
+        ],
+        "S": [
+          [
+            "Sie fallen allerdings keineswegs immer zusammen.",
+            "Tách hai tiêu chí thành công",
+            "",
+            "Sie nối với giảm gánh tài chính và kéo dài thời gian sử dụng. Keineswegs immer cho phép đạt một mục tiêu mà chưa đạt mục tiêu kia."
+          ],
+          [
+            "Ich wäre bereit, dafür anfangs weniger Gutscheine auszugeben",
+            "Cái giá người trình bày sẵn lòng chấp nhận",
+            "",
+            "Dafür chỉ việc bảo đảm xử lý và chi trả đúng lúc. Phát ít phiếu ban đầu là nhượng bộ để thực hiện cam kết ấy."
+          ],
+          [
+            "Und unter welchen Bedingungen wären Sie bereit, Ihre Wahl zu ändern?",
+            "Mở đối thoại về điều kiện đổi lập trường",
+            "",
+            "Ihre Wahl gọi lại lựa chọn giữa độ bao phủ và tốc độ thanh toán. Câu sau mời đối phương nói điều gì có thể khiến họ thay đổi."
+          ]
+        ]
+      }
+    }
+  ]
+}

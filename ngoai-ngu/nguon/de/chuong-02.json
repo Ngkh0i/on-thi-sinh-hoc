@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "A2",
+    "title": "Nghe và kể lại",
+    "action": "Kể việc mất đồ bằng thì quá khứ phù hợp. Khi đổi ca, phân biệt điều đã thu xếp với phần còn chờ đồng ý.",
+    "goal": "Bản kể 1 phút và một email ngắn có lý do cụ thể.",
+    "anchor": [
+      "DE0096",
+      "DE0546",
+      "DE0005",
+      "DE0007"
+    ],
+    "start": 7,
+    "end": 13
+  },
+  "lessons": [
+    {
+      "n": 3,
+      "chapter": 2,
+      "id": "DE-03",
+      "title": "Chiếc túi ở phòng đồ thất lạc",
+      "objective": "Kể lại đường đi của một món đồ bằng Perfekt, phân biệt nơi đặt, vị trí và người nhận.",
+      "refs": [
+        "DE0902",
+        "DE1010",
+        "DEY0706"
+      ],
+      "teach": [
+        [
+          "Ghi hai đầu của câu quá khứ",
+          "Khi nghe Ich habe den Schlüssel gefunden, giữ habe trong trí đến khi nghe gefunden để biết chuyện gì đã xảy ra. Với fahren chỉ chuyển động tới ga, dùng Ich bin zum Bahnhof gefahren. Học cả bộ finden – fand – hat gefunden và fahren – fuhr – ist gefahren. Đừng suy ra mọi động tác đều dùng sein. Đặt đồ xuống vẫn là Ich habe die Tasche hingestellt."
+        ],
+        [
+          "Đích đặt và vị trí đứng yên",
+          "Hỏi Wohin? khi chuyển đồ đến một vị trí mới. Ich habe den Koffer neben den Schrank gestellt dùng Akkusativ sau neben. Hỏi Wo? về vị trí hiện có. Der Koffer steht neben dem Schrank dùng Dativ. Mẹo này dành cho giới từ hai cách như neben, in, auf. Đi lại trong một không gian vẫn có thể là Ich gehe im Zimmer auf und ab."
+        ],
+        [
+          "Ai giao gì cho ai?",
+          "Trong Ich gebe dem Mann den Schlüssel, ich là chủ ngữ ở Nominativ, dem Mann là người nhận ở Dativ, den Schlüssel là vật trao ở Akkusativ. Thử thay den Schlüssel bằng đại từ ihn. Ich gebe ihn dem Mann đặt đại từ chỉ vật trước cụm danh từ. Nếu thay cả hai, nói Ich gebe ihn ihm. Đọc âm cuối từ Fund là /t/ và so với /d/ trong Funde."
+        ]
+      ],
+      "vocab": [
+        [
+          "das Fundbüro",
+          "phòng tiếp nhận và trả đồ thất lạc",
+          "Wo ist das Fundbüro?",
+          "Số nhiều là die Fundbüros. Im Fundbüro nói nơi làm việc."
+        ],
+        [
+          "den Rucksack abgeben",
+          "giao nộp chiếc ba lô",
+          "Ich möchte den Rucksack abgeben.",
+          "Der Rucksack, die Rucksäcke. Quá khứ nói hat abgegeben."
+        ],
+        [
+          "auf der Bank",
+          "ở trên ghế băng",
+          "Dein Schal liegt auf der Bank.",
+          "Ghế dài có số nhiều Bänke. Ngân hàng có số nhiều Banken."
+        ],
+        [
+          "in die Tasche",
+          "vào trong túi",
+          "Ich habe die Karte in die Tasche gelegt.",
+          "In đi với Akkusativ nếu đặt vật vào túi. Vị trí sau đó là in der Tasche."
+        ],
+        [
+          "jemandem gehören",
+          "thuộc về ai",
+          "Der blaue Koffer muss jemandem gehören.",
+          "Hỏi Wem gehört der Koffer? Trả lời Er gehört mir. Chủ sở hữu ở Dativ."
+        ],
+        [
+          "wiederfinden",
+          "tìm lại được",
+          "Hoffentlich kann ich meinen Schlüssel wiederfinden.",
+          "Phân từ là wiedergefunden. Die Tür wieder öffnen chỉ việc mở cửa lần nữa."
+        ]
+      ],
+      "reading": [
+        "Thư của phòng đồ thất lạc",
+        "Guten Tag, Frau Lang,¶gestern hat ein Schüler eine grüne Tasche auf einer Bank im Park gefunden. Am Nachmittag hat er sie seiner Lehrerin gegeben. Die Lehrerin hat die Tasche heute Morgen zu uns gebracht. In der Tasche waren ein Buch und ein kleiner Schlüssel. Sie können die Tasche bis Freitag bei uns abholen. Bitte bringen Sie Ihren Ausweis mit.¶Ihr Fundbüro"
+      ],
+      "listening": [
+        "Tin nhắn kể lại chuyện ở hồ bơi",
+        "Hallo Jo, ich bin gestern mit dem Rad zum Schwimmbad gefahren. Dort habe ich meinen Rucksack neben den Schrank gestellt. Nach dem Schwimmen war er weg. Eine Frau hat ihn an der Kasse abgegeben. Nur mein Handtuch fehlt noch. Das liegt vielleicht zu Hause im Bad."
+      ],
+      "guide": [],
+      "order": [
+        "Nach dem Training habe ich meine Jacke gesucht.",
+        "In der Jackentasche war nämlich mein Haustürschlüssel.",
+        "Ohne diesen Schlüssel konnte ich nicht nach Hause, also habe ich den Trainer angerufen.",
+        "Er hat die Jacke mit dem Schlüssel in der Halle gefunden.",
+        "Jacke mở ra chi tiết Jackentasche. Nämlich giải thích vì sao cần tìm áo. Diesen Schlüssel chỉ vật trong túi. Sau khi der Trainer được giới thiệu, er mới xác định người tìm thấy."
+      ],
+      "questions": [
+        [
+          "R",
+          "Ai mang túi tới phòng trả đồ?",
+          "Cô giáo",
+          "Cậu học sinh",
+          "Bà Lang",
+          "Die Lehrerin hat die Tasche heute Morgen zu uns gebracht nêu người giao tới văn phòng.",
+          "Học sinh tìm thấy rồi đưa cho giáo viên vào chiều hôm trước.",
+          "Bà Lang là người nhận thư, được mời tới lấy túi."
+        ],
+        [
+          "R",
+          "Bà Lang cần đem theo gì khi đến?",
+          "Giấy tờ tùy thân",
+          "Chìa khóa nhỏ",
+          "Quyển sách",
+          "Bitte bringen Sie Ihren Ausweis mit là chỉ dẫn trực tiếp cho người nhận.",
+          "Ein kleiner Schlüssel đã ở trong túi khi văn phòng nhận được.",
+          "Ein Buch cũng là đồ có sẵn trong túi, không phải thứ cần mang tới."
+        ],
+        [
+          "L",
+          "Người kể đã đặt ba lô ở đâu trước khi bơi?",
+          "Cạnh tủ",
+          "Tại quầy vé",
+          "Trong nhà tắm",
+          "Neben den Schrank gestellt chỉ đích của động tác đặt ba lô.",
+          "An der Kasse là chỗ một phụ nữ giao lại ba lô sau đó.",
+          "Im Bad là nơi người kể đoán có thể còn chiếc khăn."
+        ],
+        [
+          "L",
+          "Sau khi nhận lại ba lô, điều gì vẫn chưa rõ?",
+          "Khăn có ở nhà không",
+          "Ba lô được nộp ở đâu",
+          "Đã đến hồ bơi bằng gì",
+          "Handtuch đi với vielleicht zu Hause. Người kể mới phỏng đoán vị trí khăn.",
+          "An der Kasse xác định nơi một phụ nữ nộp lại ba lô.",
+          "Mit dem Rad kể rõ người đó đạp xe tới hồ bơi."
+        ],
+        [
+          "V",
+          "Muốn hỏi chủ của chiếc ô, bạn dùng câu nào?",
+          "Wem gehört der Schirm?",
+          "Wer holt den Schirm ab?",
+          "Wo liegt der Schirm?",
+          "Gehören đi với wem để hỏi quyền sở hữu chiếc ô.",
+          "Người đến lấy có thể là người được nhờ, động từ abholen chỉ việc lấy đồ.",
+          "Wo hỏi vị trí của ô, không xác định chủ."
+        ],
+        [
+          "G",
+          "Chọn cặp điền vào Ich stelle den Koffer neben … Tisch. Jetzt steht er neben … Tisch.",
+          "den – dem",
+          "dem – den",
+          "dem – dem",
+          "Stellen tạo vị trí mới nên cần neben den Tisch. Stehen chỉ vị trí đã có nên dùng neben dem Tisch.",
+          "Cặp này đảo quan hệ giữa đích đặt và vị trí cố định.",
+          "Dem ở vế sau hợp với steht. Vế trước cần den cho đích mới."
+        ],
+        [
+          "W",
+          "Bạn viết đã đi xe đạp đến trường hôm qua. Câu Perfekt nào đúng?",
+          "Gestern bin ich zur Schule geradelt.",
+          "Gestern habe ich zur Schule geradelt.",
+          "Gestern bin ich zur Schule radeln.",
+          "Radeln diễn tả di chuyển đến trường nên dùng bin và phân từ geradelt.",
+          "Habe không đi với radeln chỉ việc chuyển địa điểm tới trường trong câu này.",
+          "Radeln là nguyên mẫu. Perfekt cần phân từ geradelt."
+        ],
+        [
+          "W",
+          "Chọn câu viết đúng nghĩa tôi đã trao chìa khóa cho người đàn ông.",
+          "Ich habe dem Mann den Schlüssel gegeben.",
+          "Ich habe den Mann dem Schlüssel gegeben.",
+          "Ich habe dem Mann der Schlüssel gegeben.",
+          "Dem Mann là người nhận và den Schlüssel là vật được trao.",
+          "Đổi cách khiến chiếc chìa khóa thành người nhận và người đàn ông thành vật trao.",
+          "Der Schlüssel có dạng chủ cách số ít. Vật giao trong câu này cần den Schlüssel."
+        ],
+        [
+          "S",
+          "Nhân viên hỏi Wo haben Sie die Tasche gefunden? Bạn trả lời đúng vị trí thế nào?",
+          "Auf einer Bank im Park.",
+          "Auf eine Bank im Park.",
+          "Einer Frau aus dem Park.",
+          "Wo hỏi vị trí đã tìm thấy nên dùng auf einer Bank ở Dativ.",
+          "Auf eine Bank diễn tả đích như khi đặt vật lên ghế.",
+          "Einer Frau có thể trả lời cho wem về người nhận đồ."
+        ],
+        [
+          "S",
+          "Bạn muốn nói chắc đã có lại túi nhưng chỉ đoán khăn ở nhà. Chọn lời phù hợp.",
+          "Die Tasche ist wieder da. Das Handtuch ist vielleicht zu Hause.",
+          "Die Tasche ist vielleicht da. Das Handtuch ist sicher zu Hause.",
+          "Die Tasche ist wieder da. Das Handtuch ist bestimmt zu Hause.",
+          "Wieder da khẳng định túi đã trở lại. Vielleicht giới hạn mức chắc chắn về khăn.",
+          "Vielleicht đặt ở túi, còn sicher lại khẳng định vị trí chiếc khăn.",
+          "Bestimmt diễn tả tin tưởng mạnh, vượt quá mức chỉ phỏng đoán."
+        ]
+      ],
+      "write": [
+        "Viết 45–65 từ cho phòng đồ thất lạc. Báo mất đồ hôm qua, mô tả nơi cuối cùng thấy đồ, hai dấu hiệu nhận biết và hỏi xem đã có người nộp chưa.",
+        "Guten Tag,¶gestern bin ich mit der Straßenbahn zum Markt gefahren. Ich habe meine Tasche auf den Sitz neben mir gelegt. Am Markt bin ich ohne die Tasche ausgestiegen. Sie ist gelb und hat zwei schwarze Griffe. Innen steht mein Name. Hat jemand die Tasche bei Ihnen abgegeben?¶Viele Grüße¶Kim Nguyen",
+        "Bin gefahren và bin ausgestiegen tạo trục hành trình. Habe gelegt ghi việc đặt túi lên ghế. Sau đó, màu sắc và hai quai giúp nhận diện. Câu hỏi có Hat ở đầu và abgegeben ở cuối.",
+        "Nêu được thời gian và chỗ đặt cuối cùng",
+        "Tả hai chi tiết nhìn thấy được",
+        "Đặt câu hỏi hoàn chỉnh bằng Perfekt"
+      ],
+      "speak": [
+        "Kể cho một bạn trong khoảng 40–55 giây về lần đi tập và bỏ quên đồ. Nêu nơi tìm, ai giúp và kết quả. Dùng ít nhất một câu với sein và một câu với haben ở Perfekt.",
+        "Gestern bin ich nach der Arbeit zum Sport gefahren. Ich habe meine Uhr in die Jackentasche gesteckt. Nach dem Training war die Tasche leer. Ich habe zuerst in der Halle gesucht und dann die Trainerin gefragt. Sie hat mir eine Uhr gezeigt. Ein Kind hat sie unter der Bank gefunden. Zum Glück war es meine Uhr!",
+        "Từ zuerst và dann giúp người nghe theo dõi hai lần tìm. Trong Sie hat mir eine Uhr gezeigt, mir là người nhận thông tin. Hạ giọng ở Zum Glück để khép chuyện.",
+        "Kể theo thứ tự trước và sau khi tập",
+        "Dùng bin gefahren và một dạng habe hoặc hat",
+        "Nêu người giúp và món đồ tìm được"
+      ],
+      "links": {
+        "R": [
+          [
+            "auf einer Bank im Park gefunden",
+            "Nơi tìm thấy túi",
+            "",
+            "Gefunden chỉ lúc phát hiện vật. Dạng einer sau auf báo vị trí chiếc túi nằm sẵn."
+          ],
+          [
+            "hat er sie seiner Lehrerin gegeben",
+            "Học sinh chuyển túi cho cô giáo",
+            "",
+            "Er chỉ học sinh, sie thay die Tasche và seiner Lehrerin là người nhận ở Dativ."
+          ],
+          [
+            "Bitte bringen Sie Ihren Ausweis mit.",
+            "Giấy tờ khi nhận đồ",
+            "",
+            "Bringen Sie … mit là lời nhờ lịch sự, hướng tới bà Lang đang được mời đến lấy túi."
+          ]
+        ],
+        "L": [
+          [
+            "neben den Schrank gestellt",
+            "Đích đặt ba lô",
+            "",
+            "Stellen tạo vị trí mới nên sau neben dùng den Schrank ở Akkusativ."
+          ],
+          [
+            "Eine Frau hat ihn an der Kasse abgegeben.",
+            "Đường ba lô trở về quầy",
+            "",
+            "Ihn thay cho der Rucksack. Người mang nộp là eine Frau, nơi tiếp nhận là an der Kasse."
+          ],
+          [
+            "vielleicht zu Hause im Bad",
+            "Phỏng đoán vị trí khăn",
+            "",
+            "Vielleicht giảm mức chắc chắn. Người kể mới biết khăn còn thiếu, chưa xác nhận đã thấy ở nhà."
+          ]
+        ],
+        "W": [
+          [
+            "auf den Sitz neben mir gelegt",
+            "Nơi cuối cùng đặt túi",
+            "",
+            "Động từ legen đi với đích auf den Sitz. Neben mir phân biệt chiếc ghế này với các ghế khác."
+          ],
+          [
+            "Sie ist gelb und hat zwei schwarze Griffe.",
+            "Dấu hiệu nhận dạng bên ngoài",
+            "",
+            "Sie quy về die Tasche. Màu vàng cùng hai quai đen giúp nhân viên so với đồ đã nộp."
+          ],
+          [
+            "Hat jemand die Tasche bei Ihnen abgegeben?",
+            "Hỏi xem đã có người giao nộp chưa",
+            "",
+            "Hat đứng đầu và abgegeben khép câu hỏi Perfekt. Bei Ihnen nhắm tới chính phòng trả đồ."
+          ]
+        ],
+        "S": [
+          [
+            "in die Jackentasche gesteckt",
+            "Cất đồng hồ trước buổi tập",
+            "",
+            "Gesteckt chỉ thao tác cho đồ vào túi áo. Sau đó túi trống mới trở thành dấu hiệu mất đồ."
+          ],
+          [
+            "zuerst in der Halle gesucht und dann die Trainerin gefragt",
+            "Thứ tự tự tìm rồi nhờ giúp",
+            "",
+            "Zuerst gắn với gesucht, còn dann đánh dấu bước hỏi huấn luyện viên sau khi đã tìm ở nhà tập."
+          ],
+          [
+            "Zum Glück war es meine Uhr!",
+            "Kết thúc với cảm giác nhẹ nhõm",
+            "",
+            "Meine Uhr xác nhận chiếc đồng hồ tìm được đúng là của người kể. Zum Glück bộc lộ sự mừng rỡ."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "chapter": 2,
+      "id": "DE-04",
+      "title": "Xin đổi ca ở tiệm bánh",
+      "objective": "Giải thích sự cố, phân biệt mốc đã qua với tình trạng còn tiếp diễn và thương lượng ca thay thế.",
+      "refs": [
+        "DE0096",
+        "DE1186",
+        "DE1185"
+      ],
+      "teach": [
+        [
+          "Dùng vor và seit để dựng dòng thời gian",
+          "Vor zwei Tagen habe ich angefangen kể một sự kiện cách đây hai ngày. Seit zwei Tagen arbeite ich hier diễn tả việc bắt đầu hai ngày trước và vẫn tiếp tục, nên câu Đức thường dùng hiện tại. Cả hai cụm dùng Dativ. Với danh từ số nhiều Tag, nhớ thêm n trong Tagen. Đừng dịch máy móc chữ đã thành Perfekt nếu hành động còn kéo dài."
+        ],
+        [
+          "Đặt lý do sau weil",
+          "Câu chính Mein Zug fällt aus có động từ tách. Sau weil, ghép lại thành weil mein Zug ausfällt. Nếu dùng Perfekt, trợ động từ đã chia đứng cuối như weil ich den Zug verpasst habe. Khi đưa lý do lên trước, đọc trọn Weil mein Zug ausfällt, rồi nói komme ich später. Cả mệnh đề đầu chiếm một vị trí."
+        ],
+        [
+          "Xin đổi ca mà không tự quyết thay người khác",
+          "Nêu ca đã nhận bằng Ich habe am Freitag Frühschicht. Giải thích, rồi đề xuất bằng Könnte ich stattdessen …? Với đồng nghiệp thân, hỏi Kannst du …? Với quản lý, dùng Könnten Sie …? Khi nghe, ghi riêng đề nghị và câu chấp thuận. Ich frage noch nach cho biết người nói còn phải hỏi thêm."
+        ]
+      ],
+      "vocab": [
+        [
+          "die Frühschicht",
+          "ca làm buổi sáng sớm",
+          "Heute übernehme ich die Frühschicht.",
+          "Số nhiều là die Frühschichten. Đối chiếu với die Spätschicht."
+        ],
+        [
+          "seit einer Woche",
+          "được một tuần tính đến nay",
+          "Ich arbeite seit einer Woche hier.",
+          "Die Woche chuyển sang einer Woche sau seit."
+        ],
+        [
+          "vor zwei Tagen",
+          "cách đây hai ngày",
+          "Wir haben vor zwei Tagen telefoniert.",
+          "Vor chỉ khoảng lùi từ thời điểm đang nói."
+        ],
+        [
+          "den Zug verpassen",
+          "lỡ tàu",
+          "Bei dem Verkehr könnten wir den Zug verpassen.",
+          "Verpassen có tiền tố không tách nên phân từ là verpasst."
+        ],
+        [
+          "eine Schicht tauschen",
+          "đổi một ca làm",
+          "Kann ich mit dir eine Schicht tauschen?",
+          "Mit dir nêu người đổi cùng. Động từ übernehmen chỉ nhận một ca."
+        ],
+        [
+          "stattdessen",
+          "thay vào đó",
+          "Am Montag kann ich nicht, aber am Dienstag habe ich stattdessen Zeit.",
+          "Đặt ở vị trí đầu câu chính thì động từ chia theo ngay sau, như Stattdessen komme ich morgen."
+        ]
+      ],
+      "reading": [
+        "Lời nhờ của Lina trong nhóm làm việc",
+        "Hallo Tom,¶ich arbeite seit drei Wochen in der Bäckerei. Vor zwei Tagen habe ich den neuen Plan bekommen. Am Freitag habe ich die Frühschicht, aber der erste Zug fährt diese Woche erst um sieben. Kannst du am Freitag um sechs anfangen? Ich kann dafür am Samstag deine Spätschicht übernehmen. Frau Beck möchte unsere Antwort bis Donnerstagmittag.¶Danke! Lina"
+      ],
+      "listening": [
+        "Tom trả lời qua hộp thư thoại",
+        "Hallo Lina, hier ist Tom. Am Freitag kann ich um sechs da sein. Am Samstag brauche ich aber keine Hilfe mehr, weil meine Schwester jetzt auf die Kinder aufpasst. Kannst du stattdessen am Montag von vier Uhr nachmittags bis acht Uhr abends arbeiten? Ich frage Frau Beck erst nach deiner Antwort. Ruf mich bitte heute Abend an."
+      ],
+      "guide": [],
+      "order": [
+        "Seit Montag fährt meine Bahn nur einmal pro Stunde.",
+        "Heute habe ich sie knapp verpasst.",
+        "Deshalb bin ich erst um halb acht in der Bäckerei angekommen.",
+        "Für die Verspätung habe ich mich gleich bei Frau Beck entschuldigt.",
+        "Meine Bahn được thay bằng sie. Deshalb nối việc lỡ chuyến với giờ tới muộn. Die Verspätung gọi lại hậu quả ấy trước khi người kể xin lỗi."
+      ],
+      "questions": [
+        [
+          "R",
+          "Lina nhận lịch mới khi nào?",
+          "Hai ngày trước",
+          "Ba tuần trước",
+          "Trưa thứ Năm",
+          "Vor zwei Tagen đứng cùng habe ich den neuen Plan bekommen.",
+          "Seit drei Wochen cho biết thời gian đã làm tại tiệm.",
+          "Donnerstagmittag là hạn gửi câu trả lời cho quản lý."
+        ],
+        [
+          "R",
+          "Vì sao Lina đề nghị Tom đến lúc sáu giờ?",
+          "Chuyến tàu đầu chạy lúc bảy giờ.",
+          "Ca chiều thứ Bảy bắt đầu sớm.",
+          "Bà Beck yêu cầu đổi mọi ca sáng.",
+          "Erst um sieben chỉ đến bảy giờ mới có tàu. Lina không kịp ca sáu giờ nếu đi chuyến đó.",
+          "Ca chiều thứ Bảy là phần Lina đề nghị nhận lại, giờ không được nêu.",
+          "Bà Beck chỉ muốn biết câu trả lời trước hạn."
+        ],
+        [
+          "L",
+          "Tom muốn Lina làm ca nào để đổi lại?",
+          "Thứ Hai, 16–20 giờ",
+          "Thứ Sáu, 6–10 giờ",
+          "Thứ Bảy, 16–20 giờ",
+          "Am Montag von vier Uhr nachmittags bis acht Uhr abends xác định thứ Hai, bắt đầu từ bốn giờ chiều.",
+          "Tom đã nhận đến lúc sáu giờ thứ Sáu. Lời nhắn không nêu giờ kết thúc ca đó.",
+          "Tom nói không còn cần người giúp vào thứ Bảy."
+        ],
+        [
+          "L",
+          "Tom chờ điều gì trước khi hỏi bà Beck?",
+          "Phản hồi của Lina",
+          "Lịch trông trẻ của chị",
+          "Thông báo về chuyến tàu",
+          "Erst nach deiner Antwort đặt phản hồi của Lina trước việc hỏi quản lý.",
+          "Tom đã biết chị hoặc em gái sẽ trông trẻ.",
+          "Lời nhắn tập trung vào đổi ca, không yêu cầu đợi tin từ nhà ga."
+        ],
+        [
+          "V",
+          "Bạn cần biết ai nhận hẳn ca sáng mà không nhất thiết đổi ca. Hỏi thế nào?",
+          "Wer kann die Frühschicht übernehmen?",
+          "Wer kann die Spätschicht tauschen?",
+          "Wer kann den Zug früher nehmen?",
+          "Übernehmen diễn đạt nhận trách nhiệm làm ca, còn Frühschicht là ca sớm.",
+          "Spätschicht chuyển thành ca muộn và tauschen còn thêm ý trao đổi.",
+          "Nehmen đi với Zug hỏi người có thể đi tàu sớm."
+        ],
+        [
+          "G",
+          "Chọn cách hoàn thành Ich komme später, weil mein Zug …",
+          "ausfällt.",
+          "fällt aus.",
+          "ausfallen.",
+          "Sau weil, động từ chia ngôi ba số ít ghép với tiền tố và đứng cuối.",
+          "Fällt aus là khung của mệnh đề chính Mein Zug fällt aus.",
+          "Ausfallen là nguyên mẫu. Mein Zug cần động từ chia theo số ít."
+        ],
+        [
+          "W",
+          "Bạn vẫn đang học nghề tại tiệm từ tháng Năm. Dòng nào chính xác?",
+          "Seit Mai mache ich hier meine Ausbildung.",
+          "Im Mai habe ich hier meine Ausbildung beendet.",
+          "Vor einem Monat habe ich hier aufgehört.",
+          "Seit Mai và hiện tại diễn tả khoảng thời gian còn kéo dài tới nay.",
+          "Beendet khẳng định đã kết thúc vào tháng Năm.",
+          "Aufgehört báo đã dừng cách đây một tháng."
+        ],
+        [
+          "W",
+          "Bạn mở câu bằng Weil ich den Zug verpasst habe, … Chọn phần tiếp theo đúng trật tự.",
+          "brauche ich heute Hilfe.",
+          "ich brauche heute Hilfe.",
+          "heute ich Hilfe brauche.",
+          "Sau toàn bộ vế weil, brauche đứng ngay đầu phần câu chính rồi đến ich.",
+          "Ich chen trước brauche, làm động từ chính lùi một vị trí.",
+          "Brauche ở cuối tạo trật tự mệnh đề phụ dù ở đây cần mệnh đề chính."
+        ],
+        [
+          "S",
+          "Bạn nói với quản lý đang xưng Sie và muốn xin đổi ca. Câu nào hợp nhất?",
+          "Könnte ich am Freitag die Schicht tauschen?",
+          "Kannst du am Freitag für mich arbeiten?",
+          "Sie tauschen am Freitag meine Schicht.",
+          "Könnte ich đặt quyền quyết định ở người nghe và nêu rõ ngày xin đổi.",
+          "Du dùng lối thân mật, còn für mich arbeiten nhờ chính quản lý làm thay.",
+          "Câu kể ấn định việc quản lý đổi ca, chưa có lời xin phép."
+        ],
+        [
+          "S",
+          "Người phụ trách nói Ich frage noch nach. Bạn nên xác nhận điều gì?",
+          "Wann bekomme ich Bescheid?",
+          "Danke, dann ist alles fest.",
+          "Gut, ich sage schon allen zu.",
+          "Wann bekomme ich Bescheid hỏi lúc có câu trả lời vì người phụ trách còn cần xác minh.",
+          "Alles fest tuyên bố việc đã chốt, sớm hơn thông tin vừa nghe.",
+          "Allen zusagen là nhận lời với mọi người trước khi có kết quả."
+        ]
+      ],
+      "write": [
+        "Viết 50–70 từ cho bà Beck. Xin đổi một ca, nêu lý do bằng weil, đề nghị ca thay thế và xin bà phản hồi trước một mốc giờ.",
+        "Guten Tag, Frau Beck,¶am Dienstag habe ich Frühschicht. Ich kann erst um neun kommen, weil mein Zug ausfällt. Könnte ich stattdessen am Mittwoch die Spätschicht übernehmen? Tim hat am Dienstagmorgen Zeit. Er kann für mich um sechs Uhr anfangen. Könnten Sie mir bitte bis Montag um zwölf Uhr Bescheid geben? Dann kann ich Tim anrufen.¶Viele Grüße¶Lina Mai",
+        "Câu đầu xác định ca ban đầu. Erst um neun giới hạn giờ có thể tới. Dạng Könnte ich nêu phương án cá nhân và Könnten Sie xin phản hồi của quản lý. Việc Tim rảnh chưa đồng nghĩa lịch đã đổi.",
+        "Có ca cũ và ca đề nghị nhận",
+        "Cuối vế weil có động từ chia đúng",
+        "Xin phản hồi lịch sự với thời hạn rõ"
+      ],
+      "speak": [
+        "Gọi cho đồng nghiệp thân trong khoảng một phút. Kể một sự cố đã xảy ra, nói tình trạng còn tiếp diễn và chốt một đề nghị đổi ca cụ thể để bạn trả lời.",
+        "Hallo Max, hier ist Kim. Hast du kurz Zeit? Vor zwei Tagen ist mein Fahrrad kaputtgegangen. Ich habe es gleich in die Werkstatt gebracht. Seit Dienstag fahre ich mit dem Bus zur Arbeit. Das geht ganz gut, aber am Sonntag fährt der erste Bus erst um acht. Ich habe schon um sieben Frühschicht. Kannst du die Schicht für mich übernehmen? Dafür arbeite ich am Montagabend für dich. Passt dir das? Ruf mich bitte nach der Arbeit an.",
+        "Đọc liền đoạn Vor zwei Tagen rồi kể sự cố bằng Perfekt. Nối seit Dienstag với fahre ich và nhấn erst um acht để làm rõ khó khăn. Dành một nhịp sau Passt dir das? cho bạn đáp.",
+        "Phân biệt vor với seit qua hai mốc",
+        "Nêu xung đột giữa giờ đi và giờ vào ca",
+        "Đề nghị có đi có lại rồi hỏi ý bạn"
+      ],
+      "links": {
+        "R": [
+          [
+            "seit drei Wochen in der Bäckerei",
+            "Thời gian Lina vẫn đang làm ở tiệm",
+            "",
+            "Seit đi với hiện tại arbeite nên ba tuần kéo dài đến thời điểm nhắn."
+          ],
+          [
+            "Vor zwei Tagen habe ich den neuen Plan bekommen.",
+            "Mốc nhận lịch mới",
+            "",
+            "Vor lùi hai ngày về trước. Habe … bekommen chỉ lần nhận lịch đã xong."
+          ],
+          [
+            "dafür am Samstag deine Spätschicht übernehmen",
+            "Ca Lina đề nghị nhận lại",
+            "",
+            "Dafür báo phần trao đổi sau lời nhờ Tom đến sớm thứ Sáu. Spätschicht là ca muộn."
+          ]
+        ],
+        "L": [
+          [
+            "Am Freitag kann ich um sechs da sein.",
+            "Phần Tom nhận giúp",
+            "",
+            "Kann ich … da sein xác nhận khả năng có mặt đúng sáu giờ sáng thứ Sáu mà Lina nhờ."
+          ],
+          [
+            "stattdessen am Montag von vier Uhr nachmittags bis acht Uhr abends",
+            "Đề nghị đổi sang chiều tối thứ Hai",
+            "",
+            "Stattdessen thay ca thứ Bảy. Hai từ nachmittags và abends xác định khung 16–20 giờ."
+          ],
+          [
+            "erst nach deiner Antwort",
+            "Điều kiện trước khi hỏi quản lý",
+            "",
+            "Erst nach buộc chờ câu trả lời của Lina. Tom chưa thể báo lịch đã được bà Beck đồng ý."
+          ]
+        ],
+        "W": [
+          [
+            "weil mein Zug ausfällt",
+            "Lý do không kịp ca sớm",
+            "",
+            "Weil nối nguyên nhân với giờ có thể tới. Sau weil, aus và fällt ghép thành một động từ ở cuối."
+          ],
+          [
+            "Könnte ich stattdessen am Mittwoch die Spätschicht übernehmen?",
+            "Xin nhận ca thay thế",
+            "",
+            "Könnte ich để quyền xét duyệt cho quản lý. Stattdessen báo ca tối thứ Tư thay cho ca cũ."
+          ],
+          [
+            "bis Montag um zwölf Uhr Bescheid geben",
+            "Ấn định hạn mong được phản hồi",
+            "",
+            "Bis đặt thứ Hai làm hạn, um zwölf Uhr thu hẹp mốc cần nhận tin để kịp gọi Tim."
+          ]
+        ],
+        "S": [
+          [
+            "Vor zwei Tagen ist mein Fahrrad kaputtgegangen.",
+            "Sự cố đã xảy ra",
+            "",
+            "Vor zwei Tagen định vị sự kiện đơn lẻ trong quá khứ. Ist … kaputtgegangen báo xe bị hỏng."
+          ],
+          [
+            "Seit Dienstag fahre ich mit dem Bus zur Arbeit.",
+            "Cách đi làm vẫn đang dùng",
+            "",
+            "Seit Dienstag kết hợp với fahre ở hiện tại cho biết người nói vẫn phải đi xe buýt."
+          ],
+          [
+            "Dafür arbeite ich am Montagabend für dich.",
+            "Đáp lại bằng một ca làm cụ thể",
+            "",
+            "Dafür nối với việc nhờ nhận ca sáng. Für dich cho biết người nói sẽ thay chính Max vào tối thứ Hai."
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "stage": {
+    "level": "HSK 7–9",
+    "title": "Nghe, đọc, dịch và phản biện",
+    "action": "Đối chiếu lập trường về sân khấu và kiểm tra vai trò của tỷ trọng trong giá gạo. Dịch lại một kết luận kèm giới hạn.",
+    "goal": "Bản dịch có ghi chú thuật ngữ, một bài trình bày và một đoạn bình luận có nguồn.",
+    "anchor": [
+      "ZH0674",
+      "ZH0659",
+      "ZHX059",
+      "ZHX074",
+      "ZH05"
+    ],
+    "start": 52,
+    "end": 58
+  },
+  "lessons": [
+    {
+      "n": 15,
+      "chapter": 8,
+      "id": "ZH-15",
+      "title": "Phục dựng sân khấu cũ đến mức nào?",
+      "objective": "Dịch đề xuất bảo tồn từ tiếng Việt sang tiếng Trung, giữ nguồn, điều kiện và thái độ của từng bên khi phiên dịch.",
+      "refs": [
+        "ZHX077",
+        "ZHX062",
+        "ZHY0406"
+      ],
+      "teach": [
+        [
+          "Tách người thuật, người nói và người quyết định",
+          "Trong 据修缮小组介绍，居民代表建议暂缓施工, nhóm trùng tu cung cấp thông tin rằng đại diện cư dân đề nghị tạm hoãn thi công. 据 dẫn nguồn, 建议 gắn quan điểm với đại diện cư dân, còn 暂缓 chưa thành quyết định. Dịch thành 修缮小组决定停工 sẽ sai cả chủ thể lẫn mức độ cam kết. Lúc ghi chép, dành một dòng riêng cho mỗi bên và khoanh động từ dẫn lời như 认为, 主张, 承诺 hay 批准."
+        ],
+        [
+          "Dịch từ theo việc thực sự sẽ làm",
+          "修缮 xiūshàn là tu sửa công trình, 复原 fùyuán là đưa về một trạng thái cũ có căn cứ, còn 重建 chóngjiàn chỉ xây dựng lại. Cụm “giữ nguyên hiện trạng” thường dịch 保持现状. Nếu một miếng gỗ đã mục cần thay nhưng hình thức cũ vẫn được giữ, dùng 保留原貌, giữ dáng vẻ vốn có. Ghi cặp thuật ngữ và một lý do lựa chọn vào lề bản nháp để soát tính nhất quán."
+        ],
+        [
+          "Phiên dịch điều kiện và lời dè dặt",
+          "Tách câu tiếng Việt thành ý nguồn, điều kiện và hệ quả. “Theo đoàn hát, nếu dời cột, khán giả hai bên có thể nhìn rõ hơn” thành 据剧团介绍，如果移动柱子，两侧的观众也许能看得更清楚. Giữ 也许 để tránh hứa chắc. Khi gặp “chưa hẳn”, dùng 未必. Bài dịch viết và dịch nói ở chặng này đều hướng sang tiếng Trung. Phần trao đổi quan điểm là một nhiệm vụ riêng, nên chỉ đưa nhận định cá nhân khi đã chuyển vai."
+        ]
+      ],
+      "vocab": [
+        [
+          "修缮",
+          "tu sửa, bảo dưỡng một công trình",
+          "戏台修缮期间，剧团暂时改在学校排练。",
+          "Xiūshàn thích hợp với vật thể kiến trúc như 戏台, sân khấu hát truyền thống. Với động tác xây mới dùng 新建."
+        ],
+        [
+          "原貌",
+          "diện mạo vốn có ở một thời điểm",
+          "我们希望尽量保留老戏台的原貌。",
+          "Yuánmào cần mốc tham chiếu. Nên nói rõ là lúc khánh thành hay sau một lần tu sửa cụ thể."
+        ],
+        [
+          "据称",
+          "theo thông tin được thuật lại, nghe nói",
+          "这块木板据称已有一百多年的历史。",
+          "Jùchēng giữ khoảng cách với điều chưa kiểm chứng trực tiếp. Khi biết rõ người nói, ưu tiên 据某人介绍."
+        ],
+        [
+          "暂缓",
+          "tạm hoãn một hành động đã được tính đến",
+          "理事会建议暂缓拆除后台的木墙。",
+          "Zànhuǎn đi với động từ chỉ việc cần hoãn. 取消 là hủy, 停止 là dừng, khác về thời điểm và mức độ."
+        ],
+        [
+          "尚无定论",
+          "vẫn chưa có kết luận dứt khoát",
+          "这幅画究竟出自谁手，目前尚无定论。",
+          "Shàng wú dìnglùn thường dùng sau câu hỏi chưa ngã ngũ. Không đồng nghĩa với đã bác bỏ mọi giả thuyết."
+        ],
+        [
+          "未必",
+          "chưa chắc, không nhất thiết",
+          "把窗户全部换新，未必能改善通风。",
+          "Wèibì phủ định tính tất yếu, vẫn để ngỏ khả năng có tác dụng. 必定不会 phủ định mạnh hơn nhiều."
+        ]
+      ],
+      "reading": [
+        "Biên bản tham vấn về sân khấu làng",
+        "河湾村的老戏台要修了。村里留存着一张上世纪五十年代拍的合影，照片上，戏台正面没有柱子。如今，台口却立着两根木柱，坐在两侧的观众难免被挡住一部分视线。筹备会上，有人提议照着老照片恢复原貌，顺便把柱子撤掉。¶负责查阅地方档案的周老师提醒大家，合影只能说明拍照时柱子还不在那个位置。一本更早的账簿上记有购买木柱的开支，却没写柱子用在了哪里。至于后来为什么在台口加柱子，目前尚无定论。修缮小组也表示，屋顶几经改动，柱子如今是否承担支撑屋顶的作用，有待专业人员现场查验。¶剧团的意见却把讨论引向了观众席。演员们发现，演出时只要把前几排的座椅稍微往中间挪一挪，两侧观众就能看清大部分表演。这样做的代价是每排要少摆两把椅子。对平日的排练来说，这算不上什么难题。可一年一度的庙会本来就一座难求，少掉的座位该由谁来承担？¶会议结束时，村委会只同意在下次排练时试摆座椅，暂未就木柱的去留作出决定。记录员特意把讨论稿中的“按原样恢复”换成了“先明确拟恢复到哪个时期的样子”。"
+      ],
+      "listening": [
+        "Phỏng vấn người phụ trách đoàn hát",
+        "这两天有报道说，剧团已经同意用减少座位的办法解决问题。我想澄清一下。我们提出的是试一试，看看挪动座椅以后，坐在两边的观众究竟能多看清多少。上次排练，坐在台下的是几位熟悉剧情的演员。台上有个动作看不见，他们也知道发生了什么。头一回来听戏的人可没这个条件。所以，下一次我们想请几位没看过这出戏的村民坐在不同的位置，散场以后再问问他们，哪一段没看明白。至于庙会那天该卖多少张票，那得等村里跟大家商量以后再定。我们没答应永久减少座位，更没有说那两根柱子可以随便拆。"
+      ],
+      "guide": [
+        "héwān cūn de lǎo xìtái yào xiū le。 cūnlǐ liúcún zhe yīzhāng shàng shìjì wǔshíniándài pāi de héyǐng， zhàopiàn shàng， xìtái zhèngmiàn méiyǒu zhùzi。 rújīn， tái kǒu què lì zhe liǎnggēn mùzhù， zuòzài liǎngcè de guānzhòng nánmiǎn bèi dǎngzhù yībùfen shìxiàn。 chóubèihuì shàng， yǒurén tíyì zhàozhe lǎozhàopiàn huīfù yuánmào， shùnbiàn bǎ zhùzi chèdiào。 ¶ fùzé cháyuè dìfāng dàng’àn de zhōu lǎoshī tíxǐng dàjiā， héyǐng zhǐnéng shuōmíng pāizhào shí zhùzi hái bù zài nàge wèizhi。 yīběn gèng zǎo de zhàngbù shàng jì yǒu gòumǎi mùzhù de kāizhī， què méi xiě zhùzi yòng zài le nǎlǐ。 zhìyú hòulái wèishénme zài tái kǒu jiā zhùzi， mùqián shàngwú dìnglùn。 xiūshàn xiǎozǔ yě biǎoshì， wūdǐng jǐjīng gǎidòng， zhùzi rújīn shìfǒu chéngdān zhīchēng wūdǐng de zuòyòng， yǒudài zhuānyè rényuán xiànchǎng cháyàn。 ¶ jùtuán de yìjiàn què bǎ tǎolùn yǐnxiàng le guānzhòngxí。 yǎnyuán men fāxiàn， yǎnchū shí zhǐyào bǎ qián jǐpái de zuòyǐ shāowēi wǎng zhōngjiān nuó yī nuó， liǎngcè guānzhòng jiù néng kànqīng dàbùfen biǎoyǎn。 zhèyàng zuò de dàijià shì měipái yào shǎo bǎi liǎngbǎ yǐzi。 duì píngrì de páiliàn láishuō， zhè suànbùshàng shénme nántí。 kě yīniányīdù de miàohuì běnlái jiù yīzuò nán qiú， shǎodiào de zuòwèi gāi yóushuílái chéngdān？ ¶ huìyì jiéshù shí， cūnwěihuì zhǐ tóngyì zài xiàcì páiliàn shí shì bǎi zuòyǐ， zàn wèi jiù mùzhù de qùliú zuòchū juédìng。 jìlùyuán tèyì bǎ tǎolùngǎo zhōng de “àn yuányàng huīfù” huànchéng le “xiān míngquè nǐ huīfù dào nǎge shíqī de yàngzi”。",
+        "zhè liǎngtiān yǒu bàodào shuō， jùtuán yǐjīng tóngyì yòng jiǎnshǎo zuòwèi de bànfǎ jiějuéwèntí。 wǒ xiǎng chéngqīng yīxià。 wǒmen tíchū de shì shìyīshì， kànkan nuódòng zuòyǐ yǐhòu， zuòzài liǎngbian de guānzhòng jiūjìng néng duō kànqīng duōshǎo。 shàngcì páiliàn， zuòzài táixià de shì jǐwèi shúxī jùqíng de yǎnyuán。 táishàng yǒu gè dòngzuò kànbujiàn， tāmen yě zhīdào fāshēng le shénme。 tóu yī huílai tīngxì de rén kě méi zhège tiáojiàn。 suǒyǐ， xià yīcì wǒmen xiǎng qǐng jǐwèi méi kànguò zhè chū xì de cūnmín zuòzài bùtóng de wèizhi， sànchǎng yǐhòu zài wènwèn tāmen， nǎ yīduàn méi kàn míngbai。 zhìyú miàohuì nàtiān gāi mài duōshǎo zhāng piào， nà dé děng cūnlǐ gēn dàjiā shāngliang yǐhòu zài dìng。 wǒmen méi dāying yǒngjiǔ jiǎnshǎo zuòwèi， gèng méiyǒu shuō nà liǎnggēn zhùzi kěyǐ suíbiàn chāi。"
+      ],
+      "order": [
+        "一张台口没有木柱的老照片，使撤柱的建议一度占了上风。",
+        "不过，照片的拍摄日期比账簿记载的购柱日期还晚。",
+        "这两个日期之间的矛盾，让大家重新追问当年买来的柱子究竟用在了哪里。",
+        "由于这一问题仍无从查证，会议没有把那张照片当作决定木柱去留的唯一依据。",
+        "Câu đầu cho biết vì sao bức ảnh thuyết phục. 不过 đưa mốc mua gỗ vào đối chiếu. 这两个日期 đòi cả hai mốc và 究竟用在了哪里 tạo câu hỏi được nhắc lại ở 这一问题. Mốc thời gian gây nghi vấn chứ chưa chứng minh ảnh sai."
+      ],
+      "questions": [
+        [
+          "R",
+          "Theo lời 周老师, bức ảnh và sổ chi đã đủ xác nhận điều gì?",
+          "买柱子的开支有记录，用途却不详。",
+          "账簿证明台口最初就有两根木柱。",
+          "老照片证明木柱从未起过支撑作用。",
+          "Cụm 没写柱子用在了哪里 nêu giới hạn. Sổ chứng minh có chi mua cột, chưa gắn được số cột đó với vị trí cụ thể.",
+          "Không có dòng ghi 台口 trong sổ. Từ mua cột đến xác định cột đặt ở cửa sân khấu còn thiếu chứng cứ.",
+          "Ảnh chỉ ghi một thời điểm. Chức năng chịu lực hiện tại phải được người chuyên môn kiểm tra."
+        ],
+        [
+          "R",
+          "Thay đổi ở câu cuối biên bản nhằm xử lý vấn đề nào?",
+          "“原样”缺少明确的历史参照。",
+          "“原样”一词已经依法禁止使用。",
+          "村里已选定照片拍摄当年为标准。",
+          "Cụm 先明确…哪个时期 để ngỏ mốc lịch sử. Phục nguyên cần một mốc cụ thể giữa nhiều lần sửa đổi.",
+          "Biên bản không viện dẫn quy định cấm dùng từ. Vấn đề nằm ở cách xác định thời kỳ.",
+          "哪个时期 vẫn là câu hỏi mở. Nếu đã lấy năm chụp làm chuẩn thì không cần sửa theo cách này."
+        ],
+        [
+          "L",
+          "Vì sao đoàn muốn mời người chưa từng xem vở?",
+          "Để giảm khả năng dùng trí nhớ bù phần bị che",
+          "Để đo số vé chắc chắn bán được dịp hội làng",
+          "Để thay diễn viên quen vai bằng cư dân địa phương",
+          "熟悉剧情的演员 dù không nhìn thấy vẫn đoán được chuyện. Người mới giúp kiểm tra lợi ích thật của vị trí ngồi.",
+          "Số vé được tách ra ở 至于庙会那天 và phải đợi thảo luận. Đây không phải cuộc khảo sát ý định mua.",
+          "Người mới được mời 坐在不同的位置, đi xem từ hàng ghế khán giả chứ không lên biểu diễn."
+        ],
+        [
+          "L",
+          "Câu nào tóm đúng mục tiêu đính chính của người trả lời?",
+          "提出试摆，不等于同意永久减座。",
+          "演出效果已经得到所有村民认可。",
+          "剧团只反对庙会期间拆除木柱。",
+          "试一试 là đề nghị thử. 没答应永久减少座位 bác trực tiếp cách diễn giải đề nghị thành cam kết lâu dài.",
+          "Chưa lấy phản hồi người xem mới. Từ 所有 đòi căn cứ mà đoạn phỏng vấn chưa có.",
+          "Người đại diện bác ý đoàn đã cho phép tùy tiện tháo cột, không đặt điều kiện riêng cho hội làng."
+        ],
+        [
+          "V",
+          "Dịch “Hiệu quả của biện pháp này chưa chắc kéo dài” với đúng mức độ tình thái.",
+          "这种办法的效果未必能持久。",
+          "这种办法的效果必定不会持久。",
+          "这种办法的效果已经得到证实。",
+          "未必能持久 giữ khả năng có lẫn không, chỉ bác sự chắc chắn về độ bền.",
+          "必定不会 biến dè dặt thành khẳng định chắc chắn hiệu quả không kéo dài.",
+          "已经得到证实 chuyển sang việc hiệu quả đã được xác thực, bỏ mất thời gian kéo dài."
+        ],
+        [
+          "G",
+          "Trong 据村委会介绍，剧团建议暂缓售票, ai đề nghị và hành động đã ở giai đoạn nào?",
+          "Đoàn hát đề nghị tạm hoãn bán vé.",
+          "Ủy ban thôn quyết định ngừng diễn.",
+          "Đoàn hát đã hủy toàn bộ vé bán ra.",
+          "据村委会介绍 chỉ nguồn thông tin. Chủ ngữ của 建议 là 剧团, còn 暂缓售票 là đề nghị chưa được nêu kết quả.",
+          "Ủy ban được dẫn lời, không phải chủ thể của một quyết định dừng diễn. 售票 là bán vé.",
+          "暂缓 nói hoãn tạm thời và không đề cập xử lý vé đã bán."
+        ],
+        [
+          "W",
+          "Dịch cho biên bản “Mỗi hàng trong vài hàng ghế đầu sẽ bớt hai ghế”. Phương án nào giữ cả phạm vi lẫn đơn vị?",
+          "前几排每排将少摆两把椅子。",
+          "前几排一共要少摆两把椅子。",
+          "所有座位都将往后挪两排。",
+          "前几排 giới hạn vùng áp dụng, 每排 phân bố số lượng và 两把椅子 giữ đúng đơn vị ghế.",
+          "一共 biến hai ghế mỗi hàng thành hai ghế tính gộp cho toàn bộ các hàng đầu.",
+          "所有 mở rộng sang mọi ghế, còn 两排 đổi đơn vị từ hai chiếc ghế sang hai hàng dịch lùi."
+        ],
+        [
+          "W",
+          "Biên tập câu “Chưa thể khẳng định cột hiện chịu lực” vào báo cáo chuyên môn. Chọn bản trung tính.",
+          "木柱目前是否承重，尚待查验。",
+          "木柱从来没有承重，理应拆除。",
+          "木柱现在必然承重，不必再查。",
+          "是否 mở câu hỏi và 尚待查验 giữ bước kiểm tra. Cần xác minh chức năng hiện tại chứ chưa kết luận có hay không.",
+          "从来没有 vừa phủ định lịch sử chưa biết vừa thêm kiến nghị tháo dỡ.",
+          "必然 khẳng định chắc chắn và 不必再查 loại mất bước khảo sát cần thiết."
+        ],
+        [
+          "S",
+          "Phiên dịch “Đoàn chỉ đồng ý thử xếp lại ghế một lần”. Vị trí nào của 只 giới hạn đúng phạm vi cam kết?",
+          "剧团只同意试着重新摆一次座椅。",
+          "只有剧团同意永久减少座位。",
+          "剧团同意只保留一排座椅。",
+          "只同意 giới hạn điều đã đồng ý. 试着 và 一次 duy trì tính thử nghiệm một lượt.",
+          "只有剧团 giới hạn chủ thể thành duy nhất đoàn hát. 永久 còn đổi nội dung sang vĩnh viễn.",
+          "只保留一排 biến số lần thử thành số hàng giữ lại, một nội dung hoàn toàn khác."
+        ],
+        [
+          "S",
+          "Sau lượt phiên dịch, hội đồng mời nêu ý kiến cá nhân. Mở thế nào để người nghe nhận ra bạn đã chuyển vai?",
+          "以上是剧团的意见。就我个人而言，我建议先做记录。",
+          "剧团已经决定按我的方案办，大家照做吧。",
+          "我替所有村民保证，效果一定很好。",
+          "以上 kết thúc phần truyền đạt, 就我个人而言 báo rõ đề xuất tiếp theo thuộc người phiên dịch.",
+          "Câu gán cho đoàn quyết định theo phương án của mình mà nguồn không có.",
+          "Tự nhận phát ngôn thay mọi cư dân và cam đoan kết quả vượt phạm vi được hỏi."
+        ]
+      ],
+      "write": [
+        "Dịch viết sang tiếng Trung cho biên bản tham vấn. “Theo nhóm trùng tu, hiện vẫn chưa rõ hai cột gỗ phía trước sân khấu có chịu lực hay không. Ủy ban thôn chỉ đồng ý thử xếp lại ghế ở buổi tập tới. Nếu mỗi hàng trong vài hàng ghế đầu bớt hai ghế, khán giả hai bên có thể nhìn rõ hơn. Việc có giảm số vé dịp hội làng hay không cần được bàn riêng.” Sau khi dịch, giải thích lựa chọn từ cho “trùng tu” và “có thể”.",
+        "据修缮小组介绍，台口的两根木柱目前是否承重，尚无定论。村委会只同意在下次排练时试着调整座椅的位置。如果前几排每排少摆两把椅子，两侧的观众也许能看得更清楚。至于庙会期间是否减少售票数量，还需另行商议。",
+        "修缮 giữ nghĩa tu sửa công trình đang có, không ngầm nói xây lại. 也许能 cho biết đây mới là lợi ích dự kiến. Nguồn thay từ nhóm trùng tu sang ủy ban ở câu hai nên cần nêu lại chủ thể 村委会. 另行商议 bảo toàn việc phải bàn riêng.",
+        "Đổi đúng chủ thể giữa hai câu",
+        "Giữ từng hàng, hai ghế và lần tập tới",
+        "Giải thích được 修缮 cùng 也许能"
+      ],
+      "speak": [
+        "Phiên dịch liền mạch trong khoảng 30 đến 40 giây cho đoàn khách. “Đạo diễn cho biết người ngồi xem thử hôm trước đều là diễn viên thuộc cốt truyện. Vở diễn tới, đoàn muốn mời cả những người chưa từng xem. Xin đừng hiểu đề xuất thử chỗ ngồi là quyết định cắt giảm số ghế lâu dài.” Sau đó dùng một câu riêng để đề xuất cách ghi nhận phản hồi.",
+        "据导演介绍，上次试坐的观众都是熟悉剧情的演员。下一场演出，剧团还想邀请一些从没看过这出戏的人来观看。请大家不要把试着调整座位的建议理解为长期减少座位的决定。以上是导演的说明。我个人建议，散场后请观众在座位图上标出看不清表演的位置。",
+        "还想邀请 giữ ý muốn mời thêm, chưa tuyên bố đã mời. 把…理解为… đặt hai nội dung dễ bị đánh đồng vào cùng một câu. 以上是导演的说明 kết thúc lượt dịch trước khi nói bản đồ chỗ ngồi là ý riêng.",
+        "Nêu đúng nhóm cũ và nhóm sắp mời",
+        "Giữ sắc thái đề nghị đừng hiểu nhầm",
+        "Đánh dấu rõ câu đề xuất cá nhân"
+      ],
+      "links": {
+        "R": [
+          [
+            "合影只能说明拍照时柱子还不在那个位置",
+            "Phạm vi lịch sử của bức ảnh",
+            "",
+            "只能 và 拍照时 cùng giới hạn kết luận. Một tấm ảnh chưa cho biết vị trí cột ở mọi thời kỳ."
+          ],
+          [
+            "有待专业人员现场查验",
+            "Việc phải giao cho chuyên gia",
+            "",
+            "有待 giữ câu hỏi cột có chịu lực ở hiện tại ở trạng thái chưa giải quyết sau nhiều lần đổi mái."
+          ],
+          [
+            "这样做的代价是每排要少摆两把椅子",
+            "Đánh đổi khi dồn ghế vào giữa",
+            "",
+            "代价 dẫn số ghế mất đi để đổi lấy tầm nhìn. 每排 áp dụng cho từng hàng được điều chỉnh."
+          ]
+        ],
+        "L": [
+          [
+            "我们提出的是试一试",
+            "Đính chính mức cam kết của đoàn hát",
+            "",
+            "Cấu trúc …的是 làm nổi từ 试. Đoàn chỉ đề nghị thử chỗ ngồi trước khi có quyết định lâu dài."
+          ],
+          [
+            "他们也知道发生了什么",
+            "Nguy cơ diễn viên tự bù cảnh bị khuất",
+            "",
+            "他们 chỉ diễn viên thuộc cốt truyện. 也 cho biết dù không thấy một động tác, họ vẫn đoán được diễn biến."
+          ],
+          [
+            "那得等村里跟大家商量以后再定",
+            "Hoãn quyết định về số vé hội làng",
+            "",
+            "那 trỏ lại số vé sẽ bán. 得等…以后再定 dành quyền quyết định cho cuộc bàn bạc tiếp theo."
+          ]
+        ],
+        "W": [
+          [
+            "据修缮小组介绍",
+            "Dẫn nguồn ý kiến chuyên môn",
+            "",
+            "据 đưa nhóm tu sửa vào vai cung cấp thông tin về cột, tách họ khỏi chủ thể chấp thuận thử ghế."
+          ],
+          [
+            "两侧的观众也许能看得更清楚",
+            "Giữ sắc thái lợi ích dự kiến",
+            "",
+            "也许 chuyển đúng chữ “có thể”. Câu không bảo đảm mọi người ở hai bên chắc chắn nhìn tốt hơn."
+          ],
+          [
+            "还需另行商议",
+            "Để việc giảm vé cho một cuộc bàn riêng",
+            "",
+            "还需 giữ nghĩa còn cần làm. 另行 tách chuyện số vé khỏi quyết định thử ghế đã có."
+          ]
+        ],
+        "S": [
+          [
+            "据导演介绍",
+            "Bắt đầu truyền đạt lời đạo diễn",
+            "",
+            "据 đánh dấu nguồn. Thông tin về nhóm ngồi thử tiếp theo thuộc lời đạo diễn, chưa phải đánh giá của phiên dịch."
+          ],
+          [
+            "以上是导演的说明",
+            "Khép lượt phiên dịch",
+            "",
+            "以上 trỏ ngược toàn bộ phần vừa nói, dựng ranh giới trước khi người dịch được mời nêu ý riêng."
+          ],
+          [
+            "在座位图上标出看不清表演的位置",
+            "Đề xuất phương pháp ghi nhận phản hồi",
+            "",
+            "标出 biến một nhận xét mơ hồ về tầm nhìn thành điểm cụ thể trên sơ đồ ghế để kiểm tra lại."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 16,
+      "chapter": 8,
+      "id": "ZH-16",
+      "title": "Giá gạo và số tiền thực trả",
+      "objective": "Viết báo cáo số liệu, phiên dịch phần trăm với điểm phần trăm và giải thích vì sao hai xu hướng tưởng như mâu thuẫn.",
+      "refs": [
+        "ZH0670",
+        "ZH0668",
+        "ZHY0403"
+      ],
+      "teach": [
+        [
+          "Trước khi đọc số, xác định mốc so",
+          "同比 tóngbǐ so với cùng kỳ năm trước, còn 环比 huánbǐ so với kỳ liền trước. Với dữ liệu tháng, 同比 dùng cùng tháng năm ngoái, 环比 dùng tháng ngay trước. Nếu tháng 5 năm trước là 10 đồng, tháng 4 năm nay là 8 và tháng 5 năm nay là 9, giá 同比下降百分之十 nhưng 环比上涨百分之十二点五. Mỗi lần tính, lấy chênh lệch chia cho giá ở kỳ gốc. Hai hướng trái nhau không tạo mâu thuẫn."
+        ],
+        [
+          "Tỉ lệ và điểm phần trăm",
+          "Tỉ trọng tăng từ 20% lên 25% là 提高了五个百分点, tăng năm điểm phần trăm. Mức tăng tương đối là 5 chia 20, tức 增长了百分之二十五. So sánh 提高到百分之二十五, tăng lên mức 25%, với 提高了百分之二十五, tăng thêm 25% so với gốc. Cả hai vô tình cùng đúng ở ví dụ này. Đổi gốc sang 40%, đích 50% thì mức cuối là 50% còn mức tăng vẫn là 25%."
+        ],
+        [
+          "Từ bảng số liệu đến đoạn báo cáo",
+          "Ghi vào nháp bốn mục gồm đối tượng, đơn vị, kỳ gốc và phạm vi. Ở đoạn đầu, nêu chiều biến động nổi bật và cặp số chứng minh. Sang đoạn hai mới giải thích bằng cơ cấu hoặc đưa giả thuyết. Nếu nguồn chỉ có một cửa hàng, đừng đổi thành 全市, toàn thành phố. Bài luyện dưới đây dùng dữ liệu giả định để viết ít nhất 200 chữ Hán. Thử làm trong 15 phút, rồi kiểm riêng đơn vị 元 mỗi ki-lô-gam và 元 mỗi hộ."
+        ]
+      ],
+      "vocab": [
+        [
+          "同比",
+          "so với cùng kỳ năm trước",
+          "今年五月的销售额同比增长了百分之六。",
+          "Tóngbǐ cần khớp tháng, quý hay giai đoạn ở hai năm. 同比增长率 là tốc độ tăng so với cùng kỳ."
+        ],
+        [
+          "环比",
+          "so với kỳ liền trước",
+          "六月的平均售价环比略有下降。",
+          "Huánbǐ ở dữ liệu theo tháng lấy tháng Năm làm gốc cho tháng Sáu, kể cả khi có số cùng kỳ."
+        ],
+        [
+          "占比",
+          "tỉ trọng trong một tổng thể",
+          "小包装大米的销量占比升到了四成。",
+          "Zhànbǐ cần nêu tổng làm mẫu số. 四成 sì chéng là bốn phần mười, tức 40%."
+        ],
+        [
+          "百分点",
+          "điểm phần trăm, đơn vị chênh giữa hai tỉ lệ",
+          "退货率由百分之九降至百分之六，下降了三个百分点。",
+          "Bǎifēndiǎn đi sau số chỉ mức chênh. 百分之三 bǎifēnzhī sān lại là ba phần trăm."
+        ],
+        [
+          "折合",
+          "quy đổi về cùng đơn vị",
+          "这袋米重五公斤，售价四十元，折合每公斤八元。",
+          "Zhéhé thường đi với 每, mỗi, để so các gói lớn nhỏ. Ở đây cả túi có giá bốn mươi đồng."
+        ],
+        [
+          "口径",
+          "quy ước về phạm vi và cách tính số liệu",
+          "两份报表的统计口径并不一致。",
+          "Kǒujìng trong 统计口径 bao gồm đối tượng được tính và quy tắc tính. Cần xem cả khoản được trừ lẫn đơn vị quan sát."
+        ]
+      ],
+      "reading": [
+        "Bảng giá giả định của một cửa hàng gạo",
+        "青禾粮店公布的简表只涉及本店销售的两种大米。甲、乙两种米每袋均重五公斤。以下单价统一折合为每公斤的标价，销量占比按售出的大米重量计算。¶去年五月，甲米每公斤十元，乙米每公斤十五元。甲米占八成，乙米占两成。¶今年四月，甲米每公斤八元，乙米每公斤十五元。甲米占六成，乙米占四成。¶今年五月，甲米每公斤九元，乙米每公斤十五元。两者各占一半。¶店员据此算出，去年五月，按两种米的销量加权，平均每公斤标价为十一元。今年五月，同一口径下的平均标价却升到了十二元。一位顾客看了很不理解，甲米明明比去年同期便宜，乙米一分钱也没涨，平均下来怎么反而贵了？¶店方后来补充说明，上述价格均为使用优惠券之前的标价。收银系统没有保留每张优惠券具体用于哪种商品的信息。三个月份售出的总重量及购买人数，简表也未列出。当地一家报纸拟以“全城家庭买米负担加重”为题报道此事，编辑看完简表后，要求记者先回去把数据的范围弄清楚。"
+      ],
+      "listening": [
+        "Kế toán giải thích bảng chi tiêu của nhóm hộ",
+        "我们跟踪的是同一个小区里自愿记账的四十户家庭。上个月，平均每户花在大米上的钱是九十六元，这个月降到了九十元。有人马上问，那是不是说明米价跌了？先别急。这两个月，每户平均买米的重量也从十二公斤降到了十公斤。用全部家庭实际付的钱，除以这些家庭买米的总重量，上个月每公斤是八元，这个月反倒是九元。至于为什么少买了两公斤，有人说家里还剩着上个月囤的米，也有人说最近常在外面吃饭。我们只在几次访谈里听到了这些解释，没请四十户人家逐一说明原因。还有一点，这批家庭在哪家店买米并没有限制。"
+      ],
+      "guide": [
+        "qīng hé liángdiàn gōngbù de jiǎnbiǎo zhǐ shèjí běndiàn xiāoshòu de liǎngzhǒng dàmǐ。 jiǎ、 yǐ liǎngzhǒng mǐ měi dài jūn zhòng wǔgōngjīn。 yǐxià dānjià tǒngyī zhéhé wèi měigōngjīn de biāojià， xiāoliàng zhàn bǐ àn shòuchū de dàmǐ zhòngliàng jìsuàn。 ¶ qùnián wǔyuè， jiǎ mǐ měigōngjīn shíyuán， yǐ mǐ měigōngjīn shíwǔyuán。 jiǎ mǐ zhàn bāchéng， yǐ mǐ zhàn liǎngchéng。 ¶ jīnnián sìyuè， jiǎ mǐ měigōngjīn bāyuán， yǐ mǐ měigōngjīn shíwǔyuán。 jiǎ mǐ zhàn liùchéng， yǐ mǐ zhàn sìchéng。 ¶ jīnnián wǔyuè， jiǎ mǐ měigōngjīn jiǔ yuán， yǐ mǐ měigōngjīn shíwǔyuán。 liǎngzhě gè zhàn yībàn。 ¶ diànyuán jùcǐ suàn chū， qùnián wǔyuè， àn liǎngzhǒng mǐ de xiāoliàng jiāquán， píngjūn měigōngjīn biāojià wèi shíyīyuán。 jīnnián wǔyuè， tóngyī kǒujìng xià de píngjūn biāojià què shēng dào le shí’èryuán。 yīwèi gùkè kàn le hěn bù lǐjiě， jiǎ mǐ míngmíng bǐ qùniántóngqī biànyí， yǐ mǐ yīfēnqián yě méi zhǎng， píngjūn xiàlai zěnme fǎn’ér guì le？ ¶ diànfāng hòulái bǔchōng shuōmíng， shàngshù jiàgé jūn wèi shǐyòng yōuhuìquàn zhīqián de biāojià。 shōuyín xìtǒng méiyǒu bǎoliú měizhāng yōuhuìquàn jùtǐ yòngyú nǎ zhǒng shāngpǐn de xìnxī。 sāngè yuèfèn shòuchū de zǒngzhòngliàng jí gòumǎi rénshù， jiǎnbiǎo yě wèi lièchū。 dāngdì yījiā bàozhǐ nǐ yǐ “quánchéng jiātíng mǎi mǐ fùdān jiāzhòng” wèití bàodào cǐshì， biānjí kàn wán jiǎnbiǎo hòu， yāoqiú jìzhě xiānhuíqu bǎ shùjù de fànwéi nòngqīngchǔ。",
+        "wǒmen gēnzōng de shì tóngyīgè xiǎoqū lǐ zìyuàn jìzhàng de sìshí hù jiātíng。 shànggèyuè， píngjūn měihù huā zài dàmǐ shàng de qián shì jiǔshíliù yuán， zhège yuè jiàngdào le jiǔshíyuán。 yǒurén mǎshàng wèn， nà shìbùshì shuōmíng mǐjià diē le？ xiān biéjí。 zhè liǎnggè yuè， měihù píngjūn mǎi mǐ de zhòngliàng yě cóng shí’èr gōngjīn jiàngdào le shígōngjīn。 yòng quánbù jiātíng shíjì fù de qián， chúyǐ zhèxiē jiātíng mǎi mǐ de zǒngzhòngliàng， shànggèyuè měigōngjīn shì bāyuán， zhège yuè fǎndào shì jiǔ yuán。 zhìyú wèishénme shǎo mǎi le liǎng gōngjīn， yǒurén shuō jiālǐ hái shèng zhe shànggèyuè dùn de mǐ， yě yǒurén shuō zuìjìn cháng zài wàimiàn chīfàn。 wǒmen zhǐ zài jǐcì fǎngtán lǐ tīngdào le zhèxiē jiěshì， méi qǐng sìshí hù rénjiā zhúyī shuōmíng yuányīn。 háiyǒu yīdiǎn， zhè pī jiātíng zài nǎjiā diàn mǎi mǐ bìng méiyǒu xiànzhì。"
+      ],
+      "order": [
+        "先把两种米每公斤的标价分别乘以各自的销量占比。",
+        "把这两个结果相加，就得到了当月的加权平均标价。",
+        "用同样的办法算出去年同月的平均标价，才能比较两年的变化。",
+        "比较之后还须说明，标价的变化并不直接等于家庭实际支出的变化。",
+        "这两个结果 là hai tích ở bước đầu. Tính tổng mới có số bình quân một tháng. 同样的办法 cần một phép tính đã nêu. 比较之后 đưa giới hạn diễn giải ra sau việc so hai năm."
+      ],
+      "questions": [
+        [
+          "R",
+          "Báo cáo nào diễn tả chính xác giá gạo Giáp tháng 5 năm nay?",
+          "同比下降百分之十，环比上涨百分之十二点五。",
+          "同比上涨百分之十二点五，环比下降百分之十。",
+          "同比下降一个百分点，环比上涨一个百分点。",
+          "So cùng kỳ, 10 xuống 9 là giảm 1 trên 10. So tháng trước, 8 lên 9 là tăng 1 trên 8. Hai mẫu số tạo đúng 10% và 12,5%.",
+          "Hai con số đã tính đúng nhưng nhãn 同比 và 环比 bị đổi chỗ.",
+          "Chênh một đồng trên mỗi ki-lô-gam là chênh giá, không phải một điểm phần trăm giữa hai tỉ lệ."
+        ],
+        [
+          "R",
+          "Nếu giữ tỉ trọng bán của tháng 5 năm ngoái nhưng thay bằng giá tháng 5 năm nay, giá bình quân giả định là bao nhiêu?",
+          "10,2 đồng mỗi ki-lô-gam",
+          "11 đồng mỗi ki-lô-gam",
+          "12 đồng mỗi ki-lô-gam",
+          "Giữ tám phần mười gạo Giáp và hai phần mười gạo Ất. Chín nhân 0,8 cộng mười lăm nhân 0,2 bằng 10,2.",
+          "Mười một là số dùng cả giá lẫn tỉ trọng năm trước. Cần thay giá gạo Giáp từ 10 sang 9.",
+          "Mười hai dùng giá và tỉ trọng đều của năm nay, tức mỗi loại một nửa. Đề chỉ thay giá."
+        ],
+        [
+          "L",
+          "Điều gì cùng xảy ra trong nhóm ghi sổ?",
+          "Chi mỗi hộ giảm, đơn giá thực trả bình quân tăng.",
+          "Chi mỗi hộ giảm vì đơn giá thực trả cũng giảm.",
+          "Đơn giá thực trả tăng, lượng mua mỗi hộ giữ nguyên.",
+          "Mỗi hộ chi từ 96 xuống 90 đồng nhưng lượng từ 12 xuống 10 kg. Số thực trả trên mỗi kg vì thế tăng từ 8 lên 9.",
+          "Số thực trả mỗi kg được tính bằng tổng tiền chia tổng lượng. Kết quả đi lên, nên không thể giải thích bằng giá giảm.",
+          "十二公斤降到了十公斤 bác việc giữ nguyên lượng mua."
+        ],
+        [
+          "L",
+          "Vì sao chưa thể kết luận cả bốn mươi hộ đều giảm mua do ăn ngoài thường xuyên hơn?",
+          "Lý do chỉ xuất hiện trong một số cuộc phỏng vấn.",
+          "Nhóm hộ thay đổi hoàn toàn giữa hai tháng.",
+          "Tất cả đều xác nhận còn gạo đã mua dự trữ.",
+          "没请四十户人家逐一说明原因 cho biết lý do chưa được hỏi từng hộ. Ăn ngoài chỉ là một trong vài lời giải thích.",
+          "Người nói theo dõi cùng bốn mươi hộ tự nguyện ở một khu dân cư, không thay toàn bộ.",
+          "有人说家里还剩着… chỉ dẫn lời một số người. Không thể đổi 有人 thành 全部."
+        ],
+        [
+          "V",
+          "Tỉ trọng gạo Ất tăng từ 40% tháng Tư lên 50% tháng Năm. Dịch chênh lệch theo điểm phần trăm.",
+          "提高了十个百分点",
+          "提高了百分之十",
+          "提高到百分之十",
+          "Lấy mức cuối 50 trừ mức đầu 40 được 10 điểm phần trăm. Phần đứng sau 十 phải là 个百分点.",
+          "Tăng tương đối 10% từ 40 chỉ lên 44. Tăng thực tế theo tỉ lệ tương đối là 25%.",
+          "到 giới thiệu mức cuối. Mức cuối thật là 50%, không phải 10%."
+        ],
+        [
+          "G",
+          "Muốn dịch “mức cuối là 50%” mà không nêu mức tăng, chọn kết cấu nào?",
+          "占比升至百分之五十。",
+          "占比上升了五十个百分点。",
+          "占比比原来高出一半。",
+          "至 đánh dấu đích, nên người đọc lấy 50% làm phần trong tổng ở kỳ cuối.",
+          "了五十个百分点 nêu chênh giữa hai tỉ trọng. Không biết gốc thì chưa biết mức cuối.",
+          "高出一半 nghĩa là cao hơn mức cũ một nửa, vẫn cần gốc để xác định đích."
+        ],
+        [
+          "W",
+          "Chọn tiêu đề có phạm vi và khái niệm đúng cho bảng cửa hàng.",
+          "青禾粮店两种大米加权平均标价同比上升",
+          "全城家庭购米支出连续三个月上升",
+          "两种米实际成交单价均创历史新高",
+          "Tên cửa hàng, hai sản phẩm, bình quân gia quyền, giá niêm yết và cùng kỳ đều có căn cứ. Bình quân đi từ 11 lên 12.",
+          "Không có toàn thành phố, chi của hộ hay chuỗi ba tháng liên tiếp. Hai tháng Năm cách nhau một năm.",
+          "Thiếu thông tin giảm giá theo mặt hàng và chuỗi lịch sử. Gạo Ất còn giữ nguyên giá niêm yết."
+        ],
+        [
+          "W",
+          "Câu nào giải thích trực tiếp vì sao giá bình quân tháng Năm tăng so với cùng kỳ dù giá riêng không tăng?",
+          "标价较高的乙米在销量中所占的比重提高了。",
+          "两种大米的包装都从小袋换成了大袋。",
+          "今年五月每户购买大米的重量翻了一番。",
+          "Gạo Ất luôn 15 đồng, có trọng số từ 20% lên 50%. Trọng số của mức cao hơn tăng đủ bù giá gạo Giáp giảm.",
+          "Cả hai gói đều nặng năm kg trong bảng, không có thay đổi đóng gói.",
+          "Bảng không có lượng mua mỗi hộ, còn thay tổng lượng không tự làm đổi bình quân nếu cơ cấu giữ nguyên."
+        ],
+        [
+          "S",
+          "Phiên dịch “Nhóm ghi sổ không bắt buộc phải mua tại cửa hàng này”. Câu nào giữ đúng phạm vi phủ định?",
+          "参与记账的家庭不必在这家店买米。",
+          "参与记账的家庭不得在这家店买米。",
+          "参与记账的家庭都没在这家店买过米。",
+          "不必 bỏ nghĩa vụ nhưng vẫn cho phép mua ở đó. Cũng có thể nói 不要求这些家庭在这家店买米.",
+          "不得 đặt lệnh cấm, mức hạn chế ngược với việc được chọn tự do.",
+          "都没买过 khẳng định sự kiện chưa từng mua của cả nhóm, trong khi nguồn chỉ nói không bắt buộc."
+        ],
+        [
+          "S",
+          "Phóng viên hỏi liệu hai nguồn có mâu thuẫn. Mở lời thế nào để giải thích có cơ sở?",
+          "先看统计口径，一边是标价，一边是实付金额。",
+          "两边说的都是米价，数字不同就一定有一方算错。",
+          "同一个城市里，每家店的顾客肯定都是这四十户。",
+          "先看统计口径 đặt bước kiểm tra đúng chỗ. Nguồn cửa hàng dùng giá niêm yết, còn nhóm hộ ghi tiền thực thanh toán.",
+          "Cùng nói về gạo nhưng khác quần thể, đơn vị và khoản khấu trừ. Số khác chưa đủ kết luận sai.",
+          "Nhóm hộ không bị giới hạn cửa hàng. Không thể đồng nhất mọi khách với bốn mươi hộ."
+        ]
+      ],
+      "write": [
+        "Dựa riêng vào bảng cửa hàng, viết báo cáo 200 đến 260 chữ Hán. So sánh giá gạo Giáp theo tháng và theo năm, giải thích thay đổi bình quân bằng tỉ trọng, rồi nhận định về tiêu đề của tờ báo. Dành một phút cuối kiểm số.",
+        "青禾粮店的简表显示，今年五月，甲米每公斤标价为九元，比去年同期的十元下降了百分之十，却比今年四月的八元上涨了百分之十二点五。乙米在表中所列的三个月份均为每公斤十五元。¶值得注意的是，今年五月两种米的加权平均标价为每公斤十二元，比去年同期高一元。原因在于，价格较高的乙米在总销量中的占比从两成升至五成，提高了三十个百分点。假如沿用去年五月的销量占比，按今年五月的标价计算，平均每公斤仅为十点二元。¶简表只反映一家店的情况，未扣除优惠券，也没有列出每户买了多少米。因此，还不能据此断定全城家庭的购米负担有所加重。",
+        "Mở bằng hai gốc so của cùng loại gạo. Đoạn giữa đặt phép tính giả định cạnh giá bình quân thực tế, giải thích tác động cơ cấu. Kết bài tách phạm vi cửa hàng khỏi hộ dân. Chú ý con số 30 điểm ở đây lấy tháng Năm năm trước làm gốc, khác 10 điểm khi so với tháng Tư.",
+        "Đúng hai gốc so và đơn vị",
+        "Giải thích cơ cấu bằng hai tỉ trọng",
+        "Giới hạn kết luận trong 200 đến 260 chữ"
+      ],
+      "speak": [
+        "Phiên dịch sang tiếng Trung hai câu sau rồi giải thích bằng lời cho phóng viên trong tổng cộng 45 đến 60 giây. “Số tiền mua gạo bình quân mỗi hộ giảm từ 96 xuống 90 đồng. Cùng thời gian, số tiền thực trả trên mỗi ki-lô-gam tăng từ 8 lên 9 đồng.” Nêu phép tính, phạm vi và một lý do chưa thể khẳng định.",
+        "平均每户购买大米的支出从九十六元降到了九十元。同期，每公斤大米的实际支付金额却从八元升到了九元。要理解这两个变化，得把购买量也算进去。上个月，平均每户买了十二公斤，九十六除以十二等于八。这个月只买了十公斤，九十除以十等于九。这里说的是自愿记账的四十户家庭。有人提到最近常在外面吃饭，但这还不能解释所有家庭的选择。",
+        "Hai câu đầu chỉ chuyển nguyên thông tin. 要理解 mở phần giải thích của người trình bày. Khi đọc phép chia, giữ thứ tự số tiền, 除以 chúyǐ, rồi số kg. Kết bằng 有人提到 để không nâng lý do phỏng vấn thành kết luận cho cả nhóm.",
+        "Giữ bốn con số cùng đơn vị",
+        "Giải thích thêm lượng mười hai và mười kg",
+        "Giới hạn ở bốn mươi hộ và lời kể riêng"
+      ],
+      "links": {
+        "R": [
+          [
+            "销量占比按售出的大米重量计算",
+            "Quy tắc xác định trọng số",
+            "",
+            "按…计算 cho biết lấy khối lượng gạo bán ra làm cơ sở, thay vì đếm số khách hay tính doanh thu."
+          ],
+          [
+            "两者各占一半",
+            "Cơ cấu lượng bán tháng Năm năm nay",
+            "",
+            "各 chia đều tổng lượng cho hai loại. Mỗi giá niêm yết đóng góp một nửa vào bình quân tháng này."
+          ],
+          [
+            "均为使用优惠券之前的标价",
+            "Giới hạn của cột giá",
+            "",
+            "均 bao quát toàn bộ các mức giá. 之前 cho biết số liệu chưa trừ phiếu ưu đãi nên chưa phản ánh thực trả."
+          ]
+        ],
+        "L": [
+          [
+            "自愿记账的四十户家庭",
+            "Xác định phạm vi hộ theo dõi",
+            "",
+            "自愿 nói cách tham gia, 四十户 nói quy mô. Không đủ căn cứ để suy cho tất cả hộ trong thành phố."
+          ],
+          [
+            "除以这些家庭买米的总重量",
+            "Mẫu số để tính chi phí mỗi ki-lô-gam",
+            "",
+            "除以 dẫn số chia. Tổng tiền chia tổng trọng lượng cho đơn giá bình quân, khác với chia số hộ."
+          ],
+          [
+            "没请四十户人家逐一说明原因",
+            "Giới hạn lý giải vì sao mua ít đi",
+            "",
+            "逐一 nghĩa là từng hộ. Lời giải thích lấy từ vài phỏng vấn chưa bao quát mọi gia đình ghi sổ."
+          ]
+        ],
+        "W": [
+          [
+            "比去年同期的十元下降了百分之十",
+            "Biến động theo năm của gạo Giáp",
+            "",
+            "去年同期 đặt giá gốc ở tháng Năm năm trước. Từ mười xuống chín đồng tương ứng giảm một phần mười."
+          ],
+          [
+            "占比从两成升至五成",
+            "Đổi trọng số của loại đắt hơn",
+            "",
+            "两成 là 20% và 五成 là 50%. Tỉ trọng gạo Ất tăng ba mươi điểm phần trăm dù giá của nó không đổi."
+          ],
+          [
+            "假如沿用去年五月的销量占比",
+            "Đặt giả định để cô lập tác động cơ cấu",
+            "",
+            "假如 đánh dấu phép tính thử. Giữ tỉ trọng cũ và dùng giá mới sẽ cho bình quân 10,2 đồng mỗi kg."
+          ]
+        ],
+        "S": [
+          [
+            "每户购买大米的支出",
+            "Đơn vị đầu là chi tiêu của hộ",
+            "",
+            "每户 giữ đúng đối tượng khi dịch hai mốc tiền chín mươi sáu và chín mươi, trước khi đổi sang mỗi kg."
+          ],
+          [
+            "得把购买量也算进去",
+            "Chuyển từ dịch sang giải thích phép tính",
+            "",
+            "得 đọc děi. Người trình bày đưa lượng mua vào để giải thích vì sao chi mỗi hộ và giá mỗi kg đi hai hướng."
+          ],
+          [
+            "但这还不能解释所有家庭的选择",
+            "Chặn suy rộng lý do ăn ngoài",
+            "",
+            "这 trỏ về lời kể của một số người, còn 所有 nêu phạm vi chưa thể khẳng định từ những lời đó."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

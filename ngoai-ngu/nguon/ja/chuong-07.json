@@ -1,0 +1,587 @@
+{
+  "stage": {
+    "level": "N1+",
+    "title": "Dữ liệu và tiếng Nhật học thuật",
+    "action": "Kiểm tra tử số và mẫu số của từng tỷ lệ rồi so sánh hai báo giá trên cùng phạm vi công việc.",
+    "goal": "Báo cáo ngắn có nguồn và một phần ghi nhận giới hạn dữ liệu.",
+    "anchor": [
+      "JA0601",
+      "JA0689",
+      "JA0690",
+      "JA0692",
+      "JA0696"
+    ],
+    "start": 44,
+    "end": 51
+  },
+  "lessons": [
+    {
+      "n": 13,
+      "chapter": 7,
+      "id": "JA-13",
+      "title": "Vì sao tỉ lệ chung tăng khi cả hai quầy đều giảm?",
+      "objective": "Đọc bảng số liệu theo nhóm, giải thích sự đảo chiều bằng trọng số và viết báo cáo tiếng Nhật có dẫn nguồn cùng giới hạn.",
+      "refs": [
+        "JA0690",
+        "JAP0002",
+        "JAY0403"
+      ],
+      "teach": [
+        [
+          "Đọc số phần trăm bằng hai câu hỏi",
+          "Với tỉ lệ trả hộp đúng hạn, hỏi 何を分母にしたか (lấy gì làm mẫu số) và 何を数えたか (đã đếm gì). Nếu trả đúng 18 trong 30 hộp thì tỉ lệ là 60％, đọc ろくじゅっパーセント. Từ 60％ lên 66％ là 6ポイント上昇 (tăng sáu điểm phần trăm). Nếu so mức tăng 6 với mức gốc 60 thì mới là tăng tương đối 10％. Viết rõ đơn vị sau con số chênh lệch."
+        ],
+        [
+          "Đổi cơ cấu để kiểm tra kết luận",
+          "Quầy đông khách có ảnh hưởng lớn hơn lên tỉ lệ chung. Hãy cộng số hộp trả đúng ở các quầy, chia tổng số hộp đã phát, rồi đối chiếu tỉ lệ từng quầy. Để tách tác động của cơ cấu, thử giữ tỉ trọng phát của tháng trước và nhân với tỉ lệ trả mới ở từng quầy. Viết giả định bằng 仮に…とすると (かりに…とすると, giả sử…). Con số tính lại là kết quả theo giả định."
+        ],
+        [
+          "Viết đoạn cho người có thể kiểm tra lại",
+          "Đặt nguồn cạnh nhận xét bằng 集計表によると (しゅうけいひょうによると, theo bảng tổng hợp). Dùng 一方 (いっぽう) để tách toàn bộ khỏi từng nhóm, rồi nêu cụ thể yếu tố đã đổi. Kết bằng …とは断定できない (chưa thể khẳng định…) nếu dữ liệu chưa đủ chứng minh nguyên nhân. Toàn bộ số liệu ở bài này là giả lập để luyện đọc và viết."
+        ]
+      ],
+      "vocab": [
+        [
+          "回収率",
+          "Tỉ lệ thu hồi trên tổng số đã phát",
+          "容器の回収率を店舗別に示した。",
+          "Đọc かいしゅうりつ. 容器 (ようき) là hộp đựng. Xem định nghĩa trong từng báo cáo để biết có tính trả muộn hay không."
+        ],
+        [
+          "内訳",
+          "Số liệu phân theo từng thành phần",
+          "総数だけでなく、窓口別の内訳も記した。",
+          "Đọc うちわけ. 窓口別 (まどぐちべつ) là phân theo từng quầy."
+        ],
+        [
+          "占める割合",
+          "Tỉ trọng của một thành phần trong tổng thể",
+          "全体に占める割合が最も高いのは北店だ。",
+          "Đọc しめるわりあい. Xác định cả phần được xét lẫn tổng thể theo sau に trong 全体に占める."
+        ],
+        [
+          "分母",
+          "Mẫu số của một tỉ lệ",
+          "貸し出した容器の総数を分母とした。",
+          "Đọc ぶんぼ. Đối chiếu với 分子 (ぶんし), tử số. Số người mua có thể khác số hộp phát."
+        ],
+        [
+          "横ばい",
+          "Trạng thái hầu như đi ngang, ít thay đổi",
+          "二店を合わせた販売数は横ばいだった。",
+          "Đọc よこばい. Có thể dùng khi dao động nhỏ, còn 不変 (ふへん) khẳng định không đổi."
+        ],
+        [
+          "断定する",
+          "Khẳng định dứt khoát",
+          "一か月の記録だけで効果を断定するのは難しい。",
+          "Đọc だんていする. Khi bằng chứng có giới hạn, có thể dùng 可能性がある (かのうせいがある) để nêu khả năng."
+        ]
+      ],
+      "reading": [
+        "Bản tin nội bộ và bảng trả hộp đi kèm",
+        "弁当店の月報には「五月から容器に返却日を印刷したところ、期限内の回収率が大幅に上がった」とある。発行に先立ち、編集部は担当者に内訳を求めた。届いたのが次の表である。貸し出した窓口でのみ返却を受け付け、貸出月ごとに、期限内に戻った容器を集計した。¶資料一　窓口別集計表（貸出数、期限内の返却数の順）¶四月　駅前窓口　四十個、三十二個。大学窓口　六十個、十二個。¶五月　駅前窓口　八十個、六十個。大学窓口　二十個、三個。¶資料二　担当者メモ¶五月は大学の食堂が改装のため二週間休業した。その間、大学窓口での販売を休み、駅前窓口で扱う弁当の数を増やした。返却日の印刷は両窓口で同時に始めた。印刷をしなかった場合に返却数がどう変化したかを比較できる記録はない。"
+      ],
+      "listening": [
+        "Người phụ trách yêu cầu sửa chú thích cho biểu đồ",
+        "グラフの見出しは「期限内の回収率」でお願いします。先ほどの原稿では、四月の返却数に、期限を過ぎてから戻った六個も含めていましたね。五月のほうは初めから期限内の分だけです。比較の条件をそろえるため、四月の分子からその六個を外してください。貸し出したことに変わりはないので、分母は百個のままです。あと、窓口別のグラフは、線の色だけだと白黒で印刷したときに区別しにくいので、片方を点線に変えてもらえますか。数値の確認は私が引き受けます。"
+      ],
+      "guide": [
+        "べんとうてんの げっぽうには 「 ごがつから ようきに へんきゃくびを いんさつしたところ、 きげんないの かいしゅうりつが おおはばに あがった」 とある。 はっこうに さきだち、 へんしゅうぶは たんとうしゃに うちわけを もとめた。 とどいたのが つぎの おもてである。 かしだした まどぐちでのみ へんきゃくを うけつけ、 かしだしつきごとに、 きげんないに もどった ようきを しゅうけいした。 ¶ しりょういちまどぐちべつ しゅうけいひょう （ かしだしすう、 きげんないの へんきゃくすうの じゅん） ¶ しがつ えきまえまどぐち よんじゅうこ、 さんじゅう にこ。 だいがくまどぐち ろくじゅうこ、 じゅうにこ。 ¶ ごがつ えきまえまどぐち はちじゅうこ、 ろくじゅうこ。 だいがくまどぐち にじゅうこ、 さんこ。 ¶ しりょうにたんとうしゃ めも ¶ ごがつは だいがくの しょくどうが かいそうの ため にしゅうかん きゅうぎょうした。 そのあいだ、 だいがくまどぐちでの はんばいを やすみ、 えきまえまどぐちで あつかう べんとうの かずを ふやした。 へんきゃくびの いんさつは りょうまどぐちで どうじに はじめた。 いんさつをしなかった ばあいに へんきゃくすうが どう へんかしたかを ひかく できる きろくは ない。",
+        "ぐらふの みだしは 「 きげんないの かいしゅうりつ」 で おねがいします。 さきほどの げんこうでは、 しがつの へんきゃくすうに、 きげんを すぎてから もどった ろくこも ふくめていましたね。 ごがつのほうは はじめから きげんないの ぶんだけです。 ひかくの じょうけんを そろえるため、 しがつの ぶんしから その ろくこを はずしてください。 かしだしたことに かわりはないので、 ぶんぼは ひゃくこのままです。 あと、 まどぐちべつの ぐらふは、 せんの いろだけだと しろくろで いんさつしたときに くべつしにくいので、 かたほうを てんせんに かえてもらえますか。 すうちの かくにんは わたしが ひきうけます。"
+      ],
+      "order": [
+        "月報を読んで、両窓口の回収率も上がったのだろうと思った。",
+        "この予想を確かめるため、窓口別に返却数を貸出数で割った。",
+        "すると、予想に反して、どちらも五ポイントずつ低下していた。",
+        "この逆転を説明する鍵は、回収率の高い駅前窓口での貸出数が占める割合にあった。",
+        "この予想 cần dự đoán cả hai nơi đều tăng. Phép chia kiểm chứng dự đoán. すると cho kết quả trái dự đoán. この逆転 chỉ có nghĩa khi người đọc đã thấy tỉ lệ chung tăng mà hai nhóm đều giảm."
+      ],
+      "questions": [
+        [
+          "R",
+          "Từ 資料一, nhận xét nào đúng về mức thay đổi từ tháng Tư sang tháng Năm?",
+          "Chung tăng 19 điểm phần trăm, mỗi quầy giảm 5 điểm",
+          "Chung tăng 19％ tương đối, một quầy đi ngang",
+          "Chung tăng 5 điểm phần trăm, mỗi quầy giảm 19 điểm",
+          "Tổng số trả đúng là 44 rồi 63 trên cùng 100. Quầy ga giảm từ 32/40 xuống 60/80, tức 80％ xuống 75％. Quầy trường giảm từ 20％ xuống 15％.",
+          "19 là chênh lệch theo điểm phần trăm. Mức tăng tương đối là 19 chia 44, khoảng 43％. Cả hai quầy đều giảm.",
+          "Phương án tráo con số của toàn bộ với con số của từng quầy. Tổng cộng hai tháng luôn là 100 hộp mỗi tháng."
+        ],
+        [
+          "R",
+          "Giữ tỉ trọng phát tháng Tư, tức 40％ ở ga và 60％ ở trường, nhưng áp tỉ lệ trả tháng Năm. Tỉ lệ chung giả định là bao nhiêu?",
+          "39％",
+          "45％",
+          "63％",
+          "Nhân 0,4 với 75％ được 30 điểm, nhân 0,6 với 15％ được 9 điểm. Tổng bằng 39％ theo cơ cấu cũ.",
+          "45％ là trung bình cộng của 75％ và 15％, ngầm gán hai quầy trọng số bằng nhau.",
+          "63％ là số quan sát được khi tháng Năm quầy ga chiếm 80％ số hộp phát, không giữ cơ cấu tháng Tư."
+        ],
+        [
+          "L",
+          "Vì sao chỉ loại sáu hộp khỏi tử số tháng Tư?",
+          "Hộp vẫn đã phát nhưng được trả sau hạn",
+          "Sáu hộp chỉ xuất hiện trong số liệu tháng Năm",
+          "Sáu hộp chưa từng được đưa cho khách",
+          "期限を過ぎてから戻った nêu trả muộn, nên sáu hộp không đạt điều kiện tử số. Phần 貸し出したことに変わりはない giữ mẫu số.",
+          "五月のほうは初めから期限内の分だけ cho biết tháng Năm vốn đã lọc đúng.",
+          "Nếu chưa phát thì phải xem lại mẫu số. Người nói dặn giữ nguyên một trăm hộp."
+        ],
+        [
+          "L",
+          "Ngoài sửa số liệu, người nhận lời nhắn phải chỉnh gì để bản in đen trắng dễ đọc?",
+          "Đổi một đường thành nét chấm",
+          "Dùng hai màu gần nhau hơn",
+          "Bỏ hẳn đường biểu diễn từng quầy",
+          "片方を点線に変えて yêu cầu đổi một trong hai đường sang nét chấm để còn phân biệt khi không có màu.",
+          "Màu là nguyên nhân khó phân biệt lúc in đen trắng, nên thay đổi màu đơn thuần không đáp ứng lời dặn.",
+          "Người nói vẫn muốn biểu đồ theo quầy và nhận tự kiểm con số, không đề nghị xóa biểu đồ."
+        ],
+        [
+          "V",
+          "Từ nào khớp nhất khi nói tổng số hộp phát cả hai tháng đều là một trăm?",
+          "横ばい",
+          "内訳",
+          "回収率",
+          "Câu 貸出総数は横ばいだった tóm tắt đúng đường biểu diễn tổng số phát không tăng giảm.",
+          "内訳 chỉ cách phân tổng số thành các phần. Chính cơ cấu các phần đã thay đổi.",
+          "回収率 là một tỉ lệ khác với số hộp phát. Trong bảng, tỉ lệ này còn biến động rõ."
+        ],
+        [
+          "G",
+          "Chọn cách nối để ghi rõ tình huống tính lại là giả định trong 仮に四月と同じ構成だ＿、五月の回収率は三十九パーセントになる。",
+          "とすると",
+          "と判明したので",
+          "と断定した以上",
+          "仮に…とすると giả định cấu trúc tháng Tư rồi suy ra kết quả theo điều kiện ấy.",
+          "判明したので nói rằng sự thật đã được xác minh, trái với việc tháng Năm thực tế có cơ cấu khác.",
+          "断定した以上 lấy một khẳng định dứt khoát làm tiền đề, không phù hợp phép tính thử."
+        ],
+        [
+          "W",
+          "Chọn tiêu đề trung thực nhất cho báo cáo trước khi biết tác động thực của việc in ngày.",
+          "全体の回収率は上昇、窓口別では低下",
+          "日付印刷により両窓口の回収率が改善",
+          "大学の休業で返却率が必ず上がる",
+          "Tiêu đề cho biết hai hướng chuyển động quan sát được mà chưa gắn quan hệ nhân quả.",
+          "両窓口…改善 sai cả chiều thay đổi theo quầy. により còn quy nguyên nhân cho biện pháp in.",
+          "必ず áp một trường hợp cho mọi tình huống và bỏ qua ảnh hưởng của yếu tố khác."
+        ],
+        [
+          "W",
+          "Dòng nào gắn nhận xét với tài liệu có thể kiểm chứng trực tiếp?",
+          "資料二によれば、大学の食堂は二週間休業した。",
+          "資料一によれば、利用者は印刷を高く評価した。",
+          "資料二によれば、全員が期限を読んだ。",
+          "Ghi chú người phụ trách tại 資料二 nêu rõ lý do cải tạo và thời gian đóng cửa hai tuần.",
+          "Bảng chỉ đếm hộp phát và trả, không có câu hỏi khảo sát đánh giá của người dùng.",
+          "Ghi chú xác nhận việc in ngày, chưa đo ai đã thực sự đọc."
+        ],
+        [
+          "S",
+          "Người quản lý nói “Vậy chính việc in ngày làm từng quầy kém đi?”. Đáp thế nào?",
+          "印刷しなかった場合との比較が必要です。",
+          "両方下がった以上、印刷が原因です。",
+          "全体では上がったので、低下はあり得ません。",
+          "Trả lời này yêu cầu đối chứng. Cả hai cùng in nên chưa tách được ảnh hưởng của tháng, khách hàng và việc in.",
+          "Thấy cả hai quầy cùng giảm chưa đủ chứng minh do in ngày. Có thể có yếu tố chung khác.",
+          "Toàn bộ tăng và từng quầy giảm hoàn toàn có thể cùng xảy ra khi cơ cấu đổi."
+        ],
+        [
+          "S",
+          "Diễn đạt miệng nào phân biệt đúng 44％ và 63％ theo điểm phần trăm?",
+          "十九ポイント上がりました。",
+          "十九パーセント増えました。",
+          "六十三ポイント上がりました。",
+          "Lấy 63 trừ 44 được 19, đọc じゅうきゅうポイント để nêu hiệu giữa hai tỉ lệ.",
+          "十九パーセント増えた thường chỉ tăng tương đối so với nền 44, khi ấy kết quả chỉ khoảng 52,36％.",
+          "63 là mức đạt được sau thay đổi, không phải chênh lệch."
+        ]
+      ],
+      "write": [
+        "Viết báo cáo 170–230 chữ cho ban biên tập, dẫn hai tài liệu, đối chiếu tỉ lệ chung và tỉ lệ từng quầy, đưa một phép tính giữ cơ cấu cũ rồi giới hạn suy luận nhân quả.",
+        "資料一によると、期限内の回収率は全体で四月の四十四％から五月の六十三％に上昇した。一方、窓口別では駅前、大学ともに五ポイント低下した。資料二にある食堂の休業に伴い、回収率の高い駅前窓口の貸出割合が四割から八割に増えた。仮に四月と同じ割合で貸し出したとすると、五月の回収率は三十九％となる。印刷をしない場合との比較がないため、全体の上昇を日付印刷の効果とは断定できない。",
+        "一方 đặt sự đảo chiều trước lời giải thích cơ cấu. 四割 và 八割 lần lượt là 40％ và 80％. 仮に tách mức 39％ khỏi số quan sát 63％. Câu cuối chỉ rõ phép so sánh còn thiếu.",
+        "Có cả nguồn bảng và nguồn ghi chú.",
+        "Ghi đúng chiều, đơn vị và giả định 39％.",
+        "Không gán tác động nhân quả khi thiếu đối chứng."
+      ],
+      "speak": [
+        "Giải thích cho quản lý trong 60–90 giây vì sao kết quả không mâu thuẫn. Nêu ví dụ bằng 100 hộp, xử lý câu hỏi “Có nên bỏ in ngày?” và đề xuất cách kiểm chứng khả thi.",
+        "百個の容器のうち、期限内に戻ったのは四月が四十四個、五月が六十三個でした。ところが、窓口ごとの回収率を見ると、どちらも五ポイント下がっています。どうして両方のことが起きるのでしょうか。もともと回収率の高い駅前で貸し出した分が、百個のうち四十個から八十個に増えたんです。では、日付の印刷をやめたほうがいいのか。今の数字だけでは決められません。次は同じ時期に、どちらの窓口でも、日付を印刷する容器としない容器を無作為に分け、同じ期限で比べてみてはいかがでしょうか。",
+        "Câu hỏi どうして両方のことが起きるのでしょうか cho người nghe thời gian nối hai con số. 無作為に (むさくいに) là phân ngẫu nhiên. Đề nghị tương lai giữ cùng thời điểm, quầy và quy định trả.",
+        "Dùng một trăm hộp minh họa sự đổi cơ cấu.",
+        "Trả lời rõ vì sao chưa quyết bỏ việc in.",
+        "Đề xuất phép so sánh trong cùng điều kiện."
+      ],
+      "links": {
+        "R": [
+          [
+            "貸出月ごとに、期限内に戻った容器を集計した",
+            "Định nghĩa một lượt thu hồi hợp lệ",
+            "",
+            "ごとに phân nhóm theo tháng phát. Chỉ những hộp trở về trong hạn được tính vào tử số."
+          ],
+          [
+            "駅前窓口で扱う弁当の数を増やした",
+            "Thay đổi làm lệch tỉ trọng hai quầy",
+            "",
+            "Trong thời gian quầy trường nghỉ, quầy ga tăng số suất bán nên ảnh hưởng nhiều hơn đến chỉ số chung."
+          ],
+          [
+            "印刷をしなかった場合に返却数がどう変化したか",
+            "Tình huống đối chứng còn thiếu",
+            "",
+            "しなかった場合 đưa ra khả năng không in ngày. Phần cuối cho biết không có dữ liệu để so với tình huống ấy."
+          ]
+        ],
+        "L": [
+          [
+            "四月の分子からその六個を外して",
+            "Sửa số hộp trả đúng hạn tháng Tư",
+            "",
+            "分子 là tử số. Sáu hộp được trả sau hạn nên không đạt tiêu chí mà tháng Năm đã áp dụng."
+          ],
+          [
+            "分母は百個のままです",
+            "Giữ nguyên tổng số đã phát",
+            "",
+            "まま duy trì con số một trăm vì các hộp trả muộn cũng đã được phát ra như các hộp khác."
+          ],
+          [
+            "片方を点線に変えて",
+            "Làm rõ hai đường khi in đen trắng",
+            "",
+            "片方 là một trong hai đường. Đổi nét thay vì chỉ dựa vào màu giúp phân biệt hai quầy trên giấy."
+          ]
+        ],
+        "W": [
+          [
+            "窓口別では駅前、大学ともに五ポイント低下した",
+            "Đối chiếu kết quả riêng với xu hướng chung",
+            "",
+            "窓口別 chuyển đơn vị phân tích. ともに xác nhận mỗi quầy đều giảm năm điểm phần trăm."
+          ],
+          [
+            "仮に四月と同じ割合で貸し出したとすると",
+            "Đặt giả định giữ cơ cấu phát cũ",
+            "",
+            "Khung 仮に…とすると báo 39％ ở phần sau là mức tính thử với trọng số tháng Tư."
+          ],
+          [
+            "日付印刷の効果とは断定できない",
+            "Giới hạn suy luận về tác dụng in ngày",
+            "",
+            "とは断定できない giữ kết luận ở mức chưa chứng minh được tác động vì cả hai quầy cùng áp dụng."
+          ]
+        ],
+        "S": [
+          [
+            "どうして両方のことが起きるのでしょうか",
+            "Gợi người nghe suy nghĩ về sự đảo chiều",
+            "",
+            "両方 kéo người nghe trở lại hai thông tin vừa nêu, tổng tăng trong khi từng nơi lại giảm."
+          ],
+          [
+            "百個のうち四十個から八十個に増えた",
+            "Minh họa mức đổi cơ cấu bằng hộp",
+            "",
+            "Cố định tổng một trăm, số hộp phát ở quầy có tỉ lệ thu hồi cao tăng từ bốn mươi lên tám mươi."
+          ],
+          [
+            "印刷する容器としない容器を無作為に分け",
+            "Đề xuất cách tạo nhóm để so sánh",
+            "",
+            "無作為に là chia ngẫu nhiên. Người trình bày muốn có cả hộp in lẫn hộp không in trong cùng thời kỳ."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 14,
+      "chapter": 7,
+      "id": "JA-14",
+      "title": "Hai báo giá sửa hội trường",
+      "objective": "Chuẩn hóa phạm vi chi phí, đối chiếu nguồn có mục đích khác nhau và viết khuyến nghị có điều kiện bằng văn phong học thuật.",
+      "refs": [
+        "JA0689",
+        "JA0452",
+        "JAY0405"
+      ],
+      "teach": [
+        [
+          "Đặt các con số trên cùng một cơ sở",
+          "一式 (いっしき, trọn bộ) chưa cho biết chính xác gồm những việc nào. Với báo giá, đọc kỹ 別途 (べっと, tính riêng), 込み (こみ, đã bao gồm) và 税抜き (ぜいぬき, chưa thuế). Viết từng hạng mục thành một dòng, đặt hai phương án cạnh nhau và ghi “chưa có giá” cho phần chưa báo. Tự điền số không vào chỗ trống sẽ làm lệch so sánh."
+        ],
+        [
+          "Dẫn nguồn có trách nhiệm",
+          "A社によれば nêu thông tin do công ty A cung cấp. A社の見積額に運搬費を加えると cho biết người viết đã cộng thêm phí vận chuyển. Khi dùng この差 (khoản chênh này), nêu rõ chênh ở mục nào nếu có nhiều cặp số. Tách kết luận của mình bằng 以上を踏まえると (いじょうをふまえると, dựa trên các điểm trên). Các báo giá và ghi chú trong bài là tài liệu giả định."
+        ],
+        [
+          "Quyết định theo ngưỡng",
+          "Với 予算を超えない限り (よさんをこえないかぎり), mức đúng bằng ngân sách vẫn đạt điều kiện. Chú ý 未満 (みまん) loại mốc, 以下 (いか) bao gồm mốc. Khi chi phí dao động, thử cả đầu thấp lẫn đầu cao. Nếu thứ tự hai phương án đổi trong khoảng ấy, hãy tìm mức hòa vốn và nêu điều kiện khiến khuyến nghị phải đổi."
+        ]
+      ],
+      "vocab": [
+        [
+          "見積もり",
+          "Báo giá, dự toán trước khi chốt",
+          "二社に同じ条件で見積もりを依頼した。",
+          "Đọc みつもり. Dạng rút gọn 見積 thường thấy trong 見積書 (みつもりしょ), văn bản báo giá."
+        ],
+        [
+          "撤去費",
+          "Chi phí tháo dỡ, di dời hạng mục cũ",
+          "古い座席の撤去費は別途請求される。",
+          "Đọc てっきょひ. Giữ một nhịp ngắt trước きょ. Phân biệt với chi phí lắp ghế mới."
+        ],
+        [
+          "概算",
+          "Phép tính sơ bộ, con số ước chừng",
+          "現段階の数字は概算にすぎない。",
+          "Đọc がいさん. にすぎない nghĩa là chỉ dừng ở mức ấy. Chưa thể xem là giá cố định."
+        ],
+        [
+          "上限",
+          "Mức trần không được vượt",
+          "工事費の上限を百万円に設定した。",
+          "Đọc じょうげん. Đối chiếu với 下限 (かげん), giới hạn dưới."
+        ],
+        [
+          "収まる",
+          "Nằm gọn trong một giới hạn",
+          "総額が予算内に収まるか確認する。",
+          "Đọc おさまる. Chủ thể là tổng tiền. Với chủ thể quản lý chi phí, dùng 費用を抑える (ひようをおさえる), kiềm chế chi phí."
+        ],
+        [
+          "見合わせる",
+          "Tạm hoãn quyết định hoặc hành động để xem tình hình",
+          "内訳が分かるまで発注を見合わせる。",
+          "Đọc みあわせる. 発注 (はっちゅう) là đặt hàng. Trong ngữ cảnh khác, 顔を見合わせる là nhìn nhau."
+        ]
+      ],
+      "reading": [
+        "Bộ hồ sơ thay ghế hội trường",
+        "市民会館は、座席百脚の交換を計画している。支出の上限は税込み百万円である。座席の仕様と保証期間は二社とも同じで、以下の金額はすべて税込みとする。¶資料甲　東社の見積書¶座席百脚の代金と設置費を合わせて八十四万円。運搬費は六万円。既存の座席の撤去費は別途申し受けます。撤去費は床の状態により六万円から十四万円を見込んでおります。現地調査を経て金額を確定いたします。調査は無料です。¶資料乙　西社の回答¶百脚の納入、運搬、設置、既存の座席の撤去を含めて九十八万円で承ります。現場を確認済みで、上記の作業に追加料金はかかりません。¶資料丙　会館事務局のメモ¶決裁まで一週間ある。東社からは、依頼の翌日に調査し、その日のうちに正式な見積書を提出できると連絡があった。西社の見積もりは決裁日まで有効である。"
+      ],
+      "listening": [
+        "Trao đổi về báo cáo dự toán khi bổ sung công việc",
+        "会館の担当です。昨日の会議で、通路の案内板も新しくしてはどうかという声が出ました。事務局で別の業者に聞いたところ、取り付けまで含めて三万円だそうです。ただ、今年度の百万円という上限を引き上げることはできません。案内板は来年度に回しても差し支えないと確認が取れました。ですから、今度の比較表には、座席だけの場合と、案内板も同時に取り替える場合とを分けて載せてください。業者にはまだ、案内板の注文を出さないようお願いします。"
+      ],
+      "guide": [
+        "しみんかいかんは、 ざせき ひゃくきゃくの こうかんを けいかくしている。 ししゅつの じょうげんは ぜいこみ ひゃくまんえんである。 ざせきの しようと ほしょうきかんは にしゃとも おなじで、 いかの きんがくは すべて ぜいこみとする。 ¶ しりょうこう ひがしやしろの みつもりしょ ¶ ざせき ひゃくきゃくの だいきんと せっちひを あわせて はちじゅう よんまんえん。 うんぱんひは ろくまんえん。 きそんの ざせきの てっきょひは べっと もうしうけます。 てっきょひは ゆかの じょうたいにより ろくまんえんから じゅうよんまんえんを みこんでおります。 げんちちょうさを へて きんがくを かくていいたします。 ちょうさは むりょうです。 ¶ しりょうおつ にしやしろの かいとう ¶ ひゃくきゃくの のうにゅう、 うんぱん、 せっち、 きそんの ざせきの てっきょを ふくめて きゅうじゅう はちまんえんで うけたまわります。 げんばを かくにんずみで、 じょうきの さぎょうに ついかりょうきんは かかりません。 ¶ しりょうへいかいかんじむきょくの めも ¶ けっさいまで いちしゅうかん ある。 ひがしやしろからは、 いらいの よくじつに ちょうさし、 そのひのうちに せいしきな みつもりしょを ていしゅつ できると れんらくが あった。 にしやしろの みつもりは けっさいびまで ゆうこうである。",
+        "かいかんの たんとうです。 きのうの かいぎで、 つうろの あんないばんも あたらしくしては どうかと いう こえが でました。 じむきょくで べつの ぎょうしゃに きいたところ、 とりつけまで ふくめて さんまんえんだ そうです。 ただ、 こんねんどの ひゃくまんえんと いう じょうげんを ひきあげることは できません。 あんないばんは らいねんどに まわしても さしつかえないと かくにんが とれました。 ですから、 こんどの ひかくひょうには、 ざせきだけの ばあいと、 あんないばんも どうじに とりかえる ばあいとを わけて のせてください。 ぎょうしゃには まだ、 あんないばんの ちゅうもんを ださないよう おねがいします。"
+      ],
+      "order": [
+        "二社の提示額だけを見ると、東社のほうが十四万円安く見える。",
+        "しかし、この差には東社が別に計上した運搬費が反映されていない。",
+        "その六万円を加えると、差額は八万円に縮まる。",
+        "したがって、残る撤去費が八万円を超えれば、安いのは西社のほうになる。",
+        "この差 trỏ về chênh lệch ban đầu 98 trừ 84. その六万円 xác định phí vận chuyển còn thiếu. 差額は八万円 là kết quả sau khi cộng phí đó, dùng làm ngưỡng cho khoản tháo dỡ cuối cùng."
+      ],
+      "questions": [
+        [
+          "R",
+          "Nếu chi phí tháo dỡ của 東社 là đúng 8万円, điều gì xảy ra sau khi cộng đủ các mục?",
+          "Hai bên cùng 98万円",
+          "東社 rẻ hơn 6万円",
+          "東社 vượt trần 2万円",
+          "84 cộng 6 và 8 bằng 98. 西社 báo giá trọn gói cũng là 98, cả hai dưới 100.",
+          "Chênh sáu vạn xuất hiện nếu quên cộng phí vận chuyển riêng của 東社.",
+          "Để vượt trần hai vạn, tổng phải là 102, tương ứng tháo dỡ 12 vạn trong phương án này."
+        ],
+        [
+          "R",
+          "Hành động nào giúp chốt được giá mà vẫn giữ phương án dự phòng đúng hạn?",
+          "Mời 東社 khảo sát rồi so giá chính thức",
+          "Gạt 西社 vì báo giá hết hiệu lực ngày mai",
+          "Chốt 東社 ngay theo mức tháo dỡ thấp nhất",
+          "Khảo sát miễn phí và có giá chính thức ngay ngày sau yêu cầu. Báo giá 西社 còn hiệu lực đến ngày phê duyệt trong tuần tới.",
+          "翌日 trong 資料丙 chỉ lịch khảo sát của 東社. 西社 còn hiệu lực đến 決裁日.",
+          "六万円 là đáy khoảng dự tính. Chưa khảo sát, phí tháo dỡ có thể cao hơn và làm vượt ngân sách."
+        ],
+        [
+          "L",
+          "Bảng so sánh mới phải trình bày theo cách nào?",
+          "Tách trường hợp chỉ thay ghế và thay cả biển",
+          "Cộng phí biển vào mọi phương án thay ghế",
+          "Bỏ hạng mục biển khỏi bảng năm nay",
+          "座席だけの場合と…同時に取り替える場合とを分けて yêu cầu hai kịch bản riêng.",
+          "Cộng phí vào tất cả sẽ mất kịch bản chỉ thay ghế mà người nói yêu cầu giữ.",
+          "Có thể hoãn biển đến năm sau nhưng vẫn phải trình bày kịch bản làm cùng lúc."
+        ],
+        [
+          "L",
+          "Ở thời điểm cuộc gọi, bên nhận chỉ đạo cần tránh việc gì?",
+          "Đặt làm biển ngay cho nhà cung cấp",
+          "Hỏi giá đã bao gồm công lắp hay chưa",
+          "Giữ mức trần hiện tại một triệu yên",
+          "まだ…注文を出さないよう là chỉ thị chưa phát lệnh đặt biển.",
+          "Phí ba vạn vốn đã gồm lắp đặt. Dù hỏi lại có thể thừa, nó không phải hành động bị dặn tránh.",
+          "Mức trần phải được giữ vì 引き上げることはできません bác việc tăng lên."
+        ],
+        [
+          "V",
+          "Báo cáo mới có con số sơ bộ chờ khảo sát. Ghi từ nào tránh khiến người đọc tưởng là giá đã chốt?",
+          "概算",
+          "確定額",
+          "上限",
+          "概算 báo mức ước tính còn có thể thay đổi sau khi kiểm tra.",
+          "確定額 (かくていがく) là số tiền xác định chính thức, vượt mức chắc chắn hiện có.",
+          "上限 là trần cho phép, có thể cố định dù báo giá còn dao động."
+        ],
+        [
+          "G",
+          "Quy định 工事費が百万円を超えない限り、申請できる tương đương với ngưỡng nào?",
+          "百万円以下",
+          "百万円未満",
+          "百万円以上",
+          "超えない cho phép bằng một trăm vạn. 以下 cũng giữ mốc và mọi giá trị thấp hơn.",
+          "未満 loại riêng trường hợp đúng bằng một trăm vạn, thu hẹp điều kiện.",
+          "以上 giữ mốc và các giá trị lớn hơn, đảo chiều của khoảng cho phép."
+        ],
+        [
+          "W",
+          "Bạn tự cộng ba phần chi phí của 東社. Câu nào làm rõ đâu là phép tính của người viết?",
+          "資料甲の三項目を合算すると、九十六万から百四万円となる。",
+          "東社は総額を九十六万円に確定したと回答した。",
+          "西社によれば、東社の撤去費は必ず十四万円である。",
+          "合算すると diễn tả thao tác cộng trên 資料甲. Hai đầu bằng 84 cộng 6 rồi cộng 6 hoặc 14.",
+          "東社 chỉ xác định sau khảo sát. Viết 確定した biến cận thấp thành xác nhận từ doanh nghiệp.",
+          "西社 chỉ trả lời về giá của chính họ, chưa cung cấp lời khẳng định về đối thủ."
+        ],
+        [
+          "W",
+          "Câu nào nêu rõ người viết đang so cột nào khi bảng có cả phương án thêm biển?",
+          "座席交換だけなら、西社の総額は九十八万円である。",
+          "こちらなら、総額はこの金額である。",
+          "これを加えても、合計は先ほどと同じである。",
+          "座席交換だけなら xác định kịch bản, 西社 gắn đơn vị cung cấp, 九十八万円 nêu con số.",
+          "こちら và この金額 đều thiếu mốc rõ ràng nếu tách câu khỏi bảng có nhiều cột.",
+          "これ không định danh khoản thêm. Cộng ba vạn còn làm tổng tiền thay đổi."
+        ],
+        [
+          "S",
+          "Trưởng nhóm hỏi “Chọn 西社 và làm luôn biển thì còn trong trần chứ?”. Trả lời đủ phép tính nào?",
+          "百一万円となり、一万円超えます。",
+          "百万円ちょうどで、収まります。",
+          "九十八万円のままで、二万円余ります。",
+          "Tổng 98 cộng 3 bằng 101 vạn yên, cao hơn mức 100 đúng một vạn.",
+          "Để bằng đúng trần thì tiền biển chỉ được hai vạn. Cuộc gọi báo ba vạn.",
+          "Giá 98 bao gồm các công việc thay ghế. Biển do bên khác báo, chưa có trong giá đó."
+        ],
+        [
+          "S",
+          "Bạn cần hỏi 東社 một việc để loại bỏ phần bất định lớn nhất. Chọn câu hỏi đúng trọng tâm.",
+          "現地調査後の撤去費はいくらでしょうか。",
+          "座席は全部で何脚でしょうか。",
+          "見積もりに税金は含まれていますか。",
+          "撤去費 dao động từ sáu đến mười bốn vạn, có thể đổi cả thứ tự giá lẫn khả năng đáp ứng trần.",
+          "Cả hai công ty đều báo cho 百脚, một trăm ghế. Số lượng đã thống nhất.",
+          "Phần giới thiệu ghi すべて税込み, mọi khoản đã gồm thuế."
+        ]
+      ],
+      "write": [
+        "Viết kiến nghị 180–240 chữ cho hội trường. Dẫn hồ sơ hai công ty, tính biên chi phí khi chỉ thay ghế, nêu ngưỡng bằng giá và quyết định tiếp theo dựa trên lịch.",
+        "資料甲の各項目を合算すると、座席交換にかかる東社の費用は九十六万から百四万円となり、予算を超えるおそれがある。資料乙の西社の総額は九十八万円であり、東社の撤去費が八万円なら両社の費用は等しい。資料丙によれば、東社の無料調査は決裁に間に合う。以上を踏まえ、まず調査を依頼し、撤去費が八万円未満なら東社を、それを上回れば西社を選びたい。同額の場合は工期を確認した上で判断する。",
+        "合算すると xác định phép tính bổ sung. Có ba khả năng thấp hơn, cao hơn và bằng tám vạn. So thời gian thi công khi hòa giá là đề xuất của người viết, chưa phải thông tin có sẵn trong hồ sơ.",
+        "Dẫn nguồn và ghi đủ khoảng tiền.",
+        "So ngưỡng hòa giá với cả hai phía.",
+        "Tận dụng lịch khảo sát và có cách xử lý hòa giá."
+      ],
+      "speak": [
+        "Báo cáo miệng trong 60–90 giây khi cấp trên đề nghị thay cả biển. So chi phí hai bên, nói ngưỡng tháo dỡ để có thể gộp việc, phản hồi việc đặt ngay và đề xuất phương án dự phòng.",
+        "案内板も今期に取り替える場合、座席に使えるのは九十七万円までです。西社ですと、座席が九十八万円、案内板が三万円で、合わせて百一万円になります。東社は、撤去費を除くと九十万円です。ですから、撤去費が七万円以下なら、案内板を含めて予算内に収まります。では今すぐ案内板を注文してよいかというと、まだ撤去費が決まっていません。明日の調査結果を待ってはいかがでしょうか。七万円を超えるようなら、案内板は来年度に回し、座席だけで両社の条件を比べ直します。",
+        "Lấy trần 100 trừ ba cho biển, còn 97 cho ghế. Trừ tiếp 90 của 東社 trước tháo dỡ thì mức tối đa để gộp việc là bảy. Ngưỡng này khác mức tám dùng để so giá hai công ty.",
+        "Tính tổng có biển của 西社.",
+        "Nêu mức tối đa bảy vạn, gồm cả mốc bảy.",
+        "Chưa đặt biển và có phương án dời năm."
+      ],
+      "links": {
+        "R": [
+          [
+            "以下の金額はすべて税込み",
+            "Chuẩn chung về thuế",
+            "",
+            "すべて áp dụng cho tất cả con số tiếp theo, nên khi cộng không thêm thuế lần nữa."
+          ],
+          [
+            "既存の座席の撤去費は別途申し受けます",
+            "Khoản Đông tính riêng ngoài báo giá ghế",
+            "",
+            "別途 cho biết phí tháo ghế cũ chưa ở trong giá ghế mới và công lắp, phải cộng riêng."
+          ],
+          [
+            "西社の見積もりは決裁日まで有効",
+            "Bảo đảm còn phương án Tây khi phê duyệt",
+            "",
+            "まで有効 giữ giá đến ngày ra quyết định, cho phép chờ kết quả khảo sát của Đông."
+          ]
+        ],
+        "L": [
+          [
+            "取り付けまで含めて三万円",
+            "Phạm vi giá biển chỉ dẫn",
+            "",
+            "含めて cho biết ba vạn yên đã bao gồm cả lắp đặt. Không cần cộng riêng tiền công cho hạng mục này."
+          ],
+          [
+            "来年度に回しても差し支えない",
+            "Hạng mục có thể lùi sang năm",
+            "",
+            "回しても cho phép chuyển biển sang kỳ ngân sách sau, tạo lựa chọn khi làm chung vượt trần."
+          ],
+          [
+            "案内板の注文を出さないよう",
+            "Hành động cần tạm hoãn",
+            "",
+            "ないよう đề nghị chưa đặt biển. Bảng so sánh chi phí hai kịch bản vẫn phải chuẩn bị."
+          ]
+        ],
+        "W": [
+          [
+            "資料甲の各項目を合算すると",
+            "Phân biệt phép cộng của người viết với số gốc",
+            "",
+            "合算すると chỉ người viết cộng từ các hạng mục nên kết quả là khoảng tính lại từ báo giá."
+          ],
+          [
+            "撤去費が八万円未満なら東社を",
+            "Ngưỡng để ưu tiên Đông về giá",
+            "",
+            "未満 loại mốc tám vạn. Dưới mốc ấy, tổng của Đông nhỏ hơn chín mươi tám vạn của Tây."
+          ],
+          [
+            "同額の場合は工期を確認した上で",
+            "Tiêu chí bổ sung nếu hòa giá",
+            "",
+            "同額 chuyển sang trường hợp bằng nhau. 工期 là thời gian thi công cần hỏi thêm trước khi quyết."
+          ]
+        ],
+        "S": [
+          [
+            "座席に使えるのは九十七万円まで",
+            "Ngân sách ghế sau khi dành tiền cho biển",
+            "",
+            "Lấy trần một trăm vạn trừ ba vạn tiền biển còn chín mươi bảy vạn cho toàn bộ việc thay ghế."
+          ],
+          [
+            "撤去費が七万円以下なら",
+            "Điều kiện gộp hai việc với bên Đông",
+            "",
+            "以下 bao gồm đúng bảy vạn. Cộng chín mươi vạn và ba vạn tiền biển sẽ vừa chạm trần."
+          ],
+          [
+            "明日の調査結果を待ってはいかがでしょうか",
+            "Khuyến nghị bước tiếp trước khi đặt hàng",
+            "",
+            "てはいかがでしょうか xin cân nhắc chờ đến mai vì phí tháo ghế có khả năng làm thay đổi quyết định."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

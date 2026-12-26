@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "B1",
+    "title": "Nối hai mệnh đề",
+    "action": "Dùng câu phụ để nối nguyên nhân và kết quả. Kiểm tra vị trí động từ sau mỗi lần đổi thứ tự hai vế.",
+    "goal": "Một đoạn ý kiến có câu ghép và phần trả lời hai câu hỏi tiếp theo.",
+    "anchor": [
+      "DE0173",
+      "DE0250",
+      "DE1282",
+      "DE0008"
+    ],
+    "start": 14,
+    "end": 20
+  },
+  "lessons": [
+    {
+      "n": 5,
+      "chapter": 3,
+      "id": "DE-05",
+      "title": "Ngày đổi sách gặp mưa",
+      "objective": "Dùng câu nhượng bộ và câu chỉ mục đích để bảo vệ một phương án, rồi sửa kế hoạch khi có thêm tin.",
+      "refs": [
+        "DE0192",
+        "DE1209",
+        "DE0008"
+      ],
+      "teach": [
+        [
+          "Hai con đường từ khó khăn tới quyết định",
+          "Obwohl es regnet, findet die Tauschbörse statt có hai động từ chia. Regnet khép vế obwohl, còn findet mở phần chính và đi với statt cuối câu. Cùng ý ấy có thể tách ra thành Es regnet. Trotzdem findet die Tauschbörse statt. Sau trotzdem ở đầu một câu chính, kiểm tra ngay động từ đã chia. Deshalb lại giới thiệu hệ quả thuận với nguyên nhân."
+        ],
+        [
+          "Ai thực hiện mục đích?",
+          "Wir stellen Tische auf, um die Bücher zu sortieren có một nhóm vừa kê bàn vừa phân loại sách. Trong Wir stellen Schilder auf, damit die Gäste den Eingang finden, người đặt bảng và người tìm cửa khác nhau. Dùng damit rồi nêu chủ ngữ mới. Với động từ tách, zu chen giữa hai phần, chẳng hạn um die Bücher einzupacken."
+        ],
+        [
+          "Phản hồi trong một nhóm đang bàn kế hoạch",
+          "Có thể bắt đầu bằng Ich verstehe deine Sorge, rồi nêu lý do phản hồi. Đừng bỏ lời mời góp ý sau khi nói Ich schlage vor, dass … Một câu như Was machen wir, wenn der Raum voll ist? cho phép cả nhóm kiểm tra phương án. Hãy nghe xem phương án nào đã bị loại trước khi tóm tắt."
+        ]
+      ],
+      "vocab": [
+        [
+          "die Tauschbörse",
+          "buổi hoặc nơi trao đổi đồ",
+          "Die Tauschbörse beginnt gleich.",
+          "Số nhiều là die Tauschbörsen. Có thể thêm Bücher để thành Büchertauschbörse."
+        ],
+        [
+          "ins Trockene bringen",
+          "đưa vào chỗ khô ráo",
+          "Wir müssen die Kisten ins Trockene bringen.",
+          "Trockene là tính từ được danh từ hóa. Ins rút gọn từ in das."
+        ],
+        [
+          "Platz für",
+          "chỗ dành cho",
+          "Im Flur ist Platz für drei Tische.",
+          "Für đi với Akkusativ. Platz ở đây chỉ khoảng trống có thể sử dụng."
+        ],
+        [
+          "etwas verschieben",
+          "dời việc gì sang lúc khác",
+          "Müssen wir wirklich etwas verschieben?",
+          "Nói cụ thể einen Termin auf Freitag verschieben. Phân từ là verschoben."
+        ],
+        [
+          "Bescheid sagen",
+          "báo cho biết",
+          "Kannst du den Eltern Bescheid sagen?",
+          "Người được báo ở Dativ. Danh từ Bescheid viết hoa."
+        ],
+        [
+          "zur Verfügung stehen",
+          "có sẵn để sử dụng",
+          "Uns wird nur ein Raum zur Verfügung stehen.",
+          "Chủ ngữ là thứ có sẵn. Bên cung cấp có thể nói einen Raum zur Verfügung stellen."
+        ]
+      ],
+      "reading": [
+        "Thư ban tổ chức gửi người đổi sách",
+        "Liebe Bücherfreunde,¶obwohl es am Sonntag wahrscheinlich regnet, findet unsere Tauschbörse wie geplant um elf Uhr statt. Statt im Hof treffen wir uns in der Turnhalle. Dort ist Platz für zwölf Tische. Bitte bringt höchstens fünf Bücher pro Person mit, damit auch die letzten Gäste noch eine freie Ecke finden. Für Kinderbücher steht gleich am Eingang ein eigener Tisch. Wer nach der Veranstaltung noch Zeit hat, kann uns helfen, die übrigen Bücher einzupacken. Sie gehen in diesem Jahr an ein Jugendzentrum. Die Stadtbibliothek hat schon genug Bücher für ihre nächste Aktion.¶Euer Bücherrat"
+      ],
+      "listening": [
+        "Lời nhắn nội bộ trước giờ mở cửa",
+        "Hier ist Selma. Ich habe gerade mit dem Hausmeister gesprochen. Die Turnhalle ist erst ab halb elf offen. Wir wollten uns ja um zehn treffen, um die Tische aufzustellen. Kommt bitte trotzdem um zehn zum Seiteneingang. Dort können wir unter dem Dach schon die Bücher sortieren. Sagt bitte auch Jens Bescheid. Er soll zuerst die leeren Kisten bringen und den Kaffee erst später holen."
+      ],
+      "guide": [],
+      "order": [
+        "Für Sonntag ist Regen gemeldet.",
+        "Deshalb können wir die Bücher nicht wie geplant draußen auslegen.",
+        "Trotzdem möchten wir den Termin behalten und suchen einen Raum.",
+        "Kennt jemand einen Saal, der an diesem Tag noch frei ist?",
+        "Regen tạo trở ngại và deshalb nối với hậu quả đối với việc bày sách. Trotzdem đảo chiều kỳ vọng hủy hẹn. Einen Raum làm tiền đề cho câu hỏi cụ thể về einen Saal."
+      ],
+      "questions": [
+        [
+          "R",
+          "Vì sao giới hạn năm cuốn mỗi người?",
+          "Để khách tới sau vẫn còn chỗ",
+          "Để mỗi bàn có đúng năm cuốn",
+          "Để đủ sách cho thư viện thành phố",
+          "Mệnh đề damit gắn giới hạn với chỗ dành cho die letzten Gäste.",
+          "Pro Person chia theo người mang sách. Mỗi bàn có thể nhận sách của nhiều người.",
+          "Thư viện đã có đủ sách cho hoạt động sau nên không phải lý do đặt giới hạn."
+        ],
+        [
+          "R",
+          "Số sách còn lại sau sự kiện sẽ đi đâu?",
+          "Đến trung tâm thanh thiếu niên",
+          "Vào kho của thư viện thành phố",
+          "Ra bàn sách thiếu nhi ở lối vào",
+          "Sie trong Sie gehen … an ein Jugendzentrum quy chiếu tới die übrigen Bücher.",
+          "Thư viện được nhắc tới như đơn vị đã có đủ sách.",
+          "Bàn sát cửa dùng phân loại sách cho trẻ em trong lúc diễn ra sự kiện."
+        ],
+        [
+          "L",
+          "Sau cuộc gọi cho người quản lý tòa nhà, kế hoạch của nhóm thay đổi thế nào?",
+          "Vẫn đến mười giờ, phân loại sách trước",
+          "Đến mười giờ rưỡi rồi kê bàn ngoài sân",
+          "Đến mười giờ, kê bàn ngay trong nhà",
+          "Trotzdem um zehn giữ giờ hẹn. Unter dem Dach cho phép phân loại khi chưa vào hội trường.",
+          "Nửa giờ sau mới mở cửa, nhưng Selma vẫn nhờ mọi người đến lúc mười giờ.",
+          "Tới mười giờ rưỡi mới vào được nên nhóm chưa thể kê bàn trong hội trường lúc mười giờ."
+        ],
+        [
+          "L",
+          "Selma muốn Jens ưu tiên việc gì?",
+          "Mang các thùng rỗng tới",
+          "Đi lấy cà phê trước",
+          "Xin người quản lý mở sớm",
+          "Zuerst đứng trước die leeren Kisten bringen, đặt việc này lên đầu.",
+          "Cà phê đi với erst später, tức để sau.",
+          "Selma đã trao đổi với người quản lý và chỉ nhờ Jens phụ trách đồ cần mang."
+        ],
+        [
+          "V",
+          "Hội trường có sẵn cho chúng ta dùng. Chọn câu giữ đúng vai của hội trường.",
+          "Die Halle steht uns zur Verfügung.",
+          "Wir stehen der Halle zur Verfügung.",
+          "Wir stellen der Schule die Halle zur Verfügung.",
+          "Die Halle làm chủ ngữ, uns cho biết ai có thể sử dụng.",
+          "Đưa wir làm chủ ngữ của stehen khiến chính chúng ta trở thành bên sẵn sàng phục vụ hội trường.",
+          "Stellen biến chúng ta thành bên cấp hội trường cho nhà trường."
+        ],
+        [
+          "G",
+          "Chọn vế nối đúng sau Obwohl der Flur eng ist, …",
+          "passen dort zwei Tische hin.",
+          "dort passen zwei Tische hin.",
+          "zwei Tische dort hinpassen.",
+          "Cả vế obwohl chiếm vị trí đầu, passen phải đến ngay sau dấu phẩy và hin ở cuối.",
+          "Dort chen trước động từ chia sau khi vị trí đầu đã có cả mệnh đề phụ.",
+          "Hinpassen ở cuối hợp với vế phụ khác, còn đây cần câu chính."
+        ],
+        [
+          "W",
+          "Ban tổ chức đặt biển để khách tìm đúng cửa. Cách viết nào nêu rõ hai bên?",
+          "Wir stellen Schilder auf, damit die Gäste den Eingang finden.",
+          "Wir stellen Schilder auf, um den Eingang zu finden.",
+          "Die Gäste stellen Schilder auf, damit wir den Eingang finden.",
+          "Damit mở vế mục đích có chủ ngữ riêng die Gäste, khác wir đặt biển.",
+          "Um … zu khiến người tìm lối cũng là nhóm wir đặt biển.",
+          "Vế này đổi vai, để khách đặt biển giúp ban tổ chức tìm lối."
+        ],
+        [
+          "W",
+          "Bài đăng viết Die Halle ist klein. Bạn muốn nêu hệ quả nên chỉ nhận năm cuốn mỗi người. Chọn câu kế.",
+          "Deshalb nehmen wir nur fünf Bücher pro Person an.",
+          "Dennoch nehmen wir nur fünf Bücher pro Person an.",
+          "Obwohl wir nur fünf Bücher pro Person annehmen.",
+          "Deshalb nêu giới hạn nhận sách như một hệ quả của diện tích nhỏ.",
+          "Dennoch dự báo điều trái kỳ vọng, trong khi giới hạn là hệ quả tự nhiên ở đây.",
+          "Obwohl để lại mệnh đề phụ đứng riêng và biểu thị quan hệ nhượng bộ."
+        ],
+        [
+          "S",
+          "Bạn muốn ghi nhận lo ngại về lối đi hẹp rồi đề nghị thử cách khác. Nói thế nào?",
+          "Stimmt, der Gang ist eng. Rücken wir die Tische an die Wand?",
+          "Der Gang ist eng. Dann fällt eben alles aus.",
+          "Darüber müssen wir gar nicht reden. Wo ist die Wand?",
+          "Stimmt xác nhận ý bạn, rồi câu hỏi đề nghị kê bàn sát tường để thử mở lối.",
+          "Người nói hủy ngay toàn bộ thay vì tìm cách giải quyết.",
+          "Câu đầu gạt bỏ lo ngại và câu sau chỉ hỏi vị trí bức tường."
+        ],
+        [
+          "S",
+          "Bạn được hỏi Was machen wir, wenn der Raum voll ist? Lời nào đưa ra phương án dự phòng cụ thể?",
+          "Dann lassen wir die Gäste in kleinen Gruppen hinein.",
+          "Der Raum ist wahrscheinlich groß genug für alle.",
+          "Wir haben letztes Jahr auch viele Bücher getauscht.",
+          "Dann tiếp nhận giả định đông kín và nêu cách chia lượt vào.",
+          "Dự đoán đủ rộng chưa cho biết hành động khi chỗ đã hết.",
+          "Kể kết quả năm trước chưa giải quyết tình huống đang hỏi."
+        ]
+      ],
+      "write": [
+        "Đăng 75–95 từ lên nhóm đổi sách. Đề xuất giữ lịch dù mưa, chọn địa điểm, giải thích một biện pháp giúp khách bằng damit và xin người hỗ trợ.",
+        "Liebe Nachbarn,¶sollen wir die Tauschbörse wirklich verschieben? Obwohl es am Sonntag regnen soll, würde ich den Termin gern behalten. Die Schule hat uns die Turnhalle angeboten. Dort können wir die Bücher schon am Morgen ins Trockene bringen. Ich stelle am Hoftor ein Schild auf, damit alle Gäste den neuen Eingang finden. Wer kann mir beim Tragen der Kisten helfen? Ich warte um zehn vor dem Seiteneingang. Zu zweit sind wir bestimmt in einer halben Stunde fertig.¶Viele Grüße¶Paula",
+        "Câu hỏi đầu mở cuộc bàn bạc. Obwohl dẫn dự báo trái với quyết định giữ lịch. Chủ thể ich đặt biển, alle Gäste hưởng lợi. Cụm beim Tragen xác định đúng việc cần giúp.",
+        "Giữ hoặc đổi lịch được nói rõ sau nhượng bộ",
+        "Có địa điểm và câu damit đúng người hưởng lợi",
+        "Lời kêu gọi nêu việc cụ thể"
+      ],
+      "speak": [
+        "Trao đổi khoảng một phút với bạn cùng nhóm. Bạn ấy sợ phòng chật và hỏi nếu hết chỗ thì sao, ai sẽ báo khách. Nêu quan điểm rồi trả lời cả hai ý.",
+        "Ich verstehe deine Sorge. Zwölf Tische sind für die kleine Halle wirklich viel. Trotzdem würde ich die Aktion gern am Sonntag machen. Wir könnten erst einmal acht Tische aufstellen, um mehr Platz für die Gäste zu haben. Und wenn die Halle voll ist? Dann bittet Tom die nächsten Besucher, kurz unter dem Dach zu warten. Wer sagt ihnen vorher Bescheid? Das übernehme ich. Ich schreibe heute noch eine Nachricht an alle und hänge morgen einen Zettel ans Tor. Wäre das für dich in Ordnung?",
+        "Dừng sau mỗi câu hỏi nhắc lại để đánh dấu hai lượt trả lời. Nhấn acht đối lập với zwölf. Das übernehme ich giao trách nhiệm báo tin cho chính người nói.",
+        "Công nhận lo ngại trước khi nêu ý riêng",
+        "Nêu cách xử lý khi hết chỗ",
+        "Xác định người báo tin và cách báo"
+      ],
+      "links": {
+        "R": [
+          [
+            "obwohl es am Sonntag wahrscheinlich regnet",
+            "Trở ngại chưa làm thay đổi giờ mở",
+            "",
+            "Obwohl mở vế nhượng bộ. Sau đó wie geplant xác nhận buổi đổi sách vẫn bắt đầu lúc mười một giờ."
+          ],
+          [
+            "damit auch die letzten Gäste noch eine freie Ecke finden",
+            "Mục đích giới hạn sách mỗi người",
+            "",
+            "Damit nêu người hưởng lợi là những khách đến cuối. Họ còn chỗ nếu mỗi người chỉ mang tối đa năm cuốn."
+          ],
+          [
+            "Sie gehen in diesem Jahr an ein Jugendzentrum.",
+            "Nơi nhận sách dư",
+            "",
+            "Sie nối về die übrigen Bücher trong câu ngay trước. Trung tâm thanh thiếu niên sẽ nhận số sách đó."
+          ]
+        ],
+        "L": [
+          [
+            "Die Turnhalle ist erst ab halb elf offen.",
+            "Lúc sớm nhất có thể vào hội trường",
+            "",
+            "Erst ab giới hạn thời điểm được vào. Halb elf là mười giờ rưỡi, muộn hơn lịch hẹn nhóm."
+          ],
+          [
+            "Kommt bitte trotzdem um zehn zum Seiteneingang.",
+            "Giữ giờ đến dù chưa mở cửa",
+            "",
+            "Trotzdem báo quyết định khác với suy đoán sẽ đến muộn hơn. Cả nhóm vẫn tới cửa bên lúc mười giờ."
+          ],
+          [
+            "zuerst die leeren Kisten bringen",
+            "Việc Jens cần làm trước",
+            "",
+            "Zuerst ưu tiên thùng rỗng. Cà phê được nhắc với erst später nên đi lấy sau."
+          ]
+        ],
+        "W": [
+          [
+            "sollen wir die Tauschbörse wirklich verschieben?",
+            "Mở bàn luận về khả năng dời lịch",
+            "",
+            "Wirklich đặt lại vấn đề có cần hoãn không, tạo chỗ cho đề xuất giữ lịch ở câu sau."
+          ],
+          [
+            "Die Schule hat uns die Turnhalle angeboten.",
+            "Cơ sở để chuyển vào trong nhà",
+            "",
+            "Hat … angeboten cho biết trường đã đề nghị cho dùng hội trường, nên phương án tránh mưa có địa điểm thật."
+          ],
+          [
+            "Wer kann mir beim Tragen der Kisten helfen?",
+            "Kêu gọi người phụ mang thùng",
+            "",
+            "Wer mời người nhận tự nhận việc. Beim Tragen nêu phần cần giúp thay vì yêu cầu hỗ trợ chung."
+          ]
+        ],
+        "S": [
+          [
+            "Ich verstehe deine Sorge.",
+            "Thừa nhận nỗi lo của bạn",
+            "",
+            "Deine Sorge hướng về ý kiến bạn vừa nêu, tạo đà cho việc xét lại số bàn."
+          ],
+          [
+            "Wir könnten erst einmal acht Tische aufstellen",
+            "Điều chỉnh số bàn lúc đầu",
+            "",
+            "Könnten đưa ra phương án thử. Acht thay cho mười hai bàn để dành thêm chỗ đi lại."
+          ],
+          [
+            "Dann bittet Tom die nächsten Besucher, kurz unter dem Dach zu warten.",
+            "Kế hoạch khi hội trường đã kín",
+            "",
+            "Dann tiếp nối giả định hết chỗ. Tom nhận nhiệm vụ hướng dẫn nhóm khách tiếp theo đợi dưới mái."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "chapter": 3,
+      "id": "DE-06",
+      "title": "Làm một tập phát thanh khu phố",
+      "objective": "Dùng đại từ quan hệ để giới thiệu người và đồ vật, phân biệt hai lựa chọn với hai nhiệm vụ cùng phải làm.",
+      "refs": [
+        "DE1282",
+        "DE1330",
+        "DEY0701"
+      ],
+      "teach": [
+        [
+          "Chọn đại từ quan hệ theo hai bước",
+          "Xác định giống và số ở danh từ trước dấu phẩy. Sau đó dựng câu nhỏ độc lập để chọn cách. Der Mann, der uns hilft xuất phát từ Er hilft uns. Der Mann, den wir besuchen xuất phát từ Wir besuchen ihn. Der Mann, dem wir danken dựa vào Wir danken ihm. Với der Mann, mit dem wir sprechen, giới từ mit yêu cầu Dativ. Động từ chia khép mệnh đề quan hệ."
+        ],
+        [
+          "Ghép hai phần cùng chức năng",
+          "Entweder nehmen wir draußen auf oder wir benutzen das Studio nêu hai lựa chọn. Wir brauchen sowohl ein Mikrofon als auch Kopfhörer yêu cầu cả hai. Với nicht nur …, sondern auch …, vế sau bổ sung điều đáng chú ý. Giữ hai vế cùng dạng, chẳng hạn nicht nur die Stimme, sondern auch die Geräusche. Có dấu phẩy trước sondern."
+        ],
+        [
+          "Trình bày ngắn và xin phép ghi âm",
+          "Định hướng bằng Zuerst erzähle ich …, chuyển ý bằng Danach … và chốt bằng Zum Schluss …. Hỏi Dürfen wir das Gespräch aufnehmen? để xin ghi âm. Nếu muốn phát công khai, đặt thêm câu hỏi về veröffentlichen. Trong bài tập này, khách mời có thể đồng ý một việc nhưng từ chối việc còn lại."
+        ]
+      ],
+      "vocab": [
+        [
+          "ein Gespräch aufnehmen",
+          "ghi âm một cuộc trò chuyện",
+          "Morgen möchten wir ein Gespräch aufnehmen.",
+          "Aufnehmen tách thành wir nehmen … auf, phân từ là aufgenommen."
+        ],
+        [
+          "die Erlaubnis",
+          "sự cho phép",
+          "Für die Aufnahme brauchen wir die Erlaubnis des Gastes.",
+          "Nêu việc được phép bằng die Erlaubnis, etwas zu tun."
+        ],
+        [
+          "mit jemandem sprechen",
+          "nói chuyện với ai",
+          "Ich möchte mit jemandem sprechen, der früher hier gearbeitet hat.",
+          "Mit đi với Dativ. Phân biệt über jemanden sprechen là nói về ai."
+        ],
+        [
+          "sich an etwas erinnern",
+          "nhớ lại điều gì",
+          "Kann man sich an etwas erinnern, das so lange her ist?",
+          "An đi với Akkusativ trong cấu trúc này, như an den ersten Tag."
+        ],
+        [
+          "im Hintergrund",
+          "ở nền phía sau, lẫn trong âm thanh chính",
+          "Im Hintergrund hört man eine Glocke.",
+          "Cụm này dùng cả khi mô tả hình ảnh và âm thanh."
+        ],
+        [
+          "eine Folge veröffentlichen",
+          "công bố một tập chương trình",
+          "Dürfen wir jede Woche eine Folge veröffentlichen?",
+          "Die Folge, die Folgen. Ở đây là tập phát thanh, trong ngữ cảnh khác có thể là hệ quả."
+        ]
+      ],
+      "reading": [
+        "Lời mời cộng tác ở đài địa phương",
+        "Unser Stadtteil bekommt eine eigene Radiosendung. Für die erste Folge suchen wir eine Person, die früher im alten Kino gearbeitet hat. Uns interessieren nicht nur die Filme, sondern auch die Menschen hinter der Kasse. Herr Kurz, dem das Gebäude heute gehört, möchte uns den großen Saal zeigen. Er hat das Haus aber erst vor drei Jahren gekauft und kennt den alten Betrieb kaum. Wer früher im Kino Karten verkauft hat, kann uns bis Mittwoch anrufen. Wir zeichnen das Gespräch entweder bei Ihnen zu Hause oder in unserem Studio auf. Wo wir uns treffen, entscheiden Sie selbst."
+      ],
+      "listening": [
+        "Điện thoại của một cựu nhân viên rạp",
+        "Guten Abend, hier ist Vera König. Ich habe in dem Kino zehn Jahre lang Karten verkauft. Ich würde gern erzählen, wie wir früher die Plätze reserviert haben. Aufnehmen dürfen Sie das Gespräch. Bevor Sie es aber im Radio senden, möchte ich es einmal ganz hören. Kommen Sie doch zu mir nach Hause. Im Studio war ich schon einmal und dort war ich ziemlich nervös."
+      ],
+      "guide": [],
+      "order": [
+        "Für die nächste Folge suchen wir einen Gast aus der alten Druckerei.",
+        "Die Frau, die dort die Bücher gebunden hat, wäre ideal.",
+        "Mit ihr habe ich gestern telefoniert, und sie kommt am Freitag ins Studio.",
+        "Für diesen Besuch brauchen wir noch ein zweites Mikrofon.",
+        "Druckerei xác định nơi mà dort nhắc lại. Die Frau cung cấp người cho mit ihr. Lịch tới đài khiến diesen Besuch có nghĩa cụ thể và giải thích nhu cầu thêm micro."
+      ],
+      "questions": [
+        [
+          "R",
+          "Vì sao Herr Kurz chưa đáp ứng đúng nhu cầu về khách mời?",
+          "Ông ít biết hoạt động của rạp ngày trước.",
+          "Ông không cho nhóm xem phòng chiếu lớn.",
+          "Ông từng làm việc tại một rạp khác.",
+          "Kennt den alten Betrieb kaum giải thích vì sao chủ tòa nhà hiện nay không thay được người từng bán vé.",
+          "Möchte uns den großen Saal zeigen cho biết ông sẵn lòng dẫn nhóm vào xem.",
+          "Văn bản chỉ nói ông mua tòa nhà ba năm trước, không nêu công việc tại rạp khác."
+        ],
+        [
+          "R",
+          "Người nhận lời phỏng vấn được tự quyết điều gì?",
+          "Chọn nhà riêng hoặc phòng thu",
+          "Chọn thời hạn nhận cuộc gọi",
+          "Chọn phim sẽ chiếu tại rạp",
+          "Wo wir uns treffen, entscheiden Sie selbst cho khách quyền chọn nơi gặp trong hai phương án.",
+          "Bis Mittwoch là hạn do nhóm phát thanh nêu sẵn.",
+          "Nhóm đang làm chương trình về rạp cũ, chưa đề nghị tổ chức buổi chiếu."
+        ],
+        [
+          "L",
+          "Vera đặt điều kiện gì trước khi phát trên đài?",
+          "Bà muốn nghe trọn bản ghi một lần.",
+          "Bà muốn xóa mọi phần nói về chỗ ngồi.",
+          "Bà muốn chỉ ghi cuộc trao đổi tại đài.",
+          "Bevor … senden gắn rõ việc phát sóng với mong muốn einmal ganz hören trước đó.",
+          "Bà chủ động đề nghị kể về cách đặt chỗ trước kia.",
+          "Bà mời nhóm tới nhà và nhắc việc từng hồi hộp tại phòng thu."
+        ],
+        [
+          "L",
+          "Chi tiết nào giải thích lời mời đến nhà Vera?",
+          "Bà từng căng thẳng ở phòng thu.",
+          "Bà chưa từng tới phòng thu.",
+          "Bà giữ toàn bộ vé cũ ở nhà.",
+          "Dort war ich ziemlich nervös liên kết lần tới phòng thu trước với đề nghị gặp ở nhà.",
+          "Schon einmal xác nhận bà đã tới đài một lần.",
+          "Việc từng bán vé không cho biết hiện bà còn giữ vé hay không."
+        ],
+        [
+          "V",
+          "Chọn cụm để hỏi quyền đưa tập phát thanh tới công chúng sau khi đã ghi xong.",
+          "die Folge veröffentlichen",
+          "das Gespräch aufnehmen",
+          "im Hintergrund sprechen",
+          "Veröffentlichen là bước công bố sản phẩm cho công chúng.",
+          "Aufnehmen chỉ tạo bản ghi, bước này đã hoàn thành.",
+          "Im Hintergrund sprechen mô tả giọng ở nền, không đề cập quyền phát hành."
+        ],
+        [
+          "G",
+          "Điền vào Der Mann, … wir für das Gespräch danken, heißt Herr Kurz.",
+          "dem",
+          "den",
+          "der",
+          "Đặt lại thành Wir danken ihm. Danken cần Dativ nên chọn dem cho giống đực số ít.",
+          "Den là Akkusativ, hợp với besuchen, nhưng danken đòi Dativ.",
+          "Der phù hợp nếu người đàn ông là chủ ngữ của động từ trong vế quan hệ. Ở đây wir đã làm chủ ngữ."
+        ],
+        [
+          "W",
+          "Bạn cần cả tiếng nói lẫn âm thanh đường phố. Điền Wir brauchen …",
+          "sowohl Stimmen als auch Straßengeräusche.",
+          "entweder Stimmen oder Straßengeräusche.",
+          "weder Stimmen noch Straßengeräusche.",
+          "Sowohl … als auch bao gồm cả hai nhóm âm thanh cùng vai trò tân ngữ.",
+          "Entweder … oder chia thành hai lựa chọn thay thế.",
+          "Weder … noch loại cả hai nhóm mà bạn muốn giữ."
+        ],
+        [
+          "W",
+          "Câu nào viết đúng để giới thiệu người phụ nữ mà nhóm đang trò chuyện cùng?",
+          "Die Frau, mit der wir sprechen, ist hier.",
+          "Die Frau, mit die wir sprechen, ist hier.",
+          "Die Frau, mit der sprechen wir, ist hier.",
+          "Mit yêu cầu Dativ giống cái là der. Sprechen kết thúc phần chen giữa hai dấu phẩy.",
+          "Die là dạng chủ cách hoặc đối cách giống cái, không dùng sau mit.",
+          "Sprechen wir tạo trật tự câu chính trong mệnh đề quan hệ."
+        ],
+        [
+          "S",
+          "Khách đã đồng ý ghi âm. Bạn muốn xin phép đăng tập đã biên tập. Chọn lời hỏi sát nhất.",
+          "Dürfen wir die fertige Folge veröffentlichen?",
+          "Können wir das Gespräch heute aufnehmen?",
+          "Möchten Sie ein Mikrofon ausprobieren?",
+          "Fertige Folge và veröffentlichen xác định sản phẩm cuối cùng cùng hành vi cần xin phép.",
+          "Aufnehmen chỉ lặp lại đề nghị ghi âm đã được đồng ý.",
+          "Thử micro liên quan kỹ thuật thu âm, chưa xin quyền công bố."
+        ],
+        [
+          "S",
+          "Khách nói trước khi phát phải được nghe hết. Bạn đáp sao để xác nhận đúng điều kiện?",
+          "Sie hören zuerst alles, erst danach senden wir den Beitrag.",
+          "Wir senden den Beitrag und schicken Ihnen später den Link.",
+          "Sie hören vor der Sendung nur den Anfang des Gesprächs.",
+          "Zuerst alles giữ yêu cầu nghe toàn bộ, erst danach đặt việc phát ở sau.",
+          "Schicken … später để khách nghe sau khi đã phát.",
+          "Nur den Anfang thu hẹp từ bản đầy đủ xuống phần đầu."
+        ]
+      ],
+      "write": [
+        "Viết 80–105 từ mời một cựu nhân viên tiệm in kể chuyện. Dùng mệnh đề quan hệ để giới thiệu người cần tìm, đưa ra hai nơi gặp và xin phép ghi lẫn phát.",
+        "Sehr geehrte Frau Braun,¶für unsere Radiosendung suchen wir jemanden, der früher in der Druckerei am Markt gearbeitet hat. Ihr Kollege Herr Koch hat uns Ihren Namen gegeben. Wir möchten erfahren, wie ein Buch damals entstanden ist. Das Gespräch kann entweder bei Ihnen zu Hause oder in unserem Studio stattfinden. Dürfen wir Ihre Erinnerungen aufnehmen? Dürfen wir die fertige Folge auch im Radio senden? Gern schicken wir Ihnen vorher die Aufnahme. Sie können uns auch abends nach sieben Uhr anrufen. Wir freuen uns auf Ihre Antwort.¶Mit freundlichen Grüßen¶Tuan Le",
+        "Jemanden làm tân ngữ của suchen nhưng der làm chủ ngữ của gearbeitet hat. Hai nơi gặp đi sau entweder và oder. Hai câu Dürfen wir giúp khách trả lời riêng cho mỗi quyền.",
+        "Đúng cách của đại từ ở vế quan hệ",
+        "Cho khách hai lựa chọn địa điểm",
+        "Xin riêng quyền ghi và phát sóng"
+      ],
+      "speak": [
+        "Giới thiệu đề tài với nhóm phát thanh trong khoảng một phút. Trả lời hai câu Wie finden wir einen Gast? và Was machen wir bei Straßenlärm? Kết bằng lời mời góp ý.",
+        "Ich möchte eine Folge über den alten Wochenmarkt machen. Mich interessieren nicht nur die Waren, sondern auch die Stimmen der Händler. Wie finden wir einen Gast? Meine Nachbarin kennt einen Mann, der früher dort Käse verkauft hat. Ich könnte ihn morgen anrufen. Und was machen wir bei Straßenlärm? Wir nehmen zuerst ein paar Geräusche auf dem Markt auf. Danach führen wir das Gespräch in einem ruhigen Café. So hört man den Markt und versteht trotzdem jedes Wort. Was haltet ihr davon?",
+        "Ngắt sau mỗi câu hỏi rồi trả lời bằng một hành động. Trong auf dem Markt auf, auf đầu thuộc cụm chỉ nơi, auf cuối thuộc động từ aufnehmen. Nhấn từ cuối vừa đủ để khép câu.",
+        "Mở bằng đề tài và nêu hai khía cạnh",
+        "Trả lời cả việc tìm khách lẫn xử lý tiếng ồn",
+        "Mời nhóm phản hồi bằng câu hỏi"
+      ],
+      "links": {
+        "R": [
+          [
+            "die früher im alten Kino gearbeitet hat",
+            "Kinh nghiệm khách mời cần có",
+            "",
+            "Đại từ die chỉ eine Person. Früher yêu cầu người đã làm tại rạp vào thời hoạt động trước đây."
+          ],
+          [
+            "dem das Gebäude heute gehört",
+            "Vai trò hiện nay của Herr Kurz",
+            "",
+            "Gehören đặt chủ sở hữu ở Dativ, nên dem trở lại Herr Kurz. Heute khác với kinh nghiệm trong quá khứ."
+          ],
+          [
+            "Wo wir uns treffen, entscheiden Sie selbst.",
+            "Trao quyền chọn địa điểm",
+            "",
+            "Phần mở nêu chính việc chọn nơi gặp. Sie selbst xác định khách mời được chọn giữa nhà và phòng thu."
+          ]
+        ],
+        "L": [
+          [
+            "zehn Jahre lang Karten verkauft",
+            "Căn cứ để Vera kể chuyện quầy vé",
+            "",
+            "Zehn Jahre lang nêu độ dài kinh nghiệm. Karten verkauft là công việc khớp lời mời của đài."
+          ],
+          [
+            "Aufnehmen dürfen Sie das Gespräch.",
+            "Đồng ý cho ghi âm",
+            "",
+            "Đưa aufnehmen lên đầu nhấn hành động được phép. Điều kiện đối với phát sóng còn xuất hiện phía sau."
+          ],
+          [
+            "möchte ich es einmal ganz hören",
+            "Yêu cầu nghe trọn trước khi phát",
+            "",
+            "Es thay cho das Gespräch. Ganz đòi bản đầy đủ, còn bevor đặt lượt nghe này trước lúc lên sóng."
+          ]
+        ],
+        "W": [
+          [
+            "Ihr Kollege Herr Koch hat uns Ihren Namen gegeben.",
+            "Giải thích vì sao liên hệ đúng người",
+            "",
+            "Chủ ngữ là đồng nghiệp của người nhận. Uns chỉ nhóm phát thanh được ông Koch giới thiệu tên."
+          ],
+          [
+            "entweder bei Ihnen zu Hause oder in unserem Studio",
+            "Đưa hai nơi gặp thay thế nhau",
+            "",
+            "Entweder và oder nối hai cụm địa điểm song song để khách tùy chọn một nơi."
+          ],
+          [
+            "Dürfen wir die fertige Folge auch im Radio senden?",
+            "Xin thêm quyền phát sản phẩm đã dựng",
+            "",
+            "Auch cho biết đây là yêu cầu tiếp theo sau ghi âm. Senden đưa nội dung đến công chúng."
+          ]
+        ],
+        "S": [
+          [
+            "nicht nur die Waren, sondern auch die Stimmen der Händler",
+            "Mở rộng đề tài từ hàng hóa đến con người",
+            "",
+            "Sondern auch đưa giọng người bán vào tâm điểm nghe của chương trình về chợ."
+          ],
+          [
+            "Meine Nachbarin kennt einen Mann, der früher dort Käse verkauft hat.",
+            "Đầu mối tìm khách phỏng vấn",
+            "",
+            "Người hàng xóm biết một người từng bán phô mai ở chợ ấy. Der mở vế quan hệ giải thích vì sao người ấy phù hợp."
+          ],
+          [
+            "Danach führen wir das Gespräch in einem ruhigen Café.",
+            "Bảo đảm lời kể rõ tiếng",
+            "",
+            "Danach tách phần phỏng vấn trong quán yên tĩnh khỏi bước thu âm thanh chợ làm nền trước đó."
+          ]
+        ]
+      }
+    }
+  ]
+}

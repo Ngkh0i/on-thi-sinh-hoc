@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "B2",
+    "title": "DELF B2 và tranh luận",
+    "action": "Thử thuyết phục người nhận kiến nghị, rồi nói trước một người không cùng quan điểm về cách chiếu phim.",
+    "goal": "Một bài viết và một phần nói theo đề FEI, có đánh giá bằng bảng tiêu chí chính thức.",
+    "anchor": [
+      "FR0017",
+      "FR0018",
+      "FR0019",
+      "FR0020",
+      "FR2315"
+    ],
+    "start": 28,
+    "end": 35
+  },
+  "lessons": [
+    {
+      "n": 9,
+      "chapter": 5,
+      "id": "FR-09",
+      "title": "Thư kiến nghị về ngày khám phá nghề",
+      "objective": "Viết thư trang trọng theo hướng DELF B2, dùng dẫn chứng để đề nghị một thay đổi và trả lời chất vấn về tính khả thi.",
+      "refs": [
+        "FR0017",
+        "FR0019",
+        "FR15"
+      ],
+      "teach": [
+        [
+          "Xác định tư cách và người nhận",
+          "En tant que déléguée des élèves gắn người viết với một vai cụ thể. Dùng Madame la Directrice nếu đề giao viết cho nữ giám đốc. Nêu yêu cầu ở đầu thư, giữ vous, cuối thư nhắc lại đúng chức danh. Câu Je vous serais reconnaissante de bien vouloir examiner ce projet dùng đuôi e nếu người viết là nữ."
+        ],
+        [
+          "Đưa tiếng nói khác vào thư",
+          "La direction affirme que le salon est ouvert à tous truyền đạt tuyên bố trong hiện tại. La direction a précisé que le salon serait accessible en ligne dùng conditionnel présent để chỉ một điều ở tương lai nhìn từ lúc phát biểu trong quá khứ. Serait ở đây không tự biến lời ấy thành tin đồn."
+        ],
+        [
+          "Xử lý phản biện mạnh nhất",
+          "Trước khi đề xuất cho mọi người thực hành, tính xem còn bao nhiêu chỗ. Viết một câu dạng Même en doublant le nombre de séances, on ne pourrait pas accueillir tous les élèves. Sau đó chỉ rõ điều có thể làm trong giới hạn ấy. Khi luyện DELF B2, kiểm lại mục đích, lý lẽ, đoạn chuyển, cách xưng hô và độ dài theo đề."
+        ]
+      ],
+      "vocab": [
+        [
+          "une journée de découverte",
+          "một ngày hoạt động tìm hiểu",
+          "Une journée de découverte des métiers aura lieu en mars.",
+          "Nêu lĩnh vực sau de. Découverte des métiers là tìm hiểu các nghề."
+        ],
+        [
+          "à tour de rôle",
+          "lần lượt thay phiên nhau",
+          "Les élèves présentent leur travail à tour de rôle.",
+          "Nhấn mỗi người đều có lượt của mình."
+        ],
+        [
+          "à l’issue de",
+          "khi kết thúc một hoạt động",
+          "À l’issue de la visite, un artisan répondra aux questions.",
+          "Văn viết trang trọng, khác với à cause de chỉ nguyên nhân."
+        ],
+        [
+          "faute de place",
+          "do thiếu chỗ",
+          "Dix élèves attendent dehors faute de place.",
+          "Faute de đi với danh từ không mạo từ trong cụm cố định này."
+        ],
+        [
+          "un tirage au sort",
+          "một cuộc bốc thăm",
+          "Un tirage au sort départagera les candidats.",
+          "Khác với phân chỗ theo thứ tự đến hoặc mức thành tích."
+        ],
+        [
+          "donner suite à",
+          "xử lý tiếp, đáp ứng một đề nghị",
+          "La direction peut donner suite à notre demande.",
+          "Dans l’attente d’une réponse chỉ mong hồi âm, chưa xác nhận đề nghị được chấp thuận."
+        ]
+      ],
+      "reading": [
+        "Bản tin của trường nghề Les Rives",
+        "Pour la première fois, les cent vingt élèves de seconde assisteront tous à la journée des métiers du bois. Ils pourront rencontrer les artisans et visiter l’exposition de meubles. En revanche, l’atelier de fabrication d’un tabouret n’accueillera que douze élèves par séance, à raison de trois séances dans la journée. Pour des raisons de sécurité, un seul groupe pourra travailler à la fois. ¶ Les inscriptions à l’atelier ouvriront mercredi à dix-huit heures sur le site du lycée. Les premiers inscrits seront retenus. Les délégués rappellent que plusieurs classes rentreront ce jour-là d’une sortie scolaire à dix-neuf heures. La directrice a indiqué qu’elle examinerait toute autre proposition de sélection, à effectif constant, avant la publication du programme définitif vendredi."
+      ],
+      "listening": [
+        "Ý kiến của người thợ phụ trách thực hành",
+        "Ce qui prend du temps, ce n’est pas de montrer comment assembler le tabouret. C’est de vérifier le geste de chacun quand il utilise les outils. Nous pourrions filmer la démonstration le matin pour que tous les élèves la voient. Mais je tiens à préciser que cette vidéo ne nous permettrait pas d’augmenter la taille des groupes. En revanche, j’accepterais volontiers de répondre aux questions des autres classes pendant la pause de midi, si un professeur pouvait les réunir dans une même salle."
+      ],
+      "guide": [],
+      "order": [
+        "La direction compte attribuer les places par ordre d’inscription.",
+        "Or, plusieurs classes seront encore en déplacement à l’ouverture du formulaire.",
+        "Ces élèves risquent donc de ne trouver aucune place à leur retour.",
+        "Pour éviter cette inégalité, les délégués proposent un tirage au sort.",
+        "Or đặt lịch đi học ngoại khóa cạnh chính sách nêu trước đó để chỉ ra xung đột. Ces élèves xác định người chịu tác động, donc đưa ra hệ quả. Cette inégalité dẫn tới giải pháp cuối."
+      ],
+      "questions": [
+        [
+          "R",
+          "Nếu không ai dự hai lần, tối đa bao nhiêu trong 120 học sinh có thể thực hành làm ghế?",
+          "36 em.",
+          "12 em.",
+          "120 em.",
+          "Ba buổi nhân mười hai chỗ là ba mươi sáu lượt cho ba mươi sáu em khác nhau.",
+          "Douze là sức chứa một buổi, còn có ba buổi trong ngày.",
+          "Tất cả dự ngày tìm hiểu nghề, trong khi atelier có giới hạn riêng."
+        ],
+        [
+          "R",
+          "Nữ giám đốc còn để ngỏ thay đổi nào?",
+          "Cách chọn người vào lớp thực hành.",
+          "Số người dùng dụng cụ cùng lúc.",
+          "Việc cho toàn trường đi ngoại khóa.",
+          "Toute autre proposition de sélection nói về cách lựa chọn và phải giữ nguyên số chỗ.",
+          "À effectif constant cùng điều kiện an toàn loại phương án nới sĩ số.",
+          "Chuyến ngoại khóa đã có lịch, không thuộc đề nghị lựa chọn học viên."
+        ],
+        [
+          "L",
+          "Theo người thợ, vì sao quay video chưa giúp tăng số chỗ?",
+          "Vẫn phải quan sát từng người dùng dụng cụ.",
+          "Học sinh không thể xem video buổi sáng.",
+          "Việc lắp ghế chưa được phép quay phim.",
+          "Vérifier le geste de chacun mới tốn thời gian và cần hướng dẫn trực tiếp.",
+          "Người thợ chính là người đề xuất quay sáng để tất cả được xem.",
+          "Bài không nêu lệnh cấm quay. Quay mẫu còn là một phần của đề xuất."
+        ],
+        [
+          "L",
+          "Điều kiện nào gắn với buổi giải đáp trưa?",
+          "Một giáo viên tập hợp các lớp ở cùng phòng.",
+          "Mọi học sinh phải làm xong một chiếc ghế.",
+          "Hủy một trong ba buổi thực hành đã lên lịch.",
+          "Si un professeur pouvait les réunir dans une même salle quy định cả người phụ trách và địa điểm chung.",
+          "Người thợ muốn gặp les autres classes, gồm cả những em chưa được thực hành.",
+          "Đề xuất dùng pause de midi, không yêu cầu hủy buổi nào."
+        ],
+        [
+          "V",
+          "Cụm nào cho biết giải đáp diễn ra ngay sau chuyến tham quan?",
+          "à l’issue de la visite",
+          "faute de visite",
+          "au cours de la visite",
+          "À l’issue de đặt sự kiện tại thời điểm chuyến đi khép lại.",
+          "Faute de cho biết thiếu chuyến tham quan, không phải thứ tự thời gian.",
+          "Au cours de chỉ trong khi chuyến tham quan đang diễn ra."
+        ],
+        [
+          "G",
+          "Tường thuật “J’examinerai vos idées” sau “Elle a dit qu’elle ... nos idées.” theo quy tắc lùi thì thông thường.",
+          "examinerait",
+          "avait examiné",
+          "examine",
+          "Futur simple của lời gốc chuyển thành conditionnel présent, giữ quan hệ xảy ra sau lúc phát biểu.",
+          "Plus-que-parfait chuyển việc xem xét về trước khi bà nói.",
+          "Présent làm mất quan hệ tương lai nhìn từ mốc quá khứ mà đề yêu cầu."
+        ],
+        [
+          "W",
+          "Đại diện học sinh viết lần đầu cho nữ giám đốc. Cách mở nào nêu đúng tư cách lẫn yêu cầu?",
+          "Madame la Directrice, au nom des élèves, je sollicite une révision des inscriptions.",
+          "Salut, on veut que tu refasses toute la liste.",
+          "Chers camarades, demandons ensemble une journée plus longue.",
+          "Chức danh, au nom des élèves và sollicite xác định người nhận, người đại diện cùng yêu cầu.",
+          "Salut và tu không phù hợp lá thư chính thức này, còn refasses toute la liste ngụ ý đã có danh sách.",
+          "Chers camarades đổi người nhận sang học sinh và đổi cả yêu cầu thành kéo dài ngày."
+        ],
+        [
+          "W",
+          "Đề nghị nào khắc phục bất lợi cho lớp về muộn mà vẫn giữ nguyên số chỗ?",
+          "Laisser vingt-quatre heures, puis tirer trente-six noms au sort.",
+          "Ouvrir à dix-huit heures et retenir les trente-six premiers.",
+          "Accepter les cent vingt élèves en trois séances identiques.",
+          "Thời hạn đủ cho nhóm về lúc 19 giờ, bốc thăm sau đó loại ưu tiên bấm sớm và vẫn có 36 em.",
+          "Giữ nguyên cách chọn đang gây bất lợi vì trường về sau giờ mở đăng ký.",
+          "120 chia ba là 40 em mỗi buổi, vượt giới hạn 12."
+        ],
+        [
+          "S",
+          "Giám đốc hỏi “Pourquoi ne pas simplement ouvrir à dix-neuf heures ?”. Trả lời nào trực tiếp bảo vệ khung đăng ký dài hơn?",
+          "À dix-neuf heures, certains seraient en route.",
+          "Je trouve le travail du bois très intéressant.",
+          "Le formulaire sera publié sur le site du lycée.",
+          "Lý do di chuyển sau khi về trường cho thấy dời đúng một giờ vẫn có thể khiến một số em bất lợi.",
+          "Sở thích nghề mộc không trả lời vì sao cần kéo dài thời gian.",
+          "Nền tảng đăng ký đã biết, không phân tích mốc 19 giờ."
+        ],
+        [
+          "S",
+          "Thợ đề nghị trả lời vào buổi trưa. Bạn muốn xác nhận phần việc giáo viên. Hỏi gì?",
+          "Il faudrait donc qu’un professeur réunisse les classes ?",
+          "Vous accepteriez donc quarante élèves par groupe ?",
+          "Le professeur va construire les tabourets à votre place ?",
+          "Réunisse les classes nhắc lại đúng điều kiện rồi mời xác nhận.",
+          "Người thợ giữ sĩ số cũ, không liên hệ giải đáp với tăng nhóm.",
+          "Không có đề nghị giáo viên thay người thợ lắp ghế."
+        ]
+      ],
+      "write": [
+        "Luyện DELF B2 trong 250–300 từ. Bạn là nữ đại diện học sinh gửi thư cho nữ giám đốc. Giải thích bất lợi của cách đăng ký, đề nghị cách chọn khác giữ nguyên số chỗ, giải quyết một phản đối và tận dụng đề xuất của người thợ. Xin quyết định trước khi công bố chương trình.",
+        "Madame la Directrice, ¶ En tant que déléguée des élèves de seconde, je vous écris au sujet de la journée des métiers du bois. Je vous remercie de permettre à toute notre promotion de rencontrer des artisans. Je souhaiterais cependant vous proposer une modification des modalités d’inscription à l’atelier de fabrication. ¶ Mercredi, plusieurs classes seront encore en sortie à dix-huit heures. À leur retour, les trente-six places risquent d’être déjà prises. Un élève passionné de menuiserie pourrait ainsi se trouver écarté pour la seule raison qu’il participait à une activité organisée par le lycée. ¶ Je vous propose de laisser le formulaire ouvert pendant vingt-quatre heures. Si les demandes dépassent le nombre de places disponibles, deux délégués pourraient assister à un tirage au sort jeudi soir. Une liste d’attente permettrait de remplacer rapidement les absents. ¶ On objectera que le hasard ne récompense pas la motivation. Or la rapidité avec laquelle on remplit un formulaire ne la mesure guère mieux. Demander une lettre à chaque candidat donnerait certes des indications sur son intérêt, mais qui pourrait lire toutes les lettres avant vendredi ? ¶ Il reste à penser aux élèves qui ne manieront pas les outils. L’artisan accepterait de répondre à leurs questions pendant la pause de midi si un professeur les réunissait. Nous pourrions recueillir les questions à l’avance et les regrouper par thème pour faciliter cet échange. ¶ Je vous serais reconnaissante de nous faire connaître votre décision avant la publication du programme vendredi. Les délégués se tiennent à votre disposition pour organiser le tirage. ¶ Je vous prie d’agréer, Madame la Directrice, l’expression de mes salutations distinguées. ¶ Inès Morel",
+        "Lời mở nêu vai, điểm tích cực và phạm vi cần sửa. Đoạn On objectera thừa nhận nhược điểm của bốc thăm rồi so với cách hiện tại theo đúng tiêu chí động lực. Accepterait và si un professeur les réunissait giữ điều kiện của người thợ. Đuôi reconnaissante khớp vai nữ.",
+        "Đúng tư cách, người nhận và số từ.",
+        "Có thời hạn đăng ký, số chỗ, lý lẽ đối đáp.",
+        "Giữ điều kiện của người thợ, xin quyết định trước thứ Sáu."
+      ],
+      "speak": [
+        "Trong 75–95 giây, giải thích với hội đồng cách phân chỗ bạn chọn. Sau đó trả lời phản biện “Un tirage au sort risque de décourager les plus motivés.” bằng cách so hai phương án và đề xuất hỗ trợ.",
+        "Je voudrais partir d’une situation très concrète. Mercredi à dix-huit heures, une partie de nos camarades sera en sortie avec le lycée. Comment leur expliquer que cette sortie les prive d’une chance de participer à l’atelier ? Je propose de recueillir toutes les demandes pendant une journée puis, si nécessaire, de tirer trente-six noms au sort en présence des délégués. ¶ Vous craignez de décourager les plus motivés. Je comprends. Moi aussi, je serais déçue de rester sur la liste d’attente après avoir préparé ce projet pendant des semaines. Mais avec le système actuel, le simple fait d’avoir son téléphone à la main au bon moment suffit pour passer devant tous les autres. En quoi cela renseigne-t-il sur la motivation ? ¶ Pour les élèves qui resteront sans place, organisons la rencontre proposée par l’artisan à midi. Je peux me charger de contacter un professeur dès cet après-midi. Est-ce que ce compromis vous paraît réalisable ?",
+        "Tách phần trình bày và phần phản hồi bằng một nhịp dừng. Moi aussi thể hiện đã hiểu tổn thất. En quoi cela renseigne-t-il... yêu cầu so đúng tiêu chí, còn je peux me charger de giao một việc cụ thể cho người nói.",
+        "Nêu vấn đề cùng đề xuất có giới hạn số chỗ.",
+        "Diễn đạt lại lo ngại trước khi phản biện.",
+        "Có cam kết thực hiện và câu mời đáp."
+      ],
+      "links": {
+        "R": [
+          [
+            "n’accueillera que douze élèves par séance",
+            "Số chỗ tối đa một lượt thực hành",
+            "",
+            "Ne ... que giới hạn ở mười hai người, par séance nhắc phải tính thêm số buổi."
+          ],
+          [
+            "Les premiers inscrits seront retenus",
+            "Tiêu chí chọn hiện tại",
+            "",
+            "Premiers chỉ thứ tự đăng ký, seront retenus diễn tả được nhận vào danh sách chính."
+          ],
+          [
+            "à effectif constant",
+            "Ràng buộc đối với đề xuất thay thế",
+            "",
+            "Hiệu trưởng sẵn sàng xem lại cách chọn, còn số học sinh được thực hành phải giữ nguyên."
+          ]
+        ],
+        "L": [
+          [
+            "vérifier le geste de chacun",
+            "Công đoạn chiếm thời gian trực tiếp",
+            "",
+            "Chacun đòi theo dõi từng học sinh cầm dụng cụ, khó thay bằng phần làm mẫu chung."
+          ],
+          [
+            "pour que tous les élèves la voient",
+            "Mục đích của việc quay buổi làm mẫu",
+            "",
+            "Pour que đi với voient. La thay cho démonstration, thứ mọi học sinh đều có thể xem."
+          ],
+          [
+            "si un professeur pouvait les réunir",
+            "Điều kiện để thợ trả lời giờ trưa",
+            "",
+            "Si đặt phần tổ chức tập hợp các lớp vào tay một giáo viên trước khi buổi giải đáp thành hiện thực."
+          ]
+        ],
+        "W": [
+          [
+            "En tant que déléguée des élèves de seconde",
+            "Xác lập tư cách đại diện",
+            "",
+            "En tant que đứng trước vai xã hội của người gửi, déléguée còn thể hiện giống cái."
+          ],
+          [
+            "On objectera que le hasard ne récompense pas la motivation",
+            "Dự báo phản bác đối với bốc thăm",
+            "",
+            "Futur objectera cho người viết mượn lời phía có thể phản đối trước khi trả lời."
+          ],
+          [
+            "Je vous serais reconnaissante de nous faire connaître votre décision",
+            "Đề nghị thông báo kết quả một cách trang trọng",
+            "",
+            "Serais làm nhẹ yêu cầu. Vous hướng tới giám đốc, nous chỉ nhóm học sinh chờ câu trả lời."
+          ]
+        ],
+        "S": [
+          [
+            "Vous craignez de décourager les plus motivés",
+            "Xác nhận đã hiểu mối lo của hội đồng",
+            "",
+            "Nhắc lại đối tượng có thể bị thiệt giúp cuộc đối thoại tập trung vào tiêu chí động lực."
+          ],
+          [
+            "En quoi cela renseigne-t-il sur la motivation ?",
+            "Chất vấn khả năng đo động lực của cách cũ",
+            "",
+            "Cela thay việc cầm điện thoại đúng lúc. Câu hỏi đòi chỉ ra mối liên hệ giữa tốc độ và động lực."
+          ],
+          [
+            "Je peux me charger de contacter un professeur",
+            "Nhận phần việc để phương án khả thi",
+            "",
+            "Me charger de chuyển lời ủng hộ thành cam kết cá nhân đáp ứng điều kiện người thợ nêu."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 10,
+      "chapter": 5,
+      "id": "FR-10",
+      "title": "Chiếu phim nguyên tiếng hay lồng tiếng?",
+      "objective": "Viết bài tranh luận cho báo địa phương, phân biệt nhu cầu từng nhóm khán giả và điều chỉnh đề xuất khi bị chất vấn.",
+      "refs": [
+        "FR0018",
+        "FR0020",
+        "FR14"
+      ],
+      "teach": [
+        [
+          "Đặt vấn đề có thể tranh luận",
+          "Câu Faut-il aimer la version originale ? đưa thảo luận về sở thích cá nhân. Với độc giả của một rạp nhỏ, câu Comment répartir deux séances sans écarter une partie du public ? buộc người viết cân nhắc giới hạn. Khi nói, đưa lập trường trong ít câu đầu rồi báo hai tiêu chí sẽ dùng."
+        ],
+        [
+          "Dùng đại từ chỉ lựa chọn",
+          "Trong Je préfère la séance du soir à celle de midi, celle thay séance và giữ giống cái số ít. Ceux qui lisent difficilement les sous-titres nói về người. Khi đổi từ buổi chiếu sang khán giả, nêu lại danh từ một lần để đại từ sau có điểm tựa."
+        ],
+        [
+          "Phân biệt nhấn mạnh và thật sự bác bỏ",
+          "Il est vrai que le doublage facilite le suivi de l’action mở nhượng bộ. Cela ne signifie pas pour autant qu’il faille renoncer à la version originale chặn suy luận quá xa. Pour autant thường xuất hiện ở vế phủ định hoặc nghi vấn. Đọc cụm này liền hơi với phần phủ định để người nghe bắt được thái độ."
+        ]
+      ],
+      "vocab": [
+        [
+          "la version originale",
+          "bản giữ tiếng gốc của phim",
+          "La version originale permet d’entendre les accents.",
+          "Thường viết VO. Nếu có phụ đề tiếng Pháp, có thể ghi VOSTF."
+        ],
+        [
+          "le doublage",
+          "việc lồng tiếng",
+          "Le doublage de ce film a demandé plusieurs mois.",
+          "La voix d’origine là giọng gốc của diễn viên, la voix de doublage là giọng được thu để thay thế."
+        ],
+        [
+          "les sous-titres",
+          "phụ đề",
+          "Les sous-titres défilent trop vite pour moi.",
+          "Có dấu gạch nối giữa sous và titres. Có thể nói un film sous-titré."
+        ],
+        [
+          "une séance en matinée",
+          "suất chiếu ban ngày, thường vào buổi chiều",
+          "Une séance en matinée est prévue à quinze heures.",
+          "Trong lịch biểu diễn ở Pháp, matinée đối lập với soirée nên cần xem giờ cụ thể."
+        ],
+        [
+          "tenir compte de",
+          "tính đến một yếu tố",
+          "Il faut tenir compte de la vitesse de lecture.",
+          "De chuyển thành des khi theo sau là les như tenir compte des horaires."
+        ],
+        [
+          "à défaut de",
+          "nếu thiếu, nếu không có",
+          "À défaut de seconde salle, alternons les horaires.",
+          "Nêu phương án thay thế trong điều kiện thiếu một nguồn lực."
+        ]
+      ],
+      "reading": [
+        "Bài trên báo của rạp Le Phare",
+        "À partir de septembre, Le Phare ne pourra projeter chaque film étranger que deux fois le mercredi, à quinze heures et à vingt heures. L’exploitante souhaite réserver la séance de l’après-midi aux versions doublées et celle du soir aux versions originales sous-titrées en français. Elle invoque les demandes de parents qui viennent après le déjeuner avec de jeunes lecteurs. ¶ Le ciné-club étudiant se réjouit de pouvoir entendre les voix d’origine après les cours. Une association de salariés travaillant de nuit demande toutefois que les deux versions changent de créneau d’une semaine à l’autre. Sa présidente explique que plusieurs membres passionnés de cinéma ne disposent que de leur après-midi. Le journal du quartier ouvre ses colonnes aux lecteurs avant la réunion de programmation de juin."
+      ],
+      "listening": [
+        "Chia sẻ của một khán giả thường xuyên",
+        "On me classe toujours parmi les adversaires des sous-titres parce que je viens avec ma fille de huit ans. En réalité, elle lit très vite. C’est moi qui, depuis mon opération des yeux, ai du mal à suivre les dialogues écrits. Je travaille l’après-midi, alors la version doublée à quinze heures ne me sert à rien. Je ne demande pas que tous les films soient doublés le soir. Une séance du soir par mois dans cette version me permettrait déjà de revenir avec elle."
+      ],
+      "guide": [],
+      "order": [
+        "La salle ne dispose que de deux séances par film.",
+        "Cette limite oblige la direction à choisir un horaire pour chaque version.",
+        "Celui du soir convient aux étudiants qui souhaitent entendre les voix d’origine.",
+        "En revanche, il exclut les amateurs de cette version qui travaillent de nuit.",
+        "Cette limite nhắc lại con số hai suất. Celui thay un horaire giống đực. Il ở mảnh cuối vẫn chỉ khung giờ tối, còn cette version chỉ bản gốc nên nhóm làm đêm tạo đối chiếu với sinh viên."
+      ],
+      "questions": [
+        [
+          "R",
+          "Theo dự kiến của chủ rạp, bản gốc có phụ đề được chiếu khi nào?",
+          "Le mercredi à vingt heures.",
+          "Le mercredi à quinze heures.",
+          "Tous les soirs de septembre.",
+          "Celle du soir thay séance và liên kết với versions originales sous-titrées. Suất tối thứ Tư là 20 giờ.",
+          "15 giờ dự kiến dành cho versions doublées.",
+          "À partir de septembre chỉ thời điểm bắt đầu lịch mới, không tăng số ngày chiếu lên mỗi tối."
+        ],
+        [
+          "R",
+          "Hội người làm ca đêm yêu cầu thay đổi nào?",
+          "Cho hai bản luân phiên đổi khung giờ mỗi tuần.",
+          "Luôn giữ bản gốc vào buổi tối sau giờ học.",
+          "Thêm một suất thứ ba sau nửa đêm.",
+          "Changent de créneau d’une semaine à l’autre yêu cầu luân phiên để người rảnh buổi chiều xem được bản gốc.",
+          "Đó là lợi ích của nhóm sinh viên theo lịch dự kiến.",
+          "Hội đề xuất đổi chỗ hai suất đã có, không tăng số suất."
+        ],
+        [
+          "L",
+          "Vì sao người nói khó theo kịp phụ đề?",
+          "Bản thân gặp khó khăn sau mổ mắt.",
+          "Con gái tám tuổi còn đọc chậm.",
+          "Bản dịch có nhiều từ xa lạ.",
+          "C’est moi qui ... depuis mon opération des yeux nhấn người gặp khó chính là phụ huynh.",
+          "Elle lit très vite phủ nhận suy đoán về cô con gái.",
+          "Không có phàn nàn nào về chất lượng từ vựng trong bản dịch."
+        ],
+        [
+          "L",
+          "Mức thay đổi tối thiểu người nói mong muốn là gì?",
+          "Mỗi tháng một suất lồng tiếng buổi tối.",
+          "Tuần nào cũng dành cả hai suất cho lồng tiếng.",
+          "Mỗi tháng một suất có phụ đề buổi chiều.",
+          "Une séance du soir par mois dans cette version quay về doublés và nêu mức tối thiểu qua déjà.",
+          "Je ne demande pas que tous les films soient doublés le soir bác bỏ yêu cầu thay toàn bộ.",
+          "Bản có phụ đề vẫn gây khó, còn buổi chiều trùng giờ làm."
+        ],
+        [
+          "V",
+          "Trên lịch rạp ở Pháp, vì sao “matinée à 15 h” có thể hợp lý?",
+          "Matinée ở rạp có thể chỉ suất ban ngày.",
+          "15 h là một cách viết khác của 5 giờ sáng.",
+          "Matinée luôn chỉ buổi tập của diễn viên.",
+          "Khi đối lập với soirée trong lịch biểu diễn, matinée có thể là suất chiều.",
+          "Hệ 24 giờ ghi 15 h cho ba giờ chiều.",
+          "Từ này mô tả khung diễn hay chiếu, không buộc là buổi tập."
+        ],
+        [
+          "G",
+          "Thay cho “la séance” trong “Je préfère la séance de quinze heures à ... du soir.”",
+          "celle",
+          "celui",
+          "celles",
+          "Séance là danh từ giống cái số ít, nên dùng celle du soir.",
+          "Celui thay danh từ giống đực như créneau, khác với danh từ đã cho.",
+          "Celles là số nhiều, trong lịch chỉ có một suất tối đang so."
+        ],
+        [
+          "W",
+          "Tiêu đề nào nêu đúng vấn đề chung của độc giả trước cuộc họp?",
+          "Deux versions, deux horaires, quelle répartition ?",
+          "Pourquoi abolir définitivement le doublage ?",
+          "Les étudiants détestent tous les films doublés",
+          "Tiêu đề nêu giới hạn và đặt câu hỏi mở đúng việc cần quyết.",
+          "Không bên nào trong bài đề nghị cấm lồng tiếng vĩnh viễn.",
+          "Sự hài lòng về tiếng gốc không suy ra mọi sinh viên ghét lồng tiếng."
+        ],
+        [
+          "W",
+          "Bạn vừa nhận ưu điểm của lồng tiếng. Câu nào ngăn suy diễn rằng vì vậy phải bỏ bản gốc?",
+          "Faut-il pour autant renoncer aux voix d’origine ?",
+          "Voilà pourquoi il faut supprimer la version originale.",
+          "D’ailleurs, le doublage facilite aussi la lecture des images.",
+          "Pour autant trong câu hỏi mời xem lại kết luận có thật sự theo sau lý lẽ vừa nêu không.",
+          "Voilà pourquoi xác nhận đúng kết luận mà đề yêu cầu chất vấn.",
+          "D’ailleurs chỉ thêm một ưu điểm, chưa hỏi về việc loại bỏ bản gốc."
+        ],
+        [
+          "S",
+          "Khi có người bảo trẻ nhỏ nào cũng đọc phụ đề chậm, chi tiết nào là phản ví dụ trực tiếp?",
+          "Cette enfant de huit ans lit très vite.",
+          "Sa mère ou son père travaille l’après-midi.",
+          "Les étudiants finissent leurs cours avant vingt heures.",
+          "Lời kể về chính đứa trẻ đọc nhanh bác tính tuyệt đối của nào cũng.",
+          "Lịch làm của phụ huynh không đo khả năng đọc của con.",
+          "Sinh viên thuộc nhóm khác nên không làm phản ví dụ cho nhận định về trẻ nhỏ."
+        ],
+        [
+          "S",
+          "Bị hỏi liệu luân phiên có giúp mỗi người xem đúng bộ phim mình muốn, bạn nên thừa nhận giới hạn nào?",
+          "Un film donné risque de tomber le mauvais mercredi.",
+          "Chacun verra forcément son film dans sa version préférée.",
+          "L’alternance permet de projeter quatre fois chaque film.",
+          "Vì mỗi phim chỉ có hai suất cùng một ngày, đổi lịch theo tuần chưa bảo đảm bộ phim cụ thể khớp giờ.",
+          "Forcément biến cải thiện cơ hội thành một lời bảo đảm không có cơ sở.",
+          "Đổi lịch không tạo thêm số lượt chiếu cho một phim."
+        ]
+      ],
+      "write": [
+        "Viết 250–300 từ cho mục độc giả báo khu phố theo hướng DELF B2. Bảo vệ một lịch hai suất khả thi, kết hợp bài báo và lời khán giả. Nêu lợi ích cùng thiệt thòi của hai nhóm, trả lời một phản biện và đề xuất cách xem xét lại lịch.",
+        "Deux versions, mais pour qui ? ¶ Le mercredi à quinze heures, tous les parents sont-ils libres ? Le soir, tous les spectateurs aiment-ils lire des sous-titres ? Le programme envisagé au Phare semble répondre aux attentes des familles et des étudiants. Pourtant, en associant définitivement une version à un horaire, notre cinéma risque de fermer ses portes à des spectateurs fidèles. Je propose de faire alterner les versions chaque semaine. ¶ Prenons les salariés de nuit. Comme les étudiants du ciné-club, certains aiment entendre le rythme et les accents des dialogues originaux. Or ils ne peuvent venir que dans la journée. Avec une alternance, ils retrouveraient cette possibilité un mercredi sur deux. De leur côté, les étudiants conserveraient une séance en version originale après les cours deux semaines sur quatre. ¶ Un témoignage me paraît particulièrement éclairant. Dans une famille du quartier, la petite fille lit sans difficulté, mais son parent, récemment opéré des yeux, peine à déchiffrer les dialogues. Comme ce parent travaille aussi l’après-midi, la programmation prévue les empêche de partager une sortie qu’ils apprécient tous les deux. ¶ Bien sûr, alterner les horaires complique les habitudes. Et si le film que vous attendez passe en version doublée le seul soir où vous êtes disponible, votre déception sera réelle. Affichons donc les deux horaires et les versions correspondantes un mois à l’avance, sur la façade comme sur le site. ¶ Après huit semaines, invitons les habitués et les personnes qui ont renoncé à venir à signaler les films manqués pour des raisons d’horaire. Nous saurons alors quel public reste à l’écart et pourrons ajuster la répartition avec lui.",
+        "Hai câu hỏi mở đầu kiểm tra giả định về tuổi và giờ rảnh. Lập luận cho cả người làm đêm và sinh viên dùng cùng tiêu chí là giờ họ có thể xem tiếng gốc. Phần Bien sûr thừa nhận phim bị lỡ. Đoạn cuối lấy ý kiến cả người không vào rạp.",
+        "Đúng thể loại báo và dung lượng, lịch chỉ có hai suất.",
+        "Dùng hai nguồn và tránh quy chụp theo tuổi.",
+        "Nhận hạn chế và nêu cách lấy ý kiến sau thử nghiệm."
+      ],
+      "speak": [
+        "Trình bày khoảng 90–110 giây trước nhóm lập lịch. Nêu vấn đề, lập trường, hai lý do. Hãy đáp riêng câu hỏi “Votre alternance ne va-t-elle pas dérouter les habitués ?” và chốt bằng thỏa hiệp.",
+        "À mon sens, notre difficulté vient du fait qu’on essaie de deviner les goûts des gens à partir de l’heure à laquelle ils sont libres. Je défends une alternance chaque mercredi pour deux raisons. ¶ Premièrement, les spectateurs de l’après-midi ne sont pas tous des enfants. Pensez à celles et ceux qui prennent leur poste à vingt heures. Ils peuvent avoir autant envie que les étudiants d’entendre la voix des comédiens. Deuxièmement, le soir, certaines personnes ont besoin du doublage. J’ai été frappé par ce témoignage où c’est l’adulte, après une opération, qui n’arrive plus à lire les sous-titres. ¶ Vous me demandez si les habitués ne vont pas s’y perdre. C’est une vraie difficulté, surtout pour les gens qui décident de venir au dernier moment. Je vous propose donc une règle facile à retenir. Les premier et troisième mercredis du mois, le film du soir serait en version originale. Les deuxième et quatrième, il serait doublé. Pour un éventuel cinquième mercredi, on pourrait demander aux membres du ciné-club de choisir avec l’association des salariés. Publions ce calendrier à l’entrée, en toutes lettres. Qu’en pensez-vous ?",
+        "Dùng premièrement và deuxièmement để người nghe theo dõi hai lý do. Sau khi nhắc câu hỏi, người nói thay ý tưởng luân phiên chung bằng lịch cụ thể, kể cả tháng có năm thứ Tư. Nhấn premier, troisième rồi deuxième, quatrième.",
+        "Báo lập trường và triển khai hai lý do.",
+        "Đáp đúng nỗi lo về lịch khó nhớ.",
+        "Nêu cách chia tháng và hỏi ý kiến."
+      ],
+      "links": {
+        "R": [
+          [
+            "celle du soir aux versions originales",
+            "Bản phim dự kiến chiếu buổi tối",
+            "",
+            "Celle thay cho séance, nối giờ tối với bản giữ giọng diễn viên gốc."
+          ],
+          [
+            "changent de créneau d’une semaine à l’autre",
+            "Yêu cầu hoán đổi theo tuần",
+            "",
+            "Changent de créneau nói về phân lại hai giờ sẵn có, không yêu cầu thêm suất."
+          ],
+          [
+            "ouvre ses colonnes aux lecteurs",
+            "Lời mời độc giả viết trên báo",
+            "",
+            "Colonnes theo nghĩa cột báo. Cụm này trao cho độc giả diễn đàn trước buổi họp lập lịch."
+          ]
+        ],
+        "L": [
+          [
+            "On me classe toujours parmi les adversaires des sous-titres",
+            "Gắn nhãn từ người ngoài",
+            "",
+            "On ở đây là những người đánh giá phụ huynh, không phải chính người nói tự mô tả."
+          ],
+          [
+            "En réalité, elle lit très vite",
+            "Đính chính suy đoán về con gái",
+            "",
+            "Elle thay ma fille. En réalité báo thông tin trái với phỏng đoán trẻ nhỏ đọc chậm."
+          ],
+          [
+            "Une séance du soir par mois",
+            "Mức điều chỉnh tối thiểu có thể giúp",
+            "",
+            "Une và par mois giới hạn đề nghị ở một lần trong tháng, không đòi đổi mọi suất."
+          ]
+        ],
+        "W": [
+          [
+            "tous les parents sont-ils libres ?",
+            "Kiểm tra giả định về giờ rảnh của cha mẹ",
+            "",
+            "Đưa tous vào câu hỏi khiến độc giả tự tìm các trường hợp không rảnh vào giờ đó."
+          ],
+          [
+            "De leur côté, les étudiants conserveraient",
+            "Đổi góc nhìn sang lợi ích còn lại của sinh viên",
+            "",
+            "Sau nhóm ca đêm, de leur côté chuyển tiêu điểm sang những người phải chia sẻ suất tối."
+          ],
+          [
+            "les personnes qui ont renoncé à venir",
+            "Đưa cả người vắng mặt vào đánh giá",
+            "",
+            "Renoncé à venir chỉ nhóm đã bỏ ý định đi xem. Khảo sát riêng khán giả tại rạp sẽ bỏ sót họ."
+          ]
+        ],
+        "S": [
+          [
+            "Je défends une alternance chaque mercredi pour deux raisons",
+            "Báo trước lập trường và bố cục",
+            "",
+            "Je défends chốt cách chia lịch, deux raisons chuẩn bị cho premièrement và deuxièmement."
+          ],
+          [
+            "Vous me demandez si les habitués ne vont pas s’y perdre",
+            "Diễn đạt lại câu hỏi về lịch khó nhớ",
+            "",
+            "S’y perdre mang nghĩa dễ bị rối trước lịch thay đổi. Vous me demandez si mở lời dẫn gián tiếp."
+          ],
+          [
+            "Pour un éventuel cinquième mercredi",
+            "Dự phòng tuần phát sinh trong tháng",
+            "",
+            "Éventuel cho thấy không phải tháng nào cũng có thứ Tư lần năm, cần xử lý ngoài lịch bốn tuần."
+          ]
+        ]
+      }
+    }
+  ]
+}

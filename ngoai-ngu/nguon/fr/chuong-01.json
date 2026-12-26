@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "A1",
+    "title": "Tình huống đầu tiên",
+    "action": "Tự giới thiệu với một người mới, rồi hẹn gặp ở nhà ga. Đổi giờ và địa điểm, đọc lại xem người nhận còn biết phải đến đâu.",
+    "goal": "Một tin nhắn giới thiệu và năm câu hỏi có câu trả lời riêng.",
+    "anchor": [
+      "FR0032",
+      "FR1660",
+      "FR0001",
+      "FR0040"
+    ],
+    "start": 1,
+    "end": 6
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "chapter": 1,
+      "id": "FR-01",
+      "title": "Làm quen ở câu lạc bộ ảnh",
+      "objective": "Chào đúng vai, nói tên, nơi ở và sở thích, rồi hỏi lại người mới quen.",
+      "refs": [
+        "FR0032",
+        "FR0003",
+        "FRY0600"
+      ],
+      "teach": [
+        [
+          "Ba câu giới thiệu đầu tiên",
+          "Je m’appelle Mai là “Mình tên Mai”. J’habite à Lyon cho biết nơi ở, je viens de Lyon cho biết nơi xuất phát. Với habiter, chữ h câm nên je rút thành j’. Khi nói thích một hoạt động, giữ động từ sau aimer ở nguyên mẫu như J’aime marcher."
+        ],
+        [
+          "Chọn người đối thoại",
+          "Chào nhân viên bằng Bonjour, madame hoặc Bonjour, monsieur. Hỏi Comment vous appelez-vous ? khi dùng vous. Trong nhóm bạn đã xưng tu, có thể hỏi Tu t’appelles comment ? và nối bằng Et toi ? Đổi cả đại từ lẫn động từ khi đổi vai."
+        ],
+        [
+          "Nghe và đọc tu, vous",
+          "Để phát âm /y/ trong tu, đặt lưỡi như khi nói /i/ rồi tròn môi. Với /u/ trong vous, vẫn tròn môi nhưng lưỡi lùi về sau. Đọc tu, tout, tu rồi thu âm. Chữ s cuối vous đứng riêng không phát âm, nhưng trong vous habitez có âm nối /z/ trước h câm."
+        ]
+      ],
+      "vocab": [
+        [
+          "Je m’appelle",
+          "Tôi tên là",
+          "Je m’appelle Lila.",
+          "Viết hai p và hai l ở m’appelle. Đại từ m’ chỉ chính người đang nói."
+        ],
+        [
+          "J’habite à",
+          "Tôi sống ở một thành phố",
+          "J’habite à Lille.",
+          "Đặt à trước tên thành phố như Lille, Lyon, Hanoï."
+        ],
+        [
+          "Je viens de",
+          "Tôi đến từ",
+          "Je viens de Paris.",
+          "Đổi de thành d’ trước nguyên âm như d’Avignon."
+        ],
+        [
+          "la photo",
+          "nhiếp ảnh, việc chụp ảnh",
+          "J’aime la photo.",
+          "La cho biết giống cái. Une photo là một bức ảnh."
+        ],
+        [
+          "le samedi",
+          "vào các thứ Bảy",
+          "Le samedi, je marche avec Ali.",
+          "Le trước thứ thường biểu thị thói quen. Muốn chỉ riêng thứ Bảy tới, thường dùng samedi không kèm le."
+        ],
+        [
+          "Et toi ?",
+          "Còn bạn thì sao?",
+          "Moi, j’aime lire. Et toi ?",
+          "Toi đi với lối xưng tu. Với người xưng vous, hỏi Et vous ?"
+        ]
+      ],
+      "reading": [
+        "Lời chào của thành viên mới",
+        "Bonjour ! Je m’appelle Nora. Je viens de Tours et j’habite à Lyon. J’aime la photo et la musique. Le samedi, je prends des photos au parc avec mon frère Jules. Et toi, tu aimes la photo ?"
+      ],
+      "listening": [
+        "Tin nhắn thoại của người đón thành viên",
+        "Bonjour, je m’appelle Luc. Je suis au café du parc, à côté de la porte. J’ai un sac rouge. Ma sœur Léa arrive à dix heures. À bientôt !"
+      ],
+      "guide": [],
+      "order": [
+        "Bonjour, je m’appelle Zoé. Et toi ?",
+        "Moi, c’est Nam. Tu habites ici, Zoé ?",
+        "Oui, juste à côté du parc. Et toi, Nam ?",
+        "Non, j’habite à Tours.",
+        "Zoé tự giới thiệu rồi hỏi tên nên Nam đáp Moi, c’est Nam. Câu hỏi có tên Zoé nhận lời đáp Oui. Et toi, Nam ? chuyển lượt cho Nam, người sống ở Tours."
+      ],
+      "questions": [
+        [
+          "R",
+          "Nora đang sống ở đâu?",
+          "À Lyon.",
+          "À Tours.",
+          "À Paris.",
+          "J’habite à Lyon nói thẳng nơi ở hiện tại.",
+          "Tours đi với je viens de, chỉ nơi Nora đến từ đó.",
+          "Paris không xuất hiện trong lời chào."
+        ],
+        [
+          "R",
+          "Ai thường chụp ảnh cùng Nora vào thứ Bảy?",
+          "Son frère Jules.",
+          "Sa sœur Léa.",
+          "Son ami Luc.",
+          "Avec mon frère Jules xác định cả quan hệ và tên.",
+          "Léa là em hoặc chị của Luc trong bài nghe.",
+          "Luc là người gửi tin thoại, không được nêu trong lời chào của Nora."
+        ],
+        [
+          "L",
+          "Luc đang đợi ở đâu?",
+          "Au café du parc.",
+          "Au club de musique.",
+          "Devant sa maison.",
+          "Je suis au café du parc chỉ địa điểm, à côté de la porte nói rõ chỗ ngồi hoặc đứng.",
+          "Không có từ club hay musique trong tin thoại.",
+          "Porte chỉ cửa ở quán vừa nêu, chưa hề có nhà riêng."
+        ],
+        [
+          "L",
+          "Chi tiết nào giúp nhận ra Luc ngay?",
+          "Un sac rouge.",
+          "Une photo du parc.",
+          "Un sac avec des fleurs.",
+          "J’ai un sac rouge nghĩa là Luc có một chiếc túi đỏ.",
+          "Parc xác định vị trí của quán, không miêu tả một bức ảnh.",
+          "Luc nêu màu rouge, không nói đến hoa văn."
+        ],
+        [
+          "V",
+          "Bạn xưng tu vừa nghe mình nói về sở thích. Cụm nào mời bạn ấy nói về mình?",
+          "Et toi ?",
+          "Avec toi.",
+          "Chez toi ?",
+          "Et chuyển lượt, toi giữ cách xưng thân mật.",
+          "Avec toi nghĩa là cùng bạn, chưa hỏi ngược lại về sở thích.",
+          "Chez toi ? hỏi có phải ở nhà bạn hay không."
+        ],
+        [
+          "G",
+          "Điền vào “... à Nice.” để nói tôi sống ở Nice.",
+          "J’habite",
+          "Je habite",
+          "J’habites",
+          "Je mất e trước h câm của habiter. Ngôi je kết thúc bằng e.",
+          "Je không đứng nguyên dạng trước h câm ở đây.",
+          "Đuôi es ứng với tu, không ứng với je."
+        ],
+        [
+          "W",
+          "Dòng nào cho biết cả tên và nơi ở hiện nay?",
+          "Moi, c’est Bao. J’habite à Pau.",
+          "Je viens de Pau. J’aime la photo.",
+          "Je m’appelle Bao. Je viens de Pau.",
+          "Moi, c’est Bao nêu tên, J’habite đưa nơi ở.",
+          "Có quê quán và sở thích nhưng thiếu tên.",
+          "Có tên và nơi xuất phát. Bao có thể đang sống ở nơi khác."
+        ],
+        [
+          "W",
+          "Nhắn cho nhóm bạn về thói quen hằng tuần. Câu nào rõ nhất?",
+          "Le samedi, je fais de la photo.",
+          "Samedi, je vais au parc.",
+          "Samedi prochain, je prends des photos.",
+          "Le samedi giúp người đọc hiểu hoạt động lặp lại hằng tuần.",
+          "Samedi đứng một mình dễ chỉ một thứ Bảy cụ thể.",
+          "Prochain giới hạn vào thứ Bảy tới."
+        ],
+        [
+          "S",
+          "Lần đầu gặp cô phụ trách, bạn dùng vous. Hỏi nơi ở thế nào?",
+          "Vous habitez où ?",
+          "Tu habites où ?",
+          "Vous vous appelez comment ?",
+          "Câu giữ vous, chia habitez và dùng où để hỏi nơi chốn.",
+          "Tu chuyển sang cách xưng thân mật.",
+          "S’appeler hỏi tên, dù dùng đúng đại từ lịch sự."
+        ],
+        [
+          "S",
+          "Trong vous habitez, âm nào nối hai từ khi nói liền?",
+          "Âm /z/.",
+          "Âm /s/.",
+          "Âm /t/.",
+          "S cuối đại từ vous đọc thành /z/ trước nguyên âm đầu của habitez.",
+          "Đọc /s/ theo mặt chữ làm mất âm hữu thanh của phép nối này.",
+          "T nằm trong thân habitez, không phải âm nối sau vous."
+        ]
+      ],
+      "write": [
+        "Viết 30–45 từ tự giới thiệu với một bạn trong nhóm ảnh. Nêu tên, nơi ở, sở thích, hoạt động thứ Bảy và hỏi bạn một câu.",
+        "Salut ! Je m’appelle Linh. J’habite à Lyon, près du parc. J’aime la photo et le vélo. Le samedi, je prends des photos de fleurs avec ma sœur. Et toi, tu aimes quoi ?",
+        "Salut và tu cùng một lối xưng. Sau tên và nơi ở, Linh dùng le samedi để chuyển từ sở thích sang việc thường làm. Câu hỏi cuối mở đường cho bạn trả lời.",
+        "Có tên và thành phố đang sống.",
+        "Kể một việc thường làm vào thứ Bảy.",
+        "Kết bằng câu hỏi với tu."
+      ],
+      "speak": [
+        "Bạn gặp người phụ trách ở câu lạc bộ. Trong 15–25 giây, chào, giới thiệu tên, nói đến từ đâu, đang sống ở đâu và hỏi tên người ấy bằng vous.",
+        "Bonjour, madame. Je m’appelle Minh. Je viens de Tours et maintenant, j’habite à Lyon. J’aime beaucoup la photo. Et vous, comment vous appelez-vous ?",
+        "Ngắt một nhịp sau madame. Nhấn nhẹ maintenant để phân biệt nơi ở hiện tại. Nối /z/ trong vous appelez, còn vous ở cuối câu không có phụ âm cuối.",
+        "Chào đúng người và nêu tên.",
+        "Phân biệt viens de với habite à.",
+        "Dùng vous nhất quán và đọc rõ âm nối."
+      ],
+      "links": {
+        "R": [
+          [
+            "Je viens de Tours",
+            "Thành phố Nora đến từ đó",
+            "",
+            "Viens de gợi nơi Nora xuất phát. Tên thành phố theo sau là Tours."
+          ],
+          [
+            "j’habite à Lyon",
+            "Nơi Nora đang sống",
+            "",
+            "Habite đi với à và tên Lyon. Hai địa danh trong cùng câu có chức năng khác nhau."
+          ],
+          [
+            "avec mon frère Jules",
+            "Người cùng chụp ảnh",
+            "",
+            "Avec giới thiệu người đi cùng, còn mon frère xác định Jules là anh hoặc em trai."
+          ]
+        ],
+        "L": [
+          [
+            "au café du parc",
+            "Địa điểm hẹn chung",
+            "",
+            "Au là dạng gộp của à le. Du parc cho biết đó là quán nào."
+          ],
+          [
+            "à côté de la porte",
+            "Vị trí cụ thể gần cửa",
+            "",
+            "À côté de thu hẹp phạm vi từ cả quán xuống sát một mốc dễ tìm."
+          ],
+          [
+            "J’ai un sac rouge",
+            "Dấu hiệu nhận ra Luc",
+            "",
+            "J’ai báo vật người nói mang theo. Rouge bổ sung màu giúp người nghe nhận diện."
+          ]
+        ],
+        "W": [
+          [
+            "Je m’appelle Linh",
+            "Xưng tên",
+            "",
+            "M’appelle giới thiệu tên của người đang viết, ngay sau lời chào."
+          ],
+          [
+            "J’aime la photo et le vélo",
+            "Hai sở thích",
+            "",
+            "Một động từ aime chi phối cả hai danh từ được nối bằng et."
+          ],
+          [
+            "Et toi, tu aimes quoi ?",
+            "Mời bạn chia sẻ sở thích",
+            "",
+            "Et toi chuyển lượt. Quoi hỏi mở nên bạn có thể chọn sở thích bất kỳ."
+          ]
+        ],
+        "S": [
+          [
+            "Bonjour, madame",
+            "Chào người phụ trách",
+            "",
+            "Madame sau bonjour cho thấy Minh đang chào một phụ nữ theo cách lịch sự."
+          ],
+          [
+            "maintenant, j’habite à Lyon",
+            "Nhấn nơi ở hiện tại",
+            "",
+            "Maintenant báo mốc bây giờ, giúp tách Lyon khỏi Tours vừa nói trước đó."
+          ],
+          [
+            "comment vous appelez-vous ?",
+            "Hỏi tên bằng lối xưng lịch sự",
+            "",
+            "Vous đi cùng appelez. Giữ cách xưng này cho người vừa được chào là madame."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "chapter": 1,
+      "id": "FR-02",
+      "title": "Hẹn gặp ở ga tàu",
+      "objective": "Nghe giờ có đính chính, đọc điểm hẹn và hỏi lại năm thông tin thiết thực ở ga.",
+      "refs": [
+        "FR0042",
+        "FR0001",
+        "FRY0601"
+      ],
+      "teach": [
+        [
+          "Hỏi và báo giờ",
+          "À quelle heure ? hỏi “Lúc mấy giờ?”. Il est huit heures báo giờ hiện tại. Le train part à huit heures vingt báo giờ khởi hành. Tách giờ gặp và giờ đi bằng cách ghi hai động từ se retrouver và partir trước khi ghi số."
+        ],
+        [
+          "Lối vào hay lối ra",
+          "Une entrée là lối vào, une sortie là lối ra. Ghi nhớ cả mạo từ vì l’entrée che mất dấu giống. Devant la gare là trước nhà ga, dans la gare là bên trong. À kết hợp với le thành au, nên nói au guichet, ở quầy vé."
+        ],
+        [
+          "Đọc giờ thành tiếng",
+          "Trong huit heures phần t được đọc liền sang heures, nghe như /ɥi.tœʁ/. Trong deux heures, chữ x nối thành /z/. Với quinze /kɛ̃z/ và cinquante /sɛ̃.kɑ̃t/, hãy nghe phụ âm đầu và âm cuối, đừng chỉ chờ âm mũi. Pardon báo người nói sắp sửa thông tin."
+        ]
+      ],
+      "vocab": [
+        [
+          "à quelle heure",
+          "lúc mấy giờ",
+          "On part à quelle heure ?",
+          "Đặt cụm này đầu hoặc cuối câu hỏi thân mật đều được."
+        ],
+        [
+          "la gare",
+          "nhà ga đường sắt",
+          "La gare est près du pont.",
+          "Dùng à la gare để nói ở ga, không gộp à la thành au."
+        ],
+        [
+          "devant",
+          "ở phía trước",
+          "Paul attend devant la gare.",
+          "Theo sau trực tiếp bằng địa điểm, không chen de."
+        ],
+        [
+          "le quai",
+          "sân ga",
+          "Le quai est à gauche.",
+          "Quai đọc /kɛ/. Voie nói về đường tàu, thường kèm số hiệu."
+        ],
+        [
+          "le billet",
+          "vé đi tàu",
+          "J’ai le billet de Nora.",
+          "Billet cũng có nghĩa là tờ tiền tùy ngữ cảnh. T cuối câm."
+        ],
+        [
+          "en retard",
+          "đến trễ",
+          "Nous sommes en retard.",
+          "Dùng với être, trái nghĩa với en avance là đến sớm."
+        ]
+      ],
+      "reading": [
+        "Thư hẹn của nhóm đi biển",
+        "Salut Hugo ! Samedi, on va à la mer. Rendez-vous à 8 h 15 devant la grande horloge, dans la gare. Le train part à 8 h 50. J’ai les billets. Prends de l’eau et un chapeau. À samedi ! Inès"
+      ],
+      "listening": [
+        "Lời nhắn lúc tới ga",
+        "Hugo, c’est Inès. La grande horloge est en panne. Je suis devant la sortie sud, près de la boulangerie. Viens à huit heures trente, pardon, à huit heures vingt. Le train part toujours à huit heures cinquante."
+      ],
+      "guide": [],
+      "order": [
+        "On se retrouve où samedi ?",
+        "Devant la gare, près du café.",
+        "Et à quelle heure exactement ?",
+        "À neuf heures, juste avant le départ du bus.",
+        "Où hỏi nơi, nên mảnh có devant trả lời trước. Et mở câu hỏi bổ sung về giờ. À neuf heures là mảnh duy nhất trả lời được câu này."
+      ],
+      "questions": [
+        [
+          "R",
+          "Theo thư, hai bạn gặp nhau trước giờ tàu chạy bao lâu?",
+          "35 phút.",
+          "15 phút.",
+          "50 phút.",
+          "Từ 8 giờ 15 tới 8 giờ 50 là 50 trừ 15, còn 35 phút.",
+          "15 là số phút sau 8 giờ tại thời điểm gặp.",
+          "50 là phần phút của giờ khởi hành, chưa trừ thời điểm hẹn."
+        ],
+        [
+          "R",
+          "Trong thư Inès dặn Hugo mang gì?",
+          "De l’eau et un chapeau.",
+          "Les billets et une bouteille.",
+          "Un chapeau et les billets.",
+          "Prends mở lời dặn, sau đó là nước và mũ.",
+          "J’ai les billets xác nhận Inès đã giữ vé.",
+          "Mũ đúng, nhưng vé do Inès giữ sẵn."
+        ],
+        [
+          "L",
+          "Hugo phải đi đến điểm nào sau cuộc gọi?",
+          "La sortie sud.",
+          "La grande horloge.",
+          "Le quai du train.",
+          "Je suis devant la sortie sud đưa điểm hẹn mới, tiệm bánh là mốc gần đó.",
+          "Đồng hồ bị hỏng, đây là lý do đổi chỗ đợi.",
+          "Chưa có số hay vị trí sân ga trong lời nhắn."
+        ],
+        [
+          "L",
+          "Giờ gặp cuối cùng trong lời nhắn là mấy giờ?",
+          "8 h 20.",
+          "8 h 30.",
+          "8 h 50.",
+          "Pardon báo sửa số trente thành vingt. Giữ số sau lời sửa.",
+          "Trente là số đầu tiên đã được đính chính.",
+          "Cụm le train part đi với cinquante, chỉ giờ tàu đi."
+        ],
+        [
+          "V",
+          "Đã quá giờ hẹn mà bạn còn trên đường. Cụm nào báo tình trạng ấy?",
+          "Je suis en retard.",
+          "Je suis en avance.",
+          "Je suis au guichet.",
+          "En retard cho biết sự chậm trễ so với hẹn.",
+          "En avance có nghĩa đến sớm hơn dự kiến.",
+          "Au guichet cho biết vị trí ở quầy, không diễn đạt chậm trễ."
+        ],
+        [
+          "G",
+          "Điền giới từ và mạo từ vào “Je suis ... guichet.”",
+          "au",
+          "à le",
+          "à la",
+          "Guichet giống đực số ít. À và le gộp thành au.",
+          "Hai thành phần à và le phải gộp ở đây.",
+          "À la dùng trước danh từ giống cái như gare."
+        ],
+        [
+          "W",
+          "Bạn muốn ghi rõ 7 giờ gặp và 7 giờ 40 đi. Dòng nào đúng?",
+          "Rendez-vous à 7 h. Départ à 7 h 40.",
+          "Départ à 7 h. Rendez-vous à 7 h 40.",
+          "Rendez-vous à 7 h ou à 7 h 40.",
+          "Rendez-vous gắn với giờ gặp, départ gắn với lúc khởi hành.",
+          "Hai mốc bị đảo khiến giờ gặp sau giờ đi.",
+          "Ou đặt hai khả năng cho cùng một cuộc hẹn."
+        ],
+        [
+          "W",
+          "Bạn có vé cho cả hai người. Câu nào tránh việc bạn mình mua thêm?",
+          "J’ai nos deux billets.",
+          "J’ai mon billet de train.",
+          "Tu as nos deux billets ?",
+          "Nos deux xác nhận đủ hai vé của cả hai.",
+          "Mon chỉ xác nhận vé của người viết.",
+          "Câu này hỏi xem người nhận có giữ vé hay không."
+        ],
+        [
+          "S",
+          "Hỏi nhân viên để biết tàu khởi hành lúc nào. Bạn nói gì?",
+          "À quelle heure part le train ?",
+          "Où est le quai, s’il vous plaît ?",
+          "Le billet coûte combien ?",
+          "À quelle heure kết hợp với part hỏi đúng thời điểm tàu đi.",
+          "Où hỏi vị trí của sân ga.",
+          "Combien đi với coûte hỏi giá vé."
+        ],
+        [
+          "S",
+          "Bạn nghe không rõ quinze hay cinquante. Cách nào xin xác nhận cả hai khả năng?",
+          "Vous avez dit quinze ou cinquante ?",
+          "Vous avez bien deux billets ?",
+          "Vous partez à quelle heure ?",
+          "Ou đặt hai số cạnh nhau để người bán chọn và đính chính.",
+          "Deux billets chuyển sang xác nhận số lượng vé.",
+          "Câu này hỏi giờ đi của người đối thoại và bỏ hai số cần đối chiếu."
+        ]
+      ],
+      "write": [
+        "Gửi bạn đi cùng một tin nhắn 40–55 từ. Hẹn ngày, giờ và điểm gặp ở ga, nêu giờ khởi hành, cho biết ai giữ vé và dặn bạn mang một món.",
+        "Salut Emma ! Samedi, on part pour Lille. Rendez-vous à neuf heures devant le café de la gare. Notre train part à neuf heures et demie. J’ai nos deux billets dans mon sac. Prends ton appareil photo pour la promenade. À samedi !",
+        "Notre train part tách giờ khởi hành khỏi rendez-vous. Et demie sau heures thêm nửa giờ. Mệnh lệnh Prends phù hợp với ton khi viết cho bạn thân.",
+        "Ghi ngày và vị trí cụ thể.",
+        "Đặt giờ hẹn trước giờ tàu chạy.",
+        "Nói ai cầm vé và dặn mang đồ."
+      ],
+      "speak": [
+        "Đóng hai vai hành khách và nhân viên. Trong 30–45 giây, hỏi đáp năm ý về chuyến tàu gồm điểm đến, giờ, sân ga, giá và chỗ mua vé. Có thể tự đổi số.",
+        "Bonjour, ce train va à Tours ? Oui, à Tours. Il part à quelle heure ? À huit heures quinze. Et le quai, s’il vous plaît ? C’est le quai deux. Combien coûte le billet ? Douze euros. Je peux acheter un billet ici ? Oui, au guichet, juste à droite. Merci beaucoup !",
+        "Mỗi câu hỏi có một câu đáp ngắn. Nâng giọng ở ici ? rồi hạ ở juste à droite. Đọc liền huit heures và giữ âm /z/ cuối quinze để tránh nhầm số.",
+        "Có năm cặp hỏi đáp đúng ý.",
+        "Đọc phân biệt giờ, số sân ga và giá.",
+        "Dùng s’il vous plaît và cảm ơn."
+      ],
+      "links": {
+        "R": [
+          [
+            "devant la grande horloge",
+            "Mốc đứng đợi trong ga",
+            "",
+            "Devant chỉ vị trí phía trước. Horloge là đồng hồ lớn để hai người tìm nhau."
+          ],
+          [
+            "Le train part à 8 h 50",
+            "Giờ khởi hành",
+            "",
+            "Chủ ngữ le train và động từ part gắn 8 giờ 50 với tàu đi, khác giờ hai bạn gặp."
+          ],
+          [
+            "Prends de l’eau et un chapeau",
+            "Đồ Hugo cần mang",
+            "",
+            "Prends là lời dặn trực tiếp cho người nhận thư, sau đó là hai món."
+          ]
+        ],
+        "L": [
+          [
+            "La grande horloge est en panne",
+            "Lý do bỏ điểm hẹn cũ",
+            "",
+            "En panne nói đồng hồ bị hỏng, báo trước Inès sẽ đổi vị trí."
+          ],
+          [
+            "devant la sortie sud",
+            "Điểm đón mới",
+            "",
+            "Sortie là lối ra. Sud giúp phân biệt cửa phía nam với các lối khác."
+          ],
+          [
+            "pardon, à huit heures vingt",
+            "Giờ gặp sau đính chính",
+            "",
+            "Pardon ngắt số trente vừa nêu. Giữ vingt để ghi 8 giờ 20."
+          ]
+        ],
+        "W": [
+          [
+            "Rendez-vous à neuf heures",
+            "Lúc hai bạn gặp nhau",
+            "",
+            "Rendez-vous gắn mốc chín giờ với cuộc hẹn, trước khi tàu đi nửa tiếng."
+          ],
+          [
+            "J’ai nos deux billets",
+            "Xác nhận giữ đủ vé",
+            "",
+            "Nos cho biết vé của cả hai người, deux xác định số lượng."
+          ],
+          [
+            "Prends ton appareil photo",
+            "Nhắc bạn đem máy ảnh",
+            "",
+            "Prends là mệnh lệnh thân mật ngôi tu. Ton cho biết chiếc máy thuộc người nhận."
+          ]
+        ],
+        "S": [
+          [
+            "ce train va à Tours ?",
+            "Xác nhận điểm đến",
+            "",
+            "Va à nêu hướng đi. Nâng giọng cuối câu để người nghe xác nhận thành phố."
+          ],
+          [
+            "Combien coûte le billet ?",
+            "Hỏi giá một vé",
+            "",
+            "Combien đi với coûte yêu cầu một số tiền, nên câu sau trả lời bằng euro."
+          ],
+          [
+            "au guichet, juste à droite",
+            "Chỉ nơi mua và hướng đi",
+            "",
+            "Guichet là quầy vé, juste à droite xác định quầy ngay phía bên phải."
+          ]
+        ]
+      }
+    }
+  ]
+}

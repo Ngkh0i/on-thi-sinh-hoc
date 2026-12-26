@@ -1,0 +1,586 @@
+{
+  "stage": {
+    "level": "HSK 7–9",
+    "title": "Đề chung nâng cao",
+    "action": "Luyện kết hợp nghe, đọc, viết, dịch và nói. Kiểm tra xem cách cắt lời hoặc cách đo quãng đường đã làm mất thông tin nào.",
+    "goal": "Làm một đề chung đủ kỹ năng theo hướng dẫn trong đề và rà cả phần nói, viết, dịch với người có chuyên môn.",
+    "anchor": [
+      "ZH01",
+      "ZH02",
+      "ZH05",
+      "ZH0001"
+    ],
+    "start": 59,
+    "end": 65
+  },
+  "lessons": [
+    {
+      "n": 17,
+      "chapter": 9,
+      "id": "ZH-17",
+      "title": "Đoạn ghi âm bị cắt mất lời dẫn",
+      "objective": "Đối chiếu bản gốc với lời trích, dịch đính chính cho công chúng rồi thực hiện một lượt phiên dịch và một lượt phản biện.",
+      "refs": [
+        "ZH05",
+        "ZH0678",
+        "ZHX073"
+      ],
+      "teach": [
+        [
+          "Nhận diện đề chung trước khi luyện",
+          "Cấp 7, 8 và 9 dùng một bài thi chung gồm nghe, đọc, viết, dịch và nói. Kết quả có thể dưới cấp 7 hoặc ở một trong ba cấp này. Mẫu CTI dùng làm mốc trong khóa có 91 câu và thời lượng khoảng 200 phút. Một số đề luyện cũ trên ChineseMockTest dùng 98 câu. Để tập một kỹ năng, có thể trích riêng một đoạn từ các đề ấy. Khi bấm giờ cả đề, kiểm tra hướng dẫn của mẫu tương ứng và thông báo ở điểm thi. Không quy số câu đúng trong bài học này ra cấp HSK."
+        ],
+        [
+          "Phân biệt bản ghi, người phát âm và người viết",
+          "“Bản ghi giọng của tác giả” thường gợi 作者本人的录音, chính tác giả đã nói. “Bản đọc lại thư của tác giả” là 由他人朗读作者书信的录音, người khác đọc nguyên văn thư. Nếu một diễn viên đọc lời được biên tập lại, cần nêu cả 改编, chuyển thể, và 朗读, đọc thành tiếng. Đừng dùng 还原, tái hiện, làm người nghe hiểu một âm thanh mới tạo là tư liệu gốc. Việc một câu có trong thư chưa xác nhận ai đã phát âm câu ấy."
+        ],
+        [
+          "Giữ cấu trúc bác bỏ một suy diễn",
+          "Tách 未发现剪辑痕迹, chưa phát hiện dấu vết cắt ghép, khỏi 证实未经剪辑, đã chứng thực không qua cắt ghép. Phạm vi phủ định thay đổi khi đi từ chưa phát hiện sang xác nhận không có. Dịch “chúng tôi chưa thể xác minh ai cắt đoạn mở đầu” thành 我们尚无法核实是谁删去了开头. Nếu chỉ biết đoạn đầu bị thiếu, viết 流传版本缺少开头, tránh gán hành động có chủ ý. Khi phiên dịch, đọc rõ các tiếng 未, 尚, 仅 trước khi chuyển sang lý do."
+        ]
+      ],
+      "vocab": [
+        [
+          "原件",
+          "bản gốc của tài liệu hoặc hiện vật",
+          "工作人员从档案室调出了信件原件。",
+          "Yuánjiàn dùng cho chính bản văn hoặc vật gốc. 录音原件 thường gợi bản ghi gốc, khác bản thu mới dựa trên thư gốc."
+        ],
+        [
+          "节选",
+          "trích chọn một phần từ tác phẩm dài",
+          "节目节选了日记中描写故乡的段落。",
+          "Jiéxuǎn có thể làm động từ hoặc danh từ. Văn bản ghi 节选 chưa bảo đảm đã giữ mọi câu chuyển quan trọng."
+        ],
+        [
+          "旁白",
+          "lời thuyết minh ngoài lời thoại",
+          "片头的旁白交代了录音的来历。",
+          "Pángbái có thể giới thiệu ai đang nói và ở hoàn cảnh nào. Đọc tên diễn viên tách khỏi phần vai diễn."
+        ],
+        [
+          "断章取义",
+          "cắt lời khỏi ngữ cảnh khiến nghĩa bị hiểu lệch",
+          "只引用后半句，容易断章取义。",
+          "Duàn zhāng qǔ yì chỉ hệ quả bóp lệch ý khi tách đoạn. Với bản trích trung tính, dùng 节选."
+        ],
+        [
+          "澄清",
+          "làm rõ một hiểu lầm hoặc sự việc",
+          "制片人通过公开信澄清了误会。",
+          "Chéngqīng thường có 事实 hoặc 误会 làm tân ngữ. Có thể đưa thẳng nội dung cần làm rõ sau 需要澄清的是."
+        ],
+        [
+          "归属",
+          "sự quy thuộc, quy về người hay nguồn nào",
+          "这段声音的归属仍有争议。",
+          "Guīshǔ cần chỉ rõ đang nói đến giọng, tác phẩm hay quyền. 声音的归属 và 著作权的归属 đặt hai câu hỏi khác nhau."
+        ]
+      ],
+      "reading": [
+        "Bản tin đính chính của kho tư liệu âm thanh",
+        "近日，一段题为《作家许平亲口谈故乡》的音频在网上流传。片中有这样一句话，“我离开那条河已经三十年了，夜里还常听见船过桥洞的声音。”有听众发现，这与许平一封家书中的文字完全一致，便据此断定，音频保存的是作家本人的声音。也有听众因为背景过于安静，怀疑整段声音都是由软件合成的。¶本台调阅节目档案后确认，这句话出自许平写给姐姐的信。十年前，本台制作专题节目时，曾请话剧演员陈远朗读这封信的节选。现存的完整版开头有一段旁白，明确交代了文字来源和朗读者的姓名。经逐句比对，网上广为转发的四十二秒片段与节目中陈远朗读的相应部分一致，但没有保留前面的介绍。¶有媒体来电询问，既然朗读者已经查明，能否断言网上所有版本都未经技术处理？节目组指出，工作人员此次只核对了转发量最高的一个版本，并未逐一收集其余版本。原节目后期也做过常规降噪处理。能指出一段声音出自哪次录制，与能列举其后每一次加工，是两件不同的事。¶本台已在节目网页上补充了原信的出处和完整录音的播放位置，并建议转发时将标题改为《陈远朗读许平家书节选》。至于最初由谁截取该片段，又是谁加上了“亲口”二字，现有材料尚不足以作出判断。"
+      ],
+      "listening": [
+        "Biên tập viên trả lời câu hỏi về bản trích mới",
+        "一位听众问我，既然完整节目的开头已经报过演员的名字，为什么单独发布的每一小段还得再说一遍？我请他想象一下，有人把手机放在衣袋里，戴着耳机听朋友转来的一段声音。他既看不见网页上的说明，也未必知道这段声音还有个更长的版本。对他来说，那段被我们嫌太长的介绍，很可能是判断谁在说话的唯一依据。我们打算试两种做法。一种是在每段开头加一句很短的口头说明，另一种是把朗读者和作者的名字都写进音频标题。下次请听众试听时，我们会先问他们刚才听到了谁的声音，再问那段文字是谁写的。如果只问一句“听懂了吗”，即便每个人都回答听懂了，我们也不知道他们有没有把这两个人当成同一个人。"
+      ],
+      "guide": [
+        "jìnrì， yīduàn tíwèi 《zuòjiā xǔ píng qīnkǒu tán gùxiāng》 de yīnpín zài wǎngshàng liúchuán。 piànzhōng yǒu zhèyàng yījù huà， “wǒ líkāi nàtiáo hé yǐjīng sānshínián le， yèli hái cháng tīngjiàn chuán guò qiáodòng de shēngyīn。” yǒu tīngzhòng fāxiàn， zhè yǔ xǔ píng yīfēng jiāshū zhōng de wénzì wánquányīzhì， biàn jùcǐ duàndìng， yīnpín bǎocún de shì zuòjiā běnrén de shēngyīn。 yě yǒu tīngzhòng yīnwèi bèijǐng guòyú ānjìng， huáiyí zhěngduàn shēngyīn dōu shì yóu ruǎnjiàn héchéng de。 ¶ běn tái diàoyuè jiémù dàng’àn hòu quèrèn， zhè jù huà chūzì xǔ píng xiěgěi jiějie de xìn。 shínián qián， běn tái zhìzuò zhuāntí jiémù shí， céng qǐng huàjù yǎnyuán chén yuǎn lǎngdú zhè fēngxìn de jiéxuǎn。 xiàncún de wánzhěngbǎn kāitóu yǒu yīduàn pángbái， míngquè jiāodài le wénzì láiyuán hé lǎng dúzhě de xìngmíng。 jīng zhújù bǐ duì， wǎngshàng guǎngwéi zhuǎnfā de sìshí’èr miǎo piànduàn yǔ jiémù zhōng chén yuǎn lǎngdú de xiāngyìng bùfen yīzhì， dàn méiyǒu bǎoliú qiánmiàn de jièshào。 ¶ yǒu méitǐ láidiàn xúnwèn， jìrán lǎng dúzhě yǐjīng chámíng， néngfǒu duànyán wǎngshàng suǒyǒu bǎnběn dōu wèijīng jìshù chǔlǐ？ jiémùzǔ zhǐchū， gōngzuòrényuán cǐcì zhǐ héduì le zhuǎnfā liàng zuìgāo de yígè bǎnběn， bìngwèi zhúyī shōují qíyú bǎnběn。 yuán jiémù hòuqī yě zuò guò chángguī jiàngzào chǔlǐ。 néng zhǐchū yīduàn shēngyīn chūzì nǎ cì lùzhì， yǔ néng lièjǔ qíhòu měi yīcì jiāgōng， shì liǎngjiàn bùtóng de shì。 ¶ běn tái yǐ zài jiémù wǎngyè shàng bǔchōng le yuán xìn de chūchù hé wánzhěng lùyīn de bōfàng wèizhi， bìng jiànyì zhuǎnfā shí jiāng biāotí gǎiwéi 《chén yuǎn lǎngdú xǔ píng jiāshū jiéxuǎn》。 zhìyú zuìchū yóu shuí jiéqǔ gāi piànduàn， yòu shì shuí jiāshàng le “qīnkǒu” èr zì， xiànyǒu cáiliào shàng bùzúyǐ zuòchū pànduàn。",
+        "yīwèi tīngzhòng wèn wǒ， jìrán wánzhěng jiémù de kāitóu yǐjīng bào guò yǎnyuán de míngzi， wèishénme dāndú fābù de měi yīxiǎo duàn hái dé zàishuō yībiàn？ wǒ qǐng tā xiǎngxiàng yīxià， yǒurén bǎ shǒujī fàngzài yīdài lǐ， dài zhe ěrjī tīng péngyou zhuǎn lái de yīduàn shēngyīn。 tā jì kànbujiàn wǎngyè shàng de shuōmíng， yě wèibì zhīdào zhè duàn shēngyīn háiyǒu gè gèng zhǎng de bǎnběn。 duì tā láishuō， nàduàn bèi wǒmen xián tài zhǎng de jièshào， hěn kěnéng shì pànduàn shuí zài shuōhuà de wéiyī yījù。 wǒmen dǎsuàn shì liǎngzhǒng zuòfǎ。 yīzhǒng shì zài měi duàn kāitóu jiā yījù hěn duǎn de kǒutóu shuōmíng， lìng yīzhǒng shì bǎ lǎng dúzhě hé zuòzhě de míngzi dōu xiě jìn yīnpín biāotí。 xiàcì qǐng tīngzhòng shìtīng shí， wǒmen huì xiān wèn tāmen gāngcái tīngdào le shuí de shēngyīn， zài wèn nàduàn wénzì shì shuí xiě de。 rúguǒ zhǐ wèn yījù “tīngdǒng le ma”， jíbiàn měigè rén dōu huídá tīngdǒng le， wǒmen yě bù zhīdào tāmen yǒuméiyǒu bǎ zhè liǎnggè rén dàngchéng tóngyīgè rén。"
+      ],
+      "order": [
+        "有听众拿出一封家书，指出录音中的文字与信中一段话完全相同。",
+        "这一发现解决了文字出处的问题，却没有回答是谁在朗读。",
+        "为查明后一个问题，编辑调出了带有片头介绍的完整节目。",
+        "片头报出的演员姓名使编辑得以把文字作者与声音表演者分开标注。",
+        "这一发现 dựa vào việc văn bản trùng khớp. 后一个问题 phải theo sau hai vấn đề gồm 出处 và 谁在朗读. Tìm chương trình đầy đủ mới nghe được tên xướng đầu bản và gắn hai nhãn riêng."
+      ],
+      "questions": [
+        [
+          "R",
+          "Đặt cạnh bức thư, lời dẫn và phép đối chiếu 42 giây, kết luận nào được hỗ trợ đầy đủ?",
+          "核对过的片段源自陈远朗读许平家书的节目。",
+          "许平生前亲自录下了所有流传版本。",
+          "家书内容与录音一致，足以排除后期降噪。",
+          "Thư cho xuất xứ lời, lời dẫn nêu người đọc, còn 逐句比对 nối đúng bản được kiểm với chương trình. Cụm 核对过的 giới hạn kết luận đúng phạm vi.",
+          "Chỉ một bản được kiểm, và 演员陈远 là người đọc. Cả 亲自 lẫn 所有 đều vượt nguồn.",
+          "Cùng văn bản không nói gì về xử lý âm thanh. Chương trình còn xác nhận đã khử nhiễu."
+        ],
+        [
+          "R",
+          "Vì sao đài chưa quy trách nhiệm cho người thêm chữ 亲口?",
+          "Tư liệu chưa tái dựng được ai làm từng bước phát tán.",
+          "Nhóm đã khẳng định tác giả tự đặt tiêu đề ấy.",
+          "Bản đầy đủ không có tên người đọc để truy nguyên.",
+          "Đoạn cuối nêu riêng ai cắt và ai thêm chữ đều chưa xác định được. Xác minh nguồn phát thanh không đồng nghĩa truy ra người sửa tiêu đề.",
+          "Tác giả viết thư. Bài không ghi ông tham gia đặt tiêu đề trên mạng.",
+          "Bản đầy đủ có lời dẫn rõ tên 朗读者, giúp xác minh giọng. Khó khăn nằm ở bước chuyển tiếp sau đó."
+        ],
+        [
+          "L",
+          "Tình huống điện thoại nằm trong túi cho thấy giới hạn nào khi chỉ dùng tiêu đề?",
+          "Người nghe có thể tiếp nhận âm thanh mà không nhìn chữ.",
+          "Tai nghe làm giọng diễn viên giống hệt giọng tác giả.",
+          "Người nghe luôn bỏ qua mọi lời giới thiệu bằng âm thanh.",
+          "既看不见网页上的说明 gắn với cách nghe thực tế, vì vậy tiêu đề có tên đúng vẫn có thể không đến được người nghe.",
+          "Ví dụ nói về kênh tiếp nhận thông tin, không mô tả tai nghe làm biến đổi giọng nói.",
+          "Chính lời giải thích bằng âm thanh có thể là căn cứ duy nhất. Không có đánh giá rằng mọi người luôn bỏ qua nó."
+        ],
+        [
+          "L",
+          "Hai câu hỏi sau khi nghe thử nhằm phân biệt điều gì?",
+          "Nhận đúng người đọc và nhận đúng người viết",
+          "Nhớ rõ tiêu đề và nhớ chính xác từng chữ",
+          "Thích tai nghe hay thích nghe bằng loa ngoài",
+          "谁的声音 hỏi người phát âm. 文字是谁写的 hỏi tác giả. Hỏi riêng mới phát hiện hai vai có bị nhập một không.",
+          "Thử nghiệm không yêu cầu nhắc lại nguyên văn hoặc đọc tiêu đề thuộc lòng.",
+          "Thiết bị chỉ là tình huống minh họa cho người không nhìn màn hình, không phải biến số thăm dò sở thích."
+        ],
+        [
+          "V",
+          "Một bản trích vẫn ghi rõ tác giả, người đọc và giữ nguyên ý. Gọi trung tính là gì?",
+          "家书节选",
+          "断章取义",
+          "作者原声",
+          "节选 chỉ hành vi chọn một phần, không tự thêm phán xét tiêu cực hay đổi người nói.",
+          "断章取义 hàm ý cách tách làm lệch nghĩa, trái giả thiết giữ đúng ý.",
+          "作者原声 biến bản đọc thư của một người khác thành giọng nguyên gốc của tác giả."
+        ],
+        [
+          "G",
+          "Câu nào tương đương gần nhất với “Chưa phát hiện bằng chứng cho thấy chính diễn viên đặt tiêu đề”?",
+          "尚未发现证据表明标题是演员本人加的。",
+          "已经证实标题不是演员本人加的。",
+          "演员本人否认曾经参加节目录制。",
+          "尚未发现 giới hạn tình trạng chứng cứ. 表明 dẫn nội dung chưa đủ căn cứ khẳng định.",
+          "已经证实…不是 nâng việc chưa tìm thấy bằng chứng thành đã chứng minh điều ngược lại.",
+          "否认 đưa vào một hành động phát ngôn mới và đổi đối tượng từ đặt tựa sang tham gia ghi âm."
+        ],
+        [
+          "W",
+          "Dịch tiêu đề tiếng Việt “Trần Viễn đọc trích đoạn thư nhà của Hứa Bình”. Chọn bản ít gây nhầm vai nhất.",
+          "陈远朗读许平家书节选",
+          "许平亲口讲述陈远的家书",
+          "陈远与许平谈家书写作",
+          "陈远 đứng trước 朗读 làm người đọc. 许平家书 gán thư cho Hứa Bình và 节选 giữ phạm vi trích.",
+          "Đảo vai hai người và thêm 亲口, đúng lỗi đang cần sửa.",
+          "与 và 谈 biến việc một người đọc thư thành cuộc trao đổi giữa hai người."
+        ],
+        [
+          "W",
+          "Đính chính cho công chúng rằng “Chúng tôi chỉ kiểm tra bản được chia sẻ nhiều nhất”. Câu nào giữ đúng vị trí của “chỉ”?",
+          "我们仅核对了转发量最高的那个版本。",
+          "只有我们核对了网上流传的全部版本。",
+          "我们已核对除热门版本以外的所有片段。",
+          "仅 đứng trước 核对 với đối tượng là 那个版本 số ít, giới hạn việc kiểm tra ở bản cụ thể.",
+          "只有我们 giới hạn người làm thành duy nhất chúng tôi. 全部 lại mở rộng sang toàn bộ bản.",
+          "除…以外 loại chính bản phổ biến, trái đối tượng được nêu."
+        ],
+        [
+          "S",
+          "Phiên dịch “Không thể dựa riêng vào nền âm thanh yên tĩnh để kết luận giọng này do phần mềm tạo ra”.",
+          "不能仅凭背景安静就断定声音是软件合成的。",
+          "只要背景安静，就可以认定是软件合成的。",
+          "背景很安静，因此软件绝对没有参与处理。",
+          "不能仅凭…就断定 phủ định sự đầy đủ của một căn cứ, để ngỏ kết luận về nguồn tạo âm.",
+          "只要…就… biến điều kiện bị xem là thiếu thành điều kiện đủ.",
+          "Phương án bác tuyệt đối mọi xử lý phần mềm, cũng vượt quá những gì sự yên tĩnh cho biết."
+        ],
+        [
+          "S",
+          "Một người nói “Tôi nghe hiểu rồi”. Muốn kiểm tra lẫn vai, nên hỏi tiếp thế nào?",
+          "刚才是谁在读？那段话又是谁写的？",
+          "那您是不是每句话都听明白了？",
+          "您愿不愿意再听十分钟？",
+          "Hai câu gắn hai vai với hai hành động khác nhau. Có thể đối chiếu câu trả lời với 陈远 và 许平.",
+          "Hỏi lại mức hiểu chung vẫn có thể nhận một tiếng 是 mà không biết hai vai đã rõ chưa.",
+          "Mức sẵn sàng nghe thêm phản ánh thời gian hoặc hứng thú, không xác minh nhận diện vai."
+        ]
+      ],
+      "write": [
+        "Dịch thông báo sau sang văn viết tiếng Trung. “Qua đối chiếu, đài xác nhận đoạn ghi âm 42 giây được chia sẻ nhiều nhất trích từ một chương trình phát cách đây mười năm. Diễn viên Trần Viễn đọc một phần thư Hứa Bình gửi chị gái. Đoạn đang lan truyền thiếu lời dẫn. Chúng tôi chưa xác định được ai thêm tiêu đề hiện nay và cũng chưa kiểm tra từng phiên bản khác. Khi chia sẻ lại, xin ghi rõ cả người viết lẫn người đọc.”",
+        "经比对，本台确认，转发量最高的四十二秒音频节选自十年前播出的一期节目。节目中，话剧演员陈远朗读了许平写给姐姐的一封家书的部分内容。流传的这段音频缺少片头介绍。本台尚未查明现有标题由谁添加，也未逐一核对其他版本。敬请各位在转发时同时注明文字作者和朗读者。",
+        "经比对 đưa cơ sở xác nhận lên đầu. 姐姐 giữ đúng quan hệ chị gái. 缺少 chỉ trạng thái bản trích, tránh tự gán ý đồ cắt. Cặp 尚未…也未… giữ riêng hai việc chưa xong. 敬请 và 注明 phù hợp thông báo cho công chúng.",
+        "Giữ mười năm, 42 giây và phạm vi",
+        "Phân biệt người viết, người nhận, người đọc",
+        "Giữ hai điều chưa rõ và lời đề nghị"
+      ],
+      "speak": [
+        "Phiên dịch trước rồi phản biện, tổng cộng khoảng 70 đến 90 giây. Dịch “Đài dự định thử hai cách ghi nguồn. Cách thứ nhất thêm một câu giới thiệu bằng lời vào đầu mỗi đoạn. Cách thứ hai ghi cả hai tên trong tiêu đề. Hiện chưa biết cách nào hiệu quả hơn.” Sau đó nêu cách kiểm tra công bằng và trả lời phản đối rằng lời dẫn làm đoạn âm thanh dài hơn.",
+        "本台计划试用两种标明来源的办法。第一种是在每段音频开头加一句口头介绍，第二种是在标题中同时写明作者和朗读者的姓名。目前还不知道哪种办法更有效。以上是电台的说明。我建议让两组没听过原节目的听众分别试听同一段录音，每组只接触一种介绍方式。听完后，请他们说出谁写了这段话、谁把它读了出来。有人担心口头介绍占时间，这个顾虑有道理。我们可以把介绍压缩成一句“陈远朗读许平家书”，再记录有多少人听到一半就退出。这样既能了解听众有没有分清两个人，也能看出多出来的几秒究竟有多大影响。",
+        "Trước khi chuyển vai, giữ 计划 và 还不知道 để nêu rõ phương án đang thử. Phần phản biện dùng cùng nội dung âm thanh cho hai nhóm và hỏi riêng hai vai. Cuối bài tiếp nhận phản đối bằng 这个顾虑有道理 rồi đề xuất thêm cách đo người bỏ nghe.",
+        "Ngăn cách lượt phiên dịch và nhận định",
+        "Dùng cùng trích đoạn với hai cách ghi nguồn",
+        "Trả lời phản đối và nêu cách kiểm tra"
+      ],
+      "links": {
+        "R": [
+          [
+            "便据此断定",
+            "Bước suy diễn của một số thính giả",
+            "",
+            "此 chỉ việc lời ghi trùng với chữ trong thư. Người nghe đã dùng căn cứ về tác giả để phán đoán giọng."
+          ],
+          [
+            "明确交代了文字来源和朗读者的姓名",
+            "Bằng chứng phân biệt hai vai",
+            "",
+            "Lời dẫn trong bản đầy đủ nêu cả xuất xứ văn bản và tên người đọc. Đây là phần bản lan truyền đã lược."
+          ],
+          [
+            "只核对了转发量最高的一个版本",
+            "Giới hạn số phiên bản đã xác minh",
+            "",
+            "只 đi với 一个版本, khoanh đúng bản có lượt chia sẻ cao nhất. Các bản khác chưa được kiểm tra từng cái."
+          ]
+        ],
+        "L": [
+          [
+            "戴着耳机听朋友转来的一段声音",
+            "Tình huống cần lời giới thiệu bằng âm thanh",
+            "",
+            "Điện thoại đang ở trong túi. Người nghe có thể tiếp nhận bản ghi qua tai nghe mà không thấy tiêu đề hay chú thích."
+          ],
+          [
+            "把朗读者和作者的名字都写进音频标题",
+            "Cách thử dựa trên chữ hiển thị",
+            "",
+            "都 bao quát cả hai tên. Cách thử này ghi nguồn ở tiêu đề để so với lời giới thiệu đầu bản."
+          ],
+          [
+            "即便每个人都回答听懂了",
+            "Nhượng bộ vẫn chưa đủ chứng tỏ phân vai",
+            "",
+            "即便 giả định tất cả đều nói đã hiểu, nhưng câu hỏi chung ấy chưa kiểm tra ai viết và ai đọc."
+          ]
+        ],
+        "W": [
+          [
+            "经比对，本台确认",
+            "Nêu phương pháp và đơn vị xác nhận",
+            "",
+            "经比对 đặt căn cứ trước kết luận. 本台 giúp công chúng nhận diện đài phát thanh đang chịu trách nhiệm phát ngôn."
+          ],
+          [
+            "缺少片头介绍",
+            "Mô tả phần thiếu mà chưa quy trách nhiệm",
+            "",
+            "缺少 chỉ trạng thái bản đang lưu truyền. Câu chưa cho biết ai cắt hoặc có cố ý lược lời dẫn hay không."
+          ],
+          [
+            "敬请各位在转发时同时注明文字作者和朗读者",
+            "Lời đề nghị công chúng khi chia sẻ lại",
+            "",
+            "敬请 giữ giọng trang trọng. 同时 đòi cả hai tên, tránh để độc giả lại quy giọng cho tác giả."
+          ]
+        ],
+        "S": [
+          [
+            "目前还不知道哪种办法更有效",
+            "Kết lượt dịch với câu hỏi còn mở",
+            "",
+            "目前还不知道 bảo toàn tình trạng thử nghiệm. Đài chưa chọn cách giới thiệu nào là tốt hơn."
+          ],
+          [
+            "每组只接触一种介绍方式",
+            "Điều kiện để so sánh hai nhóm",
+            "",
+            "只…一种 hạn chế khả năng một nhóm đã biết tên qua cách giới thiệu khác trước khi được hỏi."
+          ],
+          [
+            "再记录有多少人听到一半就退出",
+            "Phép đo tác động của lời dẫn dài",
+            "",
+            "再 thêm số người bỏ nghe giữa chừng vào việc nhận diện hai vai. Nhờ đó có thể cân nhắc chi phí vài giây giới thiệu."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 18,
+      "chapter": 9,
+      "id": "ZH-18",
+      "title": "Lối đi ngắn nhất dành cho ai?",
+      "objective": "Hoàn thành chuỗi nghe, đọc, dịch, viết nghị luận và bảo vệ quan điểm trước hội đồng về thiết kế biển chỉ đường.",
+      "refs": [
+        "ZH0001",
+        "ZHX076",
+        "ZHX066"
+      ],
+      "teach": [
+        [
+          "Tổ chức một lượt luyện đủ kỹ năng",
+          "Ở lượt nghe đầu, chỉ ghi người phát biểu, mục tiêu và con số có đơn vị. Đọc hồ sơ, dùng một cột cho sự kiện có thể đối chiếu, một cột cho ý kiến chưa được thông qua. Dịch viết câu “Trong thời gian thử nghiệm, khách có thể chọn tuyến đường không có bậc thang” thành 试行期间，游客可选择全程无台阶的路线. Phiên dịch câu ấy một lượt không nhìn bản dịch. Sau đó mới dùng hồ sơ để viết và trình bày ý kiến. Đây là cụm bài tập theo chủ đề. Khi thi thử trọn đề chung, mở đúng thư mục 7–9 trong gói mẫu CTI khoảng 395 MB và làm theo đồng hồ của từng phần."
+        ],
+        [
+          "Đừng đánh tráo chuẩn đánh giá",
+          "最短路线 là lộ trình có chiều dài ngắn nhất. 最快路线 cần có dữ kiện về thời gian. 无台阶路线 chỉ xác nhận không có bậc thang, chưa bảo đảm độ dốc, độ rộng và mặt đường đều phù hợp xe lăn. Tách điều kiện sử dụng khỏi lời khen tiện lợi. Dịch “lối đi này ngắn hơn 180 mét” thành 这条路线短一百八十米, còn “lối đi này dài 180 mét” là 这条路线全长一百八十米. Một động từ hoặc lượng từ có thể thay đổi quyết định thực tế của khách."
+        ],
+        [
+          "Dựng bài nghị luận có phản biện",
+          "Trước lúc viết, thử kết thúc ba câu 判断是否方便，首先要看…, 反对者担心…, 这一担心有道理，但…. Chọn một phản đối có sức nặng, nêu chi phí thật của phương án mình ủng hộ rồi đặt điều kiện để sửa hoặc rút phương án. Dành khoảng 40 phút cho bài luyện ít nhất 600 chữ Hán dưới đây. Khi tự soát, gạch chân ở mỗi đoạn một chi tiết mới có nhiệm vụ giải thích, chứng minh hoặc giới hạn luận điểm. Một đoạn chỉ nhắc lại lập trường nên được viết lại."
+        ]
+      ],
+      "vocab": [
+        [
+          "无障碍通道",
+          "lối đi được thiết kế để người gặp trở ngại di chuyển có thể sử dụng",
+          "车站正在检查无障碍通道的坡度和宽度。",
+          "Wú zhàng'ài tōngdào có phạm vi rộng hơn 无台阶. Khi đề chỉ xác nhận không có bậc, tránh tự nâng thành chứng nhận tiếp cận đầy đủ."
+        ],
+        [
+          "绕行",
+          "đi vòng theo tuyến khác",
+          "东门维修期间，请从南门绕行。",
+          "Ràoxíng cần điểm đổi hướng hoặc điều kiện. 绕行一百米 có thể nêu quãng đi vòng, nên viết rõ nếu là số mét tăng thêm."
+        ],
+        [
+          "折返",
+          "quay trở lại sau khi đã đi một đoạn",
+          "游客走到台阶前才发现需要折返。",
+          "Zhéfǎn khác với 换乘, đổi phương tiện. 途中折返 là đổi hướng khi còn trên đường."
+        ],
+        [
+          "权衡",
+          "cân nhắc các lợi ích và tổn phí",
+          "设计人员需要权衡信息量与辨认速度。",
+          "Quánhéng thường đặt trước hai tiêu chí hoặc 利弊, lợi hại. Hãy nêu cụ thể mất gì khi chọn một phía."
+        ],
+        [
+          "可行性",
+          "tính khả thi, khả năng thực hiện được",
+          "试点的目的在于检验方案的可行性。",
+          "Kěxíngxìng cho biết có thể làm được trong bối cảnh đang xét. Không đồng nghĩa với đã chứng minh đây là phương án tốt nhất."
+        ],
+        [
+          "有待",
+          "còn cần, còn phải chờ một việc tiếp theo",
+          "夜间能否看清标志，仍有待验证。",
+          "Yǒudài đi với động từ như 检验, 核实, 观察. Đặt 是否 hoặc 能否 ở vế trước để chỉ câu hỏi đang để ngỏ."
+        ]
+      ],
+      "reading": [
+        "Hồ sơ hai lối từ ga đến nhà hát",
+        "从江城地铁站东口出来，迎面便是小广场。从广场入口到市民剧场，有两条步行路线。近路穿过广场，沿河向北直通剧场正门，全长四百二十米，尽头有三十二级台阶。另一条路从广场东侧绕过花园，全长六百米，沿途没有台阶。现有的指路牌立在广场入口，只画了一支指向近路的箭头，旁边写着“剧场，四百二十米”。至于另一条路，行人得走到台阶下，才能在墙上看到一张绕行示意图。¶剧场的服务记录显示，上个月有二十七位观众在开演前打电话询问怎样避开台阶。其中十五位推着婴儿车，八位提着大件行李，另有四位没有说明原因。负责接听电话的工作人员特意注明，记录只包括主动打来电话的人。有多少人走到台阶前才发现自己走错了路，又有多少人索性放弃了当天的演出，剧场并不掌握。¶设计单位提出两套方案。甲方案保留入口处的原牌，在台阶前增设一块更大的绕行图，费用为三千元。乙方案则在广场入口并列标出两条路线的方向、距离和有无台阶，费用为八千元。两套方案均不涉及路面施工。市民代表提出，乙方案虽然让人有机会及早选择，却也可能因为一块牌子上信息过多，使赶时间的行人看错箭头。¶项目负责人建议，先用临时材料做一块与乙方案同样大小的样牌，在两个演出周末试用。样牌制作费用可以从本年度试验经费中支付。正式制作费用要另行审批。会上尚未就何时更换指路牌作出决定，也没有人测量过两条路线夜间的照明情况或下雨后的路面状况。"
+      ],
+      "listening": [
+        "Chuyên gia thiết kế báo cáo lần thử trong phòng",
+        "上周，我们曾请十二位从没来过剧场的居民，在会议室里看了一张样牌的照片。看了五秒钟以后，十个人能说出哪条路没有台阶，另外两个人只记住了距离较短的那条路。有同事因此觉得，样牌已经可以直接投入使用了。我的看法稍微保守一点。坐在椅子上看正对着自己的照片，和一边走路一边从人群后面找箭头，毕竟是两回事。还有，问一个人哪条路没有台阶，不等于知道他能否沿着那条路顺利到达。我们打算在现场试用时，请一部分志愿者从地铁口出发，按自己的需要选路。除了记录走到剧场用了多久，还要请他们指出在哪个路口犹豫过，为什么犹豫。只要他们愿意，我们也会听听中途改变主意、甚至没走到终点的人的意见。少了这些人的经历，报告里写的“顺利到达”恐怕就没那么有说服力了。"
+      ],
+      "guide": [
+        "cóng jiāngchéng dìtiězhàn dōng kǒu chūlái， yíngmiàn biànshì xiǎo guǎngchǎng。 cóng guǎngchǎng rùkǒu dào shìmín jùchǎng， yǒu liǎngtiáo bùxíng lùxiàn。 jìnlù chuānguò guǎngchǎng， yánhé xiàng běi zhítōng jùchǎng zhèngmén， quáncháng sìbǎi èrshímǐ， jìntóu yǒu sānshí èrjí táijiē。 lìng yītiáo lù cóng guǎngchǎng dōngcè ràoguò huāyuán， quáncháng liùbǎimǐ， yántú méiyǒu táijiē。 xiànyǒu de zhǐlùpái lì zài guǎngchǎng rùkǒu， zhǐ huà le yīzhī zhǐxiàng jìnlù de jiàntóu， pángbiān xiě zhe “jùchǎng， sìbǎi èrshímǐ”。 zhìyú lìng yītiáo lù， xíngrén dé zǒu dào táijiē xià， cáinéng zài qiángshàng kàndào yīzhāng ràoxíng shìyìtú。 ¶ jùchǎng de fúwù jìlù xiǎnshì， shànggèyuè yǒu èrshíqī wèi guānzhòng zài kāiyǎn qián dǎdiànhuà xúnwèn zěnyàng bìkāi táijiē。 qízhōng shíwǔwèi tuī zhe yīng’érchē， bāwèi tí zhe dàjiàn xíngli， lìng yǒu sìwèi méiyǒu shuōmíng yuányīn。 fùzé jiētīngdiànhuà de gōngzuòrényuán tèyì zhùmíng， jìlù zhǐ bāokuò zhǔdòng dǎ lái diànhuà de rén。 yǒu duōshǎo rén zǒu dào táijiē qián cái fāxiànzìjǐ zǒu cuò le lù， yòu yǒu duōshǎo rén suǒxìng fàngqì le dāngtiān de yǎnchū， jùchǎng bìng bù zhǎngwò。 ¶ shèjì dānwèi tíchū liǎngtào fāng’àn。 jiǎ fāng’àn bǎoliú rùkǒuchù de yuán pái， zài táijiē qián zēngshè yīkuài gèng dà de ràoxíng tú， fèiyòng wèi sānqiānyuán。 yǐ fāng’àn zé zài guǎngchǎng rùkǒu bìngliè biāochū liǎngtiáolùxiàn de fāngxiàng、 jùlí hé yǒuwú táijiē， fèiyòng wèi bāqiānyuán。 liǎngtào fāng’àn jūn bù shèjí lùmiàn shīgōng。 shìmín dàibiǎo tíchū， yǐ fāng’àn suīrán ràng rén yǒu jīhuì jízǎo xuǎnzé， què yě kěnéng yīnwèi yīkuài páizi shàng xìnxī guò duō， shǐ gǎnshíjiān de xíngrén kàn cuò jiàntóu。 ¶ xiàngmù fùzérén jiànyì， xiān yòng línshí cáiliào zuò yīkuài yǔ yǐ fāng’àn tóngyàng dàxiǎo de yàng pái， zài liǎnggè yǎnchū zhōumò shìyòng。 yàng pái zhìzuò fèiyòng kěyǐ cóng běnniándù shìyàn jīngfèi zhōng zhīfù。 zhèngshì zhìzuò fèiyòng yào lìngxíng shěnpī。 huìshàng shàngwèi jiù héshí gēnghuàn zhǐlùpái zuòchū juédìng， yě méiyǒu rén cèliáng guò liǎngtiáolùxiàn yèjiān de zhàomíng qíngkuàng huò xiàyǔ hòu de lùmiàn zhuàngkuàng。",
+        "shàngzhōu， wǒmen céng qǐng shí’èrwèi cóngméi lái guò jùchǎng de jūmín， zài huìyìshì lǐ kàn le yīzhāng yàng pái de zhàopiàn。 kàn le wǔ miǎozhōng yǐhòu， shígè rén néng shuōchū nǎtiáo lù méiyǒu táijiē， lìngwài liǎnggè rén zhǐ jìzhu le jùlí jiào duǎn de nàtiáo lù。 yǒu tóngshì yīncǐ juéde， yàng pái yǐjīng kěyǐ zhíjiē tóurùshǐyòng le。 wǒ de kànfǎ shāowēi bǎoshǒu yīdiǎn。 zuòzài yǐzi shàng kàn zhèngduìzhe zìjǐ de zhàopiàn， hé yībiān zǒulù yībiān cóng rénqún hòumiàn zhǎo jiàntóu， bìjìng shì liǎnghuíshì。 háiyǒu， wèn yígè rén nǎtiáo lù méiyǒu táijiē， bù děngyú zhīdào tā néngfǒu yánzhe nàtiáo lù shùnlì dàodá。 wǒmen dǎsuàn zài xiànchǎng shìyòng shí， qǐng yībùfen zhìyuànzhě cóng dìtiěkǒu chūfā， àn zìjǐ de xūyào xuǎn lù。 chúle jìlù zǒu dào jùchǎng yòng le duōjiǔ， háiyào qǐng tāmen zhǐchū zài nǎge lùkǒu yóuyù guò， wèishénme yóuyù。 zhǐyào tāmen yuànyì， wǒmen yě huì tīngtīng zhōngtú gǎibiàn zhǔyi、 shènzhì méi zǒu dào zhōngdiǎn de rén de yìjiàn。 shǎo le zhèxiē rén de jīnglì， bàogào lǐ xiě de “shùnlì dàodá” kǒngpà jiù méi nàme yǒu shuōfúlì le。"
+      ],
+      "order": [
+        "第一轮试验只要求参与者看图辨认两条路线。",
+        "这种做法能检查图上写得清不清楚，却看不出行人会不会在路口转错弯。",
+        "为了补上这部分信息，第二轮安排参与者到现场按图行走。",
+        "等两轮记录都整理好，再决定该改的是牌面文字，还是箭头设置的位置。",
+        "这种做法 chỉ phép nhìn hình. 会不会转错弯 là điều chưa biết nên 这部分信息 thúc đẩy thử ngoài hiện trường. Hai vòng đều cần có trước khi 等两轮记录… chuyển sang quyết định điều chỉnh chữ hay vị trí."
+      ],
+      "questions": [
+        [
+          "R",
+          "Hai phương án khác nhau căn bản ở thời điểm người đi đường được biết có lối khác ra sao?",
+          "乙让行人在广场入口就能比较两条路。",
+          "甲让行人在出地铁前就能看见两条路。",
+          "两者都要到台阶前才能看见绕行信息。",
+          "乙 đặt hai hướng và khoảng cách ngay 广场入口, trước khi khách chọn đường. Đây là thay đổi về thời điểm ra quyết định.",
+          "Giáp giữ biển cũ và tăng cỡ sơ đồ ở chân bậc thang. Phương án này không chuyển thông tin vào trong ga.",
+          "Điều đó đúng với vị trí hiện tại và cách bố trí của Giáp, còn Ất đã đưa thông tin lên trước."
+        ],
+        [
+          "R",
+          "Nếu chỉ dùng 27 cuộc gọi, phát biểu nào đứng vững?",
+          "推婴儿车者在来电者中超过一半。",
+          "全体观众中恰有二十七人无法走台阶。",
+          "没人因绕行而放弃当天的演出。",
+          "Mười lăm trên hai mươi bảy lớn hơn một nửa. 来电者 giữ mẫu số đúng ở nhóm chủ động gọi.",
+          "Hỏi cách tránh bậc không tự chứng minh không đi được. Nhật ký cũng bỏ sót những người không gọi.",
+          "剧场并不掌握 số người bỏ xem. Không biết không thể thay bằng số không."
+        ],
+        [
+          "L",
+          "Thử nghiệm với mười hai người đã đo trực tiếp điều gì?",
+          "Khả năng xác định lối không bậc sau năm giây nhìn ảnh",
+          "Khả năng đi đúng tới rạp giữa đám đông vào ban đêm",
+          "Thời gian đi bộ trung bình của cả hai tuyến",
+          "看了五秒钟以后，十个人能说出哪条路没有台阶 xác định nhiệm vụ nhận diện trong phòng.",
+          "Người tham gia ngồi xem ảnh chính diện. Dòng người và ánh sáng ngoài phố chưa được thử.",
+          "记录走到剧场用了多久 thuộc kế hoạch lần sau. Lượt đầu không có người đi bộ theo đường thật."
+        ],
+        [
+          "L",
+          "Vì sao người trình bày muốn phỏng vấn cả người dừng giữa đường nếu họ đồng ý?",
+          "Tránh chỉ dựa vào trải nghiệm của người đã đến đích",
+          "Đảm bảo mọi người buộc phải hoàn tất đủ hai tuyến",
+          "Loại các lần do dự khỏi thời gian đi thực tế",
+          "少了这些人的经历…没那么有说服力 cho thấy báo cáo chỉ từ người đi hết có thể bỏ qua chính chỗ gây khó khăn.",
+          "只要他们愿意 giữ quyền lựa chọn của người tham gia. Không có yêu cầu đi cả hai tuyến.",
+          "Người trình bày chủ động hỏi 在哪个路口犹豫过，为什么. Do dự là thông tin cần ghi."
+        ],
+        [
+          "V",
+          "Đường dài 600 mét được xác nhận không có bậc. Nhãn nào giữ đúng giới hạn chứng cứ?",
+          "全程无台阶",
+          "所有轮椅均可安全通行",
+          "夜间无障碍设施齐全",
+          "沿途没有台阶 hỗ trợ cách ghi ngắn 全程无台阶, một đặc tính trực tiếp của tuyến.",
+          "Chưa kiểm tra đầy đủ độ dốc, bề rộng hay mặt đường để bảo đảm cho 所有轮椅.",
+          "Hồ sơ còn nói chưa đo điều kiện chiếu sáng ban đêm, càng chưa chứng nhận đủ mọi hạng mục."
+        ],
+        [
+          "G",
+          "Hoàn tất ý chưa ngã ngũ trong 样牌在夜间是否清晰，… để không biến dự kiến thành kết quả.",
+          "仍有待现场检验",
+          "已由室内试验完全证实",
+          "已决定不必再作评估",
+          "是否 nêu câu hỏi còn mở. 仍有待 nhấn vẫn cần khảo sát thực địa.",
+          "Thử trong phòng dùng ảnh chính diện, không kiểm tra ánh sáng ban đêm ở quảng trường.",
+          "Chưa có quyết định miễn bước đánh giá. Mệnh đề 已决定 gắn thêm hành động của hội đồng."
+        ],
+        [
+          "W",
+          "Dịch “Lối không bậc dài hơn lối ngắn 180 mét” để in trong báo cáo. Câu nào đúng?",
+          "无台阶路线比近路长一百八十米。",
+          "无台阶路线全长一百八十米。",
+          "近路比无台阶路线长一百八十米。",
+          "六百减去四百二十 bằng 180. 比 xác lập mốc so và 长 nêu phần dài hơn của lối không bậc.",
+          "全长 biến chênh lệch thành tổng chiều dài. Tổng đúng của lối không bậc là sáu trăm.",
+          "Đảo hai tuyến khi vẫn dùng 长 sẽ khiến đường ngắn thành dài hơn."
+        ],
+        [
+          "W",
+          "Để trả lời phản đối “nhiều chữ dễ nhìn nhầm”, bằng chứng mới nào có ích trực tiếp nhất?",
+          "同一路口两种版式下行人选错箭头的比例",
+          "两条路线附近每年举办的演出总数",
+          "上个月打电话询问台阶的观众总数",
+          "So tỉ lệ chọn sai mũi tên tại cùng giao lộ khi thay bố cục tác động trực tiếp tới nghi ngại thông tin quá tải.",
+          "Số suất diễn đo quy mô hoạt động, không cho biết khách đọc nhầm biển hay không.",
+          "Điện thoại phản ánh nhu cầu tìm lối, chưa có so sánh giữa hai cách trình bày."
+        ],
+        [
+          "S",
+          "Phiên dịch “Đã có thể dùng kinh phí thử nghiệm cho biển mẫu, nhưng tiền làm biển chính thức phải được duyệt riêng”.",
+          "样牌可用试验经费，正式制作费用须另行审批。",
+          "正式指路牌的全部费用已经批准，样牌不用做了。",
+          "样牌和正式制作均已付款，近期就会更换。",
+          "可用 cho biết khoản có thể chi, 须另行审批 giữ nghĩa vụ duyệt riêng cho giai đoạn thi công chính thức.",
+          "Đã duyệt toàn bộ và bỏ thử nghiệm đều là hai quyết định không có trong hồ sơ.",
+          "Có nguồn chi chưa đồng nghĩa đã trả tiền. Thời điểm thay biển vẫn chưa có quyết định."
+        ],
+        [
+          "S",
+          "Hội đồng hỏi “Mười người trả lời đúng rồi, cần thử nữa sao?” Cách đáp nào vừa ghi nhận kết quả vừa giải thích khoảng trống?",
+          "十个人看懂了照片，但能否走对路还得实地试。",
+          "十个人都到了剧场，剩下两个人不重要。",
+          "室内试验毫无意义，完全可以不看结果。",
+          "Vế đầu giữ đúng phạm vi nhìn ảnh. 能否走对路 chuyển sang hành vi chưa được đo, giải thích nhu cầu thử thêm.",
+          "Không ai đã đi tới rạp trong thử nghiệm nhìn ảnh. Bỏ qua hai người cũng làm mất tín hiệu cần xem lại.",
+          "Thử trong phòng cho thông tin ban đầu về khả năng đọc biển. Bác toàn bộ kết quả làm yếu lập luận."
+        ]
+      ],
+      "write": [
+        "Trong khoảng 40 phút, viết ít nhất 600 chữ Hán gửi hội đồng thành phố. Chọn phương án Giáp, Ất hoặc thử có điều kiện. Dùng dữ kiện từ cả hai nguồn, trả lời phản đối mạnh nhất, tách chi phí và đề xuất cách đánh giá cả người không đến đích. Kết bằng điều kiện khiến bạn đổi quyết định.",
+        "把选择留在分岔路口¶一位推着婴儿车的观众按照路牌走了四百多米，到了台阶前才得知还有另一条路。即便墙上的绕行图画得再清楚，他已经走过的那段路也省不下来了。如果让我在现有方案中作选择，我赞成先试用乙方案，等现场记录整理出来以后，再决定是否花八千元正式制作。¶甲方案只需三千元，改动也小。对于已经走到台阶前、正着急寻找出路的人，一张更大的绕行图确实有用。可两种方案最重要的区别，在于行人什么时候才有条件作出选择。从广场入口出发，无台阶路线比近路长一百八十米。有人愿意多走这段路，有人宁愿走台阶。把距离和路况同时标在入口处，选择才真正掌握在行人自己手里。¶剧场上个月接到二十七位观众的电话，其中十五位推着婴儿车，八位提着大件行李。这些数字提醒我们，关心台阶的并非只有某一类观众。至于全部观众中有多少人需要绕行，接听电话的工作人员也无法回答。只凭这份记录，就说八千元花得一定值得，显然还早。¶反对乙方案的代表担心，赶时间的人可能来不及读完两行说明，反而把箭头看错了。这一点值得认真对待。在会议室里，十二个人中有十个人看了五秒钟照片就能指出哪条路没有台阶。可散场的人群挡住半块牌子时，站在后面的人还能不能把箭头和数字对应起来？我建议用试验经费制作样牌，在两个演出周末选取客流相近的时段，交替展示原牌和样牌。正式制作的款项仍须单独报批。¶试验前，可以先问参与者想走哪条路，再看他们实际走向哪里。有人在路口犹豫，就请他指出没看懂的地方。对中途折返或放弃行程的人，也应在征得同意后了解原因，记录时把找不到方向和路面不便分开。至于照明、坡度和雨后路况，还要另外检查。¶如果样牌能减少走错路后折返的情况，又没有让更多赶时间的人看错箭头，我会支持正式采用乙方案。如果错误反而集中出现在箭头与文字的对应上，我会要求先改版面再试。要是问题出在路面本身，就应把情况如实告诉行人，并把道路改造交给有关部门另行研究。",
+        "Đoạn đầu dựng tình huống để nêu lựa chọn có điều kiện. Đoạn hai công nhận giá trị thật của Giáp trước khi so thời điểm ra quyết định. Hai nguồn có mẫu số khác nhau, 27 người gọi và 12 người xem ảnh, nên mẫu không gộp chúng. Đoạn thử nghiệm đề xuất đổi biển luân phiên ở khung giờ tương đương và phân loại nguyên nhân bỏ cuộc. Đoạn cuối gắn từng kết quả với quyết định khác nhau. Sau khi viết, dịch ngược hai câu chứa tiền để rà việc thử và việc phê duyệt riêng.",
+        "Từ 600 chữ và dẫn đúng cả hai nguồn",
+        "Cân nhắc phản đối, chi phí và người bỏ cuộc",
+        "Đặt điều kiện thông qua, thử lại hoặc đổi hướng"
+      ],
+      "speak": [
+        "Phiên dịch câu “Trong số mười hai người thử, mười người nhận ra lối không có bậc sau năm giây nhìn ảnh, nhưng chưa ai đi thử ngoài hiện trường trong đợt đó.” Sau đó trình bày trước hội đồng trong khoảng 90 giây, trả lời vì sao chưa chọn ngay biển rẻ hơn, nêu một phép kiểm và chốt điều kiện ra quyết định.",
+        "参加试验的十二个人中，有十个人看了五秒钟照片就认出了没有台阶的那条路。不过，那一轮还没有人到现场试走。以上是试验情况。各位代表，我想先回应一个问题。既然花三千元就能把绕行图放大，为什么还要考虑八千元的方案？设想您正推着婴儿车赶去看戏，等您在台阶前看到那张图，可能已经来不及回头了。两块牌子差的不只是五千元，还有观众作选择的机会。当然，提前告诉行人两条路怎么走，也可能让人一时看花了眼。所以，我建议先试样牌。可以请几位第一次来的观众说说自己想走哪条路，然后让他们照着牌子走。我们要看的，是他们有没有走上自己想走的那条路。有人中途折返，也请听听原因。要是新牌能减少折返，又不增加认错箭头的情况，我赞成申请正式制作经费。否则，先把最容易看错的部分改好，再请大家来试。",
+        "Dịch đủ nhóm mười hai người, thời gian nhìn ảnh và giới hạn của vòng đầu. 以上是试验情况 chuyển sang phần bảo vệ quan điểm. Câu hỏi mở lại phản đối về tiền, tình huống xe đẩy giải thích tại sao vị trí biển có giá trị. Khi thu âm, dừng trước 要是 và 否则 để hai nhánh quyết định tách rõ. Sau lượt này, dùng đề mẫu chính thức để luyện thêm với chủ đề bất ngờ.",
+        "Giữ số liệu và phạm vi trong lượt dịch",
+        "Trả lời trực tiếp chênh năm nghìn đồng",
+        "Chốt phép thử cùng hai nhánh quyết định"
+      ],
+      "links": {
+        "R": [
+          [
+            "行人得走到台阶下，才能在墙上看到一张绕行示意图",
+            "Thông tin về lối vòng đến quá muộn",
+            "",
+            "得…才… cho biết người đi phải đến tận bậc thang mới thấy sơ đồ, lúc lựa chọn sớm ở quảng trường đã qua."
+          ],
+          [
+            "记录只包括主动打来电话的人",
+            "Giới hạn mẫu trong nhật ký nhà hát",
+            "",
+            "只包括 loại khỏi số đếm những người tự xoay xở hoặc bỏ xem mà không gọi. Không suy được tổng số cần tránh bậc."
+          ],
+          [
+            "正式制作费用要另行审批",
+            "Khoản chi chưa được thông qua",
+            "",
+            "正式 tách biển chính thức khỏi mẫu thử. Nguồn tiền cho thử nghiệm không tự cấp quyền làm biển lâu dài."
+          ]
+        ],
+        "L": [
+          [
+            "在会议室里看了一张样牌的照片",
+            "Điều kiện thực tế của vòng thử đầu",
+            "",
+            "Người tham gia nhìn ảnh chính diện trong phòng. Họ chưa phải tìm biển giữa dòng người ở quảng trường."
+          ],
+          [
+            "在哪个路口犹豫过，为什么犹豫",
+            "Tìm vị trí và nguyên nhân do dự",
+            "",
+            "Hai từ hỏi tách nơi xảy ra khó khăn khỏi lý do. Thời gian đi hết tuyến đơn thuần không cung cấp hai chi tiết này."
+          ],
+          [
+            "甚至没走到终点的人的意见",
+            "Bổ sung trải nghiệm dễ bị bỏ sót",
+            "",
+            "甚至 mở rộng tới người chưa đến đích. Loại họ khỏi khảo sát có thể làm báo cáo trông thuận lợi hơn thực tế."
+          ]
+        ],
+        "W": [
+          [
+            "一张更大的绕行图确实有用",
+            "Công nhận giá trị của phương án rẻ",
+            "",
+            "确实 thừa nhận lợi ích cho người đã đứng trước bậc thang, chuẩn bị so với cơ hội chọn sớm ở lối vào."
+          ],
+          [
+            "在两个演出周末选取客流相近的时段",
+            "Tạo điều kiện so sánh ngoài hiện trường",
+            "",
+            "客流相近 hạn chế ảnh hưởng của lượng người che khuất biển khi luân phiên trưng bày hai mẫu."
+          ],
+          [
+            "我会要求先改版面再试",
+            "Quyết định nếu chữ và mũi tên dễ ghép sai",
+            "",
+            "先…再… đặt chỉnh bố cục trước lần thử kế. Đây là phương án có điều kiện nếu lỗi tập trung ở cách trình bày."
+          ]
+        ],
+        "S": [
+          [
+            "不过，那一轮还没有人到现场试走",
+            "Giữ giới hạn chứng cứ trong lượt dịch",
+            "",
+            "不过 bổ sung điều mười câu trả lời đúng chưa thể hiện. Vòng đó chỉ thử nhìn ảnh, chưa thử đi theo biển."
+          ],
+          [
+            "还有观众作选择的机会",
+            "Đưa giá trị ngoài tiền vào phản biện",
+            "",
+            "还有 mở rộng phép so sau chênh lệch năm nghìn đồng. Khách có thể chọn lối từ đầu nếu thấy cả hai đường."
+          ],
+          [
+            "要是新牌能减少折返，又不增加认错箭头的情况",
+            "Hai tiêu chí trước khi xin kinh phí",
+            "",
+            "要是 và 又 nối hai điều kiện cùng cần đạt. Giảm số người phải quay lại phải đi kèm việc không tăng lỗi nhìn mũi tên."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

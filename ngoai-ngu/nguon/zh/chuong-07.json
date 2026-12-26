@@ -1,0 +1,587 @@
+{
+  "stage": {
+    "level": "HSK 6",
+    "title": "Chữa câu và tóm lược",
+    "action": "Tìm chủ thể trong mỗi câu dài. Kể lại câu chuyện đồng hồ và rút gọn đề xuất sửa đồ mà vẫn giữ lý do.",
+    "goal": "Bản tóm tắt giữ đúng quan hệ nguyên nhân, hai ví dụ sửa câu và một phản hồi nói.",
+    "anchor": [
+      "ZH0076",
+      "ZHX018",
+      "ZHX053",
+      "ZH0646",
+      "ZH0004"
+    ],
+    "start": 44,
+    "end": 51
+  },
+  "lessons": [
+    {
+      "n": 13,
+      "chapter": 7,
+      "id": "ZH-13",
+      "title": "Chiếc đồng hồ đứng kim",
+      "objective": "Tìm lỗi chủ vị và kết hợp từ, rồi tóm lược một cuộc xác minh mà vẫn giữ đúng nguồn và mức độ chắc chắn.",
+      "refs": [
+        "ZHY0204",
+        "ZHX026",
+        "ZHX024"
+      ],
+      "teach": [
+        [
+          "Rút câu dài về chủ ngữ và động từ",
+          "Thử sửa 在站长留下的笔记中，记录了那天的天气. Nếu muốn lấy sổ tay làm chủ ngữ rõ ràng, bỏ vỏ giới từ và viết 站长留下的笔记记录了那天的天气, sổ cũ của trưởng ga ghi lại thời tiết hôm ấy. Cũng có thể viết 站长在笔记中记录了那天的天气 để đặt người ghi ở đầu. Câu mở bằng địa điểm đôi khi là câu tồn hiện hợp lệ, như 笔记里夹着一张票, trong sổ kẹp một tấm vé. Hãy xét động từ trước khi kết luận cứ có 在 là sai."
+        ],
+        [
+          "Đọc từng cặp khi một động từ đi với hai danh từ",
+          "Trong 这次调查提高了报道的准确性和错误率, tách thành 提高准确性 và 提高错误率. Nếu tác giả định khen việc kiểm chứng thì vế thứ hai lại nói tỉ lệ lỗi tăng. Sửa thành 这次调查提高了报道的准确性，降低了错误率. Tương tự, có thể 纠正错误, sửa lỗi, và 弥补不足, khắc phục thiếu sót. Một câu đúng cấu trúc vẫn có thể sai hướng nghĩa so với điều định nói."
+        ],
+        [
+          "Tóm lược theo đường đi của chứng cứ",
+          "Kẻ ba cột trên giấy cho điều người ta tin lúc đầu, vật chứng làm thay đổi cách hiểu và kết luận còn đứng vững. Nếu chỉ có lời kể, giữ 据…回忆, theo hồi ức của ai. Khi tài liệu chỉ bác một phần, dùng 尚不能确定…, vẫn chưa thể xác định. Dạng bài 缩写 trong tài liệu HSK 6 hệ cũ rất hữu ích để luyện nén ý. Bài dưới đây rút ngắn độ dài để tự kiểm, còn khi làm đề HSK 3.0 hãy dùng đúng nhiệm vụ viết và số chữ in trong mẫu tương ứng."
+        ]
+      ],
+      "vocab": [
+        [
+          "据…回忆",
+          "theo hồi ức của một người được dẫn",
+          "据老站长回忆，那天清晨下过一场大雨。",
+          "Jù… huíyì đặt người cung cấp lời kể vào giữa. Với bản ghi, có thể đổi thành 据记录 jù jìlù."
+        ],
+        [
+          "查阅",
+          "tra cứu bằng cách xem hồ sơ, sách báo",
+          "编辑查阅了车站保存的值班记录。",
+          "Cháyuè thiên về chủ động đọc tài liệu để tìm thông tin. 查阅档案 là tra hồ sơ lưu trữ."
+        ],
+        [
+          "核实",
+          "xác minh xem thông tin có đúng không",
+          "记者打了三个电话才核实了出发时间。",
+          "Héshí tập trung vào độ xác thực sau kiểm tra. 核对 nghiêng về thao tác đặt các bản cạnh nhau để so."
+        ],
+        [
+          "线索",
+          "manh mối dẫn điều tra hoặc kiểm chứng",
+          "照片背后的日期提供了新的线索。",
+          "Xiànsuǒ thường ghép với 提供 hoặc 寻找. Một manh mối 线索 chưa đủ để rút ra kết luận 结论."
+        ],
+        [
+          "误传",
+          "thông tin sai lan truyền qua kể lại",
+          "关于车站即将关闭的消息原来是误传。",
+          "Wùchuán có thể làm danh từ hoặc động từ. Dùng khi đã có căn cứ bác lời truyền, không tự suy ra ai đó nói dối."
+        ],
+        [
+          "尚未",
+          "vẫn chưa, trong giọng văn viết",
+          "钟表停走的具体日期尚未查明。",
+          "Shàngwèi thường đứng trước động từ. 尚未查明 để ngỏ khả năng về sau sẽ làm rõ."
+        ]
+      ],
+      "reading": [
+        "Bài báo phải sửa trước giờ lên trang",
+        "老车站改建成书店后，大厅里那座停在六点四十分的挂钟成了读者最爱拍照的地方。有人说，最后一列客车就是在这个时候离开的。站里的工人为纪念那趟车，特意让钟停在了那一刻。实习记者小贺听了，给周末版写了一篇题为《留下最后一分钟》的短文。¶交稿前，编辑问她，这六点四十分究竟是早晨还是傍晚。小贺答不上来，便去查阅旧报纸。报上刊登的时刻表显示，车站停运前，末班客车原定下午六点二十分开出。不过，列车也有晚点的时候。她又找到了当天的值班记录，其中写着，末班客车因等候一位行动不便的旅客，晚了五分钟才出发。¶至于挂钟为什么停下，曾在车站工作的几个人说法不一。一位老人记得，早在车站停运前，挂钟就经常出毛病。另一位却坚信，书店开张时自己还听到过钟声。两人都拿不出当时的照片或修理单。¶小贺删掉了工人让钟停下的情节，却把老人们的话保留下来，分别注明是谁在什么场合说的。文章见报后，有读者寄来一张照片。画面上的钟指着六点四十分，背面却只写着“那年秋天”。小贺把它收进资料袋，等着下一条线索。"
+      ],
+      "listening": [
+        "Biên tập viên giải thích cách sửa chú thích ảnh",
+        "这张老照片原先的说明是“车站停运当天，旅客在售票窗口前排起长队”。上星期，一位读者写信说，自己就在队伍里，当时大家是在等着领新发的公交卡。我们于是找到了拍照的师傅。他说那天确实去过车站，可他一天拍了好几处地方，已经说不准每一张是在哪儿拍的。后来，同事把照片放大，发现窗口旁边有半张通知，能看清“凭身份证领取”这几个字。现在我们能确认的，是队伍里有人在等着领取某样东西。到底领的是不是公交卡，照片本身还不足以说明。下次印刷时，我们打算把读者的回忆单独列在照片旁边。"
+      ],
+      "guide": [
+        "lǎo chēzhàn gǎijiàn chéng shūdiàn hòu， dàtīng lǐ nà zuò tíng zài liùdiǎn sì shífēn de guàzhōng chéng le dúzhě zuì ài pāizhào de dìfāng。 yǒurén shuō， zuìhòu yīliè kèchē jiùshì zài zhège shíhou líkāi de。 zhàn lǐ de gōngrén wèi jìniàn nà tàng chē， tèyì ràng zhōng tíng zài le nàyīkè。 shíxí jìzhě xiǎo hè tīng le， gěi zhōumòbǎn xiě le yīpiān tíwèi 《liúxià zuìhòu yìfēnzhōng》 de duǎnwén。 ¶ jiāogǎo qián， biānjí wèn tā， zhè liùdiǎn sì shífēn jiūjìng shì zǎochén háishi bàngwǎn。 xiǎo hè dá bù shànglái， biàn qù cháyuè jiù bàozhǐ。 bàoshàng kāndēng de shíkèbiǎo xiǎnshì， chēzhàn tíngyùn qián， mòbān kèchē yuándìng xiàwǔ liùdiǎn’èr shífēn kāichū。 bùguò， lièchē yě yǒu wǎndiǎn de shíhou。 tā yòu zhǎodào le dāngtiān de zhíbān jìlù， qízhōng xiě zhe， mòbān kèchē yīn děnghòu yīwèi xíngdòngbùbiàn de lǚkè， wǎn le wǔfēnzhōng cái chūfā。 ¶ zhìyú guàzhōng wèishénme tíngxià， céng zài chēzhàn gōngzuò de jǐge rén shuōfǎbùyī。 yīwèi lǎorén jìde， zǎo zài chēzhàn tíngyùn qián， guàzhōng jiù jīngcháng chūmáobìng。 lìng yīwèi què jiānxìn， shūdiàn kāizhāng shí zìjǐ hái tīngdào guò zhōngshēng。 liǎng rén dōu nábùchū dāngshí de zhàopiàn huò xiūlǐ dān。 ¶ xiǎo hè shāndiào le gōngrén ràng zhōng tíngxià de qíngjié， què bǎ lǎo rénmen dehuà bǎoliú xiàlai， fēnbié zhùmíng shì shuí zài shénme chǎnghé shuō de。 wénzhāng jiànbào hòu， yǒu dúzhě jì lái yīzhāng zhàopiàn。 huàmiàn shàng de zhōng zhǐzhe liùdiǎn sì shífēn， bèimiàn què zhǐ xiě zhe “nànián qiūtiān”。 xiǎo hè bǎ tā shōu jìn zīliàodài， děng zhe xià yītiáo xiànsuǒ。",
+        "zhè zhāng lǎozhàopiàn yuánxiān de shuōmíng shì “chēzhàn tíngyùn dāngtiān， lǚkè zài shòupiào chuāngkǒu qiánpái qǐ chángduì”。 shàngxīngqī， yīwèi dúzhě xiěxìn shuō， zìjǐ jiù zài duìwǔ lǐ， dāngshí dàjiā shì zài děng zhe lǐng xīn fā de gōngjiāo kǎ。 wǒmen yúshì zhǎodào le pāizhào de shīfu。 tā shuō nàtiān quèshí qùguò chēzhàn， kě tā yītiān pāi le hǎojǐchù dìfāng， yǐjīng shuō bùzhǔn měi yīzhāng shì zài nǎ’er pāi de。 hòulái， tóngshì bǎ zhàopiàn fàngdà， fāxiàn chuāngkǒu pángbiān yǒu bànzhāng tōngzhī， néng kànqīng “píng shēnfènzhèng lǐngqǔ” zhè jǐge zì。 xiànzài wǒmen néng quèrèn de， shì duìwǔ lǐ yǒurén zài děng zhe lǐngqǔ mǒuyàng dōngxī。 dàodǐ lǐng de shìbùshì gōngjiāo kǎ， zhàopiàn běnshēn hái bùzúyǐ shuōmíng。 xiàcì yìnshuā shí， wǒmen dǎsuàn bǎ dúzhě de huíyì dāndú liè zài zhàopiàn pángbiān。"
+      ],
+      "order": [
+        "一开始，记者把老人的回忆当成了已经核实的事实。",
+        "编辑读到这段回忆，追问有没有当年的书面记录。",
+        "为了回答这个问题，记者查阅了三本值班日记。",
+        "三本日记的记载都与回忆有出入，记者于是改写了开头。",
+        "这段回忆 cần lời kể xuất hiện trước. 这个问题 chỉ yêu cầu tìm ghi chép đương thời. Sau khi tra đủ 三本, mới có thể tổng kết cả ba khác với hồi ức và nói hậu quả biên tập."
+      ],
+      "questions": [
+        [
+          "R",
+          "Mảnh chứng cứ nào trực tiếp bác nhận định kim đồng hồ trùng giờ tàu cuối thực sự rời ga?",
+          "Lịch 18 giờ 20 ghép với nhật ký trễ 5 phút",
+          "Chỉ lịch trình dự kiến 18 giờ 20",
+          "Ảnh đồng hồ ghi mặt sau “mùa thu năm ấy”",
+          "原定 là giờ dự kiến. Nhật ký xác nhận tàu trễ năm phút, tức 18 giờ 25, khác 18 giờ 40. Cần ghép hai dữ kiện.",
+          "Lịch một mình chưa loại trừ khả năng muộn hai mươi phút, điều phóng viên cũng đã cân nhắc.",
+          "Ảnh không ghi ngày chụp cụ thể, cũng không có giờ tàu khởi hành nên không nối được hai sự kiện."
+        ],
+        [
+          "R",
+          "Tại sao việc giữ hai lời kể trái nhau vẫn hợp lý sau khi bỏ tình tiết công nhân cố ý dừng đồng hồ?",
+          "Cả hai được ghi đúng tư cách hồi ức có nguồn.",
+          "Cả hai xác nhận đồng hồ hỏng trước khi ga đóng.",
+          "Ảnh gửi về sau đã xác minh lời của người thứ hai.",
+          "分别注明是谁在什么场合说的 giữ nguồn và hoàn cảnh, còn nguyên nhân dừng chưa được coi là sự thật đã kiểm chứng.",
+          "Một người nhớ đồng hồ hay hỏng, người khác còn nghe tiếng chuông khi hiệu sách khai trương. Họ không đồng thuận.",
+          "Ảnh chỉ cho thấy một giờ trên mặt đồng hồ. Không xác định được lúc chụp hay có tiếng chuông."
+        ],
+        [
+          "L",
+          "Chi tiết mới đọc được trên ảnh hỗ trợ kết luận hẹp nào?",
+          "Có người chờ nhận một thứ cần giấy tờ.",
+          "Cả hàng đang nhận thẻ xe buýt mới.",
+          "Hàng người chắc chắn đang mua vé tàu.",
+          "凭身份证领取 cho biết quy trình nhận bằng giấy tờ tùy thân. Nhân viên chỉ dám khẳng định 有人在等着领取某样东西.",
+          "公交卡 mới là hồi ức độc giả. Nửa thông báo còn lại không nêu vật cần nhận.",
+          "Lời chú thích cũ nói đến quầy vé, nhưng các chữ đọc được là 领取, nhận, chưa chứng minh mua vé."
+        ],
+        [
+          "L",
+          "Vì sao lời thợ ảnh chưa đủ xác định địa điểm bức ảnh?",
+          "Ông đã chụp nhiều nơi và không nhớ từng tấm.",
+          "Ông phủ nhận tới nhà ga vào ngày hôm đó.",
+          "Ông chỉ nhìn thấy nửa tờ thông báo ở quầy.",
+          "一天拍了好几处地方 đi với 说不准每一张是在哪儿拍的. Việc từng có mặt ở ga không xác định bức ảnh được chụp tại đó.",
+          "确实去过车站 khẳng định ông có tới ga.",
+          "Việc phóng ảnh đọc một nửa thông báo do 同事 thực hiện sau khi hỏi thợ ảnh."
+        ],
+        [
+          "V",
+          "Câu nào mô tả hợp nhất giá trị của ảnh không rõ ngày trong bài đọc?",
+          "照片提供了线索。",
+          "照片核实了停钟的原因。",
+          "照片纠正了列车时刻表。",
+          "Tấm ảnh lưu được giờ hiển thị nhưng thiếu ngày nên có giá trị gợi hướng tìm tiếp, đúng với 线索.",
+          "Ảnh tĩnh không cho biết máy hỏng hay có người chủ ý dừng, nên chưa thể 核实原因.",
+          "Không có giờ khởi hành của tàu trong ảnh để đối chiếu hoặc sửa thời gian biểu."
+        ],
+        [
+          "G",
+          "Muốn giữ nghĩa “nhờ đối chiếu, phóng viên đã phát hiện chỗ sai”, chọn bản có chủ ngữ và quan hệ rõ nhất.",
+          "经过核对，记者发现了错误。",
+          "经过记者的核对，使发现了错误。",
+          "记者经过核对，错误发现了记者。",
+          "经过核对 nêu quá trình, 记者 là người thực hiện hành động 发现. Hai thành phần không tranh vai.",
+          "使 không có đối tượng được khiến làm gì, còn cụm 经过记者的核对 chỉ làm trạng ngữ.",
+          "Sau dấu phẩy, 错误 thành chủ thể phát hiện phóng viên, đảo ngược quan hệ nghĩa."
+        ],
+        [
+          "W",
+          "Tóm lược ghi chép về giờ tàu. Chọn câu giữ đúng cả giờ dự kiến lẫn giờ thực tế.",
+          "列车原定十八点二十分开，实际晚了五分钟。",
+          "列车比原计划晚了二十分钟，正好六点四十开。",
+          "值班记录把原定的开车时间改成了十八点二十五分。",
+          "原定 và 实际 tách kế hoạch khỏi chênh lệch có ghi chép. Từ đó suy ra 18 giờ 25.",
+          "Hai mươi phút là chênh với mặt đồng hồ, không phải con số trong nhật ký.",
+          "Nhật ký ghi việc xảy ra. Không có thông tin nhà ga sửa giờ quy định trên lịch."
+        ],
+        [
+          "W",
+          "Trong báo cáo ca ngợi công tác soát bài, sửa 提高了准确性和错误率 thế nào để giữ cả hai chỉ số đúng hướng?",
+          "提高了准确性，降低了错误率。",
+          "降低了准确性，提高了错误率。",
+          "提高了准确性，也提高了错误率。",
+          "Dùng hai động từ riêng để độ chính xác tăng còn tỉ lệ lỗi giảm, khớp ý đánh giá tích cực.",
+          "Cả hai chiều bị đảo, mô tả chất lượng giảm.",
+          "Tách động từ nhưng vẫn nói tỉ lệ lỗi tăng, nên chưa sửa mâu thuẫn về nghĩa."
+        ],
+        [
+          "S",
+          "Đọc bản tin về thẻ xe buýt. Lời dẫn nào giữ đúng vị thế của lời độc giả?",
+          "据一位读者回忆，当时人们在等着领公交卡。",
+          "照片清楚地证明，所有人都在领公交卡。",
+          "摄影师证实，那天他只拍了发卡现场。",
+          "据…回忆 gán thông tin thẻ xe buýt cho độc giả và giữ người nói ở vai thuật lại.",
+          "Ảnh không ghi rõ tên vật nhận, càng không chứng minh cho 所有人.",
+          "Thợ ảnh đã đi nhiều nơi và không xác nhận được nơi chụp từng tấm."
+        ],
+        [
+          "S",
+          "Khi bị hỏi “Vậy ai làm đồng hồ dừng?”, câu nào trả lời thẳng và gợi bước kiểm tra có ích?",
+          "原因还没查明，可以再找当年的修理记录。",
+          "既然钟停了，那肯定是工人特意停的。",
+          "车次已经查清，钟什么时候停也就清楚了。",
+          "尚未查明 được nói tự nhiên thành 还没查明. Hồ sơ sửa chữa có thể kiểm tra lời kể đồng hồ hay hỏng.",
+          "Từ việc dừng không thể suy ngay ra chủ ý của công nhân, chi tiết đã bị bỏ.",
+          "Giờ tàu và lúc đồng hồ ngừng là hai dữ kiện độc lập. Chứng cứ về tàu chưa trả lời về máy đồng hồ."
+        ]
+      ],
+      "write": [
+        "Viết bản rút gọn 150 đến 200 chữ Hán từ bài đọc. Giữ lời đồn, phép kiểm tra giờ tàu, điều chưa rõ và quyết định biên tập. Không thêm ý kiến cá nhân. Sau đó chọn hai lỗi trong phần trắc nghiệm để sửa trên giấy.",
+        "老车站改成书店后，有人说，大厅的挂钟停在六点四十分，是工人为了纪念末班客车离站的时刻而特意安排的。记者小贺查阅时刻表和当天的值班记录，得知客车原定下午六点二十分出发，实际只晚了五分钟。至于挂钟何时停走，几位老职工的回忆并不一致。小贺删去了工人故意停钟的情节，注明了各段回忆的来源。后来读者寄来的照片没有确切日期，停钟的原因仍未查明。",
+        "有人说 giữ lời đồn ở đúng vị trí. Thời gian và độ trễ giúp kiểm tra lập luận mà không cần kể hết chuyến đi tìm tin. 仍未查明 giữ kết mở. Hai bản sửa có thể đối chiếu là 经过核对，记者发现了错误 và 编辑提高了准确性，降低了错误率.",
+        "Đủ bốn ý trong 150 đến 200 chữ",
+        "Phân biệt lời kể và nhật ký",
+        "Sửa được chủ ngữ và chiều nghĩa của hai câu"
+      ],
+      "speak": [
+        "Trong 60 đến 75 giây, báo cáo lại bài nghe cho ban biên tập. Nêu vấn đề của chú thích cũ, đóng góp riêng của ba nguồn và đề xuất một chú thích ngắn, thận trọng.",
+        "原来的图片说明把排队地点和时间都写得很肯定，可是现有材料还支持不了这么具体的说法。一位自称在现场的读者记得，当时大家在领公交卡。摄影师只能确认自己那天去过车站，因为还拍了别的地方，无法判断这张照片究竟摄于何处。放大照片以后，同事看清了通知上的“凭身份证领取”，却没看到物品名称。我建议把图片说明暂时改成“人们在一处窗口前排队，窗口旁贴着领取物品的通知”，再把读者的回忆另列出来，注明来源。",
+        "Cụm 现有材料 giới hạn phát biểu ở chứng cứ hiện có. Độc giả nhớ vật được nhận, thợ ảnh nhớ hành trình, còn ảnh chỉ hiện chữ. Lời chú thích đề xuất bỏ cả địa điểm và ngày chưa chắc. Thu lại một lượt nếu đã nói 公交卡 như kết luận chắc chắn.",
+        "Trình bày đủ ba nguồn",
+        "Giữ giới hạn của từng nguồn",
+        "Đề xuất chú thích có thể in"
+      ],
+      "links": {
+        "R": [
+          [
+            "末班客车原定下午六点二十分开出",
+            "Giờ tàu theo kế hoạch",
+            "",
+            "原定 báo lịch dự kiến. Chỉ có mốc 18 giờ 20 thì chưa biết đoàn tàu có khởi hành đúng giờ hay không."
+          ],
+          [
+            "晚了五分钟才出发",
+            "Dữ kiện xác định giờ đi thực",
+            "",
+            "Nhật ký cho biết chậm năm phút tính từ giờ quy định. Lúc đi thực tế là 18 giờ 25, khác giờ trên đồng hồ."
+          ],
+          [
+            "分别注明是谁在什么场合说的",
+            "Cách giữ hai lời kể chưa thống nhất",
+            "",
+            "分别 giữ riêng từng người và hoàn cảnh phát ngôn, cho phép đăng hồi ức mà không xác nhận chúng đều đúng."
+          ]
+        ],
+        "L": [
+          [
+            "自己就在队伍里",
+            "Tư cách nhân chứng do độc giả tự nêu",
+            "",
+            "自己 chỉ người viết thư cho tòa soạn. Việc tự nhận có mặt cần phân biệt với điều kiểm được trên ảnh."
+          ],
+          [
+            "说不准每一张是在哪儿拍的",
+            "Giới hạn trí nhớ của thợ ảnh",
+            "",
+            "说不准 đi với từng tấm. Thợ ảnh nhớ hôm ấy có tới ga nhưng còn chụp ở nhiều nơi khác."
+          ],
+          [
+            "凭身份证领取",
+            "Phần thông báo thực sự đọc được",
+            "",
+            "凭 cho biết dùng giấy tờ nào để nhận. 领取 không kèm tên vật nên chưa đủ chứng minh đó là thẻ xe buýt."
+          ]
+        ],
+        "W": [
+          [
+            "有人说",
+            "Giữ khoảng cách với lời truyền",
+            "",
+            "Cụm dẫn lời ngắn này đã ngăn người đọc nhầm câu chuyện cố ý dừng đồng hồ với kết luận của người viết."
+          ],
+          [
+            "查阅时刻表和当天的值班记录",
+            "Nén hai bước kiểm chứng vào một cụm",
+            "",
+            "时刻表 cho giờ dự định, còn 当天的值班记录 ghi độ trễ. Giữ cả hai nguồn để người đọc tự tính lại."
+          ],
+          [
+            "停钟的原因仍未查明",
+            "Kết thúc ở ranh giới chứng cứ",
+            "",
+            "仍未 cho thấy ảnh mới gửi vẫn không giải quyết được nguyên nhân dù giờ tàu đã rõ."
+          ]
+        ],
+        "S": [
+          [
+            "现有材料还支持不了这么具体的说法",
+            "Nêu điểm yếu của chú thích cũ",
+            "",
+            "现有 giới hạn đánh giá ở tài liệu đang có. 这么具体 trỏ về cả nơi và ngày từng được viết chắc chắn."
+          ],
+          [
+            "却没看到物品名称",
+            "Thu hẹp kết luận rút từ ảnh",
+            "",
+            "却 chuyển từ những chữ nhìn thấy sang phần còn thiếu. Vì vậy người trình bày tránh gọi đích danh thẻ xe buýt."
+          ],
+          [
+            "再把读者的回忆另列出来，注明来源",
+            "Giữ lời kể ở mục có ghi nguồn",
+            "",
+            "另列 phân tách hồi ức khỏi chú thích ảnh. 注明来源 vẫn cho độc giả biết chi tiết ấy xuất phát từ đâu."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 14,
+      "chapter": 7,
+      "id": "ZH-14",
+      "title": "Ngày sửa đồ trong khu phố",
+      "objective": "Biên tập một thông báo có điều kiện tham gia và lập luận về cách chia chỗ dựa trên hai nguồn.",
+      "refs": [
+        "ZHX020",
+        "ZHX021",
+        "ZHY0303"
+      ],
+      "teach": [
+        [
+          "Thông báo phải dẫn tới hành động",
+          "Một thông báo về hoạt động cộng đồng cần cho người đọc biết có thuộc diện tham gia không, làm gì, ở đâu, trước mốc nào và tìm ai khi có ngoại lệ. So sánh 请大家抓紧时间, mong mọi người nhanh tay, với 请于周四十七时前向服务台登记, mời đăng ký tại quầy trước 17 giờ thứ Năm. Đừng dùng mốc đăng ký thay giờ tổ chức. Khi chuyển giọng nói sang văn bản, đổi 有事儿就来找我们 thành 如有疑问，请到服务台咨询."
+        ],
+        [
+          "Mục đích, phòng tránh và hậu quả",
+          "请带上旧衣物，以便师傅判断需要哪些材料 yêu cầu mang áo cũ để thợ xem cần vật liệu gì. 以便 yǐbiàn giới thiệu mục đích thuận lợi. 写清尺寸，以免白跑一趟 nhắc ghi rõ kích thước để khỏi đi mất công, dùng 以免 yǐmiǎn trước điều muốn tránh. 尺寸写错了，以致材料不够用 có 以致 yǐzhì nối với hậu quả đã xảy ra. Nếu vế trước là một lời dặn, kiểm tra xem vế sau là mục tiêu hay rủi ro."
+        ],
+        [
+          "Hai nhiệm vụ viết cần hai cách đọc lại",
+          "Khi luyện theo mẫu HSK 6 thuộc hệ 3.0, tách bài viết phục vụ một tình huống khỏi bài nghị luận. Với thông báo, thử đóng vai người đến muộn để tìm chỗ mơ hồ. Với nghị luận, sau mỗi bằng chứng hãy hỏi 为什么这能支持我的看法, vì sao điều ấy ủng hộ ý của mình. Mệnh đề 固然…但… cho phép công nhận ưu điểm của phương án khác trước khi giải thích điều kiện khiến mình chọn khác. Kết luận cần phân biệt đề xuất cá nhân với nội quy đã thông qua."
+        ]
+      ],
+      "vocab": [
+        [
+          "名额",
+          "suất, số chỗ dành cho một nhóm",
+          "本周的修补活动还剩两个名额。",
+          "Míng'é viết có dấu tách âm tiết. 名额有限 báo số chỗ có hạn, chưa cho biết phân theo tiêu chí gì."
+        ],
+        [
+          "预约",
+          "đặt lịch trước",
+          "参加讲座不必预约。",
+          "Yùyuē thường dùng với dịch vụ có giờ hẹn. 取消预约 là hủy lịch, 候补 là chờ chỗ trống."
+        ],
+        [
+          "现场",
+          "tại chỗ, ngay nơi diễn ra",
+          "我们给现场报名的居民留了六个位置。",
+          "Xiànchǎng có thể đứng trước 报名 để phân biệt với đăng ký trước qua mạng hoặc điện thoại."
+        ],
+        [
+          "候补",
+          "chờ thế chỗ khi có người rút",
+          "报名已满，您可以先登记候补。",
+          "Hòubǔ cho biết chưa có chỗ chắc chắn. 按顺序递补 là lần lượt đưa người kế tiếp vào chỗ trống."
+        ],
+        [
+          "征求意见",
+          "chủ động xin ý kiến từ người liên quan",
+          "确定方案前，我们先向居民征求意见。",
+          "Zhēngqiú yìjiàn thường đi với 向 nêu người được hỏi. Ý kiến nhận được chưa đồng nghĩa với quyết định."
+        ],
+        [
+          "兼顾",
+          "tính đến đồng thời nhiều nhu cầu",
+          "新办法要兼顾效率和公平。",
+          "Jiāngù thường đi với hai đối tượng như 效率和公平, hiệu quả và công bằng. Nên chỉ rõ mỗi nhu cầu được đáp ứng bằng biện pháp nào."
+        ]
+      ],
+      "reading": [
+        "Dự thảo ngày hội sửa quần áo",
+        "去年秋天，青石社区在周末办了一次旧衣修补活动。六位裁缝从上午九点忙到中午，每人接待四户居民。活动不接受提前报名，结果有人七点就来排队，住得远的几户人家九点赶到时，已经领不到号码了。另有不少居民只想学学怎么换拉链，却和要请师傅动手修衣服的人排在了同一支队伍里。¶这一次，社区拟把活动安排在下周六上午九点到十二点，地点仍在一楼活动室。二十四个修补名额中，十八个可以提前到服务台预约，其余六个当天八点半起在现场发放。每户限领一个号，只能带一件需要修补的衣物。已预约者如不能到场，请在周五下午四点前通知服务台，以便工作人员按候补顺序联系其他居民。¶至于只想学手艺的人，社区准备在隔壁的二号教室开一堂示范课，九点半开始，不占用修补名额。方案目前仍在征求意见，居民可以在本周四下午五点前到服务台留言。有人提出，不如把六个现场名额也改为预约，免得大家再排队。也有人担心，这样会让临时才知道消息的人失去机会。"
+      ],
+      "listening": [
+        "Cuộc họp của nhóm thợ may tình nguyện",
+        "我是去年在现场帮忙登记的志愿者。有人问，既然今年另开一堂示范课，能不能也多收几件衣服？我想说明一下，去年跟大家讲怎么换拉链的，恰好就是负责修补的那几位师傅。讲解的时候，手上的活儿自然得停一停。今年二号教室的课由职业学校的一位老师单独负责，六位师傅可以专心修衣服。按理说，他们能腾出一些时间。不过，一条裤子改短一点儿和一件大衣换里子，花的工夫差得远。我建议先记下每件衣服实际用了多少时间，下一次商量名额的时候再拿出来看。现在就向居民保证一定能多收六件，我看还太早。"
+      ],
+      "guide": [
+        "qùnián qiūtiān， qīngshí shèqū zài zhōumò bàn le yīcì jiùyī xiūbǔ huódòng。 liùwèi cáiféng cóng shàngwǔ jiǔdiǎn máng dào zhōngwǔ， měirén jiēdài sìhù jūmín。 huódòng bù jiēshòu tíqián bàomíng， jiēguǒ yǒurén qīdiǎn jiù lái páiduì， zhù dé yuǎn de jǐhù rénjiā jiǔdiǎn gǎndào shí， yǐjīng lǐng bùdào hàomǎ le。 lìng yǒu bùshǎo jūmín zhǐ xiǎng xuéxué zěnme huàn lāliàn， què hé yào qǐng shīfu dòngshǒu xiū yīfu de rén pái zài le tóng yīzhī duìwǔ lǐ。 ¶ zhè yīcì， shèqū nǐ bǎ huódòng ānpái zài xià zhōuliù shàngwǔ jiǔdiǎn dào shí’èrdiǎn， dìdiǎn réng zài yīlóu huódòngshì。 èrshísìgè xiūbǔ míng’é zhōng， shíbāgè kěyǐ tíqián dào fúwùtái yùyuē， qíyú liùgè dāngtiān bādiǎnbàn qǐ zài xiànchǎng fāfàng。 měihù xiàn lǐng yígè hào， zhǐnéng dài yījiàn xūyào xiūbǔ de yīwù。 yǐ yùyuē zhě rú bùnéng dàochǎng， qǐng zài zhōuwǔ xiàwǔ sìdiǎn qián tōngzhī fúwùtái， yǐbiàn gōngzuòrényuán àn hòubǔ shùnxù liánxì qítā jūmín。 ¶ zhìyú zhǐ xiǎng xué shǒuyì de rén， shèqū zhǔnbèi zài gébì de èrhào jiàoshì kāi yītáng shìfànkè， jiǔdiǎnbàn kāishǐ， bù zhànyòng xiūbǔ míng’é。 fāng’àn mùqián réng zài zhēngqiúyìjiàn， jūmín kěyǐ zài běn zhōusì xiàwǔ wǔdiǎn qián dào fúwùtái liúyán。 yǒurén tíchū， bùrú bǎ liùgè xiànchǎng míng’é yě gǎiwéi yùyuē， miǎnde dàjiā zài páiduì。 yě yǒurén dānxīn， zhèyàng huì ràng línshí cái zhīdào xiāoxi de rén shīqùjīhuì。",
+        "wǒ shì qùnián zài xiànchǎng bāngmáng dēngjì de zhìyuànzhě。 yǒurén wèn， jìrán jīnnián lìng kāi yītáng shìfànkè， néng bùnéng yě duō shōu jǐjiàn yīfu？ wǒ xiǎng shuōmíng yīxià， qùnián gēn dàjiā jiǎng zěnme huàn lāliàn de， qiàhǎo jiùshì fùzé xiūbǔ de nà jǐwèi shīfu。 jiǎngjiě de shíhou， shǒushàng de huó’er zìrán dé tíng yī tíng。 jīnnián èrhào jiàoshì de kè yóu zhíyè xuéxiào de yīwèi lǎoshī dāndú fùzé， liùwèi shīfu kěyǐ zhuānxīn xiū yīfu。 ànlǐshuō， tāmen néng téngchū yīxiē shíjiān。 bùguò， yītiáo kùzi gǎiduǎn yīdiǎn’er hé yījiàn dàyī huàn lǐzi， huā de gōngfū chàdeyuǎn。 wǒ jiànyì xiān jìxià měijiàn yīfu shíjì yòng le duōshǎo shíjiān， xià yīcì shāngliang míng’é de shíhou zài náchū láikàn。 xiànzài jiù xiàng jūmín bǎozhèng yīdìng néng duō shōu liùjiàn， wǒ kàn hái tài zǎo。"
+      ],
+      "order": [
+        "上次没能领到号码的居民提出，排队时间太长了。",
+        "针对这一意见，社区准备拿出一部分名额供大家提前预约。",
+        "这个办法公布后，又有人问，临时得知消息怎么办。",
+        "为了照顾这部分人，社区决定仍在现场留几个位置。",
+        "这一意见 trỏ về thời gian xếp hàng. 这个办法 phải có phương án đặt trước làm tiền đề. Câu hỏi về người biết tin muộn tạo nhóm được gọi là 这部分人 trong phản hồi cuối."
+      ],
+      "questions": [
+        [
+          "R",
+          "Theo dự thảo, một người chỉ muốn học thay khóa kéo cần làm gì?",
+          "Đến lớp số hai lúc chín rưỡi",
+          "Lấy một trong sáu số phát tại chỗ",
+          "Đặt một trong mười tám suất sửa",
+          "示范课 ở 二号教室 bắt đầu 九点半 và 不占用修补名额. Người chỉ học không tranh suất với người mang áo đến sửa.",
+          "Sáu số tại chỗ thuộc nhóm 二十四个修补名额, dành cho nhận đồ sửa.",
+          "Mười tám suất đặt trước cũng thuộc dịch vụ sửa trực tiếp, không phải lớp minh họa."
+        ],
+        [
+          "R",
+          "Hai mốc thứ Năm và thứ Sáu khác chức năng thế nào?",
+          "Thứ Năm góp ý, thứ Sáu báo không đến được",
+          "Thứ Năm nhận đồ, thứ Sáu học thay khóa",
+          "Thứ Năm hủy hẹn, thứ Sáu duyệt dự thảo",
+          "本周四下午五点前 là hạn để lại ý kiến. 周五下午四点前 dành cho người đã đặt nhưng muốn nhường chỗ.",
+          "Nhận đồ và lớp minh họa đều thuộc sáng thứ Bảy dự kiến tổ chức.",
+          "Dự thảo không nêu ngày phê duyệt. Việc báo không tới gắn với thứ Sáu, không phải thứ Năm."
+        ],
+        [
+          "L",
+          "Vì sao có thể kỳ vọng thợ có thêm thời gian lần này?",
+          "Người dạy lớp minh họa nay là giáo viên riêng",
+          "Số thợ trực tiếp sửa tăng từ sáu lên bảy",
+          "Mỗi thợ đã cam kết nhận thêm một áo",
+          "职业学校的一位老师单独负责 việc dạy. Sáu thợ không còn phải dừng tay để hướng dẫn xen kẽ.",
+          "Giáo viên trường nghề dạy ở phòng hai. Người trực tiếp sửa vẫn là 六位师傅.",
+          "Ý cam kết nhận thêm sáu món bị người phát biểu đánh giá là còn quá sớm."
+        ],
+        [
+          "L",
+          "Loại dữ liệu nào được đề nghị thu trước khi tăng số suất?",
+          "Thời gian thực tế để sửa từng món",
+          "Số phút xếp hàng của từng hộ",
+          "Tỉ lệ người dự lớp muốn học may",
+          "先记下每件衣服实际用了多少时间 đáp lại chênh lệch giữa lên gấu quần và thay lót áo khoác.",
+          "Thời gian xếp hàng liên quan cách chia suất. Người phát biểu đang hỏi khả năng xử lý của thợ.",
+          "Số người học có ích cho lớp hướng dẫn nhưng không đo khối lượng việc sửa quần áo."
+        ],
+        [
+          "V",
+          "Nhận tin 您已登记候补 có nghĩa chính xác là gì?",
+          "Đã vào danh sách chờ thay chỗ trống",
+          "Đã được bảo đảm một suất chính thức",
+          "Bắt buộc phải đến xếp hàng từ sáng",
+          "候补 nói chỉ có thể được gọi khi phát sinh chỗ. Cần chờ thông báo xác nhận tiếp theo.",
+          "登记 ghi nhận tên trong danh sách chờ, chưa phải 预约成功.",
+          "Tin không nhắc giờ đến hoặc quy định xếp hàng tại chỗ."
+        ],
+        [
+          "G",
+          "Câu nào dùng từ nối để nêu một hậu quả bất lợi đã xảy ra?",
+          "公告漏写了日期，以致不少人白跑了一趟。",
+          "请写清日期，以免大家白跑一趟。",
+          "请写清日期，以便大家安排时间。",
+          "漏写了 là lỗi đã có. 以致 dẫn hậu quả nhiều người đã phải đi mất công.",
+          "以免 đưa vào rủi ro muốn tránh trong lời dặn, chưa khẳng định đã xảy ra.",
+          "以便 dẫn mục đích tích cực là sắp xếp thời gian."
+        ],
+        [
+          "W",
+          "Dự thảo còn đang lấy ý kiến. Câu mở thông báo góp ý nào phản ánh đúng trạng thái ấy?",
+          "社区拟于下周六举办修补活动，现征求意见。",
+          "修补办法已经正式通过，恕不接受任何意见。",
+          "下周六的修补活动因故取消，特此通知。",
+          "拟于 cho biết dự định còn 现征求意见 mời góp ý ngay bây giờ.",
+          "已经正式通过 khẳng định đã duyệt và từ chối nhận ý kiến, trái trạng thái dự thảo.",
+          "取消 gán cho sự kiện một quyết định hủy không có trong nguồn."
+        ],
+        [
+          "W",
+          "Viết nghị luận ủng hộ giữ sáu suất tại chỗ. Câu nào vừa nhìn nhận ưu điểm đặt trước vừa bảo vệ lựa chọn?",
+          "提前预约固然省时，但也得给临时得知消息的人留机会。",
+          "只要有人排队，就说明任何预约都没有用。",
+          "六位师傅一定能多收六件，所以应该取消现场报名。",
+          "固然 công nhận lợi ích giảm thời gian, 但 chuyển sang nhu cầu của người biết tin muộn.",
+          "Có người xếp hàng không đủ để bác mọi lợi ích của đặt trước. Ý này còn thiếu lý do cho con số sáu.",
+          "Khả năng sửa thêm chưa được xác minh. Kết luận hủy đăng ký tại chỗ trái quan điểm yêu cầu."
+        ],
+        [
+          "S",
+          "Hội đồng hỏi có chắc nhận được ba mươi món lần này không. Trả lời sao theo ý người tình nguyện?",
+          "可能会省些时间，能多收几件还得看实际情况。",
+          "教师既然来了，就一定能多收六件。",
+          "只能减少名额，完全没有节省时间的可能。",
+          "可能 diễn tả kỳ vọng có cơ sở còn 还得看 giữ lại biến số độ khó mỗi món.",
+          "Một giáo viên thay việc hướng dẫn không tương đương sáu sản phẩm sửa thêm.",
+          "Người phát biểu có nói 能腾出一些时间. Khẳng định chỉ có thể giảm chỗ là đi quá xa."
+        ],
+        [
+          "S",
+          "Một cư dân muốn hủy lượt để nhường người khác. Theo dự thảo, lời hướng dẫn nào đủ người nhận và hạn?",
+          "请在周五下午四点前通知服务台。",
+          "请在周四下午五点前去教室上课。",
+          "请等活动结束后再告诉裁缝。",
+          "周五下午四点前 để lại thời gian cho 服务台 liên hệ người chờ.",
+          "Mốc thứ Năm là hạn góp ý, còn lớp diễn ra thứ Bảy.",
+          "Đợi kết thúc mới báo khiến chỗ không thể chuyển kịp. Người nhận đúng là quầy dịch vụ."
+        ]
+      ],
+      "write": [
+        "Viết lời mời góp ý 150 đến 200 chữ Hán thay cộng đồng. Nêu ngày giờ và nơi dự kiến, hai cách nhận suất, giới hạn mỗi hộ, hạn báo hủy, lớp riêng và hạn nhận ý kiến. Luyện thêm bằng cách chuyển cùng dữ kiện thành đoạn nghị luận ủng hộ hoặc phản đối giữ sáu suất tại chỗ.",
+        "关于旧衣修补活动征求意见的通知¶各位居民，社区拟于下周六上午九时至十二时在一楼活动室举办旧衣修补活动。每户限修一件。十八个名额可到服务台预约，另六个当天上午八时半起在现场发放。已预约但不能参加的居民，请于周五下午四时前通知服务台，以便安排候补。当天上午九时半，二号教室另设示范课，不占修补名额。您是否赞成保留六个现场名额？欢迎于本周四下午五时前到服务台留言。¶青石社区",
+        "拟于 giữ trạng thái dự thảo, 另 phân luồng và 以便 giải thích việc cần báo sớm. Lời mời góp ý nằm sát hạn gửi. Khi viết thêm, thử lập luận 提前预约固然方便，但临时才知道消息的居民也应该有参加的机会. Muốn bảo vệ con số sáu, phải nói rõ đó là mức thử nghiệm và dữ kiện nào sẽ khiến mình đổi ý.",
+        "Nêu đủ hai nhóm suất và giới hạn mỗi hộ",
+        "Phân biệt hai hạn cùng quầy tiếp nhận",
+        "Giữ trạng thái dự thảo và tách lớp riêng"
+      ],
+      "speak": [
+        "Đóng vai đại diện cư dân phát biểu từ 75 đến 90 giây. Tóm tắt dự thảo và lời người tình nguyện. Đề xuất cách thử sáu suất tại chỗ, trả lời phản đối về xếp hàng và nêu dữ liệu sẽ dùng sau sự kiện.",
+        "我赞成这次先保留六个现场名额。按目前的方案，二十四个名额中已有十八个可以提前预约。对早就知道消息的居民来说，这确实省事。可要是全部改成预约，临时才得知消息的人连试一试的机会都没有。有人担心现场排队太久，我建议发完号码就立即在门口贴出通知，并注明下次登记的办法。至于能不能多收几件衣服，志愿者提醒得很对。另请老师上示范课固然能省时间，可每件衣服修起来有难有易。这次不妨记下六个号码什么时候发完、有多少人没领到，以及师傅修每件衣服用了多久。下次开会时，我们再分别讨论名额怎么分、总数要不要变。",
+        "Câu cuối tách cách phân bổ khỏi tổng số suất. Số người không lấy được lượt liên quan phân bổ, thời gian mỗi món liên quan công suất. Dùng 我建议 để đề xuất cách dán thông báo. Đây là ý riêng của người nói bổ sung vào dự thảo.",
+        "Phân biệt hai nguồn và ý riêng",
+        "Phản hồi trực tiếp lo ngại xếp hàng",
+        "Đề xuất dữ kiện về nhu cầu và khả năng phục vụ"
+      ],
+      "links": {
+        "R": [
+          [
+            "住得远的几户人家九点赶到时",
+            "Bất lợi của hộ ở xa trong đợt cũ",
+            "",
+            "Họ đến đúng giờ hoạt động bắt đầu nhưng số đã phát hết vì có người xếp hàng từ bảy giờ."
+          ],
+          [
+            "每户限领一个号",
+            "Hạn mức tính theo hộ",
+            "",
+            "每户 lấy hộ gia đình làm đơn vị. Nhiều người cùng nhà không vì thế được thêm số."
+          ],
+          [
+            "方案目前仍在征求意见",
+            "Tình trạng dự thảo chưa chốt",
+            "",
+            "目前仍在 diễn tả quá trình đang diễn ra. Những đề nghị chuyển cả sáu suất còn lại sang đặt trước vẫn đang được bàn."
+          ]
+        ],
+        "L": [
+          [
+            "手上的活儿自然得停一停",
+            "Chi phí thời gian khi thợ kiêm giảng dạy",
+            "",
+            "Năm trước thợ đang sửa cũng phải hướng dẫn thay khóa. 得 đọc děi, cho biết họ phải tạm dừng việc đang làm."
+          ],
+          [
+            "花的工夫差得远",
+            "Lý do chưa cam kết nhận thêm sáu món",
+            "",
+            "工夫 nói đến thời gian công sức. Lên gấu quần và thay lót áo khoác đòi mức công rất khác nhau."
+          ],
+          [
+            "先记下每件衣服实际用了多少时间",
+            "Đề xuất thu dữ liệu về công suất",
+            "",
+            "先 đặt việc ghi thời gian thực cho mỗi món trước buổi bàn số suất lần tới, tránh quy đổi theo phỏng đoán."
+          ]
+        ],
+        "W": [
+          [
+            "社区拟于下周六上午九时至十二时",
+            "Đặt lịch dự kiến bằng giọng thông báo",
+            "",
+            "拟于 nhấn kế hoạch, còn 至 nối giờ bắt đầu và kết thúc. Chỉ bỏ 拟 nếu lịch đã được duyệt."
+          ],
+          [
+            "请于周五下午四时前通知服务台",
+            "Hạn người đã đặt cần báo vắng",
+            "",
+            "Mốc thứ Sáu liên hệ với 已预约但不能参加, giúp quầy có thời gian gọi người chờ."
+          ],
+          [
+            "欢迎于本周四下午五时前到服务台留言",
+            "Mời đóng góp về phương án chia suất",
+            "",
+            "欢迎 và 留言 hướng tới người muốn bày tỏ ý kiến. Hạn gửi sớm hơn hạn báo vắng."
+          ]
+        ],
+        "S": [
+          [
+            "对早就知道消息的居民来说，这确实省事",
+            "Thừa nhận lợi ích đặt lịch trước",
+            "",
+            "对…来说 giới hạn người được lợi. Đây là lời nhượng bộ trước khi nhắc những người biết tin muộn."
+          ],
+          [
+            "发完号码就立即在门口贴出通知",
+            "Giải pháp tránh để cư dân chờ vô ích",
+            "",
+            "完 và 就立即 nối việc vừa phát hết số với hành động thông báo ngay, đáp trực tiếp lo ngại xếp hàng."
+          ],
+          [
+            "分别讨论名额怎么分、总数要不要变",
+            "Tách phân bổ khỏi khả năng tăng suất",
+            "",
+            "分别 chia vấn đề thành hai quyết định. Số người hụt chỗ và thời gian sửa mỗi món trả lời hai câu hỏi khác nhau."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

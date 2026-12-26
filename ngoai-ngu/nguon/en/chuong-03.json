@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "C1",
+    "title": "Đọc và nhận diện cách diễn đạt tương đương",
+    "action": "Đánh dấu bằng chứng xác định niên đại hoặc cách đọc bản đồ. Thử thay một từ chỉ số lượng, rồi xác định kết luận có còn đúng.",
+    "goal": "Bảng ba cột gồm câu hỏi, câu bằng chứng và chỗ dễ bị đánh lừa.",
+    "anchor": [
+      "EN19",
+      "EN0626",
+      "EN0588",
+      "EN0612",
+      "ENP0130"
+    ],
+    "start": 14,
+    "end": 20
+  },
+  "lessons": [
+    {
+      "n": 5,
+      "chapter": 3,
+      "id": "EN-05",
+      "title": "Niên đại thật của cây cầu gỗ",
+      "objective": "Tách thông tin bị bác bỏ khỏi thông tin chưa có, giữ nguyên lượng từ khi diễn đạt lại và giải thích sức nặng của từng chứng cứ.",
+      "refs": [
+        "EN24",
+        "EN0612",
+        "EN0630"
+      ],
+      "teach": [
+        [
+          "Ba kết quả cho một nhận định về sự kiện",
+          "Với True, False, Not Given, thử ghép cùng đối tượng, hành động, thời gian và phạm vi. The archive holds exactly two plans xác nhận at least one plan và bác bỏ three plans. Nếu nhận định thêm both were drawn locally, trong khi tác giả không nói nơi vẽ, chọn Not Given. Thiếu bằng chứng cho một chi tiết chưa đủ để kết luận điều ngược lại."
+        ],
+        [
+          "Đọc kỹ hai ngưỡng thời gian",
+          "No earlier than 1840 đặt năm sớm nhất có thể là 1840. By 1840 đặt hạn muộn nhất là 1840. Một tấm gỗ có từ năm 1840 có thể được dùng vào nhiều năm sau. Khi ghép đuôi câu, thử nối đúng ngữ pháp rồi kiểm tra xem chủ ngữ là vật liệu, công trình đầu tiên hay công trình còn lại ngày nay."
+        ],
+        [
+          "Giảm độ chắc chắn đúng chỗ",
+          "The marks suggest that the beam was reused nói về một suy luận. The records show that it was sold nói về việc có chứng từ. Có thể viết The beam may have been reused để diễn đạt khả năng trong quá khứ. Sau may have been, dùng phân từ của động từ khi chủ ngữ chịu tác động. Đừng làm mờ một sự kiện đã xác nhận bằng quá nhiều từ như possibly và perhaps."
+        ]
+      ],
+      "vocab": [
+        [
+          "date back to",
+          "có từ một thời điểm trong quá khứ",
+          "The earliest toll records date back to 1812.",
+          "Chủ ngữ là vật hoặc tư liệu tồn tại từ mốc ấy. Không thêm bị động vào date back."
+        ],
+        [
+          "at the earliest",
+          "sớm nhất cũng phải tới",
+          "The repairs will finish in June at the earliest.",
+          "Mở khả năng muộn hơn mốc nêu ra."
+        ],
+        [
+          "bear traces of",
+          "còn mang dấu vết của",
+          "Several boards bear traces of green paint.",
+          "Bear ở đây là mang dấu vết, không mang nghĩa chịu đựng."
+        ],
+        [
+          "be consistent with",
+          "phù hợp với một cách giải thích",
+          "The pattern would be consistent with repeated repairs.",
+          "Phù hợp với giả thuyết chưa đủ để loại mọi giả thuyết khác."
+        ],
+        [
+          "in the absence of",
+          "khi thiếu, trong trường hợp không có",
+          "In the absence of a bill, the cost remains uncertain.",
+          "Sau of cần một cụm danh từ chỉ bằng chứng hay điều kiện còn thiếu."
+        ],
+        [
+          "pin down",
+          "xác định chính xác",
+          "The team could not pin down the date of the fire.",
+          "Thông dụng khi nói. Trong văn bản trang trọng có thể dùng establish precisely."
+        ]
+      ],
+      "reading": [
+        "Một dòng trong sổ thu phí",
+        "A toll book records a payment for crossing the River Lune at Mill End in 1812. While this establishes the existence of a crossing, the entry does not specify whether travellers used a bridge or a ferry. The first unambiguous reference to a timber bridge appears in a survey completed in 1836. A flood swept that structure away in 1852. The following spring, the parish paid a carpenter to erect its replacement on the same site. When engineers recently examined the replacement, they found three beams cut from trees felled in 1829. All three bore traces of joints that served no purpose in their present positions. The engineers concluded that the timbers had probably been used elsewhere. No surviving invoice identifies their supplier."
+      ],
+      "listening": [
+        "Hướng dẫn viên kể về bức ảnh bến sông",
+        "People often ask whether the photograph in the hall shows the old ferry. It was certainly taken at Mill End. You can match the bend in the river to the one outside. The year written on the back, eighteen seventy, is when the photograph entered the collection. It tells us nothing about when the photographer stood on the bank. As for the boat, what looks like a row of passenger seats is actually a stack of timber. Our best guess is that it was carrying goods."
+      ],
+      "guide": [],
+      "order": [
+        "A visitor noticed an early date on one of the beams.",
+        "That date seemed to place the entire bridge before the flood.",
+        "Yet the beam could have come from an older building.",
+        "Its age alone therefore cannot establish when the bridge was built.",
+        "That date nhắc mốc trên dầm và tạo suy luận về cả cây cầu. Yet đưa ra khả năng tái dùng vật liệu. Its age chỉ tuổi dầm, vì thế câu kết giới hạn giá trị của chứng cứ đầu tiên."
+      ],
+      "questions": [
+        [
+          "R",
+          "TRUE, FALSE or NOT GIVEN? The bridge described in the 1836 survey was still standing at the end of 1852.",
+          "FALSE",
+          "TRUE",
+          "NOT GIVEN",
+          "That structure chỉ cây cầu trong khảo sát. Swept … away in 1852 bác bỏ việc cầu còn đứng vào cuối năm đó.",
+          "On the same site nói cây cầu thay thế cùng địa điểm. Đó là một kết cấu khác.",
+          "Đoạn văn có bằng chứng trái ngược trực tiếp về việc cầu bị cuốn trôi trong năm 1852."
+        ],
+        [
+          "R",
+          "TRUE, FALSE or NOT GIVEN? The carpenter who built the replacement also supplied the three beams.",
+          "NOT GIVEN",
+          "FALSE",
+          "TRUE",
+          "Tư liệu nêu người được trả tiền dựng cầu và thiếu hóa đơn xác định nhà cung ứng. Không biết hai vai trò có trùng nhau hay không.",
+          "No surviving invoice chỉ việc thiếu chứng từ, không chứng minh người thợ không cấp gỗ.",
+          "Việc nhận tiền dựng cầu chưa chứng minh người thợ cũng cung ứng ba dầm gỗ."
+        ],
+        [
+          "L",
+          "Which event can the guide date to 1870?",
+          "Acquisition of the photograph",
+          "The photographer’s visit to the bank",
+          "The final voyage of the ferry",
+          "Entered the collection diễn đạt lại bằng acquisition, tức lúc nhận ảnh vào bộ sưu tập.",
+          "Người nói tách riêng lúc chụp và nói mốc ghi sau ảnh không xác định lúc đó.",
+          "Không có ngày phà ngừng hoạt động, thậm chí ảnh có chụp phà hay không cũng chưa chắc."
+        ],
+        [
+          "L",
+          "What most directly supports the guide’s interpretation of the boat’s purpose?",
+          "The objects mistaken for seats",
+          "The curve of the river bank",
+          "The inscription on the print",
+          "Thoạt nhìn như ghế, vật đó thực ra là gỗ chất đống, gợi ý chở hàng.",
+          "Bend in the river giúp xác định nơi chụp, không phân biệt thuyền chở gì.",
+          "Chữ ghi trên ảnh liên quan năm nhập bộ sưu tập, không nêu công dụng con thuyền."
+        ],
+        [
+          "V",
+          "“The new evidence fits the repair theory but does not settle the issue.” Which phrase can replace fits?",
+          "is consistent with",
+          "rules out",
+          "dates back to",
+          "Is consistent with giữ đúng mức độ phù hợp, vẫn còn chỗ cho giải thích khác.",
+          "Rules out có nghĩa loại trừ, trái hướng với fits.",
+          "Dates back to cần một mốc quá khứ, còn repair theory là một giả thuyết."
+        ],
+        [
+          "G",
+          "Chọn dạng bị động chỉ khả năng trong quá khứ. These boards ___ from another roof before 1880.",
+          "may have been removed",
+          "may have removed",
+          "may be removing",
+          "May have been cộng removed cho thấy có thể người ta từng tháo ván trước mốc 1880.",
+          "May have removed để boards làm bên thực hiện hành động, lại thiếu thứ bị tháo.",
+          "May be removing vừa ở dạng chủ động tiếp diễn vừa không định vị được hành động đã qua."
+        ],
+        [
+          "W",
+          "Ghi chú “The hall was built no earlier than 1860.” Câu nào giữ trọn phạm vi có thể?",
+          "The hall dates from 1860 or later.",
+          "Construction was complete by 1860.",
+          "The hall must have opened during 1860.",
+          "No earlier than cho phép chính năm 1860 và mọi mốc muộn hơn.",
+          "By đặt năm 1860 làm giới hạn muộn nhất, đảo chiều điều kiện.",
+          "Must và during chốt một năm duy nhất, đồng thời đổi xây dựng thành khánh thành."
+        ],
+        [
+          "W",
+          "Ghép phần kết để chỉ ranh giới của chứng cứ. “The 1812 payment confirms a crossing, …”",
+          "but leaves the means of crossing unspecified.",
+          "thereby dating the earliest bridge to that year.",
+          "which indicates that a ferry ran throughout that year.",
+          "Unspecified diễn đạt đúng việc sổ không ghi rõ cầu hay phà.",
+          "Phí qua sông có thể trả cho phà. Không thể dùng nó định năm cây cầu đầu tiên.",
+          "Ferry là một khả năng. Throughout còn tự thêm phạm vi cả năm."
+        ],
+        [
+          "S",
+          "“So the builders definitely reused the timber?” Câu nào trả lời phù hợp với từ probably của kỹ sư?",
+          "It looks likely, given the redundant joints.",
+          "Absolutely. The supplier confirmed it in writing.",
+          "No, those joints prove the wood was new.",
+          "Looks likely giữ xác suất, còn redundant joints diễn đạt các mối nối nay không còn công dụng.",
+          "Không có xác nhận bằng văn bản từ nhà cung ứng và absolutely nói quá chắc.",
+          "Mối nối dư thừa ủng hộ việc từng dùng gỗ, không chứng minh gỗ mới."
+        ],
+        [
+          "S",
+          "Người nghe hỏi lại “What do you mean by a crossing?” Câu nào giải thích mà không tự chọn phương tiện?",
+          "A way of getting from one bank to the other.",
+          "A wooden footbridge with a toll booth at each end.",
+          "A regular service taking vehicles across by boat.",
+          "Cách giải thích bao trùm cả cầu và phà, đúng mức thông tin của sổ.",
+          "Wooden footbridge chọn sẵn cầu đi bộ và còn tự thêm hai trạm thu phí.",
+          "Service by boat khẳng định phà, trong khi phương tiện chưa xác định."
+        ]
+      ],
+      "write": [
+        "Viết chú thích hiện vật 95–120 từ bằng tiếng Anh. Dựa vào bài đọc, trả lời vì sao mốc 1812 và 1829 đều chưa xác định được lúc dựng cây cầu thay thế. Cho biết mốc nào xác định được năm giáo xứ trả tiền dựng cầu.",
+        "One recorded payment for crossing the river at Mill End dates back to 1812. It does not tell us whether a bridge was in place, since travellers could equally well have paid for a ferry. Three beams in the present bridge come from trees felled in 1829. The redundant joints suggest that the timber may have served another purpose before it was fitted here. A more useful clue comes from the parish accounts. The bridge described in 1836 was destroyed in the flood of 1852, and the parish paid for its replacement the following spring, in 1853.",
+        "Mỗi mốc sớm đi cùng một lý do giới hạn sức chứng minh. Có thể suy ra năm 1853 của khoản thanh toán từ the following spring sau trận lũ năm 1852. Paid for giữ đúng tư liệu, không tự đặt ngày hoàn thành.",
+        "Tách phí qua sông khỏi bằng chứng có cầu",
+        "Tách năm đốn cây khỏi năm lắp dầm",
+        "Nêu khoản thanh toán mùa xuân 1853 và giữ 95–120 từ"
+      ],
+      "speak": [
+        "Part 3. Trả lời giám khảo khoảng 35–50 giây. Why might a local guide hesitate to give an exact date for an old building?",
+        "Well, a building can have several perfectly good dates. A stone over the entrance might tell you when the doorway was added, while the walls could be centuries older. And if somebody’s reused that stone, even the date of the doorway is hard to pin down. I’d trust a guide who pointed that out and then showed me a dated plan. I’d have a much clearer idea of what the date actually referred to.",
+        "Several perfectly good dates mở ra sắc thái thú vị. Nhấn doorway và walls để tương phản hai bộ phận. Câu điều kiện sau đó còn giới hạn cả mốc ở cửa, rồi ví dụ bản vẽ đưa người nghe trở lại cách kiểm chứng.",
+        "Giải thích lý do có nhiều niên đại",
+        "Dùng một chi tiết kiến trúc cụ thể",
+        "Phân biệt khả năng với sự kiện đã biết"
+      ],
+      "links": {
+        "R": [
+          [
+            "the entry does not specify whether travellers used a bridge or a ferry",
+            "Giới hạn của sổ thu phí năm 1812",
+            "",
+            "Whether giữ hai khả năng đi cầu và đi phà. Khoản thu chỉ xác nhận có việc qua sông."
+          ],
+          [
+            "A flood swept that structure away in 1852",
+            "Biến cố chấm dứt sự tồn tại của cầu cũ",
+            "",
+            "That structure chỉ cầu gỗ trong khảo sát 1836. Swept… away cho biết nó đã bị cuốn trôi."
+          ],
+          [
+            "joints that served no purpose in their present positions",
+            "Dấu hiệu gỗ có thể từng được dùng nơi khác",
+            "",
+            "Mối nối còn lại nhưng vô dụng ở vị trí hiện tại gợi ý công dụng cũ của dầm, chưa xác định nơi xuất xứ."
+          ]
+        ],
+        "L": [
+          [
+            "You can match the bend in the river to the one outside",
+            "Bằng chứng xác định địa điểm chụp",
+            "",
+            "Đối chiếu khúc quanh trong ảnh với cảnh ngoài cửa giúp nhận ra Mill End dù chưa thể định năm chụp."
+          ],
+          [
+            "when the photograph entered the collection",
+            "Ý nghĩa của mốc 1870",
+            "",
+            "Entered the collection gắn năm ghi sau ảnh với lúc tiếp nhận hiện vật, có thể muộn hơn lúc chụp."
+          ],
+          [
+            "Our best guess is that it was carrying goods",
+            "Suy đoán về công dụng của thuyền",
+            "",
+            "Best guess giữ mức độ phỏng đoán dựa trên chồng gỗ trông giống hàng ghế hành khách."
+          ]
+        ],
+        "W": [
+          [
+            "travellers could equally well have paid for a ferry",
+            "Cách lý giải khác cho tiền qua sông",
+            "",
+            "Could equally well have paid đưa ra một khả năng cùng phù hợp với sổ thu, làm yếu cách suy ra có cầu."
+          ],
+          [
+            "the timber may have served another purpose before it was fitted here",
+            "Giả thuyết về lịch sử vật liệu",
+            "",
+            "May have served đặt công dụng trước đó ở mức có thể, giúp tách năm đốn cây khỏi năm lắp dầm."
+          ],
+          [
+            "the parish paid for its replacement the following spring, in 1853",
+            "Mốc thanh toán cho cầu thay thế",
+            "",
+            "The following spring được tính từ trận lũ năm 1852. Paid for chỉ sự kiện có trong sổ giáo xứ."
+          ]
+        ],
+        "S": [
+          [
+            "a building can have several perfectly good dates",
+            "Luận điểm mở về nhiều niên đại hợp lý",
+            "",
+            "Several mở đường cho việc phân biệt năm xây tường với năm thêm cửa, dù cả hai mốc đều có giá trị."
+          ],
+          [
+            "if somebody’s reused that stone",
+            "Ngoại lệ làm yếu bằng chứng trên cửa",
+            "",
+            "If đặt giả thiết viên đá từng thuộc công trình khác. Khi ấy ngay cả tuổi của cửa cũng khó xác định."
+          ],
+          [
+            "then showed me a dated plan",
+            "Cách hướng dẫn viên giúp kiểm chứng",
+            "",
+            "Then nối bước thừa nhận giới hạn với việc đưa bản vẽ có ngày tháng, giúp người nghe biết mốc ấy ứng với phần nào."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "chapter": 3,
+      "id": "EN-06",
+      "title": "Khi bản đồ xoay về phía người đi",
+      "objective": "Ghép tiêu đề với chức năng của đoạn, phân biệt quan điểm tác giả với nhận xét được trích và trình bày một đề xuất có ngoại lệ.",
+      "refs": [
+        "ENY0308",
+        "EN0616",
+        "EN0615"
+      ],
+      "teach": [
+        [
+          "Chọn tiêu đề theo công việc của đoạn",
+          "Khi gặp Matching Headings, che các phương án rồi ghi một cụm ngắn tóm vai trò của từng đoạn như nêu quy ước, đưa bằng chứng hoặc giới hạn kết luận. Một tiêu đề lặp đúng từ khóa đôi khi chỉ bao trùm một ví dụ. Matching Information lại hỏi nơi có một chi tiết cụ thể, nên có thể cần tìm câu giữa đoạn dù ý đó không xứng làm tiêu đề."
+        ],
+        [
+          "Quan điểm của ai đang được kiểm tra?",
+          "Với Yes, No, Not Given, gạch tên người phát biểu và tín hiệu đổi giọng. Critics claim dẫn lời người phản đối. I find this objection unconvincing cho biết tác giả bác ý kiến đó. Yes xác nhận lập trường của tác giả, No cần một ý trái ngược, còn Not Given là chưa rõ tác giả có đồng ý không. Câu kể một sự kiện có thật chưa đương nhiên là lời tán thành."
+        ],
+        [
+          "Nhượng bộ rồi xác định phạm vi",
+          "Although a fixed layout helps regular users, it can confuse newcomers cho thấy cả hai mặt. Sau although cần mệnh đề, sau despite có thể dùng danh từ hoặc động từ đuôi ing. Tránh thêm but trước mệnh đề chính khi đã dùng although. Lúc nói, ngắt nhẹ sau ý nhượng bộ rồi nhấn nhóm người sẽ chịu tác động."
+        ]
+      ],
+      "vocab": [
+        [
+          "at first glance",
+          "thoạt nhìn",
+          "The two maps look identical at first glance.",
+          "Cụm này thường báo hiệu ấn tượng ban đầu sẽ được xét lại."
+        ],
+        [
+          "line up with",
+          "thẳng hàng hoặc trùng hướng với",
+          "The blue arrow should line up with the main path.",
+          "Trong chỉ đường, cần chỉ rõ vật làm mốc sau with."
+        ],
+        [
+          "take for granted",
+          "mặc nhiên cho là đúng hoặc sẵn có",
+          "We often take for granted the conventions we grew up with.",
+          "Với đại từ ngắn, đặt vào giữa như take it for granted."
+        ],
+        [
+          "on balance",
+          "sau khi cân nhắc các mặt",
+          "On balance, I would keep the smaller signs.",
+          "Dùng để báo kết luận đã cân nhắc, khác với on average là tính trung bình."
+        ],
+        [
+          "hold true for",
+          "vẫn đúng đối với",
+          "The same rule may not hold true for cyclists.",
+          "For giới thiệu nhóm hoặc hoàn cảnh cần kiểm tra thêm."
+        ],
+        [
+          "come at a cost",
+          "đi kèm một sự đánh đổi",
+          "Greater detail can come at a cost if the print becomes too small.",
+          "Cost có thể là bất tiện thay vì chi phí bằng tiền."
+        ]
+      ],
+      "reading": [
+        "Bài bình luận về sơ đồ đường phố",
+        "A. On most street maps, north sits at the top. Familiarity makes this convention seem almost inevitable, yet a pedestrian facing south must mentally rotate the page to match it to the street.¶B. A city designer proposes turning each public map so that the road straight ahead appears at the top. Critics object that two maps on opposite sides of a square would then appear to contradict each other. That objection carries weight for someone comparing several maps, but a visitor at a single sign is usually trying to make the next turn. For that purpose, I favour the designer’s approach.¶C. It would be a mistake, however, to apply the same reasoning to a pocket atlas. Thumb through adjoining pages with no fixed orientation and you may lose track of a river that runs across several sheets. Consistency earns its keep when a journey extends beyond one page."
+      ],
+      "listening": [
+        "Nhận xét của giảng viên về hai đề xuất làm biển chỉ đường",
+        "I’ve now read both proposals. Asha wanted a single colour for every walking route, on the grounds that it would make the signs cheaper to print. I can see the appeal, though it would be awkward where paths cross. Ben’s idea of giving each route its own symbol seems more promising there. He’d also put a key on every post. I’d draw the line at that. A key at each entrance should do, provided the symbols are easy to tell apart."
+      ],
+      "guide": [],
+      "order": [
+        "The designer wants public maps to face the way a reader is looking.",
+        "Critics say this would make neighbouring signs look inconsistent.",
+        "Their concern matters less when a walker needs only the next turn.",
+        "In that situation, I would adopt the designer’s proposal.",
+        "This thay cho quy tắc xoay bản đồ đã nêu. Their concern phải theo ý kiến của critics. In that situation trỏ đúng trường hợp người đi chỉ cần biết ngã rẽ kế tiếp, nên câu cuối kết luận có điều kiện."
+      ],
+      "questions": [
+        [
+          "R",
+          "Matching Headings. Which heading best captures paragraph C?",
+          "Why a stable orientation matters across pages",
+          "How rivers determine the shape of city streets",
+          "Why all street signs should face north",
+          "Mất dấu con sông minh họa khó khăn khi lật nhiều trang khác hướng. Câu cuối khái quát lợi ích của hướng cố định.",
+          "River chỉ là vật để theo dõi trên bản đồ, đoạn không bàn sông định hình đường phố.",
+          "Đoạn này giới hạn nhận xét ở pocket atlas, không đặt quy định cho mọi biển đường phố."
+        ],
+        [
+          "R",
+          "YES, NO or NOT GIVEN? The writer feels that consistency between signs should take priority for a visitor deciding where to turn next.",
+          "NO",
+          "YES",
+          "NOT GIVEN",
+          "For that purpose, I favour the designer’s approach cho thấy tác giả ưu tiên bản đồ cùng hướng nhìn khi chọn lối rẽ.",
+          "Ý lo ngại thiếu nhất quán thuộc critics và chỉ có sức nặng khi so nhiều bản đồ.",
+          "Tác giả trực tiếp nêu lựa chọn cho người đang chọn ngã rẽ, nên không thiếu lập trường."
+        ],
+        [
+          "L",
+          "Match the idea to its original proponent. Who suggested one colour to reduce printing costs?",
+          "Asha",
+          "Ben",
+          "The lecturer",
+          "Asha wanted a single colour đi kèm lý do cheaper to print.",
+          "Ben đề nghị mỗi tuyến có một biểu tượng riêng.",
+          "Giảng viên hiểu sức hấp dẫn của ý tưởng nhưng cũng chỉ ra bất tiện tại giao lộ."
+        ],
+        [
+          "L",
+          "Which part of Ben’s plan would the lecturer change?",
+          "Where to display the key",
+          "How many routes to mark",
+          "Whether to use symbols",
+          "I’d draw the line at that bác chuyện đặt bảng chú giải trên mọi cột. Giảng viên chọn các lối vào.",
+          "Không có thay đổi nào được nêu về số tuyến đường.",
+          "Giảng viên ủng hộ biểu tượng riêng ở giao lộ và chỉ đặt điều kiện dễ phân biệt."
+        ],
+        [
+          "V",
+          "Một cách bố trí hợp với người đi bộ có thể không hợp người lái xe. This may not ___ drivers.",
+          "hold true for",
+          "take for granted",
+          "line up with",
+          "Hold true for nói kết luận có áp dụng được cho một nhóm khác hay không.",
+          "Take for granted phải gắn với thứ ai đó mặc nhiên thừa nhận. Câu này đang kiểm tra phạm vi áp dụng.",
+          "Line up with thường chỉ trùng hướng hoặc tương ứng với một chuẩn, không mang nghĩa đúng đối với nhóm tài xế trong câu này."
+        ],
+        [
+          "G",
+          "Chọn cách nối đúng ngữ pháp. ___ the extra cost, we kept the symbols.",
+          "Despite",
+          "Although",
+          "In spite",
+          "Despite đi trực tiếp với cụm danh từ the extra cost.",
+          "Although cần một mệnh đề trong cấu trúc này, chẳng hạn although it cost more.",
+          "Cụm đầy đủ phải là in spite of. Chỗ trống hiện thiếu of."
+        ],
+        [
+          "W",
+          "Chọn cách tóm tắt đúng lập trường của tác giả với hai loại bản đồ.",
+          "Use the viewer’s orientation at a sign and a fixed one across atlas pages.",
+          "Let each atlas page follow the reader’s view but keep street signs identical.",
+          "Give every map the same orientation to help travellers follow rivers.",
+          "Câu giữ riêng mục tiêu chọn ngã rẽ trên biển và mục tiêu theo lộ trình qua nhiều trang.",
+          "Đảo hai phạm vi khuyến nghị của đoạn B và C.",
+          "Ví dụ con sông chỉ minh họa trường hợp bản đồ nhiều trang, chưa đủ để mở sang mọi bản đồ."
+        ],
+        [
+          "W",
+          "Câu nào quy đúng ý cho người phản đối thay vì biến nó thành kết luận của người viết?",
+          "Critics fear that signs on opposite sides may seem inconsistent.",
+          "The writer concludes that inconsistent signs make navigation impossible.",
+          "The designer admits that visitors will invariably get lost.",
+          "Critics fear giữ chủ thể, còn may seem bảo toàn sắc thái appear to contradict.",
+          "Tác giả không kết luận impossible và vẫn nghiêng về đề xuất tại biển đơn lẻ.",
+          "Không có lời thú nhận của nhà thiết kế. Invariably còn tự tăng mức chắc chắn."
+        ],
+        [
+          "S",
+          "“Are detailed maps always better?” Câu nào trực tiếp xét chữ always bằng một phản ví dụ?",
+          "Not if the extra detail hides the street names.",
+          "I bought a very detailed map when I went abroad.",
+          "A great deal of work goes into making accurate maps.",
+          "Not if nêu trường hợp chi tiết gây khó đọc, đủ để bác ý luôn tốt hơn.",
+          "Việc từng mua một bản đồ chưa đánh giá nó có tốt hơn không.",
+          "Công sức làm bản đồ không trả lời khi nào chi tiết gây bất lợi."
+        ],
+        [
+          "S",
+          "Giám khảo hỏi thêm “Would that also work in a busy station?” Câu nào điều chỉnh đề xuất theo bối cảnh?",
+          "Only if people can read the sign without blocking the exit.",
+          "The square I mentioned is very quiet for most of the day.",
+          "I’d use the same rule everywhere because a rule is a rule.",
+          "Only if gắn khả năng áp dụng với nguy cơ chắn lối ra ở ga đông.",
+          "Câu giữ bối cảnh quảng trường cũ, chưa xét ga tàu.",
+          "Lặp từ rule tạo lý do vòng tròn và bỏ qua thay đổi về mật độ người."
+        ]
+      ],
+      "write": [
+        "Viết đoạn 100–125 từ bằng tiếng Anh gửi nhóm thiết kế. Trình bày phản đối ở đoạn B, giải thích vì sao tác giả vẫn ủng hộ đề xuất tại biển đơn lẻ và nêu ngoại lệ ở đoạn C. Phân biệt rõ tiếng nói của từng bên.",
+        "Critics of the proposed street maps argue that signs on opposite sides of a square could appear to give conflicting directions. The writer accepts that comparing the two signs would be awkward. A visitor standing in front of one map, however, is more likely to need help with an immediate decision. Showing the road ahead at the top of the map would spare that person the effort of mentally turning the image around. The writer therefore supports the proposal for individual signs. In a pocket atlas, by contrast, a fixed orientation helps readers follow a feature such as a river from one page to the next.",
+        "Critics và The writer đánh dấu hai quan điểm. However đặt ngay sau trường hợp cụ thể để đổi trọng tâm. In a pocket atlas, by contrast giới hạn kết luận thay vì phủ nhận toàn bộ đề xuất.",
+        "Gán đúng lời cho hai bên",
+        "Nối hướng nhìn với lựa chọn lối rẽ",
+        "Giải thích lợi ích của hướng cố định trên nhiều trang trong 100–125 từ"
+      ],
+      "speak": [
+        "Part 3. Trả lời giám khảo trong 40–55 giây. Should public signs be designed mainly for local people or for visitors?",
+        "I’d lean towards visitors, particularly at the point where people first have to choose a route. If you live in a town, you probably know that the little lane behind the station leads to the market. A visitor could walk straight past it. Having said that, local people need clear signs too when the usual route is closed. So I’d put permanent directions where newcomers are likely to hesitate, and use temporary signs to flag up changes that might catch regular users out.",
+        "I’d lean towards thể hiện lựa chọn có cân nhắc. Nhấn first và usual để phân biệt lúc mới tới và khi đường quen bị đóng. Hai giải pháp cuối ứng với hai tình huống đã nêu.",
+        "Ưu tiên một nhóm và giải thích",
+        "Đưa điều kiện khiến nhóm kia cũng cần giúp",
+        "Kết thúc bằng cách bố trí cụ thể"
+      ],
+      "links": {
+        "R": [
+          [
+            "a pedestrian facing south must mentally rotate the page",
+            "Khó khăn của người đi ngược hướng bắc",
+            "",
+            "Facing south tạo độ lệch giữa cảnh trước mắt và sơ đồ lấy bắc làm hướng trên, buộc người đọc xoay hình trong đầu."
+          ],
+          [
+            "That objection carries weight for someone comparing several maps",
+            "Trường hợp tác giả thừa nhận ý phản đối",
+            "",
+            "Carries weight công nhận lo ngại về tính nhất quán khi đặt nhiều sơ đồ cạnh nhau, với phạm vi do for someone giới hạn."
+          ],
+          [
+            "Consistency earns its keep when a journey extends beyond one page",
+            "Lợi ích của hướng cố định trong tập bản đồ",
+            "",
+            "When khoanh trường hợp hành trình qua nhiều trang, nơi cùng một hướng giúp người đọc theo dấu con sông liên tục."
+          ]
+        ],
+        "L": [
+          [
+            "on the grounds that it would make the signs cheaper to print",
+            "Lý do Asha chọn một màu",
+            "",
+            "On the grounds that giới thiệu căn cứ về chi phí in cho đề xuất của Asha trước khi giảng viên đánh giá."
+          ],
+          [
+            "Ben’s idea of giving each route its own symbol seems more promising there",
+            "Phương án được ưu tiên ở giao lộ",
+            "",
+            "There trỏ về nơi các lối đi giao nhau. Biểu tượng riêng giúp phân biệt những tuyến mà một màu dễ làm lẫn."
+          ],
+          [
+            "A key at each entrance should do",
+            "Phương án thay cho chú giải trên mọi cột",
+            "",
+            "Should do nghĩa là có lẽ đã đủ. Giảng viên giảm số bảng chú giải với điều kiện các biểu tượng dễ phân biệt."
+          ]
+        ],
+        "W": [
+          [
+            "The writer accepts that comparing the two signs would be awkward",
+            "Nhượng bộ trước quan điểm phản đối",
+            "",
+            "Accepts thừa nhận bất tiện thật khi so hai biển, dù tác giả vẫn ủng hộ xoay sơ đồ cho từng người xem."
+          ],
+          [
+            "would spare that person the effort of mentally turning the image around",
+            "Cơ chế giúp người cần chọn ngã rẽ",
+            "",
+            "Spare… the effort giải thích lợi ích của việc đặt đường trước mặt ở trên cùng, giúp người xem khỏi xoay hình trong đầu."
+          ],
+          [
+            "In a pocket atlas, by contrast",
+            "Chuyển sang ngoại lệ của khuyến nghị",
+            "",
+            "By contrast báo đổi phạm vi sang tập bản đồ nhiều trang, nơi hướng cố định thuận tiện hơn cho việc theo lộ trình."
+          ]
+        ],
+        "S": [
+          [
+            "I’d lean towards visitors",
+            "Nêu nhóm ưu tiên có cân nhắc",
+            "",
+            "Lean towards cho thấy người nói nghiêng về du khách và vẫn để ngỏ nhu cầu của cư dân."
+          ],
+          [
+            "Having said that, local people need clear signs too",
+            "Chuyển sang nhu cầu của người địa phương",
+            "",
+            "Having said that báo một điểm bổ sung cho lập trường ban đầu, nhất là khi tuyến đường quen bị đóng."
+          ],
+          [
+            "use temporary signs to flag up changes",
+            "Giải pháp khi tuyến quen có biến động",
+            "",
+            "Temporary signs phù hợp thay đổi ngắn hạn. Flag up nhấn việc báo trước điều dễ khiến người hay đi tuyến này bất ngờ."
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "stage": {
+    "level": "HSK 5",
+    "title": "Cụm từ và đoạn ngắn",
+    "action": "Dùng lời phù hợp với người nhận thiệp và người phỏng vấn. Chọn một trải nghiệm, nêu việc mình làm và kết quả cụ thể.",
+    "goal": "Nộp bản trước và sau khi sửa cùng 3 cụm có ví dụ. Dùng nhóm đề HSK 5 đúng phiên bản muốn thi.",
+    "anchor": [
+      "ZH0075",
+      "ZHX001",
+      "ZHX048",
+      "ZHX058"
+    ],
+    "start": 36,
+    "end": 43
+  },
+  "lessons": [
+    {
+      "n": 11,
+      "chapter": 6,
+      "id": "ZH-11",
+      "title": "Tấm thiệp trong bó hoa",
+      "objective": "Dựng một câu chuyện có bước ngoặt, phân biệt các từ chỉ thời điểm và kể lại sự cố đúng vai.",
+      "refs": [
+        "ZHX003",
+        "ZHX050",
+        "ZHY0206"
+      ],
+      "teach": [
+        [
+          "Đúng giờ và kịp thời",
+          "准时 zhǔnshí đối chiếu với giờ đã hẹn. 花是准时送到的 xác nhận hoa đến đúng giờ. 及时 jíshí đối chiếu với lúc cần can thiệp. 幸亏发现得及时 cho biết may mà phát hiện đủ sớm để xử lý. Có thể giao hàng 准时 nhưng xin lỗi không 及时. 立刻 lìkè nhấn tính tức thì. 连忙 liánmáng thường dùng khi kể phản ứng gấp của người trước một tình huống, như 她一看地址不对，连忙给客人打电话."
+        ],
+        [
+          "Cài bước ngoặt vào câu chuyện",
+          "正要…时… đặt sự cố vào lúc một hành động sắp diễn ra. 快递员正要出发时，店员发现少了一张卡片 nghĩa là lúc người giao hàng sắp đi thì nhân viên thấy thiếu một tấm thiệp. So với 出发以后, mốc 正要出发时 còn cho phép sửa tại cửa hàng. 幸亏…，不然… đặt sự thật trước và điều suýt xảy ra sau. Đừng thuật lại phần sau 不然 như một thiệt hại đã xảy ra."
+        ],
+        [
+          "Luyện năm từ rồi viết theo cảnh",
+          "Trong bài luyện năm từ, đừng ép cả năm vào câu đầu. Có thể để 订单, đơn hàng, ở phần mở, 发现 và 连忙 ở bước ngoặt, 及时 và 道歉 ở đoạn kết. Dạng này gặp trong tài liệu HSK 5 hệ cũ. Để luyện tiếp theo hướng mẫu HSK 3.0, thử kể chuyện qua bốn cảnh và viết đoạn nêu ý kiến. Luôn kiểm tra số chữ và lệnh của đề đang dùng, vì một video dạy năm từ không xác định cấu trúc toàn bài thi."
+        ]
+      ],
+      "vocab": [
+        [
+          "订单",
+          "đơn đặt hàng",
+          "她按订单上的地址把花送到了学校。",
+          "Dìngdān là đơn cụ thể. 下订单 là đặt hàng, 核对订单 là kiểm tra lại đơn."
+        ],
+        [
+          "核对",
+          "đối chiếu để kiểm tra",
+          "出发前，请把房间号跟名单核对一下。",
+          "Héduì cần hai thông tin để so, một trong hai có thể đã rõ qua ngữ cảnh. Có thể nói 核对姓名, đối chiếu họ tên."
+        ],
+        [
+          "连忙",
+          "vội làm ngay khi xảy ra chuyện",
+          "听到有人喊她，她连忙回过头来。",
+          "Liánmáng đứng trước hành động phản ứng. Dùng khi kể việc đã diễn ra tự nhiên hơn khi ra lệnh cho người khác."
+        ],
+        [
+          "及时",
+          "kịp thời, vào lúc còn có tác dụng",
+          "好在我们及时改正了错误。",
+          "Jíshí nêu thời điểm có ích cho việc xử lý. 及时提醒 là nhắc kịp lúc."
+        ],
+        [
+          "准时",
+          "đúng giờ đã hẹn hoặc đã công bố",
+          "火车准时到站了。",
+          "Zhǔnshí thường đi với 到达, 出发, 开始. Mốc đối chiếu là giờ trên lịch."
+        ],
+        [
+          "道歉",
+          "xin lỗi vì sơ suất hoặc tổn hại",
+          "我已经向客人道歉了。",
+          "Dàoqiàn dùng với 向 ai đó ở phía trước. 代人道歉 nghĩa là xin lỗi thay người khác."
+        ]
+      ],
+      "reading": [
+        "Trước giờ xe giao hoa rời cửa hàng",
+        "周六早上，花店接到了两份特别的订单。两位客人都姓陈，订的都是白色的花，一份送到医院，另一份送到大学。新来的小许按照地址在花上贴好了标签，又把两张手写的卡片分别放了进去。送花的师傅正要出发时，店长忽然问，为什么送到医院的那束花里有一句“祝你毕业快乐”？¶小许这才发现，地址没有贴错，放反的是卡片。她连忙拿出手机，找出两位客人发来的照片，跟手里的卡片一张一张地核对。换好以后，师傅准时把花送到了两个地方。当天晚上，小许把工作本上原来的一行“检查地址”改成了两行，下面多了一行“把卡片上的祝福跟送花的场合对一遍”。"
+      ],
+      "listening": [
+        "Khách hàng gọi lại về món quà sinh nhật",
+        "我昨天订了一盒点心，想在朋友过生日的时候给她一个惊喜。店里答应下午四点以前送到。三点半，送货员打来电话，说他到了我写的那栋楼，却发现这里是办公楼，周末没人上班。我这才想起来，自己填的是朋友公司的地址。幸亏他没把盒子直接放在门口，先联系了我。我把朋友家的地址发给他，还提出多付一点儿钱。他说两栋楼离得很近，不用加钱。朋友三点五十分就收到了礼物，所以我想专门向他表示感谢。"
+      ],
+      "guide": [
+        "zhōuliù zǎoshang， huādiàn jiēdào le liǎngfèn tèbié de dìngdān。 liǎngwèi kèrén dōu xìng chén， dìng de dōu shì báisè de huā， yīfèn sòngdào yīyuàn， lìng yīfèn sòngdào dàxué。 xīn lái de xiǎoxǔ ànzhào dìzhǐ zài huā shàng tiē hǎo le biāoqiān， yòu bǎ liǎngzhāng shǒuxiě de kǎpiàn fēnbié fàng le jìnqù。 sònghuā de shīfu zhèngyào chūfā shí， diànzhǎng hūrán wèn， wèishénme sòngdào yīyuàn de nà shù huā lǐ yǒu yījù “zhù nǐ bìyè kuàilè”？ ¶ xiǎoxǔ zhè cái fāxiàn， dìzhǐ méiyǒu tiē cuò， fàng fǎn de shì kǎpiàn。 tā liánmáng náchū shǒujī， zhǎochū liǎngwèi kèrén fālái de zhàopiàn， gēn shǒulǐ de kǎpiàn yīzhāng yīzhāng dì héduì。 huàn hǎo yǐhòu， shīfu zhǔnshí bǎ huā sòngdào le liǎnggè dìfāng。 dāngtiān wǎnshang， xiǎoxǔ bǎ gōngzuò běn shàng yuánlái de yīxíng “jiǎnchá dìzhǐ” gǎichéng le liǎngxíng， xiàmiàn duō le yīxíng “bǎ kǎpiàn shàng de zhùfú gēn sònghuā de chǎnghé duì yībiàn”。",
+        "wǒ zuótiān dìng le yīhé diǎnxin， xiǎng zài péngyou guòshēngrì de shíhou gěi tā yígè jīngxǐ。 diànlǐ dāying xiàwǔ sìdiǎn yǐqián sòngdào。 sāndiǎn bàn， sònghuòyuán dǎ lái diànhuà， shuō tā dào le wǒ xiě de nàdòng lóu， què fāxiàn zhèlǐ shì bàngōnglóu， zhōumò méi rén shàngbān。 wǒ zhè cái xiǎng qǐlai， zìjǐ tián de shì péngyou gōngsī de dìzhǐ。 xìngkuī tā méi bǎ hézi zhíjiē fàngzài ménkǒu， xiān liánxì le wǒ。 wǒ bǎ péngyoujiā de dìzhǐ fāgěi tā， hái tíchū duōfù yīdiǎn’er qián。 tā shuō liǎngdòng lóu lí dé hěn jìn， bùyòng jiā qián。 péngyou sāndiǎn wǔ shífēn jiù shōudào le lǐwù， suǒyǐ wǒ xiǎng zhuānmén xiàng tā biǎoshìgǎnxiè。"
+      ],
+      "order": [
+        "我接到一份给老师送花的订单。",
+        "写卡片时，我把老师的名字写错了一个字。",
+        "幸亏同事在送花前及时发现了这个错字。",
+        "我连忙重写了卡片，终于赶在老师下课前把花送到了。",
+        "Đơn hàng xác định người được tặng. Phải có hành động viết sai thì 这个错字 mới có đối tượng. Đồng nghiệp phát hiện trước khi giao dẫn đến viết lại, cuối cùng mới biết có kịp giờ tan học."
+      ],
+      "questions": [
+        [
+          "R",
+          "Chi tiết nào khiến quản lý nghi ngờ có lỗi dù nhãn địa chỉ đúng?",
+          "Lời chúc tốt nghiệp trong bó giao bệnh viện",
+          "Hai đơn đều ghi người đặt họ Trần",
+          "Bó giao trường đại học có hoa trắng",
+          "Quản lý hỏi vì sao hoa đi bệnh viện lại có 祝你毕业快乐. Chính độ lệch giữa dịp chúc và nơi nhận khiến quản lý kiểm tra.",
+          "Trùng họ làm việc dễ nhầm, nhưng điều quản lý nêu ra là nội dung lời chúc cụ thể.",
+          "Cả hai người đều đặt hoa trắng. Màu hoa không phân biệt hai đơn trong câu chuyện."
+        ],
+        [
+          "R",
+          "Dòng mới trong sổ của Tiểu Hứa thay đổi quy trình theo hướng nào?",
+          "Bổ sung kiểm tra lời chúc với dịp tặng",
+          "Bỏ bước rà địa chỉ, chỉ đọc nội dung thiệp",
+          "Tách toàn bộ đơn theo họ của khách",
+          "Dòng mới kết hợp 祝福 với 场合. Dù nhãn đúng, lúc ghép thiệp vẫn có một phép kiểm tra riêng.",
+          "Từ 一行 thành 两行 cho thấy bước cũ vẫn còn và có thêm một bước.",
+          "Hai khách cùng họ, nên chia theo họ cũng không giải quyết tình huống. Dòng mới không nói đến họ."
+        ],
+        [
+          "L",
+          "Ai điền địa chỉ tòa nhà văn phòng và vì sao phải đổi?",
+          "Người đặt quà nhập địa chỉ công ty đóng cửa cuối tuần.",
+          "Người giao đọc nhầm số nhà thành số văn phòng.",
+          "Người nhận đổi nơi làm việc sau khi quà được gửi.",
+          "自己填的是朋友公司的地址 là lời người gọi nhận mình đã điền địa chỉ công ty. 周末没人上班 giải thích vì sao cần đổi.",
+          "Người giao đến đúng 我写的那栋楼 rồi gọi hỏi. Không có việc đọc nhầm số.",
+          "Người nhận ở nhà khi công ty nghỉ cuối tuần. Đoạn nghe không đề cập chuyển việc."
+        ],
+        [
+          "L",
+          "Điều nào đúng về tiền thêm và thời hạn giao?",
+          "Không thu thêm và giao trước bốn giờ",
+          "Thu thêm nhưng vẫn giao đúng bốn giờ",
+          "Miễn phí giao thêm do đã trễ hẹn",
+          "不用加钱 xác nhận không phụ thu. 三点五十 sớm hơn mười phút so với hạn 四点以前.",
+          "提出多付 là đề nghị của khách, chưa thành khoản thu. Quà tới lúc ba giờ năm mươi.",
+          "Người giao giải thích bằng câu 两栋楼离得很近. Thời điểm thực tế còn trước hạn."
+        ],
+        [
+          "V",
+          "Trong 没有约好具体时间，幸亏你提醒得很…，我才赶上车, chọn từ sát nghĩa nhất.",
+          "及时",
+          "准时",
+          "按时",
+          "Câu không có giờ hẹn trước. Lời nhắc đến lúc còn tác dụng, giúp người nói kịp xe, nên dùng 及时.",
+          "准时 cần một mốc đã hẹn để đánh giá độ chính xác. Câu đầu loại mốc đó.",
+          "按时 là theo giờ quy định và thường đứng trước hành động. 提醒得很按时 không hợp ở đây."
+        ],
+        [
+          "G",
+          "Câu 幸亏你打了电话，不然我就走错了 cho biết sự việc nào đã thực sự diễn ra?",
+          "Bạn đã gọi nên tôi tránh đi nhầm.",
+          "Tôi đi nhầm rồi bạn mới gọi.",
+          "Bạn không gọi nên tôi đi nhầm.",
+          "幸亏 đánh dấu việc có lợi đã xảy ra. Không có cuộc gọi thì mới có nguy cơ đi nhầm ở vế 不然.",
+          "Cách kể này biến hệ quả giả định thành sự cố đã có trước cuộc gọi.",
+          "打了电话 có 了 và nằm sau 幸亏, xác nhận cuộc gọi có thật."
+        ],
+        [
+          "W",
+          "Cảnh vẽ người giao vừa nhấc túi, chưa bước ra cửa thì bị gọi lại. Câu nào khớp thời điểm?",
+          "他正要出门时，店员叫住了他。",
+          "他出门半小时后，店员才叫住他。",
+          "他还没拿起袋子，店员就叫住了他。",
+          "正要出门 đặt hành động rời đi ngay trước lúc thành hiện thực. 叫住 diễn tả gọi người đó dừng lại.",
+          "半小时后 làm lệnh dừng muộn hơn cảnh mô tả ít nhất nửa giờ.",
+          "还没拿起袋子 đặt lời gọi trước lúc nhấc túi, sớm hơn tranh."
+        ],
+        [
+          "W",
+          "Đang viết cho khách thay mặt cửa hàng sau khi ghép nhầm thiệp. Chọn câu nhận lỗi rõ, không quy lỗi cho khách.",
+          "是我们放错了卡片，向您道歉。",
+          "您大概写错了吧，我们再看看。",
+          "反正已经换了，就别再提了。",
+          "是我们 chỉ rõ ai chịu trách nhiệm. 放错了卡片 xác định lỗi và 向您道歉 hướng lời xin lỗi đến khách.",
+          "您大概写错了 chuyển trách nhiệm sang người viết thiệp dù dữ kiện là ghép nhầm.",
+          "反正 và 别再提了 có giọng gạt bỏ phản ánh, không thừa nhận lỗi."
+        ],
+        [
+          "S",
+          "Kể lại cuộc gọi về hộp bánh ở ngôi thứ ba. Câu nào giữ đúng ý đề nghị và kết quả?",
+          "顾客想多付钱，送货员说不用。",
+          "送货员要求加钱，顾客答应了。",
+          "顾客没提费用，店里主动退款。",
+          "想多付 thuộc về khách, 说不用 thuộc về người giao. Hai vế phân biệt ý muốn với số tiền thu thật.",
+          "Phương án đổi người đưa ra đề nghị và biến lời từ chối thu thành đồng ý trả.",
+          "Khách có nhắc tới tiền. Không xuất hiện khoản hoàn tiền đã thu."
+        ],
+        [
+          "S",
+          "Bạn là người giao, gặp tòa nhà đóng cửa. Mở lời thế nào để xác minh địa chỉ trước khi hành động?",
+          "您好，这里周末没人，想跟您核对一下地址。",
+          "这里没人，我先把东西放门口了。",
+          "您地址填错了，自己过来拿吧。",
+          "Câu đầu báo điều quan sát được, câu sau dùng 想跟您核对一下 để xin xác minh mà chưa quy trách nhiệm.",
+          "先…放门口了 tự quyết định để hàng xuống trước khi hỏi ý kiến.",
+          "Cách nói khẳng định khách sai khi chưa kiểm tra và yêu cầu khách tự đến lấy."
+        ]
+      ],
+      "write": [
+        "Viết 100 đến 140 chữ Hán từ bốn cảnh gợi ý. Khách đặt bánh, nhân viên ghi sai tên, đồng nghiệp phát hiện trước khi giao, cửa hàng sửa và gọi cho khách. Dùng 订单, 发现, 连忙, 及时, 道歉. Đọc lại và gạch một chi tiết có thể bỏ.",
+        "星期五下午，店里接到一份生日蛋糕的订单。我照着客人发来的照片写名字，却写错了最后一个字。送货员正要出门时，同事发现蛋糕上的名字跟照片不一样。我连忙请师傅改好，重新核对了一遍姓名，又打电话向客人道歉。幸亏同事提醒得及时，蛋糕还是按时送到了。",
+        "订单 đặt nền. 发现 gắn với người đồng nghiệp còn 连忙 gắn với tôi, tránh nhầm ai sửa. 及时 chỉ lời nhắc và 按时 chỉ giao theo giờ. Nếu cần rút, bỏ 星期五下午 vẫn giữ nguyên chuỗi nguyên nhân. Đừng xóa 正要出门时 vì đây là cơ hội sửa sai.",
+        "Dùng đủ năm từ trong 100 đến 140 chữ",
+        "Giữ bốn cảnh và các vai",
+        "Giải thích được một chỗ rút gọn"
+      ],
+      "speak": [
+        "Trong 45 đến 60 giây, kể lại cho quản lý cuộc gọi của khách về hộp bánh. Cuối bài, phân biệt một việc người giao đã làm với một điều có thể đã xảy ra nếu anh ấy không gọi.",
+        "这位顾客昨天订了一盒点心，想给朋友过生日，没想到自己把朋友公司的地址填了上去。送货员发现办公楼里没人，没有直接把礼物放下，而是先联系了顾客。两个地址离得很近，他没多收钱，三点五十分就把点心送到了。顾客特意打电话来感谢他。要是他当时没打那个电话，朋友可能就收不到这份生日礼物了。",
+        "Mở bằng 顾客 để chuyển lời kể sang ngôi thứ ba. 没有…而是… nhấn lựa chọn thực tế. Câu kết dùng 要是…可能… để người nghe hiểu phần cuối là giả định. Không gán lỗi nhập địa chỉ cho nhân viên.",
+        "Xác định đúng người điền địa chỉ",
+        "Giữ kết quả về phí và giờ giao",
+        "Đánh dấu giả định bằng ngôn từ rõ"
+      ],
+      "links": {
+        "R": [
+          [
+            "两位客人都姓陈，订的都是白色的花",
+            "Các điểm giống nhau dễ gây nhầm",
+            "",
+            "Hai chữ 都 lần lượt gộp khách theo họ và đơn theo màu. Cả hai đặc điểm đều không giúp ghép đúng thiệp."
+          ],
+          [
+            "地址没有贴错，放反的是卡片",
+            "Khoanh đúng công đoạn có lỗi",
+            "",
+            "没有 bác lỗi dán địa chỉ. Cấu trúc 放反的是… chuyển trọng tâm đến hai tấm thiệp bị tráo."
+          ],
+          [
+            "把卡片上的祝福跟送花的场合对一遍",
+            "Đưa bài học vào quy trình mới",
+            "",
+            "跟 ghép lời chúc với dịp tặng để soát một lượt. Bước này bổ sung cho việc kiểm tra địa chỉ."
+          ]
+        ],
+        "L": [
+          [
+            "自己填的是朋友公司的地址",
+            "Người đặt nhận ra sai sót của mình",
+            "",
+            "自己 kéo trách nhiệm về người kể. Người giao đã đến đúng tòa nhà ghi trên đơn."
+          ],
+          [
+            "幸亏他没把盒子直接放在门口",
+            "Lý do khách đánh giá cao người giao",
+            "",
+            "幸亏 dẫn điều may mắn. 没把…放 cho thấy người giao đã tránh để quà ở một nơi vắng người."
+          ],
+          [
+            "朋友三点五十分就收到了礼物",
+            "Bằng chứng vẫn giao kịp hạn",
+            "",
+            "就 nhấn quà đã đến lúc 15 giờ 50, sớm mười phút so với hạn bốn giờ chiều."
+          ]
+        ],
+        "W": [
+          [
+            "却写错了最后一个字",
+            "Cài biến cố vào thao tác thường ngày",
+            "",
+            "却 làm nổi điều trái dự kiến. Dù đã nhìn ảnh để viết, người làm bánh vẫn sai chữ cuối."
+          ],
+          [
+            "送货员正要出门时",
+            "Đặt bước ngoặt trước khi giao",
+            "",
+            "正要…时 dừng diễn biến lúc người giao vừa định đi. Nhân viên còn cơ hội sửa ngay tại tiệm."
+          ],
+          [
+            "重新核对了一遍姓名",
+            "Kiểm tra lại sau khi sửa",
+            "",
+            "重新 và 一遍 cho biết có thêm một lượt đối chiếu tên, trước khi gọi xin lỗi khách."
+          ]
+        ],
+        "S": [
+          [
+            "没有直接把礼物放下，而是先联系了顾客",
+            "Làm nổi lựa chọn thực tế của người giao",
+            "",
+            "没有…而是… tách hành động đã tránh khỏi việc thực sự làm. 先 xác định liên hệ là bước đầu tiên."
+          ],
+          [
+            "他没多收钱",
+            "Bác suy đoán về phụ phí",
+            "",
+            "多收 chỉ thu vượt khoản ban đầu. 没 phủ định phụ phí, dù người đặt từng ngỏ ý trả thêm."
+          ],
+          [
+            "朋友可能就收不到这份生日礼物了",
+            "Hậu quả giả định nếu thiếu cuộc gọi",
+            "",
+            "可能 và điều kiện 要是 ở đầu câu đặt việc hụt quà vào khả năng khác với kết quả đã xảy ra."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 12,
+      "chapter": 6,
+      "id": "ZH-12",
+      "title": "Kể chuyện thực tập khi phỏng vấn",
+      "objective": "Biến nhận xét chung thành bằng chứng, viết đoạn khoảng 200 chữ và trả lời câu hỏi về phần việc của mình.",
+      "refs": [
+        "ZH0199",
+        "ZHS0482",
+        "ZHX068"
+      ],
+      "teach": [
+        [
+          "Chức danh và hành động cụ thể",
+          "担任 dānrèn thường đi với vai trò như 担任组长, làm trưởng nhóm. 从事 có thể đi với lĩnh vực như 从事翻译工作, làm công việc dịch thuật. 负责 dẫn phạm vi hoặc hoạt động như 负责整理资料, phụ trách sắp xếp tài liệu. Thay 我能力很强 bằng 我负责核对名单，发现了三处重复, tôi soát danh sách và tìm được ba chỗ trùng. Cặp hành động và dấu vết kết quả cho người nghe căn cứ để đánh giá."
+        ],
+        [
+          "Nêu cách làm và giới hạn",
+          "通过…，我… dùng một biện pháp làm điểm xuất phát. 通过跟同事核对，我找出了问题 đặt 我 làm người tìm ra vấn đề. Nếu viết 通过跟同事核对，使我找出了问题, cả 通过 lẫn 使 cùng che mất chủ ngữ chính. Có thể bỏ 使 như câu đầu, hoặc đổi thành 这次核对使我找出了问题. Trong phỏng vấn, phân biệt 我提出, ý mình đề nghị, với 我们完成, thành quả chung."
+        ],
+        [
+          "Từ trải nghiệm đến một ý kiến có căn cứ",
+          "Thử đánh giá câu 实习时间越长，收获就越大, thực tập càng lâu càng học được nhiều. Trước hết xác định đang xét kỹ năng nào. Kể một tình huống có lỗi ban đầu, người góp ý và thay đổi sau góp ý. Kết bài bằng điều kiện như 如果没有机会独立试一试，时间再长也很难发现自己的问题, nếu thiếu cơ hội tự thử thì dù lâu cũng khó thấy lỗi của mình. Tránh biến kinh nghiệm một người thành quy luật áp dụng cho mọi nghề."
+        ]
+      ],
+      "vocab": [
+        [
+          "实习",
+          "thực tập",
+          "我在一家出版社实习了两个月。",
+          "Shíxí có thể làm động từ. 实习生 shíxíshēng chỉ người thực tập, 实习经历 là trải nghiệm thực tập."
+        ],
+        [
+          "担任",
+          "đảm nhiệm một chức vụ, vai trò",
+          "她曾担任校报的编辑。",
+          "Dānrèn thường dẫn chức danh, như 编辑 biānjí, biên tập viên. Nhiệm vụ cụ thể phía sau 负责 thường tự nhiên hơn."
+        ],
+        [
+          "负责",
+          "phụ trách, chịu trách nhiệm về",
+          "我负责安排采访时间。",
+          "Fùzé có thể đứng trước cụm động từ. 对结果负责 nhấn chịu trách nhiệm về kết quả."
+        ],
+        [
+          "整理资料",
+          "sắp xếp, hệ thống hóa tài liệu",
+          "面试前，我花了一个下午整理资料。",
+          "Zhěnglǐ zīliào là thao tác với tư liệu đã có. 收集资料 shōují zīliào nhấn việc thu thập."
+        ],
+        [
+          "提出建议",
+          "đưa ra đề xuất",
+          "实习生也可以在会上提出建议。",
+          "Tíchū jiànyì giới thiệu hành động góp ý. 采纳建议 cǎinà jiànyì mới cho biết đề nghị được chấp nhận."
+        ],
+        [
+          "改进",
+          "cải tiến cách làm, phương pháp",
+          "我们根据读者的意见改进了工作方法。",
+          "Gǎijìn thường đi với 方法, 工作 hoặc 技术. Nói nâng cao năng lực bằng 提高能力 tígāo nénglì."
+        ]
+      ],
+      "reading": [
+        "Hai phiên bản của một câu trả lời phỏng vấn",
+        "面试官问小林，在出版社实习的两个月里，她学到了什么。小林一开始只说，自己的交流能力提高了不少。面试官把笔放下，请她举个例子。¶小林想了想，说起第一次负责安排采访的经历。她给五位作者发了邮件，请他们告诉自己什么时候有空。等到五个人都回了信，她才发现，大家说的“下周”并不是同一个星期。原来，有人星期日就回了信，有人过了两天才回复。她只好重新打电话确认。第二次，她在邮件里列出了三个具体日期，每个日期后面写清了开始和结束的时间，还请作者按希望参加的先后顺序选择。那一次，她只给一位作者补打了电话。¶面试官重新拿起笔，问她，假如三天都不合适，她会怎么办。小林没有说“我一定能解决”，而是先问，采访能不能分两次进行。"
+      ],
+      "listening": [
+        "Người hướng dẫn nhận xét sau kỳ thực tập",
+        "小许来我们书店的时候，总想一个人把所有事情做完。第一次办读书会，他既要联系作家，又要安排座位，结果活动开始了，门口还有人在等他发入场券。第二次，他在开会时提出建议，把原来的报名表改成两份名单，一份给门口的同事，一份留给主持人。他自己负责联系作家，开场前还专门去门口看了一次，确认没人需要帮忙。我最满意的并不是他这次做了多少事，而是他终于懂得，别人要把工作做好，也得及时拿到需要的资料。"
+      ],
+      "guide": [
+        "miànshìguān wèn xiǎolín， zài chūbǎnshè shíxí de liǎnggè yuè lǐ， tā xuédào le shénme。 xiǎolín yī kāishǐ zhǐ shuō， zìjǐ de jiāoliú nénglì tígāo le bùshǎo。 miànshìguān bǎ bǐ fàngxià， qǐng tā jǔ gè lìzi。 ¶ xiǎolín xiǎng le xiǎng， shuōqǐ dìyīcì fùzé ānpái cǎifǎng de jīnglì。 tā gěi wǔwèi zuòzhě fā le yóujiàn， qǐng tāmen gàosù zìjǐ shénme shíhou yǒukòng。 děngdào wǔgè rén dōu huí le xìn， tā cái fāxiàn， dàjiā shuō de “xiàzhōu” bìng búshi tóngyīgè xīngqī。 yuánlái， yǒurén xīngqīrì jiù huí le xìn， yǒurén guò le liǎngtiān cái huífù。 tā zhǐhǎo chóngxīn dǎdiànhuà quèrèn。 dì’èrcì， tā zài yóujiàn lǐ lièchū le sāngè jùtǐ rìqī， měigè rìqī hòumiàn xiě qīng le kāishǐ hé jiéshù de shíjiān， hái qǐng zuòzhě àn xīwàng cānjiā de xiānhòushùnxù xuǎnzé。 nà yīcì， tā zhǐ gěi yīwèi zuòzhě bǔ dǎ le diànhuà。 ¶ miànshìguān chóngxīn ná qǐbǐ， wèn tā， jiǎrú sāntiān dōu bù héshì， tā huì zěnmebàn。 xiǎolín méiyǒu shuō “wǒ yīdìng néng jiějué”， érshì xiān wèn， cǎifǎng néng bùnéng fēn liǎngcì jìnxíng。",
+        "xiǎoxǔ lái wǒmen shūdiàn de shíhou， zǒng xiǎng yígè rén bǎ suǒyǒu shìqing zuò wán。 dìyīcì bàn dúshūhuì， tā jì yào liánxì zuòjiā， yòu yào ānpái zuòwèi， jiēguǒ huódòng kāishǐ le， ménkǒu háiyǒu rén zài děng tā fā rùchǎngquàn。 dì’èrcì， tā zài kāihuì shí tíchū jiànyì， bǎ yuánlái de bàomíngbiǎo gǎichéng liǎngfèn míngdān， yīfèn gěi ménkǒu de tóngshì， yīfèn liúgěi zhǔchírén。 tā zìjǐ fùzé liánxì zuòjiā， kāichǎng qián hái zhuānmén qù ménkǒu kàn le yīcì， quèrèn méi rén xūyào bāngmáng。 wǒ zuì mǎnyì de bìng búshi tā zhècì zuò le duōshǎo shì， érshì tā zhōngyú dǒngde， biéren yào bǎ gōngzuò zuòhǎo， yě dé jíshí nádào xūyào de zīliào。"
+      ],
+      "order": [
+        "实习第一天，我负责整理一份报名表。",
+        "整理时，我发现有三个人的名字各出现了两次。",
+        "我把这三个人的电话号码一一核对，确认他们都重复报了名。",
+        "确认以后，我才删掉多余的记录，并请同事再检查一遍。",
+        "Phải có bảng đăng ký mới có việc sắp xếp. Trong khi làm mới thấy ba tên trùng. 这三个人 gắn với ba người vừa phát hiện. 确认以后 cho biết xóa bản dư chỉ diễn ra sau bước xác minh, vì trùng tên chưa đủ kết luận trùng người."
+      ],
+      "questions": [
+        [
+          "R",
+          "Vì sao năm câu trả lời cùng dùng 下周 nhưng chỉ những tuần khác nhau?",
+          "Ngày trả lời khác nhau làm mốc quy chiếu đổi.",
+          "Các tác giả nhận được ba lịch hẹn khác nhau.",
+          "Nhà xuất bản hoãn buổi phỏng vấn hai lần.",
+          "Có người trả lời Chủ nhật, có người qua hai ngày mới trả lời. 下周 tính từ ngày người đó viết nên đã sang tuần mới.",
+          "Ba ngày cụ thể là biện pháp trong lần thứ hai, không phải nội dung lá thư đầu.",
+          "重新打电话 là gọi lại để xác nhận, chưa có dữ kiện nào về hai lần hoãn."
+        ],
+        [
+          "R",
+          "Câu hỏi cuối của Tiểu Lâm cho thấy cách xử lý nào?",
+          "Kiểm tra giới hạn trước khi hứa giải pháp",
+          "Chấp nhận ngay việc chia đôi đã được duyệt",
+          "Yêu cầu cả năm tác giả tự sắp xếp lại",
+          "她先问能不能分两次 cho thấy Tiểu Lâm xem phương án có được phép không trước khi cam kết.",
+          "分两次 mới là một khả năng đem hỏi, chưa có câu trả lời chấp thuận.",
+          "Câu hỏi hướng về cách tổ chức phỏng vấn, không giao nhiệm vụ mới cho các tác giả."
+        ],
+        [
+          "L",
+          "Lần thứ hai, Tiểu Hứa giữ phần việc nào cho chính mình?",
+          "Liên hệ với tác giả",
+          "Phát vé ở cửa suốt chương trình",
+          "Đảm nhiệm luôn vai người dẫn",
+          "他自己负责联系作家 nêu rõ trách nhiệm trực tiếp. Đến cửa xem một lần là kiểm tra hỗ trợ.",
+          "Danh sách ở cửa giao cho đồng nghiệp. Việc để khách chờ phát vé thuộc sự cố lần trước.",
+          "Một bản danh sách để lại cho 主持人, chứng tỏ có vai dẫn riêng. Không có câu Tiểu Hứa nhận vai này."
+        ],
+        [
+          "L",
+          "Điều người hướng dẫn đánh giá cao nhất là gì?",
+          "Biết đưa tài liệu đúng lúc cho cộng sự",
+          "Nhận càng nhiều đầu việc càng tốt",
+          "Để người khác lo toàn bộ chương trình",
+          "Vế 而是 dẫn trọng tâm, người khác cần 及时拿到需要的资料 để hoàn thành việc của họ.",
+          "并不是他这次做了多少事 trực tiếp bác việc lấy lượng việc cá nhân làm điểm chính.",
+          "Tiểu Hứa vẫn liên hệ tác giả và kiểm tra cổng, nên không hề giao hết trách nhiệm."
+        ],
+        [
+          "V",
+          "Điền động từ phù hợp nhất vào 她曾…学生会主席 để nêu chức vụ từng đảm nhiệm.",
+          "担任",
+          "从事",
+          "整理",
+          "学生会主席 là chức vụ chủ tịch hội sinh viên. 担任 đứng trực tiếp trước tên vai trò.",
+          "从事 thường ghép với ngành nghề hoặc loại công việc như 教育工作.",
+          "整理 là sắp xếp thứ như hồ sơ, không nhận chức vụ làm đối tượng theo nghĩa này."
+        ],
+        [
+          "G",
+          "Chọn bản sửa giữ 我 là chủ thể và 通过 dẫn biện pháp trong 通过整理资料，使我发现了问题.",
+          "通过整理资料，我发现了问题。",
+          "通过我整理资料，使发现了问题。",
+          "通过整理资料，被我发现了问题。",
+          "Bỏ 使 để 我 làm chủ ngữ chính. Cụm 通过整理资料 chỉ phương pháp phát hiện.",
+          "我 bị đặt vào cụm 通过, phía sau 使 không còn người được khiến làm gì.",
+          "被我 đánh dấu tác nhân bị động, không đưa 我 về vị trí chủ ngữ theo yêu cầu."
+        ],
+        [
+          "W",
+          "Sau câu 我的沟通能力提高了, dẫn chứng nào đo được đúng thay đổi trong cách hẹn lịch?",
+          "我改用具体日期，第二次只补打了一次电话。",
+          "我的同事不少，出版社也很有名。",
+          "我一直很重视沟通，态度非常认真。",
+          "改用具体日期 chỉ hành động đã đổi. 只补打了一次电话 cho thấy lượng việc phải xác minh lại trong lần sau.",
+          "Số đồng nghiệp và danh tiếng nơi làm việc là bối cảnh, chưa thể hiện kỹ năng của người viết.",
+          "Nhận xét về thái độ lặp lại một phẩm chất chung, thiếu hành động và kết quả có thể kiểm tra."
+        ],
+        [
+          "W",
+          "Bạn đề xuất mẫu danh sách, cả nhóm triển khai. Câu nào ghi công chính xác?",
+          "我提出了建议，大家一起改好了名单。",
+          "名单完全是我一个人改好的。",
+          "这项建议是同事提出的，我没有参加。",
+          "Hai chủ ngữ 我 và 大家 tách đúng người đề xuất với nhóm thực hiện.",
+          "完全 và 一个人 nhận toàn bộ phần làm của đồng nghiệp về mình.",
+          "Câu này gán sáng kiến cho đồng nghiệp và phủ nhận cả việc mình có tham gia."
+        ],
+        [
+          "S",
+          "Nhà tuyển dụng hỏi 能举一个例子吗？ Sau lời tự nhận biết xử lý lỗi, cách mở nào vào tình huống ngay?",
+          "第一次排座位时，我把两张票的号码写重了。",
+          "举例子是个很重要的面试技巧。",
+          "我处理问题的能力真的非常强。",
+          "Có mốc lần đầu, nhiệm vụ xếp chỗ và lỗi trùng số vé, đủ để kể tiếp cách khắc phục.",
+          "Câu bình luận về kỹ thuật phỏng vấn, không kể ví dụ nghề nghiệp.",
+          "Lặp lại mức tự tin mà người phỏng vấn vừa yêu cầu chứng minh."
+        ],
+        [
+          "S",
+          "Cả ba ngày đề xuất đều không phù hợp. Cách hỏi nào kiểm tra khả năng chia buổi mà không tự ý quyết định?",
+          "请问，这次采访可以分两次进行吗？",
+          "我已经决定分两次了，您不用管。",
+          "您看这三个日期，哪个都合适吧？",
+          "请问 và 可以…吗 đưa quyền xác nhận cho người nắm yêu cầu tổ chức.",
+          "已经决定 áp đặt giải pháp và 您不用管 còn gạt người phỏng vấn khỏi quyết định.",
+          "Câu hỏi mặc định ba ngày đều hợp dù dữ kiện vừa cho là không ngày nào phù hợp."
+        ]
+      ],
+      "write": [
+        "Viết khoảng 200 đến 240 chữ Hán trả lời 实习时间越长，收获就越大吗？ Nêu quan điểm, một trải nghiệm có trước và sau khi sửa, vai trò của đồng nghiệp và một giới hạn của kết luận. Sửa một nhận xét chung thành hành động cụ thể.",
+        "我觉得，实习时间长不一定就能学到更多东西。对我来说，有没有机会亲手做事、听取意见，再试一次，比实习一共持续了多少天更重要。¶上个暑假，我在一家小书店实习。头两个星期，我每天看同事安排读书会，以为自己已经学会了。轮到我负责时，我把报名人的姓名按时间排好，结果大家到了门口，同事找一个名字就要翻好几页。她建议我按姓氏排列，把同姓的人再按名字排好。下一次，门口只放了一份新名单，两位同事很快就找到了所有人的名字。¶当然，有些工作需要长期练习。时间给了我们练习的机会，能不能进步，还要看我们怎样利用这些机会。",
+        "Đầu bài thu hẹp kết luận bằng 对我来说. Thay vì chỉ nói 我学会了整理资料, đoạn giữa cho thấy cách đổi thứ tự tên sau góp ý và người dùng danh sách. Câu cuối giữ chỗ cho công việc cần thực hành lâu. Tự so hai bản xem người đọc có thể hình dung thao tác mới không.",
+        "Có lập trường và giới hạn trong 200 đến 240 chữ",
+        "Tách việc mình làm và góp ý nhận được",
+        "Thay ít nhất một nhận xét bằng hành động"
+      ],
+      "speak": [
+        "Bạn đang được phỏng vấn. Trong 50 đến 65 giây, nêu một nhiệm vụ ở hiệu sách, một sai sót, đề xuất của bạn và phần việc của nhóm. Kết bằng cách trả lời 如果下次人更多呢？",
+        "我在书店实习的时候，负责联系来参加读书会的作家。第一次我还想自己发入场券，结果跟作家谈完，才发现门口已经排起了长队。第二次，我建议把名单提前交给门口的同事，自己专心联系作家。大家一起试了一次，活动开始前，客人就都进来了。如果下次来的人更多，我会先问清楚有几个入口，再跟同事商量每个入口需要安排几个人。",
+        "Chuyển từ một lỗi cụ thể sang 我建议 rồi 大家一起试, cho thấy ranh giới trách nhiệm. Ở câu hỏi mở rộng, 先问清楚…再… giải thích bạn sẽ cần thêm dữ kiện nào trước khi chia người. Khi nói, ngắt sau 第一次 và 第二次 để người nghe theo hai lần tổ chức.",
+        "Nêu vai trò và sai sót cụ thể",
+        "Tách đề xuất khỏi kết quả chung",
+        "Đáp được giả định quy mô lớn hơn"
+      ],
+      "links": {
+        "R": [
+          [
+            "大家说的“下周”并不是同一个星期",
+            "Phát hiện mốc thời gian không thống nhất",
+            "",
+            "下周 thay đổi theo ngày viết thư. Người trả lời cách nhau vài hôm có thể đang nói tới hai tuần khác nhau."
+          ],
+          [
+            "每个日期后面写清了开始和结束的时间",
+            "Sửa cách gửi lịch phỏng vấn",
+            "",
+            "每个日期 gắn cả giờ bắt đầu lẫn giờ kết thúc vào ngày cụ thể, giảm nhu cầu gọi lại xác nhận."
+          ],
+          [
+            "采访能不能分两次进行",
+            "Kiểm tra giới hạn của phương án dự phòng",
+            "",
+            "能不能 xin xác nhận có được chia buổi hay không. Tiểu Lâm chưa hứa chắc sẽ giải quyết được."
+          ]
+        ],
+        "L": [
+          [
+            "门口还有人在等他发入场券",
+            "Hậu quả của việc ôm quá nhiều việc",
+            "",
+            "Hoạt động đã bắt đầu mà 还有人 vẫn phải chờ nhận vé ở cửa, cho thấy công việc bị nghẽn ở một người."
+          ],
+          [
+            "一份给门口的同事，一份留给主持人",
+            "Tách danh sách theo người sử dụng",
+            "",
+            "Hai lần 一份 xác định nơi mỗi bản được chuyển tới. Đồng nghiệp ở cửa có thể làm việc mà không đợi Tiểu Hứa."
+          ],
+          [
+            "也得及时拿到需要的资料",
+            "Điều người hướng dẫn coi trọng",
+            "",
+            "及时 nhấn đúng thời điểm. Người khác chỉ làm tốt phần của họ khi nhận đủ tài liệu cần dùng."
+          ]
+        ],
+        "W": [
+          [
+            "实习时间长不一定就能学到更多东西",
+            "Luận điểm có giới hạn",
+            "",
+            "不一定 bác quan hệ tất yếu giữa số ngày và điều học được, vẫn thừa nhận thực tập dài có thể hữu ích."
+          ],
+          [
+            "同事找一个名字就要翻好几页",
+            "Bằng chứng cách sắp cũ kém tiện",
+            "",
+            "Một tên đối lập với nhiều trang phải lật. Sự bất tiện được kể từ góc nhìn người trực tiếp dùng danh sách."
+          ],
+          [
+            "当然，有些工作需要长期练习",
+            "Nhượng bộ trước khi kết luận",
+            "",
+            "当然 công nhận một ngoại lệ chính đáng. 有些 hạn chế nhận xét vào những việc cần rèn lâu dài."
+          ]
+        ],
+        "S": [
+          [
+            "负责联系来参加读书会的作家",
+            "Định phạm vi trách nhiệm cá nhân",
+            "",
+            "负责 đi thẳng vào nhiệm vụ. Cụm trước 作家 cho biết tác giả nào nằm trong phần việc này."
+          ],
+          [
+            "我建议把名单提前交给门口的同事",
+            "Nhận đúng phần sáng kiến của mình",
+            "",
+            "我建议 xác định người đề xuất. 提前交给 đưa giải pháp cụ thể cho cảnh xếp hàng ở lần trước."
+          ],
+          [
+            "我会先问清楚有几个入口",
+            "Thu thập dữ kiện khi quy mô tăng",
+            "",
+            "先 báo bước cần làm trước. Số lối vào là cơ sở để bàn cách chia nhân lực trong lượt trả lời tiếp theo."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

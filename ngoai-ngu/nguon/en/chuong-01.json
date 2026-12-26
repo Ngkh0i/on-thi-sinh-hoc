@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "IELTS",
+    "title": "Chẩn đoán bốn kỹ năng",
+    "action": "Giữ bản viết và bản thu đầu tiên. Với mỗi lỗi ở xưởng gốm hoặc quầy thực phẩm, ghi chi tiết bạn đã bỏ qua và cách diễn đạt đúng.",
+    "goal": "Một bảng lỗi, hai điểm thô trên 40 và hai sản phẩm chưa sửa.",
+    "anchor": [
+      "EN01",
+      "EN19",
+      "EN34",
+      "EN35",
+      "EN0097"
+    ],
+    "start": 1,
+    "end": 6
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "chapter": 1,
+      "id": "EN-01",
+      "title": "Buổi tối ở xưởng gốm",
+      "objective": "Phân biệt lịch thường lệ và thay đổi tạm thời, nghe giờ đã sửa và trả lời một câu Part 1 bằng trải nghiệm cụ thể.",
+      "refs": [
+        "ENY0902",
+        "EN0651",
+        "EN19"
+      ],
+      "teach": [
+        [
+          "Lấy mốc xuất phát ở B1",
+          "Đọc trong hai phút, nghe một lượt rồi làm các câu tương ứng trước khi xem lại lời thoại. Viết và thu âm lần đầu trước khi mở mẫu. Với mỗi lỗi, ghi điều mình đã hiểu, cụm từ quyết định và một việc sẽ làm ở lượt sau. Chẳng hạn, nếu ghi nhầm giờ đóng cửa vào ô giờ đến, hãy khoanh arrive trước khi nghe. Đây là bài tập ngắn, chưa đủ để ước tính band IELTS."
+        ],
+        [
+          "Lịch cố định và ngoại lệ",
+          "I work on Mondays nghĩa là tôi làm việc vào các thứ Hai. I’m working on Tuesday this week chỉ sự sắp xếp riêng cho tuần này. Khi so hai lịch, gạch chân cả động từ lẫn trạng ngữ. Trong The class starts at six, chủ ngữ số ít đòi hỏi starts. Với tiếp diễn, giữ cả be và động từ có đuôi ing."
+        ],
+        [
+          "Nghe số và nói theo cụm",
+          "Trong fifteen, trọng âm thường rơi vào âm tiết sau khi đọc số riêng lẻ, còn fifty thường nhấn âm đầu. Ngữ cảnh và âm n cuối cũng giúp phân biệt. Khi nghe Sorry, make that…, đợi hết câu sửa rồi mới điền. Khi nói Part 1, trả lời thẳng rồi thêm một chi tiết riêng như I go on Fridays because I finish work early."
+        ]
+      ],
+      "vocab": [
+        [
+          "once a week",
+          "mỗi tuần một lần",
+          "I practise drawing once a week.",
+          "Once diễn tả một lần. So với twice a week là hai lần mỗi tuần."
+        ],
+        [
+          "at the moment",
+          "vào lúc này, trong giai đoạn hiện tại",
+          "I’m sharing a desk with Leo at the moment.",
+          "Cụm này có thể chỉ một giai đoạn tạm thời kéo dài vài tuần."
+        ],
+        [
+          "sign up for",
+          "đăng ký tham gia",
+          "Can I sign up for the evening class?",
+          "Sau for là tên hoạt động hoặc khóa học."
+        ],
+        [
+          "by hand",
+          "bằng tay",
+          "We shape each bowl by hand.",
+          "Diễn tả cách làm. In my hand lại chỉ vị trí của vật."
+        ],
+        [
+          "pick up",
+          "đến lấy một vật",
+          "You can pick up your cup on Saturday.",
+          "Nếu thay cup bằng đại từ, nói pick it up."
+        ],
+        [
+          "run out of",
+          "dùng hết, không còn",
+          "We sometimes run out of blue paint.",
+          "Chủ ngữ là người hoặc nơi đã dùng hết thứ đứng sau of."
+        ]
+      ],
+      "reading": [
+        "Thông báo cho thành viên xưởng gốm",
+        "Our pottery club usually meets on Monday evenings in the school art room. This month, builders are replacing the windows, so we’re using the room above the bakery on Thursdays. Both rooms have large tables, but only the school has a sink. Please bring a bottle of water to clean your tools. Your first bowl may take a week to dry. Leave it on the shelf with your name under it. You can pick up last month’s work at the bakery, even if you don’t have a place in the current class. The baker can give you your bowl during shop hours."
+      ],
+      "listening": [
+        "Tin nhắn thoại xác nhận buổi đầu",
+        "Hello, Mia. It’s Ben from the pottery club. Your first class is this Thursday. Please arrive at six fifteen. Sorry, make that six fifty. The baker needs the room until then. We’ll start work at seven. We’ve got clay and tools for everyone. Could you bring an old shirt to wear over your clothes? You can leave your bag downstairs. See you on Thursday."
+      ],
+      "guide": [],
+      "order": [
+        "I usually make cups at the school on Mondays.",
+        "This month, though, the school room is closed.",
+        "So I’m working above a bakery instead.",
+        "From my new work table, I can smell the bread downstairs.",
+        "Usually dựng lịch cũ. This month báo ngoại lệ và the school room nhắc lại địa điểm. So dẫn đến xưởng thay thế. My new work table cùng mùi bánh chỉ có nghĩa sau khi người kể chuyển chỗ."
+      ],
+      "questions": [
+        [
+          "R",
+          "Tháng này câu lạc bộ gặp nhau ở đâu và khi nào?",
+          "Above the bakery on Thursdays",
+          "At the school on Thursdays",
+          "Above the bakery on Mondays",
+          "This month đi với cả using the room above the bakery và on Thursdays.",
+          "Trường đang thay cửa sổ. Chỉ ngày thứ Năm khớp.",
+          "Thứ Hai thuộc lịch thường lệ ở trường, còn địa điểm mới đi cùng ngày khác."
+        ],
+        [
+          "R",
+          "Ai có thể đến nhận sản phẩm tháng trước trong giờ cửa hàng mở?",
+          "Anyone collecting their own work",
+          "Only people in this month’s class",
+          "Only those booking another lesson",
+          "Even if you don’t have a place cho phép nhận đồ cũ dù không có chỗ học tháng này.",
+          "Only loại oan những người không vào được lớp hiện tại.",
+          "Không có yêu cầu đặt chỗ mới. Người bán bánh có thể giao đồ trong giờ mở cửa."
+        ],
+        [
+          "L",
+          "Điền giờ vào ô Arrival time. Chọn một giờ theo lời nhắn cuối cùng.",
+          "6.50 pm",
+          "6.15 pm",
+          "7.00 pm",
+          "Make that six fifty sửa giờ đến thành sáu giờ năm mươi tối.",
+          "Six fifteen xuất hiện trước Sorry và đã bị rút lại.",
+          "At seven là lúc bắt đầu làm gốm. Người học cần đến sớm hơn mười phút."
+        ],
+        [
+          "L",
+          "Mia cần mang gì để bảo vệ quần áo?",
+          "An old shirt",
+          "A bag for her clothes",
+          "A set of tools",
+          "Ben nói an old shirt to wear over your clothes, tức áo cũ khoác ngoài.",
+          "Túi chỉ xuất hiện trong hướng dẫn để đồ ở tầng dưới.",
+          "We’ve got clay and tools cho biết xưởng đã có dụng cụ."
+        ],
+        [
+          "V",
+          "Chọn cụm để nói đã hết sơn. We’ve ___ red paint.",
+          "run out of",
+          "signed up for",
+          "picked up",
+          "Run out of đi với vật tư đã dùng hết. Sau have, phân từ của run vẫn là run.",
+          "Sign up for là đăng ký một hoạt động. Sơn đỏ ở đây là vật tư.",
+          "Pick up diễn tả đã lấy sơn về, không diễn tả việc hết sơn."
+        ],
+        [
+          "G",
+          "Chọn cách diễn đạt rõ nhất cho hai lịch. She usually ___ at home, but this week she ___ at the club.",
+          "works / is working",
+          "work / is working",
+          "works / working",
+          "Usually gọi hiện tại đơn với she works. Ngoại lệ tuần này có đủ is và working.",
+          "Work thiếu đuôi s sau she ở hiện tại đơn khẳng định.",
+          "Working thiếu trợ động từ is trong mệnh đề thứ hai."
+        ],
+        [
+          "W",
+          "Đề yêu cầu nêu lịch cũ và thay đổi về ngày học. Câu nào đủ cả hai?",
+          "I usually go on Fridays, but this week I’m going on Sunday.",
+          "I love going to the studio with my cousins on Friday evenings.",
+          "I’m going on Sunday because the studio is closed for repairs tomorrow.",
+          "Usually nêu lịch cũ vào thứ Sáu. This week giới hạn lần chuyển sang Chủ nhật.",
+          "Câu chỉ nói về sở thích và ngày thứ Sáu, thiếu thay đổi.",
+          "Có ngày đi mới và lý do, song chưa nêu ngày đi thường lệ."
+        ],
+        [
+          "W",
+          "Ghi chú ghi rõ “Doors open at 5. Class starts at 5.30.” Câu nào giữ đúng hai mốc?",
+          "We can go in half an hour before class.",
+          "Class begins half an hour before the doors open.",
+          "We need to wait outside until half past five.",
+          "Từ năm giờ đến năm rưỡi là nửa giờ. Go in ứng với việc mở cửa.",
+          "Đảo thứ tự hai sự kiện, biến giờ bắt đầu thành mốc sớm hơn.",
+          "Có thể vào từ năm giờ, nên yêu cầu đợi đến năm rưỡi là sai."
+        ],
+        [
+          "S",
+          "Giám khảo hỏi “How often do you draw?” Câu nào trả lời trực tiếp và có chi tiết?",
+          "Twice a week, usually on the train.",
+          "On the train, with a pencil and a small pad.",
+          "I drew a picture for my sister’s birthday.",
+          "Twice a week cho tần suất. On the train thêm hoàn cảnh tự nhiên.",
+          "Câu cho nơi chốn và dụng cụ, thiếu tần suất.",
+          "Một dịp sinh nhật không cho biết thói quen lặp lại thế nào."
+        ],
+        [
+          "S",
+          "Bạn vừa nói nhầm thứ Ba thành thứ Năm. Cách sửa nào làm rõ ngày đúng là thứ Ba?",
+          "Thursday, sorry, I mean Tuesday.",
+          "Tuesday, or maybe Thursday, I think.",
+          "Thursday, especially in the morning.",
+          "I mean đặt tên ngày đúng ngay sau tín hiệu đính chính.",
+          "Maybe để ngỏ hai ngày, dù người nói đã biết lịch.",
+          "Câu tiếp tục mô tả thứ Năm mà không sửa lỗi."
+        ]
+      ],
+      "write": [
+        "Viết đoạn tự giới thiệu 50–70 từ cho nhóm sở thích bằng tiếng Anh. Cho biết bạn thường làm gì, ở đâu, tuần này thay đổi ra sao và vì sao.",
+        "I usually draw at the park with a friend on Saturday mornings. We sit near the lake and watch the birds. This week I’m drawing at home because my friend is away and the weather is terrible. I’ve put a chair by the kitchen window so I can sketch the birds in our garden.",
+        "Đoạn đầu dùng usually draw và sit để đặt lịch. This week I’m drawing báo ngoại lệ. Because nối hai lý do với thay đổi, còn chiếc ghế bên cửa sổ cho thấy hoạt động mới cụ thể ra sao.",
+        "Có hoạt động thường lệ và nơi thực hiện",
+        "Có thay đổi trong tuần cùng lý do",
+        "Đủ 50–70 từ và dùng đúng hai thì"
+      ],
+      "speak": [
+        "IELTS Speaking Part 1. Trả lời giám khảo trong khoảng 15–25 giây. What do you usually do in the evening?",
+        "I usually take my dog for a walk after dinner. There’s a little path behind our house, and we often meet the same people there. At the moment I’m going a bit earlier because it gets dark so quickly.",
+        "Take my dog for a walk trả lời ngay câu hỏi. Khi đọc, ngắt nhẹ sau dinner và there. Nhấn earlier để người nghe nhận ra thay đổi, rồi hạ giọng ở cuối quickly.",
+        "Nêu một thói quen buổi tối",
+        "Bổ sung nơi chốn hoặc lý do",
+        "Nói liền cụm take my dog for a walk hoặc cụm tương đương"
+      ],
+      "links": {
+        "R": [
+          [
+            "usually meets on Monday evenings",
+            "Lịch sinh hoạt thường lệ",
+            "",
+            "Usually gắn tối thứ Hai với thói quen của câu lạc bộ trước khi phòng học được sửa."
+          ],
+          [
+            "we’re using the room above the bakery on Thursdays",
+            "Địa điểm và ngày học tạm thời",
+            "",
+            "Dạng tiếp diễn đi cùng mốc This month ở đầu câu giới hạn lần đổi sang thứ Năm."
+          ],
+          [
+            "even if you don’t have a place in the current class",
+            "Ngoại lệ khi đến nhận đồ cũ",
+            "",
+            "Even if cho phép lấy sản phẩm tháng trước dù chưa có chỗ trong lớp hiện tại."
+          ]
+        ],
+        "L": [
+          [
+            "Please arrive at six fifteen",
+            "Giờ đến được báo ban đầu",
+            "",
+            "Arrive báo giờ có mặt. Con số 6 giờ 15 bị Ben sửa ngay ở câu kế tiếp."
+          ],
+          [
+            "Sorry, make that six fifty",
+            "Giờ đến sau khi đính chính",
+            "",
+            "Make that thay số vừa nói bằng 6 giờ 50, lúc người thợ bánh trả phòng."
+          ],
+          [
+            "We’ll start work at seven",
+            "Giờ bắt đầu làm gốm",
+            "",
+            "Start work chỉ lúc bắt tay vào làm, muộn hơn giờ cần đến mười phút."
+          ]
+        ],
+        "W": [
+          [
+            "I usually draw at the park",
+            "Thói quen và nơi vẽ quen thuộc",
+            "",
+            "Usually đi cùng hiện tại đơn draw để đặt mốc so sánh cho lịch tuần này."
+          ],
+          [
+            "This week I’m drawing at home",
+            "Thay đổi trong tuần này",
+            "",
+            "This week và I’m drawing chuyển từ thói quen ra công viên sang việc tạm vẽ ở nhà."
+          ],
+          [
+            "so I can sketch the birds in our garden",
+            "Mục đích kê ghế bên cửa sổ",
+            "",
+            "So I can đưa ra điều việc kê ghế giúp người viết làm được, đó là vẽ chim ngoài vườn."
+          ]
+        ],
+        "S": [
+          [
+            "take my dog for a walk after dinner",
+            "Hoạt động buổi tối",
+            "",
+            "Take my dog for a walk trả lời việc thường làm, còn after dinner xác định thời điểm."
+          ],
+          [
+            "we often meet the same people there",
+            "Chi tiết về những người quen mặt",
+            "",
+            "Often và the same people cho thấy cuộc gặp lặp lại trên con đường sau nhà."
+          ],
+          [
+            "because it gets dark so quickly",
+            "Lý do đi sớm hơn",
+            "",
+            "Because nối việc mau tối với thay đổi giờ đi dạo vừa nêu."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "chapter": 1,
+      "id": "EN-02",
+      "title": "Một ca làm ở quầy thực phẩm",
+      "objective": "Ghi đúng tên và số lượng khi nghe, phân biệt việc đã xong với kinh nghiệm đến nay, tự kiểm tra bốn kỹ năng bằng sản phẩm đầu tay.",
+      "refs": [
+        "ENY0708",
+        "EN34",
+        "EN35"
+      ],
+      "teach": [
+        [
+          "Bước từ B1 lên B2 bằng một nhật ký lỗi",
+          "Trong IELTS Academic, Reading có 40 câu trong 60 phút, gồm thời gian ghi đáp án. Listening có 40 câu, bản ghi phát một lần. Dùng hai bộ luyện đủ độ dài đính kèm để lưu hai kết quả riêng trên 40. Với mỗi câu sai, thử lại trước khi xem lời giải. Lỗi chỉ sửa được khi nghe lần hai khác với lỗi vẫn sai khi đã có bản chép. Giữ luôn bản viết và bản thu chưa sửa để đối chiếu cuối khóa."
+        ],
+        [
+          "Chốt khoảng thời gian trước khi chia động từ",
+          "The stall opened in May kể một sự kiện đã khép lại. The stall has served 80 families since May cộng dồn tới hiện tại. Dùng since với mốc bắt đầu, for với độ dài. Khi kể chuyện trong Part 1, có thể đi từ I’ve helped out a few times sang I went there last Saturday. Không ghép have gone với last Saturday nếu đang kể một chuyến đã kết thúc."
+        ],
+        [
+          "Đọc nhãn trước khi nghe",
+          "Trong ô Contact surname, dự đoán tên riêng và chuẩn bị ghi từng chữ cái. Trong ô Number of boxes collected, danh từ boxes cho đơn vị, còn collected buộc bạn loại số đặt trước và số bị bỏ lại. Khi tự luyện điền, tuân thủ giới hạn từ hoặc số ghi trên đề ngay cả khi đáp án dài hơn nghe tự nhiên."
+        ]
+      ],
+      "vocab": [
+        [
+          "help out",
+          "phụ giúp khi có việc",
+          "I help out at a food stall on Sundays.",
+          "Thường dùng trong hội thoại. Có thể đặt người được giúp vào giữa như help us out."
+        ],
+        [
+          "set aside",
+          "để riêng cho một mục đích",
+          "We set aside two bags for the evening team.",
+          "Động từ set giữ nguyên ở quá khứ và phân từ."
+        ],
+        [
+          "in good condition",
+          "còn trong tình trạng tốt",
+          "The fruit is still in good condition.",
+          "Không thêm a trước good condition trong cụm này."
+        ],
+        [
+          "go to waste",
+          "bị bỏ phí",
+          "We hate to see fresh bread go to waste.",
+          "Thứ bị lãng phí đứng trước go, như bread trong ví dụ."
+        ],
+        [
+          "keep track of",
+          "theo dõi có hệ thống",
+          "We keep track of deliveries in a notebook.",
+          "Nhớ giới từ of trước thứ cần theo dõi."
+        ],
+        [
+          "so far",
+          "tính đến thời điểm này",
+          "We’ve filled six baskets so far.",
+          "Thường đi với hiện tại hoàn thành khi báo tiến độ tới hiện tại."
+        ]
+      ],
+      "reading": [
+        "Quầy rau cuối phiên chợ",
+        "When Nell opened a stall at the Sunday market in March, she had one rule. Customers could take vegetables free of charge, but they had to bring a bag. Most of the produce came from farmers who had more than they could sell. Since March, two local shops have started sending fruit as well. Last Sunday, volunteers received twelve boxes of apples. They set aside three for a cooking group and put the rest on the stall. By noon, all the apples on display had gone. Nell has kept a record of how much food comes in, but she has never counted the people who take it home."
+      ],
+      "listening": [
+        "Lời nhắn cho người ghi sổ giao hàng",
+        "This is Jo from the market. Could you put today’s collection in the book? The contact is Liam Browne. That’s B, R, O, W, N, E. He expected us to take eighteen boxes of pears. There were actually sixteen when we arrived. Two of those were wet, so we left them with Liam. The other fourteen are in our van now. I’ll give you the weight when I get back."
+      ],
+      "guide": [],
+      "order": [
+        "I’ve helped at the market since April.",
+        "My first job there was to weigh the boxes.",
+        "Last Sunday, though, the scales broke halfway through my shift.",
+        "Since then, I’ve had to count the bags instead.",
+        "Since April giới thiệu thời gian gắn bó. My first job there cần địa điểm đã nêu. The scales liên hệ với việc cân, và since then quy chiếu đúng lúc cân hỏng khiến cách ghi số thay đổi."
+      ],
+      "questions": [
+        [
+          "R",
+          "How many boxes of apples were put on the stall last Sunday?",
+          "Nine",
+          "Three",
+          "Twelve",
+          "The rest là phần còn lại sau khi lấy 12 trừ 3, còn 9 thùng bày ở quầy.",
+          "Ba thùng được để riêng cho nhóm nấu ăn.",
+          "Mười hai là tổng số thùng nhận về trước khi chia."
+        ],
+        [
+          "R",
+          "Nhật ký của Nell có thể trả lời câu nào?",
+          "How much food arrived?",
+          "How many people took fruit?",
+          "How often did each family return?",
+          "Kept a record of how much food comes in chỉ lượng thực phẩm nhập về.",
+          "Never counted the people trực tiếp loại khả năng biết số người nhận.",
+          "Ngay cả tổng số người còn chưa ghi nên nhật ký cũng không theo dõi từng gia đình quay lại."
+        ],
+        [
+          "L",
+          "Complete the form. Contact surname, ONE WORD ONLY.",
+          "Browne",
+          "Brown",
+          "Braun",
+          "Chuỗi B, R, O, W, N, E kết thúc bằng chữ e dù âm cuối tên là âm n.",
+          "Brown nghe giống nhưng thiếu e khi đối chiếu từng chữ.",
+          "Braun dùng a và u ở giữa, trái với chuỗi O, W mà Jo đánh vần."
+        ],
+        [
+          "L",
+          "Complete the form. Boxes collected, ONE NUMBER ONLY.",
+          "14",
+          "16",
+          "18",
+          "The other fourteen are in our van xác nhận số thùng thực sự mang đi.",
+          "Mười sáu là số thùng có mặt trước khi bỏ lại hai thùng ướt.",
+          "Eighteen là dự tính ban đầu của Liam, không phải số giao cuối."
+        ],
+        [
+          "V",
+          "Muốn lưu lại số lần giao hàng để theo dõi tiến độ, chọn cụm nào? We need to ___ each delivery.",
+          "keep track of",
+          "set aside",
+          "help out",
+          "Keep track of diễn tả việc theo dõi có ghi nhận qua nhiều lần giao.",
+          "Set aside là tách riêng một lô hàng, chưa có ý ghi lại.",
+          "Help out dùng để nói giúp ai hoặc phụ trong một hoạt động. Each delivery ở đây là đối tượng cần theo dõi."
+        ],
+        [
+          "G",
+          "Chọn cặp động từ cho mốc đã qua và kết quả tới nay. The stall ___ in May and ___ 60 families so far.",
+          "opened / has served",
+          "has opened / served",
+          "opened / have served",
+          "In May xác định lúc mở quầy, còn so far cộng số gia đình đến nay. The stall là số ít.",
+          "Has opened không hợp với một lần mở quầy ở mốc quá khứ đã xác định. Served cũng bỏ mất liên hệ với hiện tại.",
+          "Have không hòa hợp với chủ ngữ số ít the stall."
+        ],
+        [
+          "W",
+          "Ghi chú cho biết “12 boxes offered, 9 accepted”. Cách tóm tắt nào đúng?",
+          "The group accepted three quarters of the boxes.",
+          "The group accepted a quarter of the boxes offered.",
+          "The group handed out nine boxes to local families.",
+          "Chín trên mười hai bằng ba phần tư. Accepted giữ đúng công đoạn nhận.",
+          "Một phần tư là ba thùng mà nhóm chưa nhận.",
+          "Handed out chuyển từ nhận hàng sang phân phát, thêm cả người nhận chưa được nêu."
+        ],
+        [
+          "W",
+          "Báo cáo cần tách lượng hàng với số người nhận. Câu nào làm được điều đó?",
+          "We distributed 40 bags, but did not count recipients.",
+          "We handed out 40 bags, so we must have fed 40 people.",
+          "We fed at least 40 people with the bags we distributed.",
+          "Hai vế tách kết quả biết được là 40 túi và thông tin còn thiếu về người nhận.",
+          "Một người có thể nhận nhiều túi, nên must have fed 40 people suy diễn quá xa.",
+          "At least ấn định mức tối thiểu cho số người dù chỉ biết số túi."
+        ],
+        [
+          "S",
+          "“Have you ever volunteered?” Câu nào nêu kinh nghiệm và một dịp đã kết thúc?",
+          "Yes, a few times. I sorted fruit last Sunday.",
+          "Yes, I’m going to start next Sunday.",
+          "Yes, helping out is useful for local shops.",
+          "A few times nói kinh nghiệm, sorted đi với dịp last Sunday đã qua.",
+          "Going to và next Sunday nói về kế hoạch sắp tới, không minh họa lần từng làm.",
+          "Nhận xét chung về lợi ích không cung cấp dịp cụ thể của người nói."
+        ],
+        [
+          "S",
+          "Giám khảo hỏi tiếp “What did you find difficult about it?” Câu nào nêu khó khăn và hệ quả?",
+          "The labels were tiny, so I kept mixing up orders.",
+          "I got there early and left at about four in the afternoon.",
+          "My neighbour works there, so I know quite a few people.",
+          "Tiny mô tả khó đọc và mixing up orders là lỗi phát sinh vì điều đó.",
+          "Giờ đến và về chưa cho biết vì sao công việc khó.",
+          "Biết nhiều người là hoàn cảnh xã hội, chưa chỉ ra trở ngại."
+        ]
+      ],
+      "write": [
+        "Viết báo cáo ngắn 75–95 từ bằng tiếng Anh cho nhóm tình nguyện. Quầy mở tháng Tư, đã nhận tổng cộng 90 thùng đến nay. Riêng thứ Bảy trước nhận 20, trong đó 5 chuyển cho bếp ăn và 15 phát tại quầy. Chưa đếm người nhận. Nêu một việc nên ghi thêm ở ca tới.",
+        "Our stall opened in April and has received 90 boxes of food so far. Last Saturday we took delivery of 20 of those boxes. We sent five to the community kitchen and gave out the remaining 15 at the stall. We know how much food we handled that day, but we did not count the people who collected it. Next Saturday, I suggest keeping a separate tally of people who collect food alongside the figures for boxes.",
+        "Of those boxes ngăn người đọc cộng nhầm 20 vào tổng 90. Opened và has received chia hai khung thời gian. A separate tally biến khoảng trống về số người thành một đề xuất có thể thực hiện.",
+        "Tách tổng 90 khỏi 20 thùng của một ngày",
+        "Theo dõi đúng 5 và 15 thùng",
+        "Nêu giới hạn dữ liệu và việc làm tiếp trong 75–95 từ"
+      ],
+      "speak": [
+        "Part 1. Trả lời giám khảo trong 20–30 giây. Have you ever helped at an event in your neighbourhood? Nếu chưa, nói thật rồi kể một việc tương tự.",
+        "Yes, I have, a couple of times. Last summer I helped out at a street fair near my flat. I was supposed to sell tickets, but it started raining, so I spent most of the morning getting the tables under cover. I was absolutely soaked by lunchtime.",
+        "Yes, I have trả lời về kinh nghiệm, sau đó last summer mở sự kiện cụ thể. Nhấn sell tickets và getting the tables under cover để nghe rõ sự khác nhau giữa dự định và việc thực tế.",
+        "Trả lời thẳng về trải nghiệm",
+        "Kể một dịp có mốc thời gian",
+        "Nghe lại và đánh dấu một chỗ vấp hoặc đổi thì"
+      ],
+      "links": {
+        "R": [
+          [
+            "Since March, two local shops have started sending fruit as well",
+            "Nguồn hàng mới từ tháng Ba",
+            "",
+            "Since và have started đánh dấu sự bổ sung của hai cửa hàng vào nguồn rau quả từ nông dân."
+          ],
+          [
+            "They set aside three for a cooking group",
+            "Phần táo dành riêng",
+            "",
+            "Three thay cho ba thùng trong tổng số mười hai. Set aside tách chúng khỏi phần bày trên quầy."
+          ],
+          [
+            "she has never counted the people who take it home",
+            "Thông tin còn thiếu trong sổ",
+            "",
+            "Never counted giới hạn điều Nell biết về người nhận dù bà vẫn ghi lượng hàng nhập."
+          ]
+        ],
+        "L": [
+          [
+            "He expected us to take eighteen boxes of pears",
+            "Số thùng dự kiến",
+            "",
+            "Expected báo Liam nghĩ nhóm sẽ lấy 18 thùng trước khi họ đến kiểm tra."
+          ],
+          [
+            "There were actually sixteen when we arrived",
+            "Số thùng tại điểm nhận",
+            "",
+            "Actually sửa con số ước tính. Mười sáu vẫn bao gồm hai thùng ướt."
+          ],
+          [
+            "The other fourteen are in our van now",
+            "Số thùng thực chở đi",
+            "",
+            "The other chỉ phần còn lại sau khi để hai thùng ướt cho Liam. In our van xác nhận chúng đã lên xe."
+          ]
+        ],
+        "W": [
+          [
+            "has received 90 boxes of food so far",
+            "Tổng lượng hàng đến nay",
+            "",
+            "Hiện tại hoàn thành và so far đánh dấu tổng cộng dồn kể từ lúc mở quầy."
+          ],
+          [
+            "we took delivery of 20 of those boxes",
+            "Phần nhập vào thứ Bảy trước",
+            "",
+            "Of those boxes cho biết 20 thùng đã nằm trong tổng 90, tránh cộng trùng."
+          ],
+          [
+            "I suggest keeping a separate tally of people who collect food",
+            "Đề xuất bổ sung cách đếm",
+            "",
+            "Suggest mở lời khuyến nghị. Separate tally dành một mục đếm người bên cạnh số thùng."
+          ]
+        ],
+        "S": [
+          [
+            "Yes, I have, a couple of times",
+            "Trả lời về kinh nghiệm",
+            "",
+            "I have đáp trực tiếp câu hỏi Have you ever. A couple of times cho biết người kể đã làm vài lần."
+          ],
+          [
+            "I was supposed to sell tickets",
+            "Nhiệm vụ theo dự tính",
+            "",
+            "Was supposed to chỉ việc được giao trước khi trời mưa làm thay đổi kế hoạch."
+          ],
+          [
+            "I spent most of the morning getting the tables under cover",
+            "Công việc thực tế khi trời mưa",
+            "",
+            "Spent… getting cho biết phần lớn buổi sáng được dùng để chuyển bàn vào chỗ có mái che."
+          ]
+        ]
+      }
+    }
+  ]
+}

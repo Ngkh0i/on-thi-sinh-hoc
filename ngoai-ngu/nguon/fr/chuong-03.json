@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "B1",
+    "title": "Đọc lấy ý và kể lại",
+    "action": "Kể lại một khó khăn và cách giải quyết. Dùng chi tiết từ bài đọc để kiểm chứng một ý vừa nghe.",
+    "goal": "Tóm tắt ngắn, nêu ý kiến cá nhân có lý do rồi hỏi lại một câu.",
+    "anchor": [
+      "FR11",
+      "FR2270",
+      "FRX0885",
+      "FR0011"
+    ],
+    "start": 14,
+    "end": 20
+  },
+  "lessons": [
+    {
+      "n": 5,
+      "chapter": 3,
+      "id": "FR-05",
+      "title": "Đường đến trường sau trận mưa",
+      "objective": "Tóm tắt thông báo địa phương, sửa một tin hiểu sai và giải thích lựa chọn đường đi bằng cấu trúc chỉ nguyên nhân.",
+      "refs": [
+        "FR0094",
+        "FR0011",
+        "FRY0106"
+      ],
+      "teach": [
+        [
+          "Lập bảng khi nghe tin",
+          "Ghi chủ thể, việc gì, ở đâu, đến khi nào. Bên cạnh mỗi hành động, giữ từ chỉ mức chắc chắn như prévoit hoặc confirme. Trong La mairie prévoit une visite lundi, điều đã có là kế hoạch kiểm tra. Muốn nói đường mở lại, cần nghe một động từ như rouvrir và xác định điều kiện đi kèm."
+        ],
+        [
+          "Chọn kết cấu chỉ nguyên nhân",
+          "Parce que mở mệnh đề như parce que le sol est humide. À cause de thường nêu trở ngại và đi với cụm danh từ như à cause de la pluie. Grâce à đánh dấu điều được xem là thuận lợi như grâce au nouveau passage. Đọc lại chủ ngữ của vế kết quả để kiểm tra xem đánh giá đó có hợp lý không."
+        ],
+        [
+          "Phủ định có giới hạn",
+          "Le pont n’est plus accessible aux voitures nghĩa là xe hơi không còn được qua. Trong Seuls les piétons peuvent passer, seuls giới hạn nhóm được phép. Khi nghe, để ý đối tượng ngay sau seuls. Khi viết, thay ils mơ hồ bằng les élèves hoặc les cyclistes nếu đoạn có nhiều nhóm người."
+        ]
+      ],
+      "vocab": [
+        [
+          "la passerelle",
+          "cầu nhỏ dành cho người qua lại",
+          "La passerelle relie les deux écoles.",
+          "Nhiều passerelles dành riêng cho người đi bộ. Xem biển quy định trước khi suy ra ai được qua."
+        ],
+        [
+          "faire un détour",
+          "đi đường vòng",
+          "Pour éviter la place, il faut faire un détour.",
+          "Sau détour có thể dùng par để nêu lối đi qua."
+        ],
+        [
+          "à compter de",
+          "kể từ một mốc",
+          "La rue sera fermée à compter de vendredi.",
+          "Cách viết thông báo, gần nghĩa với à partir de."
+        ],
+        [
+          "jusqu’à nouvel ordre",
+          "cho đến khi có thông báo mới",
+          "Le passage reste interdit jusqu’à nouvel ordre.",
+          "Không suy ra ngày hết hiệu lực nếu chưa có lệnh mới."
+        ],
+        [
+          "à pied",
+          "đi bộ",
+          "Les enfants rentrent à pied.",
+          "Pied giữ số ít. Đạp xe là à vélo."
+        ],
+        [
+          "se renseigner auprès de",
+          "hỏi thông tin ở một nơi hoặc một người",
+          "On peut se renseigner auprès de la mairie.",
+          "Auprès de giới thiệu nguồn có thể cung cấp thông tin."
+        ]
+      ],
+      "reading": [
+        "Thông báo của thị trấn Valmont",
+        "Après les fortes pluies de mercredi, la passerelle du Moulin restera fermée jusqu’à nouvel ordre. Une planche a bougé et les services techniques doivent contrôler le reste du pont. Contrairement à ce qui circule sur les réseaux sociaux, l’école du Moulin accueillera les élèves jeudi aux heures habituelles. ¶ Les familles qui viennent à pied pourront passer par le jardin public dès sept heures et demie. Les vélos y sont interdits, même si on les pousse. Les cyclistes devront donc faire un détour par la gare. Vendredi, la mairie publiera un premier bilan sur son site. La date de réouverture dépendra des résultats du contrôle."
+      ],
+      "listening": [
+        "Bản tin của đài trường học",
+        "Ce matin, deux parents ont testé le trajet par le jardin. Ils ont mis douze minutes depuis la place, soit cinq minutes de plus que par la passerelle. Demain, une enseignante attendra les enfants à l’entrée du jardin à huit heures. Elle les accompagnera jusqu’à l’école. Le rendez-vous devant la mairie, annoncé hier, est supprimé. Pour le retour, chaque famille doit encore s’organiser."
+      ],
+      "guide": [],
+      "order": [
+        "Un morceau du pont a bougé pendant la nuit.",
+        "À cause de ce problème, la ville en a interdit l’accès.",
+        "Les élèves ont donc cherché un autre chemin.",
+        "Ils ont finalement choisi celui qui passe par le jardin.",
+        "Ce problème nhắc phần cầu bị xê dịch, en thay cho du pont. Lệnh cấm khiến học sinh tìm đường, nên donc theo sau. Ils chỉ học sinh và celui thay cho chemin vừa nêu."
+      ],
+      "questions": [
+        [
+          "R",
+          "Tin nào mà thị trấn muốn đính chính?",
+          "Trường sẽ nghỉ học thứ Năm.",
+          "Cầu có một tấm ván bị lệch.",
+          "Xe đạp phải đi qua khu ga.",
+          "Contrairement à ce qui circule được làm rõ bằng thông báo trường đón học sinh đúng giờ, bác tin nghỉ học.",
+          "Une planche a bougé là lý do thật của việc đóng cầu.",
+          "Thông báo xác nhận đường vòng qua ga dành cho xe đạp."
+        ],
+        [
+          "R",
+          "Sáng thứ Năm, người đẩy xe đạp bằng tay được đi đường nào theo thông báo?",
+          "Đi vòng qua ga.",
+          "Dắt xe qua công viên.",
+          "Đi qua cầu sau 7 giờ 30.",
+          "Les cyclistes devront faire un détour par la gare nêu tuyến dành cho người có xe đạp.",
+          "Même si on les pousse cấm cả việc dắt xe trong công viên.",
+          "7 giờ 30 là lúc mở lối công viên. Cầu đóng đến thông báo mới."
+        ],
+        [
+          "L",
+          "Theo thử nghiệm, trước đây đi từ quảng trường qua cầu mất mấy phút?",
+          "7 phút.",
+          "12 phút.",
+          "17 phút.",
+          "Đường công viên mất 12 phút, nhiều hơn đường cầu 5 phút. Lấy 12 trừ 5 được 7.",
+          "12 phút là thời gian theo đường thử mới.",
+          "Cộng thêm 5 vào 12 sẽ đảo chiều phép so sánh de plus que."
+        ],
+        [
+          "L",
+          "Ngày mai, ai sẽ đón học sinh và ở đâu?",
+          "Một cô giáo ở cổng công viên.",
+          "Hai phụ huynh trước tòa thị chính.",
+          "Một cô giáo ở cổng trường khi tan học.",
+          "Une enseignante attendra les enfants à l’entrée du jardin khớp cả người lẫn điểm hẹn.",
+          "Hai phụ huynh đã thử đường. Điểm hẹn ở tòa thị chính bị hủy.",
+          "Pour le retour, chaque famille doit s’organiser giao việc đón về cho từng gia đình."
+        ],
+        [
+          "V",
+          "“Fermé jusqu’à nouvel ordre” cho phép khẳng định điều gì?",
+          "Cần đợi một thông báo khác.",
+          "Sẽ mở lại vào ngày kiểm tra.",
+          "Chỉ đóng đến hết hôm nay.",
+          "Cụm này giữ lệnh đóng cửa có hiệu lực đến khi được thay đổi.",
+          "Kiểm tra có thể dẫn tới việc sửa chữa tiếp, chưa bảo đảm mở cửa.",
+          "Cụm này không có giới hạn cuối ngày."
+        ],
+        [
+          "G",
+          "Cần nêu nguyên nhân bất lợi trước danh từ trong “On fait un détour ... travaux.”",
+          "à cause des",
+          "parce que les",
+          "grâce aux",
+          "À cause de đi với les travaux thành à cause des travaux và xem công trình là trở ngại.",
+          "Parce que cần cả mệnh đề có động từ đã chia, chẳng hạn parce que les travaux continuent.",
+          "Grâce à phù hợp khi người viết coi công trình là điều có lợi, trái sắc thái đề bài."
+        ],
+        [
+          "W",
+          "Bạn đính chính lịch công bố cho phụ huynh. Câu nào giữ đúng mức chắc chắn?",
+          "Un premier bilan paraîtra vendredi.",
+          "La passerelle rouvrira vendredi.",
+          "La mairie a terminé tous les contrôles.",
+          "Văn bản xác nhận lịch công bố bản đánh giá đầu tiên, còn kết quả vẫn mở.",
+          "Mốc thứ Sáu không đi với hành động mở cầu.",
+          "Doivent contrôler cho thấy việc kiểm tra còn phải thực hiện tại thời điểm viết."
+        ],
+        [
+          "W",
+          "Đoạn trước nhắc cả phụ huynh lẫn học sinh. Câu nào làm rõ chính học sinh được đưa đến trường?",
+          "L’enseignante accompagnera les élèves.",
+          "Elle les accompagnera jusque-là.",
+          "Ils accompagneront les familles.",
+          "Danh từ les élèves làm rõ người được đưa đi, còn l’enseignante xác định chủ thể.",
+          "Cả elle, les và là đều cần được giải nghĩa từ đoạn trước vốn đã có nhiều đối tượng.",
+          "Câu đổi người được đưa đi thành các gia đình và để ngỏ ils."
+        ],
+        [
+          "S",
+          "Phụ huynh nói “Donc, je peux rentrer avec le groupe le soir ?”. Đáp sao đúng bản tin?",
+          "Seul le trajet du matin est organisé.",
+          "Oui, le même groupe repartira ce soir.",
+          "Le matin, chacun rentre de son côté.",
+          "Cô giáo chỉ dẫn đi vào buổi sáng. Mỗi gia đình lo lượt về.",
+          "Bản tin không hứa có đoàn đưa về chiều.",
+          "Câu trả lời nhầm lượt đi buổi sáng thành lượt về tự túc."
+        ],
+        [
+          "S",
+          "Bạn muốn hỏi thêm thời gian mở cổng công viên. Câu nào đúng đối tượng và thông tin?",
+          "À quelle heure le jardin ouvre-t-il ?",
+          "Quand l’école fermera-t-elle ?",
+          "Combien de temps dure le trajet ?",
+          "Le jardin xác định đúng cơ sở và ouvre hỏi giờ mở.",
+          "Câu hỏi này chuyển sang giờ đóng cửa của trường.",
+          "Combien de temps hỏi thời lượng hành trình, khác với thời điểm mở cửa."
+        ]
+      ],
+      "write": [
+        "Viết 100–130 từ cho nhóm phụ huynh, kết hợp thông báo và bản tin. Sửa tin sai, phân biệt lối đi bộ và xe đạp, nêu lịch đón sáng, nhận xét cá nhân có lý do và hỏi cách tổ chức lượt về.",
+        "Bonjour à tous, malgré ce que certains ont lu sur les réseaux, l’école du Moulin ouvrira jeudi à l’heure habituelle. C’est la passerelle qui reste fermée à cause des dégâts provoqués par la pluie. À pied, nous pourrons traverser le jardin dès sept heures et demie. Avec un vélo, même à la main, il faudra passer par la gare. ¶ D’après la radio de l’école, une enseignante attendra les enfants à huit heures à l’entrée du jardin. Je trouve ce rendez-vous utile parce que les plus jeunes connaissent mal ce chemin. Pour le retour, qui serait disponible pour accompagner trois enfants jusqu’à la place ? Merci !",
+        "C’est la passerelle qui nhấn đối tượng thật sự bị đóng. D’après la radio đánh dấu nguồn thứ hai. Je trouve chuyển sang nhận xét cá nhân, theo sau là lý do và lời nhờ.",
+        "Sửa đúng tin về trường, không ấn định ngày mở cầu.",
+        "Phân biệt hai tuyến và nêu đúng lịch cô giáo.",
+        "Tách ý kiến riêng, đặt câu hỏi về lượt về."
+      ],
+      "speak": [
+        "Trong 40–55 giây, giải thích cho một bạn định đạp xe vì sao bạn chọn đi bộ. Tóm tắt hai phương án, viện một chi tiết nghe được rồi hỏi ý bạn ấy.",
+        "Tu comptes venir à vélo demain ? La passerelle est fermée et, à vélo, il faut passer par la gare. Même si tu descends de vélo, tu ne peux pas traverser le jardin avec. Moi, je préfère laisser mon vélo à la maison. J’ai entendu à la radio que deux parents avaient mis douze minutes à pied depuis la place. Ça me paraît raisonnable. On pourrait donc partir un peu plus tôt et rejoindre les autres à l’entrée du jardin. Qu’est-ce que tu en penses ?",
+        "Đặt trọng âm cuối nhóm à vélo và à pied để người nghe so sánh. J’ai entendu gắn số phút với lời kể của phụ huynh, còn ça me paraît đánh dấu nhận xét của người nói.",
+        "Nêu đúng quy định cả khi dắt xe.",
+        "Gắn một chi tiết với nguồn thành tiếng.",
+        "Đưa ra lựa chọn, lý do và câu hỏi."
+      ],
+      "links": {
+        "R": [
+          [
+            "restera fermée jusqu’à nouvel ordre",
+            "Chưa có mốc mở lại cầu",
+            "",
+            "Restera duy trì tình trạng đóng. Cụm cuối buộc người đọc chờ lệnh tiếp theo."
+          ],
+          [
+            "Contrairement à ce qui circule sur les réseaux sociaux",
+            "Báo hiệu đính chính tin đồn",
+            "",
+            "Contrairement à đặt thông báo của trường đối lập với điều đang lan trên mạng."
+          ],
+          [
+            "même si on les pousse",
+            "Cấm cả việc dắt xe",
+            "",
+            "Les thay cho les vélos. Même si mở rộng lệnh cấm đến trường hợp chỉ đẩy xe."
+          ]
+        ],
+        "L": [
+          [
+            "soit cinq minutes de plus que par la passerelle",
+            "Phần thời gian tăng thêm",
+            "",
+            "De plus que lấy đường qua cầu làm mốc so. Năm phút là mức chênh, không phải toàn chuyến."
+          ],
+          [
+            "à l’entrée du jardin à huit heures",
+            "Nơi và giờ cô giáo đón trẻ",
+            "",
+            "Cụm à thứ nhất dẫn địa điểm, cụm à thứ hai gắn với giờ hẹn."
+          ],
+          [
+            "chaque famille doit encore s’organiser",
+            "Lượt về do gia đình tự lo",
+            "",
+            "Chaque phân trách nhiệm cho từng nhà. Encore cho thấy phần việc này chưa có phương án chung."
+          ]
+        ],
+        "W": [
+          [
+            "C’est la passerelle qui reste fermée",
+            "Làm rõ đối tượng bị đóng",
+            "",
+            "Cấu trúc c’est ... qui dồn trọng tâm vào cây cầu để bác cách hiểu trường cũng nghỉ."
+          ],
+          [
+            "D’après la radio de l’école",
+            "Ghi nguồn cho giờ đón",
+            "",
+            "D’après đặt ranh giới giữa tin nhận từ đài trường và nhận xét của người viết ở câu sau."
+          ],
+          [
+            "qui serait disponible pour accompagner trois enfants",
+            "Tìm người hỗ trợ lượt về",
+            "",
+            "Serait ở conditionnel làm nhẹ lời nhờ. Trois enfants nói rõ quy mô cần giúp."
+          ]
+        ],
+        "S": [
+          [
+            "je préfère laisser mon vélo à la maison",
+            "Lựa chọn riêng của người nói",
+            "",
+            "Je préfère biểu thị sở thích cá nhân giữa hai tuyến đi khả thi."
+          ],
+          [
+            "Ça me paraît raisonnable",
+            "Đánh giá thời lượng vừa nghe",
+            "",
+            "Ça trỏ về mười hai phút đã nêu. Me paraît giới hạn nhận định ở cảm nhận chủ quan."
+          ],
+          [
+            "Qu’est-ce que tu en penses ?",
+            "Mời bạn góp ý cho kế hoạch",
+            "",
+            "En thay cho đề xuất đi sớm và nhập nhóm ở công viên, giúp câu hỏi gọn."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "chapter": 3,
+      "id": "FR-06",
+      "title": "Học nghề từ chiếc áo cũ",
+      "objective": "Thuật lại một trải nghiệm theo trình tự, phân biệt lời kể và đánh giá rồi viết bài chia sẻ có lý do và đề xuất.",
+      "refs": [
+        "FR0117",
+        "FR0013",
+        "FRY0607"
+      ],
+      "teach": [
+        [
+          "Kể trong quá khứ với ba mốc",
+          "Trong Je ne savais pas coudre quand je suis entré à l’atelier. J’avais seulement regardé une vidéo, savais tả khả năng lúc đó, suis entré đánh dấu lúc vào lớp và avais regardé lùi về trước lúc vào. Plus-que-parfait gồm avoir hoặc être ở imparfait cộng với phân từ quá khứ."
+        ],
+        [
+          "Nối chi tiết mà không lặp",
+          "Chọn qui khi chỗ trống làm chủ ngữ của động từ như la couturière qui m’aide. Chọn que khi đã có chủ ngữ khác như le manteau que je porte. Trước nguyên âm, que thành qu’ như le bouton qu’il cherche. Kiểm tra bằng cách tách thành hai câu ngắn."
+        ],
+        [
+          "Từ trải nghiệm đến ý kiến",
+          "Dùng d’après Paul để dẫn nhận xét của Paul. Với à mon avis, người nghe chờ kết luận của chính bạn. Sau đó đưa bằng chứng có thể hình dung được rồi mời đối phương phản hồi. Khi nói, hạ giọng cuối ví dụ và để một nhịp trước câu hỏi."
+        ]
+      ],
+      "vocab": [
+        [
+          "un atelier de couture",
+          "lớp thực hành may",
+          "Un atelier de couture ouvre près du lycée.",
+          "Atelier cũng có thể là xưởng làm việc. Lịch học và người hướng dẫn cho biết nghĩa trong bài."
+        ],
+        [
+          "recoudre",
+          "khâu lại",
+          "J’apprends à recoudre un bouton.",
+          "Tiền tố re gợi thao tác làm lại. Coudre là khâu, may."
+        ],
+        [
+          "prêter la main",
+          "phụ một tay",
+          "Une amie est venue me prêter la main.",
+          "Gần với donner un coup de main. Prêter un outil lại là cho mượn dụng cụ."
+        ],
+        [
+          "se débrouiller",
+          "tự xoay xở",
+          "Il peut se débrouiller avec une aiguille et du fil.",
+          "Dùng để nói đã tự xử lý được dù kỹ năng còn hạn chế."
+        ],
+        [
+          "au lieu de",
+          "thay vì làm gì",
+          "Je répare mon sac au lieu de le jeter.",
+          "Giữ động từ sau de ở nguyên mẫu khi hai hành động cùng chủ thể."
+        ],
+        [
+          "avoir envie de",
+          "muốn, có hứng làm gì",
+          "On peut avoir envie de continuer après un seul cours.",
+          "Có thể nói j’ai envie de venir hoặc donner envie de venir để chỉ điều khơi gợi mong muốn."
+        ]
+      ],
+      "reading": [
+        "Bài đăng của Yanis sau một tháng học may",
+        "J’avais acheté une veste d’occasion pour mon premier entretien. La veille du rendez-vous, un bouton est tombé. Je ne savais même pas tenir une aiguille. Au lieu de faire la réparation à ma place, la couturière du quartier m’a invité à son atelier du soir. Elle a cousu le premier bouton sur un morceau de tissu, puis elle m’a laissé essayer sur ma veste. ¶ Depuis, j’y retourne chaque jeudi. Hier, une dame qui sait faire des robes m’a demandé de lui montrer comment vendre un vêtement en ligne. Pour moi, le meilleur moment du cours, c’est celui où le professeur devient l’élève. On a décidé de préparer ensemble une petite annonce pour sa première création."
+      ],
+      "listening": [
+        "Tin phát thanh phỏng vấn người tổ chức lớp",
+        "Quand j’ai lancé l’atelier, je pensais réserver la première heure aux débutants. Mais les habitués arrivaient justement à cette heure-là pour rentrer tôt chez eux. Alors on a formé des équipes de deux, avec une personne expérimentée et une autre qui débute. Chacun apporte un vêtement. Nous fournissons le fil et les aiguilles. Le mois prochain, nous aimerions ouvrir le samedi, si nous trouvons une deuxième salle."
+      ],
+      "guide": [],
+      "order": [
+        "J’avais gardé un vieux pantalon au fond d’un placard.",
+        "Un jour, je l’ai apporté au cours de couture.",
+        "Là, une voisine m’a appris à raccourcir les jambes.",
+        "Grâce à son conseil, je peux enfin le porter.",
+        "Avais gardé lùi về thời còn cất quần. L’ trong l’ai apporté thay cho pantalon, là trỏ về lớp may. Son conseil chỉ dẫn vừa nhận, khiến cuối cùng chiếc quần dùng được."
+      ],
+      "questions": [
+        [
+          "R",
+          "Người thợ may đã giúp Yanis học khâu bằng cách nào?",
+          "Làm mẫu trên vải rồi để cậu tự thử.",
+          "Khâu toàn bộ áo trước buổi phỏng vấn.",
+          "Nhờ cậu quay một đoạn phim hướng dẫn.",
+          "Elle a cousu ... sur un morceau de tissu rồi m’a laissé essayer diễn tả rõ hai bước.",
+          "Người thợ chỉ làm mẫu, Yanis tự thực hành trên áo.",
+          "Hoạt động trực tuyến sau đó là đăng bán một món đồ, không phải quay hướng dẫn."
+        ],
+        [
+          "R",
+          "Điều gì minh họa rõ nhất cho “le professeur devient l’élève”?",
+          "Người giỏi may nhờ Yanis dạy bán hàng.",
+          "Yanis trở lại lớp vào mỗi thứ Năm.",
+          "Người thợ may mở một lớp buổi tối.",
+          "Người đã thành thạo may trở thành người học khi cần kỹ năng khác của Yanis.",
+          "Trở lại đều đặn chỉ phản ánh sự gắn bó với lớp.",
+          "Mở lớp mới cho thấy vai trò dạy ban đầu, chưa có sự đảo vai."
+        ],
+        [
+          "L",
+          "Tại sao người tổ chức không dành riêng giờ đầu cho người mới?",
+          "Người học lâu muốn về sớm.",
+          "Thiếu vật liệu để dạy hai nhóm.",
+          "Không tìm được phòng vào thứ Bảy.",
+          "Les habitués arrivaient justement à cette heure-là pour rentrer tôt khiến việc tách giờ không phù hợp.",
+          "Đơn vị tổ chức cung cấp chỉ và kim, không nêu việc thiếu vật liệu.",
+          "Phòng thứ hai liên quan đến kế hoạch tháng tới, khác với lý do thay đổi cách chia nhóm."
+        ],
+        [
+          "L",
+          "Học viên cần tự mang gì đến lớp hiện tại?",
+          "Un vêtement.",
+          "Du fil et des aiguilles.",
+          "Une machine à coudre.",
+          "Chacun apporte un vêtement giao phần chuẩn bị quần áo cho từng người.",
+          "Nous fournissons cho biết bên tổ chức lo kim và chỉ.",
+          "Không có yêu cầu nào về máy may."
+        ],
+        [
+          "V",
+          "“Il se débrouille seul” cho biết điều gì về học viên?",
+          "Đã tự xoay xở được.",
+          "Đã dạy nghề chuyên nghiệp.",
+          "Chưa từng thử làm việc đó.",
+          "Se débrouiller seul nhấn vào việc giải quyết mà không cần người giúp.",
+          "Khả năng tự xử lý chưa chứng minh trình độ giảng dạy chuyên nghiệp.",
+          "Câu mô tả năng lực hiện có, không có ý chưa từng thử."
+        ],
+        [
+          "G",
+          "Điền vào “Voici la dame ... m’a montré ce geste.”",
+          "qui",
+          "que",
+          "où",
+          "La dame là người thực hiện a montré. Đại từ làm chủ ngữ là qui.",
+          "M’ là người nhận chỉ dẫn, không phải chủ ngữ. Que sẽ khiến động từ thiếu chủ ngữ.",
+          "Où thay nơi chốn hoặc thời gian, không thay người đang chỉ dẫn."
+        ],
+        [
+          "W",
+          "Mở đoạn kể về lớp hôm qua. Câu nào dùng thì để đặt việc mua áo trước buổi học đó?",
+          "J’avais acheté la veste la veille.",
+          "J’achèterai la veste le lendemain.",
+          "J’achète la veste au marché.",
+          "Avais acheté dùng plus-que-parfait, la veille củng cố mốc trước trong quá khứ.",
+          "Futur simple đi cùng le lendemain đẩy việc mua về sau.",
+          "Hiện tại achète và nơi mua không xác lập việc xảy ra trước buổi học."
+        ],
+        [
+          "W",
+          "Câu nào biến cảm nhận cá nhân thành đề nghị có điều kiện, sát bản tin?",
+          "Si une salle se libère, ouvrons le samedi.",
+          "Les cours du samedi sont déjà ouverts.",
+          "Je préfère les cours de la semaine.",
+          "Si giữ điều kiện về phòng, ouvrons là lời đề nghị hành động chung.",
+          "Bản tin mới dùng aimerions và si nên chưa thể công bố đã mở.",
+          "Sở thích học trong tuần không đưa ra đề nghị sử dụng phòng."
+        ],
+        [
+          "S",
+          "Bạn muốn tách lời của Yanis khỏi suy nghĩ của mình. Mở phần thuật lại ra sao?",
+          "D’après Yanis, on apprend les uns des autres.",
+          "À mon avis, cet atelier coûte trop cher.",
+          "Je suis certain qu’il faut changer de salle.",
+          "D’après Yanis báo rõ đây là cách nhìn của người được kể lại.",
+          "À mon avis là ý cá nhân và giá lớp chưa được nêu.",
+          "Je suis certain nhận định thay người khác, còn kế hoạch phòng là thông tin của người tổ chức."
+        ],
+        [
+          "S",
+          "Người nghe lo “Je ne sais même pas coudre.” Dùng thông tin nào để trấn an sát nhất?",
+          "Tu travailleras avec quelqu’un d’expérimenté.",
+          "Tu donneras seul le premier cours.",
+          "Il faut savoir faire une robe pour entrer.",
+          "Đôi học viên luôn có một người đã có kinh nghiệm để hỗ trợ người mới.",
+          "Bản tin mô tả làm theo cặp, không yêu cầu tự giảng bài.",
+          "Người biết may váy chỉ là một ví dụ trong bài đọc, không phải điều kiện đầu vào."
+        ]
+      ],
+      "write": [
+        "Viết bài 160–190 từ cho diễn đàn khu phố. Kể một trải nghiệm sửa đồ của chính bạn, giải thích lợi ích của việc học theo cặp bằng một ví dụ, nêu một hạn chế, đề xuất cải thiện rồi mời người khác góp ý.",
+        "La semaine dernière, je suis allé à l’atelier de couture avec un sac que mon père m’avait offert. Une poche était déchirée et je ne voulais pas jeter ce cadeau. Comme je n’avais jamais utilisé une machine à coudre, je me sentais un peu perdu. ¶ Une participante a commencé par dessiner sur le tissu la ligne que je devais suivre. Ensuite, elle m’a regardé travailler sans toucher à la machine. À la fin, ma poche tenait bien ! En échange, je lui ai montré comment prendre une photo nette de ses créations avec son téléphone. ¶ À mon avis, travailler à deux aide surtout à prendre confiance. On ose poser des questions simples. Pourtant, quand un élève a beaucoup de réparations à faire, son partenaire risque de passer toute la soirée à l’aider. Je propose donc de changer de rôle au bout de trente minutes. Chacun aurait ainsi le temps de terminer son projet. Et vous, comment organisez-vous le travail à deux dans vos ateliers ?",
+        "M’avait offert và n’avais jamais utilisé lùi về trước buổi học. Hai việc may túi và chụp ảnh cho thấy trao đổi hai chiều. Pourtant mở hạn chế về thời gian, còn changer de rôle au bout de trente minutes giải quyết đúng hạn chế ấy.",
+        "Có trải nghiệm quá khứ và một việc xảy ra trước đó.",
+        "Dẫn ví dụ cho lợi ích và giải thích trở ngại.",
+        "Đề xuất cách sửa cụ thể, kết bằng câu hỏi."
+      ],
+      "speak": [
+        "Trong 50–70 giây, kể cho một người bạn về lớp của Yanis, giải thích cách học theo bản tin, nêu lý do bạn muốn thử và hỏi bạn ấy có muốn đi cùng không.",
+        "Tu sais, j’ai lu le témoignage de Yanis, un garçon qui a découvert la couture juste avant un entretien. Un bouton de sa veste était tombé. Une couturière lui a montré le geste et il a fait le reste. Ce que j’aime dans son histoire, c’est qu’à son tour il a pu aider une autre personne à vendre un vêtement en ligne. D’après la responsable, on travaille toujours avec quelqu’un qui a un autre niveau. Ça me rassure, parce que je ne sais pas du tout coudre. J’apporterais bien ma chemise bleue. Et toi, ça te dirait de venir avec moi jeudi ?",
+        "Cụm ce que j’aime báo chuyển từ sự kiện sang cảm nhận. D’après la responsable giới thiệu nguồn nghe. Kết bằng ça te dirait, dùng conditionnel để lời mời nhẹ nhàng.",
+        "Nêu đúng sự cố và nét đổi vai.",
+        "Gắn cách chia cặp với người tổ chức.",
+        "Nói lý do cá nhân và mời bạn đáp."
+      ],
+      "links": {
+        "R": [
+          [
+            "J’avais acheté une veste d’occasion",
+            "Sự việc có trước khi rơi cúc",
+            "",
+            "Avais acheté dùng plus-que-parfait, lùi về lúc mua áo trước sự cố trong câu kế."
+          ],
+          [
+            "elle m’a laissé essayer sur ma veste",
+            "Chuyển từ xem mẫu sang tự làm",
+            "",
+            "Sau khi khâu mẫu trên vải, người thợ để Yanis thử trực tiếp trên áo của mình."
+          ],
+          [
+            "le professeur devient l’élève",
+            "Sự đảo vai mà Yanis thích nhất",
+            "",
+            "Người thạo may cũng cần người khác dạy cách bán đồ trực tuyến."
+          ]
+        ],
+        "L": [
+          [
+            "je pensais réserver la première heure aux débutants",
+            "Kế hoạch ban đầu chưa thực hiện",
+            "",
+            "Pensais réserver cho biết đây mới là dự định trước khi xét lịch người học lâu năm."
+          ],
+          [
+            "on a formé des équipes de deux",
+            "Cách tổ chức thay cho tách giờ",
+            "",
+            "Alors dẫn kết quả của trở ngại về giờ đến, ghép người học thành từng cặp."
+          ],
+          [
+            "si nous trouvons une deuxième salle",
+            "Điều kiện mở buổi thứ Bảy",
+            "",
+            "Si làm cho kế hoạch tháng tới phụ thuộc vào việc tìm thêm phòng."
+          ]
+        ],
+        "W": [
+          [
+            "un sac que mon père m’avait offert",
+            "Lý do chiếc túi có giá trị riêng",
+            "",
+            "Que thay cho túi được bố tặng, giúp giải thích vì sao người viết không muốn vứt đi."
+          ],
+          [
+            "En échange, je lui ai montré",
+            "Đáp lại sự giúp đỡ bằng kỹ năng khác",
+            "",
+            "En échange chuyển từ học may sang dạy chụp ảnh, còn lui trỏ về người vừa giúp."
+          ],
+          [
+            "changer de rôle au bout de trente minutes",
+            "Giới hạn thời gian mỗi lượt",
+            "",
+            "Au bout de đặt mốc đổi vai cụ thể nhằm tránh việc một người phải giúp suốt buổi."
+          ]
+        ],
+        "S": [
+          [
+            "D’après la responsable",
+            "Dẫn lời người tổ chức",
+            "",
+            "Cụm này cho biết quy tắc ghép đôi đến từ bên điều hành, khác lời kể của Yanis."
+          ],
+          [
+            "Ça me rassure",
+            "Bộc lộ cảm giác yên tâm",
+            "",
+            "Ça nhắc việc có người khác trình độ cùng học, khiến người chưa biết may bớt lo."
+          ],
+          [
+            "ça te dirait de venir avec moi jeudi ?",
+            "Mời bạn cùng thử buổi học",
+            "",
+            "Conditionnel dirait để ngỏ khả năng từ chối, jeudi cho người nghe một mốc để quyết định."
+          ]
+        ]
+      }
+    }
+  ]
+}

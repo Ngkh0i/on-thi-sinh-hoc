@@ -1,0 +1,584 @@
+{
+  "stage": {
+    "level": "N4",
+    "title": "Kể chuyện và đề nghị",
+    "action": "Chia câu chuyện thành ba mốc. Khi đổi kế hoạch, phân biệt phần đề xuất với việc đã quyết định.",
+    "goal": "Kể 60 giây về một ngày và viết lại dưới dạng thư cho người khác.",
+    "anchor": [
+      "JA12",
+      "JA0577",
+      "JA0651",
+      "JA0115"
+    ],
+    "start": 14,
+    "end": 20
+  },
+  "lessons": [
+    {
+      "n": 5,
+      "chapter": 3,
+      "id": "JA-05",
+      "title": "Kể lại một lần quên đồ",
+      "objective": "Dùng thể て để kể trình tự, báo một sơ suất và nhờ người khác giúp bằng lời lịch sự.",
+      "refs": [
+        "JA0015",
+        "JA0486",
+        "JA0671"
+      ],
+      "teach": [
+        [
+          "Tạo thể て để nối hành động",
+          "Động từ nhóm hai bỏ る rồi thêm て, như 食べる → 食べて. Với nhóm một, đuôi う・つ・る thành って (買う → 買って, mua), む・ぶ・ぬ thành んで (読む → 読んで), く thành いて (書く → 書いて, viết), ぐ thành いで (泳ぐ → 泳いで, bơi), す thành して (話す → 話して, nói). Nhớ 行く → 行って, する → して, 来る (くる) → 来て (きて). Ghi cả nhóm khi học từ mới vì có động từ kết thúc bằng る ở cả hai nhóm."
+        ],
+        [
+          "Việc trước, việc sau và điều lỡ làm",
+          "買ってから、帰りました (かってから、かえりました) nghĩa là mua xong rồi mới về. てから đánh dấu việc hoàn tất trước. Đổi thành 買ったから (かったから) sẽ có nghĩa là vì đã mua. Với てしまいました, ngữ cảnh có thể gợi sự tiếc nuối, như 忘れてしまいました (tôi lỡ quên mất). Khi nói với bạn thân, 忘れちゃった giữ ý tiếc nhưng hạ mức trang trọng. Để tạo thể た, đổi て thành た hoặc で thành だ, chẳng hạn 読んで → 読んだ."
+        ],
+        [
+          "Nêu lý do rồi nhờ giúp",
+          "Trong 遠いので、電話しました (とおいので、でんわしました), vì xa nên tôi gọi điện, ので nối hoàn cảnh với hành động. Sau danh từ hoặc tính từ đuôi な dùng なので, như 休みなので (やすみなので, vì là ngày nghỉ). Để nhờ ai làm gì, dùng thể て kèm いただけませんか. 見ていただけませんか là “Anh chị xem giúp được không ạ?”. Chủ thể làm việc được nhờ là người nghe."
+        ]
+      ],
+      "vocab": [
+        [
+          "忘れてしまいました",
+          "Lỡ quên mất",
+          "電車にかさを忘れてしまいました。",
+          "Đọc わすれてしまいました. 電車 (でんしゃ) là tàu điện. Nơi để quên đồ đi với に."
+        ],
+        [
+          "気がつきました",
+          "Đã nhận ra, chợt phát hiện",
+          "うちに帰ってから、かさがないことに気がつきました。",
+          "Đọc きがつきました. ことに biến điều vừa phát hiện thành nội dung đi trước cụm này."
+        ],
+        [
+          "取りに行きます",
+          "Đi lấy về",
+          "あした、かさを取りに行きます。",
+          "Đọc とりにいきます. Bỏ ます của 取ります, thêm に rồi ghép với 行きます để chỉ mục đích."
+        ],
+        [
+          "預かります",
+          "Nhận giữ hộ",
+          "受付でかばんを預かります。",
+          "Đọc あずかります. 受付 (うけつけ) là quầy tiếp tân. Chủ ngữ là người trông giữ đồ."
+        ],
+        [
+          "探しています",
+          "Đang tìm kiếm",
+          "青いノートを探しています。",
+          "Đọc さがしています. 青い (あおい) là màu xanh lam, ノート là vở."
+        ],
+        [
+          "連絡します",
+          "Liên hệ, báo tin",
+          "先生に電話で連絡します。",
+          "Đọc れんらくします. Dùng に cho người nhận tin và で cho phương tiện liên lạc."
+        ]
+      ],
+      "reading": [
+        "Thư gửi thầy sau buổi học",
+        "先生、きのうはありがとうございました。うちに帰ってから、青いノートがないことに気がつきました。授業のあとで図書館に行きましたが、そこでノートを使いました。そのあと、駅の前の店でパンを買いました。店に電話したら、青いノートを預かっているそうです。今から取りに行きますので、もう探さなくても大丈夫です。ミン"
+      ],
+      "listening": [
+        "Lời nhắn từ quầy đồ thất lạc",
+        "お電話ありがとうございます。お探しの黒いかばんは、駅の受付で預かっています。受付は六時に閉まります。きょうはお仕事で七時になるんですね。では、あしたの朝、九時からお昼の十二時までに取りに来てください。お名前が分かるものもお願いします。"
+      ],
+      "guide": [
+        "せんせい、きのうはありがとうございました。うちにかえってから、あおいノートがないことにきがつきました。じゅぎょうのあとでとしょかんにいきましたが、そこでノートをつかいました。そのあと、えきのまえのみせでパンをかいました。みせにでんわしたら、あおいノートをあずかっているそうです。いまからとりにいきますので、もうさがさなくてもだいじょうぶです。ミン",
+        "おでんわありがとうございます。おさがしのくろいかばんは、えきのうけつけであずかっています。うけつけはろくじにしまります。きょうはおしごとでしちじになるんですね。では、あしたのあさ、くじからおひるのじゅうにじまでにとりにきてください。おなまえがわかるものもおねがいします。"
+      ],
+      "order": [
+        "うちに帰ってから、かばんを開けました。",
+        "すると、中にノートがありませんでした。",
+        "それで、最後に入った店に電話しました。",
+        "電話に出た人が「こちらで預かっています」と言いました。",
+        "Mở túi sau khi về nhà. すると giới thiệu điều phát hiện khi mở. それで dẫn đến hành động gọi cửa hàng cuối cùng đã ghé. Chỉ sau cuộc gọi mới xuất hiện người nhấc máy và báo đang giữ đồ."
+      ],
+      "questions": [
+        [
+          "R",
+          "Chi tiết nào cho thấy Minh vẫn còn vở sau khi tan học?",
+          "Đã dùng vở ở thư viện",
+          "Đã mua bánh cạnh ga",
+          "Về đến nhà mới phát hiện mất",
+          "授業のあとで đặt chuyến đi thư viện sau tiết học. そこでノートを使いました xác nhận đã sử dụng vở ở đó.",
+          "Mua bánh chỉ xác định việc tiếp theo, không trực tiếp chứng minh khi ấy Minh còn cầm vở.",
+          "Thời điểm nhận ra sự vắng mặt không cho biết lần cuối còn sử dụng vở."
+        ],
+        [
+          "R",
+          "Vì sao Minh nhắn thầy đừng tiếp tục tìm?",
+          "Cửa hàng báo đang giữ một cuốn vở xanh",
+          "Thư viện đã gửi cuốn vở về nhà",
+          "Minh vừa mua một cuốn vở thay thế",
+          "店に電話したら dẫn đến thông tin 預かっているそうです. Minh sẽ đích thân đến lấy.",
+          "Thư viện chỉ là nơi Minh dùng vở. Lời xác nhận đến từ cửa hàng.",
+          "Vật đã mua là パン, bánh mì. Không có thông tin mua vở mới."
+        ],
+        [
+          "L",
+          "Khách nên đến quầy lấy túi vào lúc nào?",
+          "Mười giờ sáng mai",
+          "Bảy giờ tối nay",
+          "Một giờ chiều mai",
+          "Nhân viên đề nghị あしたの朝、九時からお昼の十二時までに, nên mười giờ nằm trong khoảng hẹn.",
+          "Bảy giờ là lúc khách xong việc, sau khi quầy đóng lúc sáu giờ.",
+          "Một giờ chiều đã quá mốc 十二時 là mười hai giờ trưa."
+        ],
+        [
+          "L",
+          "Nhân viên còn yêu cầu mang theo gì?",
+          "Vật có thể hiện tên",
+          "Vé tàu lúc đến ga",
+          "Tờ mô tả màu túi",
+          "お名前が分かるもの là vật để nhân viên biết tên người đến lấy. Không có yêu cầu cụ thể về loại giấy tờ.",
+          "Địa điểm là ga nhưng lời nhắn không nhắc đến きっぷ.",
+          "Màu đen của túi đã được xác nhận ở đầu, khách không cần viết lại mô tả."
+        ],
+        [
+          "V",
+          "Bạn đứng ở nhà và muốn nói mình sẽ đi lấy chiếc ô ở ga. Chọn cụm đúng.",
+          "取りに行きます",
+          "預かります",
+          "探しています",
+          "取りに chỉ mục đích lấy lại ô, 行きます hướng từ nhà đến ga.",
+          "預かります đặt bạn vào vai người giữ ô giúp người khác.",
+          "探しています cho thấy còn đang tìm, chưa diễn tả việc đi nhận lại đồ."
+        ],
+        [
+          "G",
+          "Chọn thể て để hoàn thành 本を＿から、図書館を出ました với 読む.",
+          "読んで",
+          "読んだ",
+          "読みて",
+          "Đuôi む đổi thành んで. 読んでから là sau khi đọc xong.",
+          "読んだから diễn đạt vì đã đọc, đổi quan hệ trình tự sang nguyên nhân.",
+          "読み là thân dùng trước ます, không thêm trực tiếp て trong nhóm này."
+        ],
+        [
+          "W",
+          "Viết thư báo thầy việc lỡ để quên vở. Câu nào phù hợp nhất?",
+          "ノートを忘れてしまいました。",
+          "ノートを忘れちゃった。",
+          "ノートを預かりました。",
+          "Thể てしまいました bộc lộ sơ suất và giữ đuôi lịch sự cho thư gửi thầy.",
+          "ちゃった hợp khi nói thân mật, thiếu mức lịch sự cho người nhận này.",
+          "預かりました nghĩa là đã nhận giữ hộ, kể một sự việc khác."
+        ],
+        [
+          "W",
+          "Bạn muốn ghi rõ mình nhận ra mất ô sau khi về nhà. Chọn cách nối.",
+          "帰ってから、気がつきました。",
+          "帰る前に、気がつきました。",
+          "気がついてから、帰りました。",
+          "帰ってから đặt việc về nhà trước việc nhận ra.",
+          "前に (まえに) nghĩa là trước khi, đẩy việc phát hiện lên trước lúc về.",
+          "Ở đây 気がついて đứng trước から, nên người viết phát hiện rồi mới về."
+        ],
+        [
+          "S",
+          "Bạn gọi quầy và muốn nhờ nhân viên xem bên dưới bàn. Câu nào đúng vai?",
+          "机の下を見ていただけませんか。",
+          "机の下を見てもいいですか。",
+          "机の下を見てきました。",
+          "見ていただけませんか nhờ người nghe kiểm tra dưới bàn, 机の下 (つくえのした).",
+          "見てもいいですか xin phép để chính bạn kiểm tra.",
+          "見てきました báo rằng người nói vừa đi xem về, không đưa ra yêu cầu."
+        ],
+        [
+          "S",
+          "Nhân viên nói sẽ giữ hộ túi. Bạn xác nhận sẽ đến lấy ngày mai bằng câu nào?",
+          "では、あした取りに行きます。",
+          "では、あした取りに来てください。",
+          "では、あした預かってください。",
+          "Bạn đang ở nơi khác, nên dùng 行きます để báo mình sẽ đến quầy.",
+          "来てください chuyển việc đến lấy sang nhân viên đang nghe.",
+          "預かってください chỉ nhờ họ giữ, chưa cam kết lúc bạn sẽ đến nhận."
+        ]
+      ],
+      "write": [
+        "Viết thư 4–5 câu cho giáo viên. Cảm ơn về buổi học, kể lúc phát hiện mất vở xanh, cho biết đã tìm ở đâu và nhờ kiểm tra trong lớp.",
+        "先生、きょうはありがとうございました。うちに帰ってから、青いノートがないことに気がつきました。かばんの中も探しましたが、ありませんでした。お手数ですが、教室の机の上を見ていただけませんか。",
+        "帰ってから xác định lúc phát hiện. Câu có が thông báo đã tìm nhưng chưa có kết quả. お手数ですが (おてすうですが, xin phiền thầy) làm nhẹ yêu cầu kiểm tra trên bàn.",
+        "Có lời cảm ơn và màu cuốn vở.",
+        "Nêu thời điểm phát hiện và nơi đã tìm.",
+        "Nhờ thầy kiểm tra đúng nơi bằng ていただけませんか."
+      ],
+      "speak": [
+        "Kể cho bạn cùng lớp trong 40–60 giây về ngày bạn quên ô. Thuật lại từ lúc rời lớp đến khi biết ai giữ ô, nêu việc sẽ làm tiếp và cảm ơn bạn.",
+        "きのう、授業のあとで、駅の前の店に行ったんだ。パンを買って、バスでうちに帰ったよ。うちに着いてから、かさがないことに気がついたんだ。店に忘れちゃったみたい。けさ電話したら、お店の人が預かってくれてたよ。だから、きょうの帰りに取りに行くね。いっしょに探してくれて、ありがとう。",
+        "Thể ngắn 行ったんだ và 忘れちゃった phù hợp khi kể cho bạn thân. 預かってくれてた là cách nói gọn của 預かってくれていた, nhấn vào việc người bán đã giúp mình. Ngắt trước だから để chuyển sang kế hoạch.",
+        "Kể ít nhất ba việc đúng trình tự.",
+        "Cho biết ai giữ ô và lúc sẽ lấy.",
+        "Dùng giọng thân mật và cảm ơn người đã tìm giúp."
+      ],
+      "links": {
+        "R": [
+          [
+            "そこでノートを使いました",
+            "Bằng chứng còn vở ở thư viện",
+            "",
+            "そこで quay lại 図書館. Việc dùng được vở cho thấy đến lúc đó người kể vẫn còn vở."
+          ],
+          [
+            "青いノートを預かっているそうです",
+            "Tin quán đang giữ vở xanh",
+            "",
+            "そうです ở sau dạng ている báo lại điều biết qua điện thoại, chưa hàm ý đã nhận vở về."
+          ],
+          [
+            "もう探さなくても大丈夫です",
+            "Đề nghị thầy dừng tìm",
+            "",
+            "なくても大丈夫 cho phép bỏ qua một việc. Minh đã biết chỗ đến lấy vở."
+          ]
+        ],
+        "L": [
+          [
+            "駅の受付で預かっています",
+            "Địa điểm đang giữ túi",
+            "",
+            "受付 là quầy tiếp tân. 預かっています báo trạng thái nhân viên trông giữ đồ của khách."
+          ],
+          [
+            "九時からお昼の十二時までに",
+            "Khung giờ nhận túi ngày mai",
+            "",
+            "から mở khoảng lúc chín giờ. お昼の十二時 chỉ mười hai giờ trưa, までに đặt hạn nhận."
+          ],
+          [
+            "お名前が分かるもの",
+            "Thứ cần mang để xác nhận tên",
+            "",
+            "もの là một vật có thể cho thấy tên. Nhân viên chưa bắt buộc một loại giấy tờ cụ thể."
+          ]
+        ],
+        "W": [
+          [
+            "うちに帰ってから",
+            "Đặt mốc phát hiện sau khi về",
+            "",
+            "てから đặt việc trở về trước lúc nhận ra mất vở, không khẳng định mất vở tại nhà."
+          ],
+          [
+            "かばんの中も探しましたが、ありませんでした",
+            "Cho thấy đã thử tìm trong túi",
+            "",
+            "も thêm nơi vừa kiểm tra, が chuyển sang kết quả trái mong đợi là không có vở."
+          ],
+          [
+            "教室の机の上を見ていただけませんか",
+            "Nhờ thầy kiểm tra mặt bàn",
+            "",
+            "教室の机の上 thu hẹp vị trí. ていただけませんか giữ giọng kính trọng khi nhờ giúp."
+          ]
+        ],
+        "S": [
+          [
+            "店に忘れちゃったみたい",
+            "Đoán có lẽ đã quên ở cửa hàng",
+            "",
+            "ちゃった là cách nói thân mật khi lỡ làm gì, còn みたい giữ sự việc ở mức phỏng đoán."
+          ],
+          [
+            "お店の人が預かってくれてたよ",
+            "Kể việc nhân viên đã trông ô giúp",
+            "",
+            "くれてた là dạng rút gọn của くれていた, nhấn việc tốt phía cửa hàng đã làm cho người kể."
+          ],
+          [
+            "きょうの帰りに取りに行くね",
+            "Báo dự định ghé lấy trên đường về",
+            "",
+            "帰りに chỉ thời điểm thuận đường hôm nay. 取りに nêu mục đích chuyến đi."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "chapter": 3,
+      "id": "JA-06",
+      "title": "Đổi kế hoạch cho ngày hội",
+      "objective": "Phân biệt điều kiện với quyết định đã chốt, giải thích việc chuẩn bị và điều chỉnh cách đề nghị theo người nghe.",
+      "refs": [
+        "JA0061",
+        "JA0484",
+        "JAY0505"
+      ],
+      "teach": [
+        [
+          "Đọc hai nhánh của kế hoạch",
+          "雨が降ったら (あめがふったら) là nếu trời mưa, ghép thể た với ら. Phủ định 降らなかったら là nếu không mưa. Động từ nhóm một đổi âm cuối sang hàng a rồi thêm ない, riêng う đổi thành わない. Nhóm hai bỏ る rồi thêm ない. Đổi ない thành なかったら để đặt điều kiện phủ định. Với danh từ dùng 雨だったら, còn 雨でも là dù trời mưa. Ghi hai cột “nếu” và “thì” trước khi chọn nơi cần đến."
+        ],
+        [
+          "Chuẩn bị trước và chốt sau",
+          "Ghép thể て với おく khi làm trước để phục vụ việc sau. 会場を予約しておきます (かいじょうをよやくしておきます) là sẽ đặt sẵn địa điểm. ことにしました sau động từ dạng từ điển diễn tả mình đã quyết định, còn ことになりました báo phương án đã được chốt qua sắp xếp hay thảo luận. Cả hai khác かもしれません, có thể xảy ra nhưng chưa chắc."
+        ],
+        [
+          "Ai sẽ làm việc đó",
+          "Với bạn thân, いすを運んでくれる？ (いすをはこんでくれる) là nhờ bạn chuyển ghế. Nói với thầy cô, dùng 運んでいただけませんか. Còn 運びましょうか là đề nghị chính mình giúp chuyển. Nếu hành động sau tùy thuộc việc đã quyết chưa, hỏi 会場が決まったかどうか (かいじょうがきまったかどうか), tức địa điểm đã được chốt hay chưa."
+        ]
+      ],
+      "vocab": [
+        [
+          "雨が降ったら",
+          "Nếu trời mưa",
+          "雨が降ったら、体育館に集まってください。",
+          "Đọc あめがふったら. Động từ 降る (ふる) thuộc nhóm một nên thể た là 降った."
+        ],
+        [
+          "体育館",
+          "Nhà thi đấu, phòng tập thể thao",
+          "体育館でお祭りを開きます。",
+          "Đọc たいいくかん. お祭り (おまつり) là lễ hội, 開きます (ひらきます) là tổ chức trong câu này."
+        ],
+        [
+          "集まります",
+          "Tập trung lại, cùng tụ họp",
+          "係の人は八時に集まります。",
+          "Đọc あつまります. 係の人 (かかりのひと) là người phụ trách. Phân biệt 集めます (あつめます), tập hợp người hoặc vật."
+        ],
+        [
+          "用意しておきます",
+          "Chuẩn bị sẵn để dùng sau",
+          "雨でも使えるテントを用意しておきます。",
+          "Đọc よういしておきます. テント là lều, 使える (つかえる) nghĩa là dùng được."
+        ],
+        [
+          "延期します",
+          "Hoãn sang thời điểm khác",
+          "試合を来週に延期します。",
+          "Đọc えんきします. 試合 (しあい) là trận đấu. 来週 (らいしゅう) là tuần sau."
+        ],
+        [
+          "中止します",
+          "Hủy, dừng việc đã định",
+          "外でのゲームは中止します。",
+          "Đọc ちゅうしします. 外 (そと) là ngoài trời. Khác 延期, câu này không thông báo dời lịch."
+        ]
+      ],
+      "reading": [
+        "Thông báo cho người phụ trách ngày hội",
+        "土曜日のお祭りは、雨が降っても開きます。晴れたら学校の庭で、雨が降ったら体育館で行います。どちらの場合も十時に始まります。係の人は、天気に関係なく八時に教室に集まってください。体育館で行う場合は、外でのゲームだけ中止します。先週のお知らせには「雨なら日曜日に延期」と書きましたが、日曜日は体育館が使えないので、予定を変えました。"
+      ],
+      "listening": [
+        "Trưởng nhóm phân việc cho sáng mai",
+        "あしたは雨が降りそうですね。いすは今から体育館に運んでおきます。わたしと田中さんでやりますから、ミンさんは運ばなくてもいいですよ。それより、教室にある大きな紙を使って、受付の場所が分かるように、案内を書いてくれませんか。あした、八時にみんなが集まってから、いっしょに入り口にはりましょう。"
+      ],
+      "guide": [
+        "どようびのおまつりは、あめがふってもひらきます。はれたらがっこうのにわで、あめがふったらたいいくかんでおこないます。どちらのばあいもじゅうじにはじまります。かかりのひとは、てんきにかんけいなくはちじにきょうしつにあつまってください。たいいくかんでおこなうばあいは、そとでのゲームだけちゅうしします。せんしゅうのおしらせには「あめならにちようびにえんき」とかきましたが、にちようびはたいいくかんがつかえないので、よていをかえました。",
+        "あしたはあめがふりそうですね。いすはいまからたいいくかんにはこんでおきます。わたしとたなかさんでやりますから、ミンさんははこばなくてもいいですよ。それより、きょうしつにあるおおきなかみをつかって、うけつけのばしょがわかるように、あんないをかいてくれませんか。あした、はちじにみんながあつまってから、いっしょにいりぐちにはりましょう。"
+      ],
+      "order": [
+        "先週は、雨なら日曜日に延期する予定でした。",
+        "ところが、その日は体育館が使えないと分かりました。",
+        "そこで、雨でも土曜日に開くことになりました。",
+        "この変更を、今からみんなに連絡します。",
+        "その日 chỉ Chủ nhật trong dự kiến cũ. ところが đưa trở ngại mới vào. そこで nối trở ngại với quyết định giữ thứ Bảy. この変更 chỉ đúng thay đổi đó nên thông báo cho mọi người đứng cuối."
+      ],
+      "questions": [
+        [
+          "R",
+          "Nếu sáng thứ Bảy mưa, người phụ trách phải đến đâu lúc tám giờ?",
+          "Phòng học",
+          "Nhà thi đấu",
+          "Sân trường",
+          "天気に関係なく nghĩa là bất kể thời tiết. Người phụ trách tập trung ở 教室 trước khi mở hội.",
+          "体育館 là địa điểm mở hội lúc mười giờ khi mưa, khác nơi tập trung sớm.",
+          "庭 là sân tổ chức khi trời nắng, không gắn với cuộc hẹn tám giờ."
+        ],
+        [
+          "R",
+          "Giá trị hiện tại của dòng 雨なら日曜日に延期 là gì?",
+          "Phương án cũ đã bị thay",
+          "Lịch mới khi trời mưa",
+          "Lịch riêng của trò chơi",
+          "先週のお知らせ định vị đây là tin tuần trước. 予定を変えました cho biết lịch đã đổi vì Chủ nhật không dùng được nhà thi đấu.",
+          "Lịch hiện nay vẫn mở thứ Bảy dù trời mưa theo câu đầu.",
+          "外でのゲームだけ中止 nghĩa là chỉ trò ngoài trời bị hủy khi vào nhà thi đấu, chưa hẹn lại Chủ nhật."
+        ],
+        [
+          "L",
+          "Minh được nhờ trực tiếp làm việc gì?",
+          "Viết bảng chỉ quầy tiếp tân",
+          "Chuyển ghế với anh Tanaka",
+          "Mua giấy khổ lớn cho lớp",
+          "案内を書いてくれませんか là lời nhờ viết chỉ dẫn. Mục đích là để mọi người biết 受付の場所.",
+          "Người nói và Tanaka nhận việc chuyển ghế, còn Minh được bảo 運ばなくてもいい.",
+          "Giấy đã có sẵn ở lớp qua 教室にある大きな紙, không cần mua."
+        ],
+        [
+          "L",
+          "Nhóm sẽ dán bảng vào thời điểm nào?",
+          "Sau khi tập trung sáng mai",
+          "Ngay khi chuyển ghế xong",
+          "Trước lúc tập trung sáng mai",
+          "あした、八時にみんなが集まってから ấn định việc dán bảng sau khi mọi người đến.",
+          "今から gắn với việc chuyển ghế, chưa phải thời điểm dán bảng.",
+          "てから đặt hành động tập trung trước hành động はりましょう."
+        ],
+        [
+          "V",
+          "Trận đấu được chuyển từ hôm nay sang tuần sau. Dùng từ nào chính xác nhất?",
+          "延期します",
+          "中止します",
+          "集まります",
+          "延期します đi với mốc mới 来週に để diễn đạt việc dời ngày.",
+          "中止します chỉ cho biết dừng hoặc hủy, thiếu thông tin hẹn sang tuần.",
+          "集まります diễn tả mọi người tụ họp, không cho biết thay đổi ngày thi đấu."
+        ],
+        [
+          "G",
+          "Chọn cách nói “chuẩn bị giấy sẵn để ngày mai dùng”.",
+          "紙を用意しておきます。",
+          "紙を用意しています。",
+          "紙を用意してもいいですか。",
+          "ておきます gắn việc chuẩn bị hiện tại với nhu cầu sẽ dùng sau.",
+          "ています cho biết đang chuẩn bị hoặc trạng thái hiện tại, chưa nhấn dụng ý làm sẵn.",
+          "てもいいですか hỏi có được phép chuẩn bị hay không, chưa nói mình sẽ làm."
+        ],
+        [
+          "W",
+          "Viết thông báo dứt khoát rằng nhóm đã thống nhất tổ chức thứ Bảy. Cách nào rõ nhất?",
+          "土曜日に開くことになりました。",
+          "土曜日に開くかもしれません。",
+          "土曜日に開きたいです。",
+          "ことになりました trình bày phương án chung đã được chốt.",
+          "かもしれません chỉ nêu một khả năng, người đọc chưa biết có phải đến không.",
+          "たいです nêu nguyện vọng của người viết, chưa có quyết định chung."
+        ],
+        [
+          "W",
+          "Thông báo cần nói chỉ trò chơi ngoài trời bị hủy. Viết thế nào để giới hạn đúng phạm vi?",
+          "外でのゲームだけ中止します。",
+          "外でのゲームも中止します。",
+          "お祭りを中止します。",
+          "だけ đặt sau trò ngoài trời giới hạn phần bị hủy đúng một hạng mục.",
+          "も mang nghĩa cũng, ngụ ý còn hạng mục khác bị hủy.",
+          "お祭り chỉ cả ngày hội, khiến người đọc tưởng mọi hoạt động đều dừng."
+        ],
+        [
+          "S",
+          "Thấy giáo viên đang bê ghế, bạn muốn đề nghị tự mình giúp. Nên nói gì?",
+          "先生、わたしが運びましょうか。",
+          "先生、運んでいただけませんか。",
+          "先生、運んでくれる？",
+          "わたしが xác định chính bạn làm việc. ましょうか hỏi thầy có muốn nhận sự giúp đỡ không.",
+          "いただけませんか lịch sự nhưng giao việc chuyển ghế cho thầy.",
+          "くれる cũng nhờ đối phương làm, lại có giọng thân mật hơn hoàn cảnh."
+        ],
+        [
+          "S",
+          "Nhờ bạn thân viết bảng chỉ dẫn bằng một câu hỏi thân mật. Chọn câu đúng vai.",
+          "案内を書いてくれる？",
+          "案内を書こうか。",
+          "案内を読んでくれる？",
+          "書いてくれる nhờ bạn kia viết bảng, giọng tự nhiên giữa bạn thân.",
+          "書こうか là lời người nói đề nghị tự viết, đảo người làm.",
+          "読んでくれる nhờ đọc, gần đúng khuôn câu nhưng sai hành động."
+        ]
+      ],
+      "write": [
+        "Viết thư cho một phụ huynh từng nhận lịch cũ. Nêu ngày không đổi khi mưa, địa điểm của hai phương án, giờ khai mạc và hoạt động bị hủy nếu mưa.",
+        "先週お知らせした予定が変わりました。雨が降っても、土曜日にお祭りを開きます。晴れたら学校の庭で、雨が降ったら体育館で行います。どちらの場合も十時に始まります。雨の場合は、外でのゲームだけ中止します。",
+        "Câu đầu báo ngay lịch cũ đã thay đổi. ても giữ ngày tổ chức trong cả hai trường hợp, たら chia địa điểm theo thời tiết. だけ giới hạn duy nhất phần bị hủy.",
+        "Đính chính lịch cũ và giữ thứ Bảy.",
+        "Ghi hai địa điểm cùng giờ bắt đầu.",
+        "Chỉ hủy trò ngoài trời khi mưa."
+      ],
+      "speak": [
+        "Nhắn cho bạn thân trong nhóm khoảng 45–60 giây. Sửa hiểu nhầm về Chủ nhật, hẹn ở lớp, nêu điều bạn sẽ chuẩn bị và nhờ bạn ấy viết bảng. Cuối cùng nói khi nào dán bảng.",
+        "この前、雨なら日曜日にするって言ったよね。でも、日曜日は体育館が使えないんだ。だから、雨でも土曜日にやることになったよ。朝八時に教室に集まろう。わたしは大きな紙を用意しておくから、受付の案内を書いてくれる？　あした、みんなが集まってから、いっしょに入り口にはろうよ。",
+        "って言ったよね gợi lại điều từng nói. ことになったよ báo quyết định mới bằng giọng thân mật. Để một khoảng trống sau くれる để bạn trả lời rồi mới rủ cùng dán bảng.",
+        "Nêu lý do đổi và đúng ngày mới.",
+        "Hẹn tám giờ ở lớp, chia rõ việc chuẩn bị.",
+        "Nhờ bạn viết và chốt lúc cùng dán."
+      ],
+      "links": {
+        "R": [
+          [
+            "雨が降っても開きます",
+            "Mưa vẫn tổ chức hội",
+            "",
+            "ても cho biết kết quả được giữ nguyên ngay cả khi điều kiện bất lợi xảy ra."
+          ],
+          [
+            "天気に関係なく八時に教室に",
+            "Điểm hẹn của ban phụ trách",
+            "",
+            "に関係なく loại ảnh hưởng của thời tiết đối với việc đến phòng học lúc tám giờ."
+          ],
+          [
+            "日曜日は体育館が使えないので",
+            "Lý do bỏ lịch dự phòng Chủ nhật",
+            "",
+            "ので nối nguyên nhân nhà thi đấu không dùng được với quyết định đổi phương án tuần trước."
+          ]
+        ],
+        "L": [
+          [
+            "わたしと田中さんでやります",
+            "Người nhận chuyển ghế",
+            "",
+            "Người nói và Tanaka tự nhận làm việc vừa nêu nên Minh được miễn chuyển ghế."
+          ],
+          [
+            "受付の場所が分かるように",
+            "Mục đích của tấm bảng",
+            "",
+            "ように hướng tới kết quả khách biết vị trí quầy. Lời nhờ viết nằm ngay sau đó."
+          ],
+          [
+            "八時にみんなが集まってから",
+            "Mốc để cùng dán bảng",
+            "",
+            "Hành động trước てから phải xong trước. Nhóm đợi mọi người tập trung lúc tám giờ rồi mới dán."
+          ]
+        ],
+        "W": [
+          [
+            "先週お知らせした予定が変わりました",
+            "Đính chính thông tin đã gửi",
+            "",
+            "先週 gợi thư tuần trước, 変わりました báo người đọc cần cập nhật kế hoạch."
+          ],
+          [
+            "どちらの場合も十時に始まります",
+            "Giờ mở hội áp dụng cho hai nơi",
+            "",
+            "どちら…も bao trùm cả phương án sân trường khi nắng và nhà thi đấu khi mưa."
+          ],
+          [
+            "外でのゲームだけ中止します",
+            "Khoanh phần bị hủy",
+            "",
+            "だけ theo ngay sau trò chơi ngoài trời, giữ cho thông báo không bị hiểu là hủy cả ngày hội."
+          ]
+        ],
+        "S": [
+          [
+            "雨なら日曜日にするって言ったよね",
+            "Gợi lại lịch cũ giữa bạn bè",
+            "",
+            "って dẫn lại điều từng nói. よね mời bạn xác nhận ký ức chung trước khi nghe thay đổi."
+          ],
+          [
+            "雨でも土曜日にやることになったよ",
+            "Thông báo nhóm đã chốt thứ Bảy",
+            "",
+            "雨でも giữ ngày tổ chức trong cả trường hợp mưa. ことになった trình bày quyết định đã có."
+          ],
+          [
+            "受付の案内を書いてくれる",
+            "Nhờ bạn viết chỉ dẫn",
+            "",
+            "Người nói đã nhận chuẩn bị giấy. てくれる với giọng hỏi chuyển lời nhờ viết sang người nghe."
+          ]
+        ]
+      }
+    }
+  ]
+}

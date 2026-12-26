@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "C2",
+    "title": "Nghe gắn với nói",
+    "action": "Tách việc thuật lại ý của diễn giả khỏi quan điểm cá nhân. Luyện trả lời câu hỏi tiếp nối mà vẫn giữ chính xác nội dung nguồn.",
+    "goal": "Hai bài mô phỏng, phiếu đánh giá và lỗi cần làm lại. Giữ một bộ FEI chưa xem để đo tiến bộ.",
+    "anchor": [
+      "FR0026",
+      "FR0028",
+      "FR0030",
+      "FR30"
+    ],
+    "start": 59,
+    "end": 65
+  },
+  "lessons": [
+    {
+      "n": 17,
+      "chapter": 9,
+      "id": "FR-17",
+      "title": "Dàn nhạc không nhạc trưởng có thật sự không người chỉ huy?",
+      "objective": "Tách tường thuật, bình luận và đối đáp trong bài nghe gắn với nói C2. Nhận ra lời trích dẫn, tự đính chính và sự thay đổi vai trò trong cùng một câu chuyện.",
+      "refs": [
+        "FR0026",
+        "FR0030",
+        "FRY0305"
+      ],
+      "teach": [
+        [
+          "Ba bước của lượt nghe gắn với nói",
+          "Lần nghe đầu ghi câu hỏi trung tâm và diễn biến nhận thức của người kể. Lần hai bổ sung bằng chứng và lời người khác được trích dẫn. Khi thuật lại, giữ góc nhìn bằng selon elle hoặc elle distingue. Đến lúc nói quan điểm, đánh dấu J’en viens à ma lecture de cet épisode. Sau đó nhờ người nghe chất vấn một giả định của bạn. Đây là bài mô phỏng rút gọn để luyện chuyển bước."
+        ],
+        [
+          "Lời dẫn trực tiếp, gián tiếp và sắc thái",
+          "Khi nghe La journaliste m’a dit que nous avions supprimé le chef, đừng gán nhận định ấy cho nhạc công. Cụm Enfin, ce n’est pas tout à fait ça báo người nói rút lại cách diễn đạt ngay trước. Ghi hai cột ai nói và ai giữ quan điểm sau khi cân nhắc. Khi kể lại, dùng se raviser cho đổi ý và rectifier cho sửa một cách hiểu hoặc chi tiết."
+        ],
+        [
+          "Kiểm soát nhịp khi đối đáp",
+          "Hạ giọng sau mệnh đề đã chốt, ngừng trước điều kiện giới hạn. Trong Ce que je conteste, c’est que ce rôle revienne toujours au même musicien, nhấn toujours và même để người nghe không hiểu nhầm bạn bác luôn vai trò dẫn dắt. Trong même musicien, hai chữ m liền nhau ở ranh giới từ có thể nghe thành một âm /m/ kéo dài. Giữ rõ âm /y/ ở đầu musicien."
+        ]
+      ],
+      "vocab": [
+        [
+          "donner le départ",
+          "ra hiệu bắt đầu",
+          "Un regard suffit parfois pour donner le départ.",
+          "Trong hòa tấu, có thể là cái nhìn hoặc hơi thở làm tín hiệu vào nhạc."
+        ],
+        [
+          "un pupitre",
+          "một bè hoặc nhóm nhạc cụ trong dàn nhạc",
+          "Un pupitre de violons reprend le motif.",
+          "Pupitre còn là giá để bản nhạc. De violons giúp nhận ra nghĩa nhóm nhạc cụ."
+        ],
+        [
+          "prendre le relais",
+          "tiếp nhận vai trò từ người khác",
+          "La clarinette va prendre le relais après le silence.",
+          "Nhấn sự nối tiếp giữa người hoặc bộ phận, không mặc định thay thế vĩnh viễn."
+        ],
+        [
+          "avoir le dernier mot",
+          "có quyền chốt quyết định",
+          "Qui doit avoir le dernier mot en répétition ?",
+          "Có thể là người quyết định, không nhất thiết người nói câu cuối theo nghĩa đen."
+        ],
+        [
+          "à tour de bras",
+          "liên tục với cường độ mạnh hoặc số lượng lớn",
+          "On changeait les indications à tour de bras.",
+          "Đừng nhầm với à tour de rôle là lần lượt thay phiên. Cụm này thường có chút phê phán."
+        ],
+        [
+          "faire autorité",
+          "được thừa nhận là đáng tin, có uy tín chuyên môn",
+          "Son édition de la partition continue de faire autorité.",
+          "Khác với exercer son autorité là thực thi quyền hạn đối với người khác."
+        ]
+      ],
+      "reading": [
+        "Ghi chú của ban tổ chức và một học viên dự tập",
+        "Note de programme. L’ensemble Les Traversées réunit seize interprètes et joue sans chef permanent. Pour chaque œuvre, une personne prépare une proposition de lecture et recueille les remarques écrites avant la première répétition. La responsabilité tourne au fil de la saison. Deux matinées par programme sont ouvertes aux élèves du conservatoire. La première donne accès au travail préparatoire, la seconde à une exécution continue suivie de questions. ¶ Carnet d’une élève. J’ai assisté à la seconde matinée. Pendant les vingt premières minutes, j’ai cru que la violoniste placée au premier rang décidait de tout. Puis les cordes ont tenu un accord si longtemps que j’ai eu le loisir de suivre son regard. Elle attendait le signe du bassoniste, assis derrière elle. Après le concert, je lui ai demandé comment ce signe avait été choisi. Elle m’a répondu que la décision remontait à une discussion par courrier, trois semaines auparavant. La prochaine fois, j’aimerais qu’on nous montre aussi un désaccord avant qu’il trouve sa forme musicale."
+      ],
+      "listening": [
+        "Lời kể của nghệ sĩ viola về một lần tập nhạc",
+        "Une journaliste m’a demandé, après notre premier concert, ce que ça faisait de s’être enfin débarrassés de toute autorité. Sur le moment, j’ai ri. J’aurais dû lui demander de venir le lendemain matin. Nous avions trois heures pour reprendre le mouvement lent. À onze heures, nous n’avions toujours pas dépassé les huit premières mesures. Chacun proposait une respiration différente. Moi, à l’alto, j’avais suggéré de prolonger le silence avant le retour du thème. Personne n’avait protesté. J’en avais conclu, un peu vite, que tout le monde était d’accord. C’est la clarinettiste, la dernière arrivée dans l’ensemble, qui m’a détrompée pendant la pause. Elle pensait qu’en laissant durer ce silence on perdait le fil de la phrase. Pourquoi n’avait-elle rien dit ? Elle n’avait pas compris à quel moment une musicienne qui ne jouait pas dans ce passage pouvait intervenir. Nous avons donc demandé à chacun de donner son avis à tour de rôle. Enfin, ce n’est pas tout à fait ça. Nous avons demandé à chacun d’indiquer, sur un bout de papier, laquelle des deux versions il souhaitait réentendre et pourquoi. Les papiers ne portaient pas de nom. La plupart réclamaient la version courte, mais la raison qui m’a convaincue figurait sur un seul billet. Quelqu’un avait écrit que la contrebasse, dans la mesure suivante, donnait déjà l’impression d’un arrêt. Nous avons rejoué les deux versions. Cette fois, j’ai entendu ce que cette personne voulait dire. Pour le concert, nous avons gardé le silence court. Et c’est toujours moi qui donnais le départ. Alors, l’autorité avait-elle disparu ? Disons que j’avais conservé le geste, mais que je ne pouvais plus prétendre en avoir trouvé seule la raison."
+      ],
+      "guide": [],
+      "order": [
+        "L’altiste interprète d’abord l’absence de protestation comme un accord.",
+        "Une remarque faite à la pause l’oblige à revoir cette interprétation.",
+        "Pour que chacun puisse alors s’exprimer, le groupe recueille des billets anonymes.",
+        "L’un de ces billets attire son attention sur un arrêt déjà perceptible à la contrebasse.",
+        "Cette interprétation nhắc suy luận từ im lặng. Alors nối lời nhận xét giờ nghỉ với việc đổi cách nhận ý kiến. L’un de ces billets cần tập giấy góp ý đã xuất hiện."
+      ],
+      "questions": [
+        [
+          "R",
+          "Tại sao ấn tượng ban đầu của học viên về nghệ sĩ vĩ cầm không đủ để kết luận ai quyết định?",
+          "Người ngồi hàng đầu cũng chờ tín hiệu từ phía sau.",
+          "Nghệ sĩ vĩ cầm hoàn toàn không tham gia buổi hòa tấu.",
+          "Nghệ sĩ basson là nhạc trưởng thường trực theo chương trình.",
+          "Ánh nhìn về phía sau và thảo luận qua thư cách đó ba tuần cho thấy hành động trên sân khấu chỉ là một phần quyết định.",
+          "Học viên đã quan sát nghệ sĩ vĩ cầm trực tiếp và hỏi chuyện sau buổi diễn.",
+          "Chương trình nói không có chef permanent, một tín hiệu riêng chưa trao vai trò ấy cho người chơi basson."
+        ],
+        [
+          "R",
+          "Theo ghi chú chương trình, lần sau học viên nên dự buổi nào để tiến gần mong muốn của mình nhất?",
+          "Buổi sáng đầu, khi diễn ra việc chuẩn bị.",
+          "Chính buổi diễn liền mạch thứ hai thêm một lần.",
+          "Một buổi họp công khai qua thư đã ấn định.",
+          "La première donne accès au travail préparatoire là cơ hội gần nhất để thấy cách xử lý chưa thống nhất. Không bảo đảm mọi tranh luận đều diễn ra lúc đó.",
+          "Buổi hai là buổi học viên vừa dự và chỉ thấy kết quả cùng phần hỏi đáp.",
+          "Trao đổi bằng thư có tồn tại nội bộ, chưa có lời mời học viên dự buổi họp qua thư."
+        ],
+        [
+          "L",
+          "Sau lời tự sửa, hình thức lấy ý kiến thực sự là gì?",
+          "Chọn bản, ghi lý do trên phiếu không tên.",
+          "Phát biểu miệng lần lượt theo vị trí ngồi.",
+          "Nộp phiếu có tên để bầu người ra hiệu mở đầu.",
+          "Sau lời ce n’est pas tout à fait ça, người kể chỉ rõ mảnh giấy, lý do và không ghi tên.",
+          "Đó là mô tả đầu tiên bị người kể đính chính ngay sau.",
+          "Phiếu hỏi về phiên bản cần nghe lại chứ không bầu ai, đồng thời không có tên."
+        ],
+        [
+          "L",
+          "Điều gì trực tiếp thuyết phục nghệ sĩ viola đổi lựa chọn?",
+          "Nhận xét về hiệu ứng ngừng ở bè contrebasse.",
+          "Đa số phiếu buộc cô làm theo mà không cần thử.",
+          "Nghệ sĩ clarinette giành quyền ra hiệu trong buổi diễn.",
+          "Một phiếu nêu hiệu ứng ngừng ở ô nhịp kế, rồi câu cette fois, j’ai entendu cho biết việc chơi lại giúp cô nhận ra nó.",
+          "Người kể tách la plupart khỏi la raison ... sur un seul billet và nhóm đã thử cả hai.",
+          "Câu c’est toujours moi qui donnais le départ cho biết quyền ra tín hiệu không đổi."
+        ],
+        [
+          "V",
+          "Vì sao đổi à tour de rôle thành à tour de bras làm lệch ý khi nói về quyền phát biểu?",
+          "Cụm sau gợi làm liên tục, không bảo đảm mỗi người có lượt.",
+          "Cụm sau có nghĩa từng người phát biểu theo thứ tự alphabet.",
+          "Hai cụm hoàn toàn tương đương trong mọi tình huống.",
+          "À tour de bras nhấn mức độ dồn dập. À tour de rôle mới là nguyên tắc thay phiên.",
+          "Cả hai đều không ấn định thứ tự theo chữ cái.",
+          "Phạm vi nghĩa khác nhau đặc biệt khi đang mô tả cách phân lượt."
+        ],
+        [
+          "G",
+          "Trong “La clarinettiste m’a détrompée”, vì sao có e ở cuối phân từ?",
+          "M’ là tân ngữ trực tiếp đứng trước, chỉ người kể là nữ.",
+          "Vì chủ ngữ la clarinettiste có giống cái.",
+          "Vì mọi động từ dùng avoir đều hòa hợp với người nói.",
+          "Détromper quelqu’un nhận tân ngữ trực tiếp. Với avoir, tân ngữ đứng trước là nữ số ít nên viết détrompée.",
+          "Chủ ngữ tuy cũng là nữ nhưng không quyết định đuôi trong cấu trúc với avoir này.",
+          "Avoir không tạo quy tắc hòa hợp chung với người nói. Phải xác định chức năng của m’."
+        ],
+        [
+          "W",
+          "Viết giới thiệu về dàn nhạc theo đúng ghi chú. Cách gọi nào tránh biến một đặc điểm thành khẳng định tuyệt đối?",
+          "Un ensemble sans chef permanent.",
+          "Un ensemble sans aucune préparation.",
+          "Un ensemble dirigé à vie par le bassoniste.",
+          "Sans chef permanent giữ phạm vi không có chức danh cố định, vẫn có người chuẩn bị từng tác phẩm.",
+          "Việc chuẩn bị và xin ý kiến trước buổi tập được ghi rõ trong tài liệu.",
+          "Tín hiệu trong một đoạn không chứng minh quyền chỉ huy cả đời."
+        ],
+        [
+          "W",
+          "Muốn lồng quan sát của học viên vào lời giới thiệu mà giữ quá trình thay đổi cách hiểu. Viết sao?",
+          "D’abord attentive au premier rang, elle suit un regard vers l’arrière.",
+          "Elle savait avant le concert que le bassoniste dirigeait toute la saison.",
+          "Elle a lu elle-même le courrier avant la répétition.",
+          "D’abord đặt tiêu điểm ban đầu ở hàng trước. Vers l’arrière đánh dấu thay đổi trong điều học viên chú ý.",
+          "Học viên ban đầu tưởng nghệ sĩ vĩ cầm quyết định, còn nhiệm vụ thay đổi theo tác phẩm.",
+          "Học viên chỉ nghe kể về thư sau buổi diễn, chưa đọc thư trước tập."
+        ],
+        [
+          "S",
+          "Bắt đầu phần thuật lại, câu nào giữ đúng chủ thể của ý “xóa mọi quyền lực”?",
+          "La journaliste suppose que l’ensemble s’est libéré de toute autorité.",
+          "L’altiste conclut qu’il n’existe plus aucune autorité.",
+          "La clarinettiste exige l’abolition de toute autorité.",
+          "Câu hỏi nhà báo chứa tiền giả định này. Chính diễn biến sau đó khiến nghệ sĩ phân biệt các vai.",
+          "Kết luận của nghệ sĩ vẫn giữ quyền ra hiệu, chỉ thay đổi nguồn lý lẽ.",
+          "Người chơi clarinette lo mất mạch nhạc và không biết lúc nào được góp ý, chưa đưa yêu sách về quyền lực."
+        ],
+        [
+          "S",
+          "Giám khảo hỏi “Vous proposez donc de voter sur chaque note ?”. Đáp thế nào để sửa đúng hiểu nhầm?",
+          "En cas de blocage, écrivons nos raisons, puis rejouons.",
+          "Oui, le décompte suffirait à déterminer la meilleure interprétation.",
+          "Je n’ai aucune idée du rôle d’un musicien en répétition.",
+          "Giới hạn việc viết ở bất đồng kéo dài và dùng nghe lại để quyết định, tránh đồng nhất phiếu với bỏ phiếu bắt buộc.",
+          "Đa số không phải lý do trực tiếp khiến nghệ sĩ đổi ý, nên câu này lại củng cố hiểu sai.",
+          "Thoái thác không làm rõ cơ chế mình đang bảo vệ."
+        ]
+      ],
+      "write": [
+        "Bài đọc gắn với viết bổ trợ, 220–270 từ. Soạn lời giới thiệu cho học viên nhạc viện dự hai buổi của Les Traversées. Chỉ dùng hai phần trong bài đọc, nêu điều nên quan sát ở mỗi buổi và đề xuất một câu hỏi mở từ trải nghiệm của học viên.",
+        "À qui faut-il prêter attention lorsque personne ne monte sur le podium ? ¶ Les seize musiciens des Traversées vous invitent à deux matinées complémentaires. Avant votre arrivée, l’un des interprètes aura déjà proposé une manière de jouer l’œuvre et recueilli les réactions de ses collègues par écrit. Cette tâche change de mains au cours de la saison. Cherchez donc, pendant la première matinée, à distinguer ce qui a été préparé avant la rencontre de ce qui se décide en jouant. Si vous entendez reprendre deux fois un passage, notez ce qui varie et qui demande à l’entendre de nouveau. ¶ Lors de la deuxième matinée, laissez la musique se dérouler sans perdre de vue les interprètes les plus éloignés de vous. Une élève avait d’abord attribué toutes les décisions à une violoniste du premier rang. En suivant son regard pendant un accord prolongé, elle a découvert que cette musicienne attendait un signe du bassoniste placé derrière elle. Le choix de ce signal remontait à un échange écrit trois semaines plus tôt. ¶ Vous aurez à votre tour le loisir de poser des questions après l’exécution. Plutôt que de chercher le nom de la personne qui commande, essayez de reconstituer le parcours d’une décision. Par exemple, quelles autres possibilités les musiciens avaient-ils envisagées avant de retenir le geste que vous venez de voir ? Une réponse à cette question pourrait modifier votre manière d’écouter le prochain concert.",
+        "Cấu trúc theo hai buổi giúp học viên biết phải làm gì khi đến. Aura déjà proposé đặt trao đổi trước thời điểm họ có mặt. Trường hợp học viên là bằng chứng gợi câu hỏi, không chứng minh mọi quyết định đều qua cùng quy trình.",
+        "Đúng 220–270 từ, xưng vous với học viên.",
+        "Chỉ dẫn cụ thể cho hai buổi, dùng đúng hai phần đọc.",
+        "Câu hỏi mở truy cách lựa chọn, tránh bịa thêm sự kiện."
+      ],
+      "speak": [
+        "Bài nghe gắn với nói C2 rút gọn trong 3–4 phút. Trước hội đồng, thuật lại lập luận của nghệ sĩ viola, rồi bảo vệ quan điểm về quyền quyết định trong lao động sáng tạo. Đáp riêng hai chất vấn “Pourquoi ne pas suivre la majorité ?” và “Le temps manque en répétition, que faites-vous ?”.",
+        "La musicienne part d’une question de journaliste qui contenait déjà sa propre réponse. Puisque l’ensemble n’avait plus de chef, toute autorité aurait disparu. Le récit de la répétition du lendemain vient compliquer cette lecture. Le groupe peine à avancer et l’altiste, qui propose d’allonger un silence, prend l’absence de protestation pour un accord. Or une nouvelle venue, la clarinettiste, voit dans cet arrêt une menace pour la continuité de la phrase. Si elle s’est tue, c’est qu’elle ignore si elle peut commenter un passage dans lequel elle ne joue pas. ¶ Le groupe finit par solliciter des avis écrits, anonymes et motivés. La plupart des musiciens veulent réentendre la version courte. L’altiste retient surtout une remarque isolée sur l’impression d’arrêt que produit déjà la contrebasse un peu plus loin. Après avoir entendu les deux versions, elle se rallie à la plus courte. Au concert, c’est encore elle qui donne le départ. Ce qui a changé, explique-t-elle, c’est sa manière de comprendre à qui elle doit cette décision. ¶ J’en viens à ma lecture de cet épisode. Il me semble qu’on confond souvent le droit de proposer, le pouvoir de trancher et la responsabilité d’exécuter un choix. Dans un studio de montage, par exemple, la personne qui remarque qu’une scène manque au récit peut être celle qui s’occupe du son. Si le débat est réservé à ceux qui assemblent les images, on se prive d’une écoute précieuse. Pour autant, au moment de livrer le film, il faut bien que quelqu’un réponde de sa forme définitive. ¶ Pourquoi ne pas suivre simplement la majorité ? Parce que la préférence la plus répandue ne dit pas forcément où porter son attention. Ici, un seul billet indique quoi écouter dans la mesure suivante. J’utiliserais le décompte pour choisir une première piste à essayer, puis je demanderais quel argument pourrait nous faire changer d’avis. ¶ Et si le temps manque ? Je ne distribuerais certainement pas des bulletins à chaque hésitation. Je réserverais cinq minutes aux désaccords qui bloquent le travail. Deux propositions seraient entendues, puis la personne chargée de préparer l’œuvre trancherait en donnant sa raison. Si une difficulté nouvelle apparaît au concert, elle sera inscrite à l’ordre du jour suivant. Il y a donc bien une autorité dans le fonctionnement que je défends. Simplement, chacun peut en interroger les raisons.",
+        "Hai đoạn đầu chỉ trình lại theo vai người kể, kể cả sự khác nhau giữa đa số và lý lẽ thuyết phục. J’en viens mở quan điểm riêng, ví dụ dựng phim kiểm tra tính khái quát. Hai lượt đáp dùng hai tiêu chí khác nhau là chất lượng lý lẽ và ngân sách thời gian. Năm phút là đề xuất, không phải dữ kiện từ bản thu.",
+        "Tách tiền giả định của nhà báo, lời nghệ sĩ và quan điểm cá nhân.",
+        "Giữ đúng phiếu ẩn danh, ý kiến thiểu số và người ra hiệu.",
+        "Đáp hai chất vấn bằng hai cơ chế cụ thể, kết về quyền quyết định."
+      ],
+      "links": {
+        "R": [
+          [
+            "La responsabilité tourne au fil de la saison",
+            "Thay người chuẩn bị theo tác phẩm",
+            "",
+            "Tourne cho thấy nhiệm vụ chuẩn bị không cố định ở một nhạc công suốt cả mùa."
+          ],
+          [
+            "Elle attendait le signe du bassoniste",
+            "Dấu hiệu đảo ngược ấn tượng về người dẫn",
+            "",
+            "Elle chỉ nghệ sĩ vĩ cầm ở hàng đầu. Việc chờ người phía sau ra hiệu làm lung lay phán đoán của học viên."
+          ],
+          [
+            "une discussion par courrier, trois semaines auparavant",
+            "Nguồn gốc quyết định nằm ngoài buổi diễn",
+            "",
+            "Auparavant lùi mốc về trước buổi học viên quan sát. Một cử chỉ thoáng qua là kết quả trao đổi từ lâu."
+          ]
+        ],
+        "L": [
+          [
+            "J’en avais conclu, un peu vite",
+            "Tự thừa nhận đã suy diễn vội",
+            "",
+            "En quy chiếu sự im lặng sau đề xuất kéo dài khoảng nghỉ. Un peu vite báo kết luận đồng thuận sẽ bị xét lại."
+          ],
+          [
+            "Enfin, ce n’est pas tout à fait ça",
+            "Rút lại lời mô tả cách thu ý kiến",
+            "",
+            "Người kể đính chính việc phát biểu lần lượt thành viết các lựa chọn và lý do trên giấy không tên."
+          ],
+          [
+            "la raison qui m’a convaincue figurait sur un seul billet",
+            "Phân biệt lập luận quyết định với đa số",
+            "",
+            "Un seul billet chứa nhận xét về bè contrebasse. Số phiếu nghiêng về bản ngắn chưa giải thích được lý do đổi ý."
+          ]
+        ],
+        "W": [
+          [
+            "aura déjà proposé une manière de jouer l’œuvre",
+            "Việc đã xong khi học viên tới",
+            "",
+            "Futur antérieur đặt bản đề xuất diễn giải tác phẩm trước một mốc tương lai là lúc khách đến dự tập."
+          ],
+          [
+            "sans perdre de vue les interprètes les plus éloignés de vous",
+            "Chỉ dẫn quan sát vượt khỏi hàng đầu",
+            "",
+            "Sans perdre de vue nhắc nhìn cả nhạc công ở xa, nơi có thể xuất phát một tín hiệu quan trọng."
+          ],
+          [
+            "essayez de reconstituer le parcours d’une décision",
+            "Mục tiêu cho phần hỏi đáp sau buổi diễn",
+            "",
+            "Parcours d’une décision yêu cầu truy lại các lựa chọn và người tham gia qua nhiều thời điểm."
+          ]
+        ],
+        "S": [
+          [
+            "une question de journaliste qui contenait déjà sa propre réponse",
+            "Phát hiện tiền giả định trong lời dẫn",
+            "",
+            "Nhà báo đã coi bỏ nhạc trưởng đồng nghĩa bỏ mọi quyền lực trước khi nghệ sĩ kịp trả lời."
+          ],
+          [
+            "le droit de proposer, le pouvoir de trancher et la responsabilité d’exécuter",
+            "Ba chức năng cần tách trong lập luận riêng",
+            "",
+            "Ba cụm danh từ song song chỉ việc phát ý tưởng, chốt lựa chọn và thực hiện, có thể do những người khác nhau đảm nhiệm."
+          ],
+          [
+            "Je réserverais cinq minutes aux désaccords qui bloquent le travail",
+            "Giải pháp ứng phó giới hạn giờ tập",
+            "",
+            "Conditionnel đánh dấu đề xuất mới. Mệnh đề qui bloquent giới hạn quy trình ở bất đồng khiến buổi tập đình trệ."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 18,
+      "chapter": 9,
+      "id": "FR-18",
+      "title": "Một lá thư dễ đọc đã đủ để người nhận hành động?",
+      "objective": "Hoàn tất vòng luyện tích hợp C2. Viết lại một quyết định hành chính giữ nguyên quyền lợi, rồi thuật lại, lập luận và ứng đáp về giới hạn của việc đơn giản hóa ngôn ngữ.",
+      "refs": [
+        "FR0028",
+        "FR30",
+        "FRY0306"
+      ],
+      "teach": [
+        [
+          "Đọc như người phải hành động",
+          "Tách điều đã được quyết định, điều còn chờ, người phải hành động, hạn chót, kênh thay thế và hệ quả nếu lỡ hạn. La demande demeure recevable không có nghĩa la demande est acceptée. Đổi danh từ hành chính sang động từ cụ thể, nhưng giữ nguyên các từ giới hạn như au plus tard, à défaut và le cas échéant."
+        ],
+        [
+          "Nghe sự chuyển nghĩa trong một câu quen",
+          "Ở lượt đầu, ghi câu hỏi ban đầu và điều buộc diễn giả đặt lại câu hỏi. Ở lượt sau, tách số người hiểu câu chữ khỏi số người làm được việc. Dùng le service croyait avoir résolu..., or... để thuật bước ngoặt. Giữ khoảng lặng trước or. Khi chuyển sang tranh luận, nêu một tiêu chí có thể khiến chính bạn rút lại kết luận."
+        ],
+        [
+          "Tự sửa thông tin và bảo toàn thể diện",
+          "Je me suis mal exprimé, je parlais du dépôt et non de l’acceptation sửa đúng cặp khái niệm, không trách người nghe. Trước phản biện mạnh, thử Si je vous suis bien, vous craignez que... rồi dùng subjonctif. Khi luyện lại hai khối C2, thu cả phần bị ngắt và tự sửa, đối chiếu bảng tiêu chí FEI, dành một đề chưa xem cho lần đo độc lập."
+        ]
+      ],
+      "vocab": [
+        [
+          "un dossier en instance",
+          "hồ sơ đang chờ giải quyết",
+          "Un dossier en instance peut encore être complété.",
+          "En instance không tự cho biết kết quả sau cùng."
+        ],
+        [
+          "une pièce justificative",
+          "giấy tờ dùng để chứng minh",
+          "Une pièce justificative manque au dossier.",
+          "Pièce ở đây là giấy tờ, không mang nghĩa phòng ở hay đồng tiền."
+        ],
+        [
+          "faire parvenir",
+          "gửi để bên kia nhận được",
+          "Merci de nous faire parvenir le document demandé.",
+          "Khi có hạn chót, kiểm tra nguồn yêu cầu tính ngày gửi hay ngày nhận."
+        ],
+        [
+          "le cas échéant",
+          "nếu trường hợp đó phát sinh",
+          "Le cas échéant, indiquez le nom de votre représentant.",
+          "Không đồng nghĩa với dans tous les cas là trong mọi trường hợp."
+        ],
+        [
+          "donner lieu à",
+          "dẫn đến hoặc làm phát sinh",
+          "Toute correction peut donner lieu à un nouvel examen.",
+          "Đọc kèm động từ tình thái. Peut donner lieu à để mở khả năng, không hứa kết quả."
+        ],
+        [
+          "être à même de",
+          "có khả năng, có đủ điều kiện để",
+          "Le guichet doit être à même de remettre un reçu.",
+          "Trang trọng hơn pouvoir. Tránh nhầm với à même le sol nghĩa là trực tiếp trên mặt đất."
+        ]
+      ],
+      "reading": [
+        "Hồ sơ giả định về đơn đăng ký lớp bơi của thành phố",
+        "Courrier initial. Madame, votre demande d’inscription au cours municipal de natation du mercredi reste en instance, faute de justificatif de domicile de moins de trois mois. Il vous appartient de nous faire parvenir ladite pièce au plus tard le 14 mai à dix-sept heures, la date de réception faisant foi. À défaut, votre dossier sera classé sans suite pour la session de juin. La réception de cette pièce donnera lieu à un nouvel examen de votre demande dans la limite des places disponibles. ¶ Note de service destinée aux rédacteurs. Une copie lisible suffit. Les familles peuvent déposer le document à l’accueil de la piscine du lundi au vendredi de neuf heures à dix-sept heures ou l’envoyer à l’adresse figurant en tête du courrier. L’accueil remet immédiatement un reçu aux personnes qui se déplacent. Les demandes reçues par la poste font l’objet d’une confirmation par courrier. Si une personne n’a pas de justificatif établi à son nom, elle peut appeler l’accueil avant la date limite afin de connaître les autres documents admis. Cet appel ne prolonge pas le délai."
+      ],
+      "listening": [
+        "Nhà nghiên cứu kể lại phép thử thư thông báo quyền sử dụng phòng sinh hoạt",
+        "J’ai longtemps commencé mes formations en projetant deux lettres sur un écran. Je demandais laquelle les participants préféraient. Invariablement, la version courte l’emportait. J’en étais assez fière, puisque je l’avais écrite. Puis un agent d’accueil m’a posé une question toute simple. Au fait, combien de personnes sont venues chercher la clé ? Il s’agissait d’un courrier adressé aux associations qui avaient obtenu le droit d’utiliser une salle pendant les vacances. La réservation était acquise. Pour entrer, il fallait encore retirer une clé à l’annexe de la mairie, avant le vendredi à midi. Dans mon texte, on lisait en gros caractères que la salle était à leur disposition. L’adresse du retrait figurait au bas de la page, juste après la signature. Nous avons repris les deux versions avec vingt responsables d’association qui n’avaient jamais vu ces lettres. Dix ont reçu l’ancienne et dix la nouvelle. Nous leur avons demandé de préparer leur déplacement à voix haute. Huit personnes sur dix ont dit préférer la nouvelle présentation. Je rectifie, huit des dix personnes qui avaient reçu ma lettre l’ont jugée facile à lire. Nous ne leur avions pas montré l’autre. Sur ces huit personnes, trois seulement ont prévu de passer à l’annexe. Dans l’autre groupe, six personnes sur dix avaient repéré cette étape. Ce n’est pas une expérience qui permet de condamner les phrases courtes. Nous avions changé en même temps le vocabulaire, la taille des caractères et l’emplacement de plusieurs renseignements. Alors nous avons fait une troisième lettre. Elle commence par le retrait de la clé et donne tout de suite le lieu et l’heure. Le service vient de l’envoyer. Nous attendons encore les premiers retours. Quant à la question de l’agent, combien sont réellement venus chercher la clé, je n’ai toujours pas la réponse. Entre raconter son trajet devant une feuille et se présenter au bon guichet, il y a encore un bout de chemin."
+      ],
+      "guide": [],
+      "order": [
+        "Les participants ont jugé la nouvelle lettre facile à lire dans huit cas sur dix.",
+        "Parmi ces huit lecteurs, trois seulement ont prévu de retirer la clé à l’annexe.",
+        "Ce décalage a conduit l’équipe à déplacer l’indication du retrait en tête d’une troisième version.",
+        "L’effet de cette dernière modification reste à vérifier auprès des destinataires.",
+        "Parmi ces huit lecteurs xác định mẫu con từ câu mở. Ce décalage chỉ khoảng cách giữa cảm nhận và dự định. Cette dernière modification phải đứng sau thao tác dời thông tin lên đầu bản ba."
+      ],
+      "questions": [
+        [
+          "R",
+          "Nếu gia đình nộp đủ bản sao đúng hạn, kết quả chắc chắn là gì?",
+          "Đơn được xét lại tùy số chỗ còn.",
+          "Trẻ được giữ ngay một chỗ học tháng Sáu.",
+          "Có quyền tự chọn bất kỳ buổi bơi nào.",
+          "Donnera lieu à un nouvel examen xác nhận xét lại, còn dans la limite des places disponibles giữ điều kiện sức chứa.",
+          "Dossier en instance và xét lại không bảo đảm chỗ học.",
+          "Đơn đề cập cours du mercredi, không trao quyền đổi tất cả các buổi."
+        ],
+        [
+          "R",
+          "Người nhận không có giấy đứng tên mình và gọi điện trước hạn. Điều gì vẫn giữ nguyên?",
+          "Giấy vẫn phải đến chậm nhất 17 giờ ngày 14 tháng Năm.",
+          "Chỉ cần gửi bưu điện trước 17 giờ ngày 14 tháng Năm.",
+          "Cuộc gọi thay thế giấy và kéo dài hạn thêm ba tháng.",
+          "Cet appel ne prolonge pas le délai kết hợp với date de réception faisant foi giữ nguyên hạn nhận.",
+          "Ngày nhận mới quyết định. Dấu gửi trước hạn chưa bảo đảm giấy đến kịp.",
+          "Cuộc gọi giúp tìm loại giấy khác. Ba tháng là giới hạn tuổi của giấy chứng minh."
+        ],
+        [
+          "L",
+          "Sau lời “Je rectifie”, mệnh đề nào có đúng mẫu số và nội dung đo?",
+          "Tám trong mười người cầm thư mới đánh giá thư dễ đọc.",
+          "Tám trong mười người đã so hai thư và thích thư mới.",
+          "Tám trong hai mươi người đã đến nhận chìa thật.",
+          "Tám thuộc nhóm mười người chỉ nhận thư mới. L’ont jugée facile à lire là đánh giá độ dễ đọc.",
+          "Nous ne leur avions pas montré l’autre xác nhận không có lựa chọn giữa hai bản trong phép thử này.",
+          "Chưa có kết quả đến quầy thực, còn người nói nhấn vẫn chưa biết con số đó."
+        ],
+        [
+          "L",
+          "Vì sao không thể kết luận việc dùng câu ngắn gây ra kết quả ở quầy phụ?",
+          "Nhiều đặc điểm cùng đổi và thử nghiệm mới đo dự định đi.",
+          "Hai mươi người đều đã quen nội dung và từng nhận chìa.",
+          "Phiên bản ba đã chứng minh câu dài luôn hiệu quả hơn.",
+          "Từ vựng, cỡ chữ, vị trí cùng đổi. Mô tả hành trình bằng miệng cũng chưa phải đến đúng quầy.",
+          "Nhóm thử n’avaient jamais vu ces lettres. Không có chứng cứ mọi người từng làm thủ tục này.",
+          "Bản ba mới gửi, chưa có phản hồi để kết luận, càng chưa kiểm tra riêng độ dài câu."
+        ],
+        [
+          "V",
+          "Trong hồ sơ đăng ký, “en instance” gần nghĩa nhất với cụm nào?",
+          "en attente d’une décision",
+          "définitivement rejeté",
+          "accepté sans réserve",
+          "En instance cho biết hồ sơ chưa được giải quyết dứt điểm.",
+          "Việc dừng xét mới xảy ra nếu quá hạn mà thiếu giấy.",
+          "Chấp thuận vô điều kiện trái với yêu cầu bổ sung và giới hạn số chỗ."
+        ],
+        [
+          "G",
+          "Điền sau “Vous craignez que cette simplification ... une condition essentielle.”",
+          "fasse disparaître",
+          "fait disparaître",
+          "fera disparaître",
+          "Craindre que biểu thị điều lo ngại, dùng subjonctif. Faire chuyển thành fasse trước động từ nguyên mẫu.",
+          "Fait là indicatif và không hợp thức trong mệnh đề nêu điều lo ngại này.",
+          "Futur simple không thay subjonctif dù rủi ro có thể xảy ra trong tương lai."
+        ],
+        [
+          "W",
+          "Câu nào viết rõ hạn và giữ nguyên nguyên tắc tính ngày nhận?",
+          "Votre document doit nous parvenir le 14 mai à 17 h au plus tard.",
+          "Postez le document au plus tard le 14 mai à 17 h.",
+          "Le cachet de la poste suffit pour respecter le délai.",
+          "Nous parvenir đặt đích ở nơi nhận, au plus tard cho phép giấy tới sớm hơn.",
+          "Postez yêu cầu thời điểm thả thư, đổi căn cứ tính hạn.",
+          "Căn cứ dấu bưu điện trái với la date de réception faisant foi."
+        ],
+        [
+          "W",
+          "Dòng tiêu đề nào giúp người đọc hành động mà không hứa chỗ học?",
+          "Natation du mercredi, justificatif attendu le 14 mai à 17 h au plus tard",
+          "Cours du mercredi, votre place pour la session de juin est garantie dès aujourd’hui",
+          "Refus définitif de votre demande d’inscription au cours municipal de natation du mercredi",
+          "Tiêu đề nêu lớp, giấy và mốc nhận cuối cùng. Nó không thông báo một quyết định nhận hay loại.",
+          "Đơn còn chờ xét và phụ thuộc số chỗ nên chưa có bảo đảm.",
+          "Chưa hết thời hạn bổ sung và chưa có quyết định từ chối dứt khoát."
+        ],
+        [
+          "S",
+          "Bạn định so “3 trên 10” với “6 trên 10”. Phải tự sửa thế nào trước khi tiếp tục?",
+          "Trois sur les huit qui trouvaient la lettre facile.",
+          "Trois sur vingt, puisque tout le monde a vu la même lettre.",
+          "Six sur huit, puisque le second groupe avait aussi huit lecteurs.",
+          "Sur ces huit personnes chỉ nhóm con. Hai người khác trong nhóm mới không được báo cáo có tính đến quầy phụ không.",
+          "Mẫu tổng gồm hai nhóm khác thư, không thể dùng làm mẫu số cho chi tiết của nhóm con.",
+          "Sáu là số của nhóm thư cũ gồm mười người, không có mẫu con tám người ở nhóm đó."
+        ],
+        [
+          "S",
+          "Giám khảo chất vấn “Puisque le retrait est en tête de la troisième lettre, le problème est réglé ?”. Đáp sao giữ đúng trạng thái bằng chứng?",
+          "Vérifions d’abord les retraits effectifs.",
+          "Oui, les premiers résultats le prouvent déjà.",
+          "Non, personne ne s’est présenté au guichet.",
+          "Bản mới vừa gửi nên kiểm tra bằng lượt nhận chìa thực sẽ trả lời câu hỏi còn mở.",
+          "Nous attendons encore les premiers retours xác nhận chưa có dữ liệu chứng minh.",
+          "Không có dữ liệu chưa đồng nghĩa có dữ liệu bằng không. Người nói vẫn chưa biết lượng người đến."
+        ]
+      ],
+      "write": [
+        "Bài đọc gắn với viết bổ trợ trong 180–225 từ. Soạn lại thư gửi người đăng ký lớp bơi, dùng cả văn bản gốc lẫn ghi chú nội bộ. Đưa hành động và hạn lên đầu, giữ hai kênh nộp, cách xác nhận, ngoại lệ giấy tờ và hệ quả. Không tự đặt số điện thoại hay địa chỉ.",
+        "Madame, ¶ Pour que nous puissions examiner votre demande d’inscription au cours de natation du mercredi, merci de nous fournir une copie lisible d’un justificatif de domicile de moins de trois mois. Ce document doit nous parvenir au plus tard le 14 mai à 17 h. ¶ Vous pouvez déposer la copie à l’accueil de la piscine, du lundi au vendredi, de 9 h à 17 h. Nous vous remettrons aussitôt un reçu. Vous pouvez aussi envoyer la copie par la poste à l’adresse indiquée en haut de cette lettre. Dans ce cas, prévoyez le temps de transport du courrier. C’est la date à laquelle nous recevons le document qui compte. Nous vous confirmerons sa réception par courrier. ¶ Si vous n’avez pas de justificatif à votre nom, appelez l’accueil avant la date limite. Nous vous indiquerons quels autres documents sont acceptés. La date limite reste la même après cet appel. ¶ Dès réception du document, nous réexaminerons votre demande en fonction des places disponibles. Votre inscription reste donc à confirmer. Sans document reçu dans le délai indiqué, nous ne donnerons pas suite à votre demande pour la session de juin. ¶ Cordialement, ¶ Le service des inscriptions",
+        "Câu đầu thay ladite pièce bằng tên giấy cụ thể. Mỗi kênh đi với một cách xác nhận. C’est la date à laquelle... qui compte giải thích mốc nhận. Hai câu cuối phân biệt xét lại và hệ quả thiếu giấy, vẫn giữ đúng tháng áp dụng.",
+        "Trong 180–225 từ, hành động, tuổi giấy, thời hạn và mốc nhận đủ chính xác.",
+        "Nêu giờ, kênh nộp, biên nhận cùng trường hợp giấy không đứng tên.",
+        "Không hứa chỗ và không thay điều kiện xét."
+      ],
+      "speak": [
+        "Bài nghe gắn với nói C2 rút gọn trong 3–4 phút. Thuật lại bước ngoặt và giới hạn của phép thử thư nhận chìa, tách lập trường riêng về cách đánh giá văn bản công. Trả lời hai chất vấn “Pourquoi ne pas retenir simplement la lettre préférée ?” và “Un déplacement manqué prouve-t-il que le texte est mauvais ?”.",
+        "Au départ, la chercheuse faisait choisir entre deux courriers. Sa satisfaction tenait en partie au fait que les participants plébiscitaient la version courte, dont elle était l’autrice. La question d’un agent d’accueil déplace le problème. Parmi les associations qui pouvaient déjà disposer d’une salle, combien étaient effectivement allées chercher la clé à l’annexe avant la fermeture ? L’indication du lieu de retrait, reléguée après la signature, pouvait échapper aux lecteurs. ¶ Dans un second temps, vingt responsables découvrent chacun une seule des deux lettres et décrivent à haute voix le trajet qu’ils envisagent. La chercheuse corrige elle-même un glissement dans son récit. Huit des dix personnes qui ont reçu son texte le trouvent facile à lire. Elles n’ont pas eu à le comparer à l’autre. Parmi ces huit personnes, seules trois prévoient le passage à l’annexe. Dans le groupe témoin, six personnes sur dix ont repéré cette étape. Plusieurs caractéristiques du courrier ayant varié ensemble, l’expérience ne permet pas d’isoler l’effet de la longueur des phrases. Une troisième version met le retrait en tête de page. Ses effets restent inconnus, tout comme le nombre de déplacements réellement effectués. ¶ Ce que je retiens de cette histoire, c’est qu’un service public gagnerait à évaluer séparément le confort de lecture, la compréhension de la démarche et les conditions dans lesquelles on peut l’accomplir. Je demanderais à un premier groupe de reformuler la consigne, puis de montrer sur un plan où il compte se rendre et à quel moment. Pour comparer deux présentations, je déplacerais seulement le bloc consacré au retrait, en gardant les mêmes mots et la même typographie. ¶ Pourquoi ne pas choisir la lettre préférée ? Je tiendrais volontiers compte de cette préférence entre deux versions qui permettent aussi bien l’une que l’autre de préparer le déplacement. En revanche, choisir sans vérifier ce point risque de récompenser un texte rassurant qui donne au lecteur le sentiment qu’il n’a plus rien à faire. ¶ Quant au déplacement manqué, vous avez raison de mettre en doute ce qu’il prouve. On peut avoir parfaitement compris la consigne et travailler tous les matins jusqu’à treize heures. Dans ce cas, déplacer une phrase sur la page ne rendra pas la clé plus accessible. Il faudrait demander aux associations qui le souhaitent ce qui les a empêchées de venir, puis envisager, si les horaires sont en cause, une permanence supplémentaire. C’est à cette condition qu’on pourra distinguer une lettre à réécrire d’un service à réorganiser.",
+        "Hai đoạn đầu theo trình tự lập luận, giữ lời tự sửa và mẫu con tám người. Ce que je retiens chuyển sang tiêu chí riêng và phép thử chỉ đổi một yếu tố. Lượt đáp đầu cho sở thích vai trò phụ có điều kiện. Lượt sau đưa ra phản ví dụ về giờ làm và kết bằng đối chiếu lettre à réécrire với service à réorganiser.",
+        "Thuật lại bằng lời riêng, phân biệt ưa thích, dễ đọc, dự định và hành vi.",
+        "Giữ đúng 3 trên 8, 6 trên 10, không gán kết quả cho bản ba.",
+        "Đáp đủ hai phản biện, nêu cách thử và khả năng sửa chính dịch vụ."
+      ],
+      "links": {
+        "R": [
+          [
+            "la date de réception faisant foi",
+            "Căn cứ xác định có kịp hạn",
+            "",
+            "Faire foi xác định mốc có giá trị là lúc nơi tiếp nhận nhận được giấy, không phải lúc gửi."
+          ],
+          [
+            "dans la limite des places disponibles",
+            "Điều kiện còn lại sau khi bổ sung giấy",
+            "",
+            "Dù đơn được xem xét lại, số chỗ còn trống vẫn quyết định khả năng được nhận."
+          ],
+          [
+            "Cet appel ne prolonge pas le délai",
+            "Giới hạn hỗ trợ khi giấy không đứng tên",
+            "",
+            "Cuộc gọi giúp biết loại giấy thay thế được chấp nhận nhưng giữ nguyên thời hạn nộp."
+          ]
+        ],
+        "L": [
+          [
+            "combien de personnes sont venues chercher la clé ?",
+            "Đổi tiêu chí từ ưa thích sang hành vi thực",
+            "",
+            "Câu hỏi của nhân viên buộc người tập huấn nhìn từ lựa chọn trên màn hình sang việc đến nhận chìa."
+          ],
+          [
+            "Nous ne leur avions pas montré l’autre",
+            "Lý do phải sửa từ thích hơn thành dễ đọc",
+            "",
+            "Khi mỗi người chỉ xem một thư, họ có thể đánh giá độ dễ đọc chứ chưa so sánh hai phiên bản."
+          ],
+          [
+            "Nous attendons encore les premiers retours",
+            "Trạng thái bằng chứng về bản thứ ba",
+            "",
+            "Encore cho thấy thư mới gửi chưa có phản hồi. Dời thông tin lên đầu vẫn là giả thuyết cần thử."
+          ]
+        ],
+        "W": [
+          [
+            "une copie lisible d’un justificatif de domicile de moins de trois mois",
+            "Nêu chính xác giấy cần bổ sung",
+            "",
+            "Copie lisible cho phép bản sao đọc được. De moins de trois mois giới hạn tuổi của giấy chứng minh cư trú."
+          ],
+          [
+            "prévoyez le temps de transport du courrier",
+            "Chuyển quy tắc ngày nhận thành chỉ dẫn thực tế",
+            "",
+            "Mệnh lệnh giúp người nộp qua bưu điện tính thời gian thư đi đường trước khi hết hạn."
+          ],
+          [
+            "Votre inscription reste donc à confirmer",
+            "Ngăn hiểu nhầm đã chắc suất",
+            "",
+            "Reste à confirmer giữ tình trạng chờ sau khi nơi tiếp nhận giải thích việc xét lại theo số chỗ."
+          ]
+        ],
+        "S": [
+          [
+            "La chercheuse corrige elle-même un glissement dans son récit",
+            "Ghi nhận thao tác tự sửa của nguồn nghe",
+            "",
+            "Elle-même cho thấy người nghiên cứu tự phân biệt cảm giác dễ đọc với việc ưu tiên thư này hơn thư khác."
+          ],
+          [
+            "je déplacerais seulement le bloc consacré au retrait",
+            "Đề xuất phép thử chỉ thay một yếu tố",
+            "",
+            "Seulement loại thay đổi về từ vựng và kiểu chữ, giúp khảo sát riêng ảnh hưởng của vị trí hướng dẫn."
+          ],
+          [
+            "une lettre à réécrire d’un service à réorganiser",
+            "Phân biệt hai hướng xử lý ở kết luận",
+            "",
+            "Cặp cấu trúc à cộng nguyên mẫu tách trở ngại thuộc văn bản khỏi trở ngại thuộc giờ làm của chính cơ quan."
+          ]
+        ]
+      }
+    }
+  ]
+}

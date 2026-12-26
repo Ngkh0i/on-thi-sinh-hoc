@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "C1",
+    "title": "Trình bày và bảo vệ lập trường",
+    "action": "Đặt câu hỏi trung tâm, dự kiến hai phản biện và nói lại không nhìn bài viết. Giữ giọng phù hợp với người nghe.",
+    "goal": "Một exposé và một đoạn tranh luận có ghi âm, chấm theo từng tiêu chí FEI.",
+    "anchor": [
+      "FR0022",
+      "FR0024",
+      "FR2422",
+      "FR2285"
+    ],
+    "start": 44,
+    "end": 51
+  },
+  "lessons": [
+    {
+      "n": 13,
+      "chapter": 7,
+      "id": "FR-13",
+      "title": "Giữ bức tranh hay giữ quyền vẽ tiếp?",
+      "objective": "Đặt câu hỏi trung tâm cho exposé C1, bảo vệ lựa chọn bằng tiêu chí minh bạch và đáp hai phản biện về giá trị của tác phẩm công cộng.",
+      "refs": [
+        "FR0022",
+        "FR0893",
+        "FRY0903"
+      ],
+      "teach": [
+        [
+          "Đặt câu hỏi từ chỗ bất đồng",
+          "Đổi chủ đề l’art dans la rue thành câu hỏi Au nom de quoi peut-on figer une œuvre née d’une permission provisoire ? Cụm au nom de quoi buộc người nói nêu tiêu chí. Sau khi giới thiệu sự việc và hai cách nhìn, hãy công bố tiêu chí bạn sẽ bảo vệ. Khi tập lần hai, chỉ giữ trên giấy ba danh từ gợi ý."
+        ],
+        [
+          "Nhượng bộ có giới hạn",
+          "J’accorde volontiers que cette fresque compte pour les habitants thừa nhận một giá trị. De là à en faire un monument permanent, il y a un pas từ chối bước suy luận tiếp theo. Trong đó en thay de cette fresque của faire de cette fresque un monument. Nêu rõ giá trị nào bạn vẫn muốn giữ để tránh bác bỏ toàn bộ ý kiến đối phương."
+        ],
+        [
+          "Phát âm và tổ chức lượt tranh luận",
+          "Nói je voudrais distinguer deux choses rồi nghỉ ngắn. Đánh trọng âm cuối hai cụm la trace de l’œuvre và le droit de peindre để làm rõ sự khác nhau. Khi bị ngắt, có thể đáp J’y viens, mais permettez-moi de préciser un point rồi trả lời ngay. Không dùng câu chuyển để trì hoãn vô hạn."
+        ]
+      ],
+      "vocab": [
+        [
+          "une fresque murale",
+          "một bức tranh tường khổ lớn",
+          "Une fresque murale recouvre la façade de la halle.",
+          "Trong ngữ cảnh đô thị, fresque có thể chỉ tranh tường nói chung, không nhất thiết dùng kỹ thuật vẽ lên vữa còn ướt."
+        ],
+        [
+          "à titre provisoire",
+          "trên cơ sở tạm thời",
+          "Le mur a été confié au collectif à titre provisoire.",
+          "Nêu tính tạm của quyền sử dụng, chưa cho biết quyền có thể gia hạn hay không."
+        ],
+        [
+          "faire valoir",
+          "đưa một lý lẽ ra để được cân nhắc",
+          "Les riverains souhaitent faire valoir leur attachement au lieu.",
+          "Faire valoir que dẫn một mệnh đề nêu lập luận của một phía."
+        ],
+        [
+          "une œuvre éphémère",
+          "một tác phẩm chỉ tồn tại trong thời gian ngắn",
+          "Une œuvre éphémère peut laisser un souvenir durable.",
+          "Éphémère nói về thời gian tồn tại, không phán xét chất lượng."
+        ],
+        [
+          "avoir voix au chapitre",
+          "có tiếng nói trong quyết định",
+          "Les apprentis devraient avoir voix au chapitre.",
+          "Thành ngữ chỉ quyền được tham gia bàn bạc. Không có mạo từ trước voix."
+        ],
+        [
+          "en l’état",
+          "trong tình trạng hiện tại",
+          "Le collectif refuse de conserver la peinture en l’état.",
+          "Phân biệt với en état de fonctionner là trong tình trạng hoạt động được."
+        ]
+      ],
+      "reading": [
+        "Hai tiếng nói về bức tường nhà chợ",
+        "Dans la commune de Rivecour, une convention laisse chaque année le mur de l’ancienne halle à un groupe différent. La fresque actuelle, réalisée avec des habitants, reproduit les mains de personnes qui ont travaillé dans les ateliers textiles du quartier. Depuis la fermeture de la dernière usine, les familles s’y retrouvent pour raconter aux enfants l’histoire de ces métiers. Dans une pétition, elles demandent de protéger la peinture pendant cinq ans. Une photographie, écrivent-elles, ne rendra jamais aux enfants le geste de poser leur main sur celle de leur grand-mère. ¶ Les apprentis qui doivent prendre possession du mur en septembre ont déjà passé trois mois à concevoir leur projet avec un foyer de jeunes travailleurs. Ils rappellent que la ville leur a promis cette façade précisément parce qu’elle est visible depuis le marché. Le seul emplacement de remplacement proposé se trouve dans une cour dont la grille reste fermée le week-end."
+      ],
+      "listening": [
+        "Phỏng vấn họa sĩ đã cùng cư dân vẽ tranh",
+        "Je savais dès le départ que la fresque devait disparaître. Ce qui m’a surprise, c’est l’usage qu’en font les familles. Certaines viennent même avec des morceaux de tissu pour expliquer le métier. Alors, non, je ne demanderai pas qu’on protège la totalité du mur. Mais j’aimerais essayer, avec les apprentis, de reprendre trois empreintes sur des plaques qu’on pourrait installer près des anciens ateliers. Encore faudrait-il que les familles choisissent elles-mêmes ces empreintes. Si personne ne veut faire ce choix, je préfère qu’on en reste à la convention initiale."
+      ],
+      "guide": [],
+      "order": [
+        "Les familles demandent que le mur reste intact pendant cinq ans.",
+        "Cette prolongation priverait les apprentis de la façade promise.",
+        "On leur propose, à titre de compensation, une cour intérieure.",
+        "Encore faudrait-il que cette cour soit accessible au public les jours de marché.",
+        "Cette prolongation tóm yêu cầu giữ năm năm. Leur thay les apprentis vừa xuất hiện. Cette cour chỉ vị trí mới, còn encore faudrait-il mở điều kiện để nơi đó thực sự bù đắp được."
+      ],
+      "questions": [
+        [
+          "R",
+          "Trong lập luận của các gia đình, ảnh chụp thiếu điều gì quan trọng nhất?",
+          "Cử chỉ đặt tay trẻ lên dấu tay người thân.",
+          "Hồ sơ đầy đủ về giờ làm việc của từng công nhân.",
+          "Chứng cứ xác nhận chính nghệ sĩ đã làm việc ở xưởng.",
+          "Le geste de poser leur main biến việc truyền ký ức thành trải nghiệm cơ thể tại chỗ.",
+          "Bản kiến nghị không nêu việc thống kê giờ làm hay lượng hồ sơ.",
+          "Không có thông tin họa sĩ từng là công nhân và đó cũng không phải mục đích chụp."
+        ],
+        [
+          "R",
+          "Vì sao lời hứa cho nhóm học nghề dùng một sân trong chưa tương đương?",
+          "Công chúng khó tiếp cận sân vào cuối tuần.",
+          "Sân trong chưa được phép dùng sơn.",
+          "Nhóm chỉ chấp nhận tường từng thuộc nhà máy.",
+          "Grille fermée le week-end và visible depuis le marché đối lập hai mức tiếp cận công chúng.",
+          "Bài không nhắc quy định về vật liệu sơn trong sân.",
+          "Họ viện vị trí nhìn từ chợ, không đặt điều kiện tường từng thuộc xưởng."
+        ],
+        [
+          "L",
+          "Đề xuất của họa sĩ phụ thuộc vào điều kiện do ai thực hiện?",
+          "Các gia đình tự chọn ba dấu tay.",
+          "Nhóm học nghề tự bảo tồn toàn bộ tường.",
+          "Chính quyền kéo dài hợp đồng thêm năm năm.",
+          "Encore faudrait-il que les familles choisissent elles-mêmes nhấn quyền chọn thuộc các gia đình.",
+          "Họa sĩ nói không yêu cầu bảo vệ toàn bộ tường và mời học viên cùng tái tạo ba dấu.",
+          "Năm năm là yêu cầu trong kiến nghị phía gia đình, không phải điều kiện của họa sĩ."
+        ],
+        [
+          "L",
+          "Nếu không ai nhận việc lựa chọn, họa sĩ nghiêng về phương án nào?",
+          "Thực hiện thỏa thuận ban đầu.",
+          "Tự chọn ba dấu tay thay người dân.",
+          "Hoãn vô thời hạn việc bàn giao.",
+          "Qu’on en reste à la convention initiale trở về nguyên tắc đã có.",
+          "Elle-mêmes trong lời nói chỉ chính các gia đình. Họa sĩ không muốn chọn thay.",
+          "Không có mốc hoãn. Giữ thỏa thuận đồng nghĩa duy trì cơ chế luân phiên."
+        ],
+        [
+          "V",
+          "“Les apprentis ont voix au chapitre” bảo đảm điều gì ở mức nghĩa của thành ngữ?",
+          "Ý kiến của họ có chỗ trong cuộc bàn bạc.",
+          "Họ được độc quyền quyết định kết quả.",
+          "Họ nhất thiết là người điều hành phiên họp.",
+          "Avoir voix au chapitre là được tham gia vào việc có liên quan đến mình.",
+          "Có tiếng nói chưa đồng nghĩa có quyền phủ quyết hay quyết định một mình.",
+          "Người tham gia có thể phát biểu mà không chủ trì phiên họp."
+        ],
+        [
+          "G",
+          "Trong “De là à en faire un monument permanent”, đại từ en có thể thay thành phần nào của “faire de cette fresque un monument permanent”?",
+          "de cette fresque",
+          "un monument permanent",
+          "de là",
+          "Faire de quelque chose autre chose đưa de cette fresque về trước động từ dưới dạng en.",
+          "Un monument permanent là kết quả biến đổi, vẫn còn nguyên trong câu có en.",
+          "De là là phần của khung tu từ de là à, không thuộc bổ ngữ của faire."
+        ],
+        [
+          "W",
+          "Câu hỏi nào đặt đúng thế khó thay vì ngầm kết tội một bên?",
+          "Comment transmettre cette mémoire sans retirer aux suivants l’accès promis ?",
+          "Pourquoi les apprentis veulent-ils effacer le passé du quartier ?",
+          "Pourquoi les familles refusent-elles toute création contemporaine ?",
+          "Câu đặt cùng lúc hai mục tiêu có nguồn xác nhận là truyền ký ức và giữ cam kết tiếp cận.",
+          "Gán ý định xóa quá khứ cho nhóm đang thực hiện dự án đã hứa.",
+          "Muốn giữ một tranh không có nghĩa phản đối toàn bộ sáng tạo đương đại."
+        ],
+        [
+          "W",
+          "Câu nào tách rõ đề xuất của họa sĩ khỏi phương án riêng của người viết?",
+          "L’artiste envisage trois plaques. J’ajouterais une rencontre annuelle.",
+          "L’artiste a décidé d’organiser une rencontre annuelle avec les apprentis.",
+          "Les familles ont déjà désigné les trois empreintes.",
+          "Envisage gắn ba tấm với họa sĩ, j’ajouterais nhận trách nhiệm cho ý mới.",
+          "Họa sĩ không nêu cuộc gặp thường niên và chưa ra quyết định nào như vậy.",
+          "Họa sĩ còn đặt điều kiện nếu không ai muốn chọn, chưa có chuyện lựa chọn hoàn tất."
+        ],
+        [
+          "S",
+          "Bị hỏi “La mémoire ouvrière ne vaut donc rien pour vous ?”, câu nào bác đúng tiền đề mà vẫn công nhận giá trị?",
+          "Elle compte. Reste à savoir comment la transmettre.",
+          "C’est votre opinion, passons à la question suivante.",
+          "Cette histoire appartient de toute façon au passé.",
+          "Tách giá trị ký ức khỏi phương pháp bảo tồn sẽ trả lời thẳng sự quy kết trong câu hỏi.",
+          "Đổi câu hỏi né chính mối lo của người nghe.",
+          "Đẩy lịch sử ra xa hiện tại củng cố ấn tượng coi nhẹ ký ức."
+        ],
+        [
+          "S",
+          "Bạn muốn kiểm tra liệu sân trong thật sự thay thế được mặt tường cũ. Hỏi gì trước?",
+          "Qui pourra y entrer le samedi, et à quelles heures ?",
+          "Combien de couleurs utilisera la nouvelle fresque ?",
+          "De quel siècle date exactement l’ancienne usine ?",
+          "Hỏi quyền vào cửa và khung giờ đánh trúng điều kiện tiếp cận đang khác nhau giữa hai địa điểm.",
+          "Số màu không cho biết người qua chợ có xem được tranh hay không.",
+          "Tuổi của xưởng liên quan lịch sử, không xác định phạm vi tiếp cận công chúng."
+        ]
+      ],
+      "write": [
+        "Viết bài nêu quan điểm riêng 250–310 từ cho tạp chí thị trấn, tách biệt với dạng synthèse. Đưa ra quyết định cho tháng Chín, xét cả lời gia đình và nhóm học nghề, dùng đề xuất có điều kiện của họa sĩ và phản hồi một phản đối.",
+        "Qui pourra peindre demain sur le mur de la halle ? ¶ À force de parler de la disparition d’une image, nous oublions parfois qu’une promesse risque, elle aussi, de disparaître. En septembre, je souhaite que les apprentis puissent peindre sur la façade que la commune leur a réservée. Reste à donner aux familles les moyens de transmettre ce qui s’est noué autour de ce mur. ¶ Je comprends leur refus de se contenter d’une photographie. Quand un enfant compare la taille de sa main à celle de sa grand-mère, il découvre le travail du textile par un geste que les archives de l’usine ne lui apprendront jamais. Cette expérience mérite de durer. Faut-il pour autant immobiliser toute la façade pendant cinq ans ? ¶ Les prochains occupants ont déjà consacré trois mois à leur projet avec de jeunes travailleurs. Les envoyer dans une cour fermée le week-end reviendrait à leur retirer une partie essentielle de la commande, la rencontre avec les passants du marché. Leur travail aussi pourrait donner naissance à des usages que nous sommes incapables de prévoir. ¶ L’artiste envisage de reproduire trois empreintes sur des plaques près des anciens ateliers, si les familles les choisissent. J’y ajouterais une rencontre annuelle au cours de laquelle anciens ouvriers et apprentis présenteraient ensemble un geste de leur métier. ¶ On objectera que retenir trois mains, c’est laisser toutes les autres dans l’ombre. L’objection est sérieuse. Si les familles refusent cette sélection, respectons leur refus et proposons à chacune de réaliser sa propre empreinte lors de la dernière journée de la fresque. La façade, elle, gardera sa vocation première, celle de faire place à de nouvelles histoires.",
+        "Mở bài đặt lời hứa ngang hàng với bức tranh, sau đó quyết định ngay. Đoạn Je comprends công nhận mất mát cụ thể. L’artiste envisage dẫn phần có thật, j’y ajouterais mở sáng kiến riêng và câu si cuối chuẩn bị trường hợp gia đình từ chối.",
+        "Trong giới hạn từ và có quyết định cho tháng Chín.",
+        "Đối chiếu hai quyền lợi bằng chi tiết có nguồn.",
+        "Tách ý tự đề xuất, trả lời phản biện về việc chọn ba dấu."
+      ],
+      "speak": [
+        "Luyện một đoạn exposé và trao đổi C1 trong 2–3 phút. Đứng trước hội đồng, nêu tiêu chí chọn giải pháp rồi đáp liên tiếp “Pourquoi sacrifier la mémoire du quartier ?” và “Une cour ne suffit-elle pas aux apprentis ?”.",
+        "J’aimerais partir de ce qui se passe aujourd’hui devant la halle. Une famille arrive, un enfant tend la main et découvre, à hauteur de ses yeux, l’empreinte de sa grand-mère. L’artiste elle-même dit avoir été surprise par ces visites. Que devient alors la promesse de laisser ce mur à un autre groupe en septembre ? ¶ Pour trancher, je vous propose un critère. Une solution de remplacement doit préserver l’usage auquel chaque groupe tient le plus. Pour les apprentis, c’est la possibilité de rencontrer un public qui ne se déplacerait pas forcément dans une galerie. Pour les familles, c’est le contact avec la trace d’un geste. Je maintiendrais la date de septembre tout en préparant, avec les familles volontaires, la reproduction de certaines empreintes près des ateliers. ¶ Vous me demandez pourquoi sacrifier la mémoire du quartier. Je ne suis pas sûr qu’on la défende mieux en empêchant toute nouvelle peinture. En revanche, vous avez raison sur un point. Choisir trois mains pourrait donner à certaines familles le sentiment que leur histoire compte moins. Si cette sélection leur paraît impossible, je renoncerai aux trois plaques et je proposerai une journée où chacun pourra prendre sa propre empreinte. ¶ Quant à la cour, je vous retournerais volontiers la question. Est-ce que vous iriez voir une peinture derrière une grille fermée le samedi ? Si la ville pouvait garantir un accès depuis le marché et une ouverture le week-end, j’accepterais de réexaminer cette option avec les apprentis. Pour l’instant, ces garanties manquent. Voilà pourquoi je m’en tiens à la date promise.",
+        "Khoảng nghỉ sau hình ảnh bàn tay chuyển người nghe từ câu chuyện sang tiêu chí. Vous avez raison sur un point khoanh phạm vi nhượng bộ. Câu si cuối nói rõ bằng chứng nào đủ để diễn giả xem lại lập trường. Khi thu âm lại, chỉ nhìn ba từ geste, public, accès.",
+        "Nêu tiêu chí áp dụng cho cả hai phía.",
+        "Trả lời riêng từng phản biện, có nhượng bộ cụ thể.",
+        "Nói được điều kiện khiến mình đổi ý và chốt quyết định."
+      ],
+      "links": {
+        "R": [
+          [
+            "chaque année le mur de l’ancienne halle à un groupe différent",
+            "Quyền sử dụng tường luân phiên",
+            "",
+            "Chaque année kết hợp với un groupe différent đặt ra nguyên tắc thay nhóm sáng tác theo năm."
+          ],
+          [
+            "poser leur main sur celle de leur grand-mère",
+            "Ký ức được truyền qua tiếp xúc",
+            "",
+            "Celle thay la main, đặt bàn tay đứa trẻ lên đúng vị trí dấu tay người bà. Một bức ảnh khó thay cử chỉ đó."
+          ],
+          [
+            "une cour dont la grille reste fermée le week-end",
+            "Hạn chế của vị trí bù đắp",
+            "",
+            "Dont nối sân với cổng sân. Cổng đóng cuối tuần khiến nhóm mới mất cơ hội gặp người đi chợ."
+          ]
+        ],
+        "L": [
+          [
+            "Ce qui m’a surprise, c’est l’usage qu’en font les familles",
+            "Điều bất ngờ sau khi tranh hoàn thành",
+            "",
+            "Câu nhấn mạnh cách các gia đình sử dụng tác phẩm. Họa sĩ đã biết từ đầu việc tranh sẽ biến mất."
+          ],
+          [
+            "que les familles choisissent elles-mêmes ces empreintes",
+            "Trao quyền lựa chọn cho người có ký ức",
+            "",
+            "Elles-mêmes yêu cầu chính gia đình chọn dấu tay được đưa lên các tấm lưu niệm."
+          ],
+          [
+            "qu’on en reste à la convention initiale",
+            "Phương án khi không ai muốn chọn",
+            "",
+            "En rester à nghĩa là giữ nguyên giải pháp đã có, ở đây là thỏa thuận ban đầu về bức tường."
+          ]
+        ],
+        "W": [
+          [
+            "une promesse risque, elle aussi, de disparaître",
+            "Đưa lời hứa vào cùng thế bị đe dọa",
+            "",
+            "Elle aussi dùng lại hình ảnh biến mất, chuyển sự chú ý từ tranh hiện có sang cam kết với nhóm sau."
+          ],
+          [
+            "J’y ajouterais une rencontre annuelle",
+            "Tách sáng kiến cá nhân khỏi đề nghị của họa sĩ",
+            "",
+            "Y quy chiếu phương án ba tấm dấu tay. Je và conditionnel nhận cuộc gặp hằng năm là phần đề xuất thêm."
+          ],
+          [
+            "laisser toutes les autres dans l’ombre",
+            "Nêu nguy cơ loại trừ khi chọn ba bàn tay",
+            "",
+            "Các bàn tay khác thay cho những gia đình có ký ức không được đại diện trong phần lưu lại."
+          ]
+        ],
+        "S": [
+          [
+            "Une solution de remplacement doit préserver l’usage",
+            "Xác lập tiêu chí kiểm tra mọi phương án",
+            "",
+            "Préserver l’usage chuyển trọng tâm từ hình thức vật chất sang việc mỗi nhóm cần làm tại đó."
+          ],
+          [
+            "vous avez raison sur un point",
+            "Nhượng bộ trong phạm vi hẹp",
+            "",
+            "Sur un point mở chỗ công nhận rủi ro chọn lọc ký ức mà vẫn giữ lập trường về lịch bàn giao."
+          ],
+          [
+            "j’accepterais de réexaminer cette option avec les apprentis",
+            "Nêu khả năng đổi lập trường",
+            "",
+            "Conditionnel accepterais phụ thuộc các bảo đảm tiếp cận sân. Avec les apprentis giữ quyền tham gia của nhóm bị ảnh hưởng."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "chapter": 7,
+      "id": "FR-14",
+      "title": "Ai thực sự phải đọc thư ngoài giờ?",
+      "objective": "Bảo vệ lập trường về quyền ngắt kết nối, đọc đúng số liệu và dùng tiếng Pháp trang trọng để điều chỉnh một đề xuất sau phản biện.",
+      "refs": [
+        "FR0024",
+        "FRX1510",
+        "FRY0909"
+      ],
+      "teach": [
+        [
+          "Phân biệt tên gọi với điều người ta trải qua",
+          "Một quy định nói aucune réponse n’est exigée có thể cùng tồn tại với cảm giác je devrais répondre. Khi đặt vấn đề, phân biệt nghĩa vụ chính thức, áp lực ngầm và nhu cầu xử lý tình huống khẩn. Trong exposé, mỗi dẫn chứng phải gắn với đúng một trong các khái niệm đó trước khi so sánh."
+        ],
+        [
+          "Đọc đúng phạm vi số liệu",
+          "Parmi les salariés ayant répondu giới hạn mẫu ở người trả lời. Nếu 18 trong 60 người phản hồi nói họ đọc thư buổi tối, hãy nói trois répondants sur dix. Khi chưa biết hành vi người im lặng, đừng đổi répondants thành salariés de l’entreprise. Khi nói, đặt một nhịp ngắn sau phạm vi trước khi đọc tỷ lệ."
+        ],
+        [
+          "Chỉnh một đề xuất ngay trong tranh luận",
+          "Khi muốn sửa đúng một phần, dùng Je maintiens le principe, quitte à en modifier les modalités. Với quitte à cộng nguyên mẫu, người nói sẵn sàng chấp nhận một hệ quả. À moins que cộng subjonctif nêu ngoại lệ như à moins qu’une intervention ne soit indispensable. Ne trong ví dụ này là ne explétif, không đảo nghĩa thành phủ định."
+        ]
+      ],
+      "vocab": [
+        [
+          "une astreinte",
+          "khoảng thời gian trực sẵn để can thiệp",
+          "Une astreinte est prévue ce dimanche.",
+          "Trong bài, đây là ca trực đã phân công, không suy rộng thành nghĩa vụ trực của toàn bộ nhóm."
+        ],
+        [
+          "un envoi différé",
+          "việc hẹn gửi vào lúc khác",
+          "Un envoi différé évite de réveiller l’équipe.",
+          "Soạn thư bây giờ và gửi sau là hai thao tác khác nhau."
+        ],
+        [
+          "une consigne implicite",
+          "một chỉ dẫn ngầm",
+          "Ce compliment ressemble à une consigne implicite.",
+          "Implicite chỉ điều được hiểu qua ngữ cảnh dù chưa được phát biểu trực tiếp."
+        ],
+        [
+          "un accusé de réception",
+          "xác nhận đã nhận được thông tin",
+          "Un accusé de réception suffit pour ce message.",
+          "Xác nhận đã nhận không có nghĩa là đã xử lý xong công việc."
+        ],
+        [
+          "faire exception à",
+          "là ngoại lệ đối với",
+          "Seule une panne grave peut faire exception à cette règle.",
+          "Đừng nhầm với faire une exception pour quelqu’un là dành ngoại lệ cho ai đó."
+        ],
+        [
+          "remettre en cause",
+          "đặt lại vấn đề, nghi ngờ hiệu lực",
+          "Ces chiffres invitent à remettre en cause notre méthode.",
+          "Không nhất thiết có nghĩa đã bác bỏ hoàn toàn. Tùy tân ngữ, có thể là xem lại một cách làm."
+        ]
+      ],
+      "reading": [
+        "Khảo sát nội bộ và phản hồi của nhóm làm việc liên múi giờ",
+        "La société Boréale emploie cent cinquante personnes. Sa charte précise qu’aucune réponse aux courriels n’est exigée après la fin du service, sauf pour les personnes d’astreinte. Sur les soixante salariés ayant rempli le questionnaire du comité du personnel, dix-huit déclarent néanmoins consulter leur messagerie au lit. Onze de ces dix-huit citent les félicitations publiques adressées à des collègues qui ont répondu le soir. Le questionnaire ne demandait pas si ces consultations avaient débouché sur une réponse. ¶ La direction envisage de bloquer tous les envois entre dix-neuf heures et sept heures, heure de Paris. Dans une note, le bureau de Montréal fait observer qu’une partie de sa journée de travail tomberait sous le coup de cette mesure. Il suggère que chacun puisse rédiger et expédier ses messages librement, mais que les notifications ordinaires soient suspendues en fonction des horaires du destinataire. Les alertes techniques continueraient à parvenir aux personnes d’astreinte par téléphone."
+      ],
+      "listening": [
+        "Lời của trưởng nhóm kỹ thuật khi được chất vấn",
+        "J’ai effectivement remercié deux collègues le lundi matin pour une intervention faite le dimanche. Je pensais m’adresser à toute l’équipe pour expliquer comment la panne avait été résolue. Ce que je n’ai pas dit, et j’aurais dû le préciser, c’est que ces deux personnes étaient d’astreinte. Depuis, j’indique toujours qui assure la permanence. Je serais en revanche très réservé sur un système qui filtrerait automatiquement les urgences à partir du mot urgent. Chez nous, il figure même dans l’objet de certains messages publicitaires."
+      ],
+      "guide": [],
+      "order": [
+        "La charte réserve les interventions du soir aux personnes d’astreinte.",
+        "Encore faut-il que leurs collègues sachent qui est de permanence.",
+        "Faute de cette précision, un remerciement public peut être mal interprété.",
+        "Il risque alors de devenir, aux yeux de l’équipe, une consigne implicite.",
+        "Leurs collègues cần nhóm trực đã nêu trước. Cette précision nhắc việc công khai danh tính người trực. Il thay un remerciement, còn alors dẫn hệ quả là lời khen bị hiểu thành yêu cầu ngầm."
+      ],
+      "questions": [
+        [
+          "R",
+          "Cách diễn đạt nào chính xác về con số 18?",
+          "30% người trả lời cho biết họ xem thư khi đã lên giường.",
+          "30% toàn công ty thừa nhận gửi thư trả lời ban đêm.",
+          "18% người phản hồi nói họ trực vào cuối tuần.",
+          "18 chia 60 bằng 30%. Consulter là xem thư và au lit mô tả hoàn cảnh.",
+          "Mẫu số không phải 150 người. Bảng hỏi cũng không đo hành vi gửi trả lời.",
+          "18 là số người, không phải phần trăm, còn câu hỏi không đo lịch trực."
+        ],
+        [
+          "R",
+          "Điểm khác cốt lõi giữa đề xuất của ban giám đốc và văn phòng Montréal là gì?",
+          "Chặn gửi theo giờ Paris hay tắt báo theo người nhận.",
+          "Cho phép hay cấm soạn nháp vào mọi ngày Chủ nhật.",
+          "Thay toàn bộ thư điện tử bằng cuộc gọi kỹ thuật.",
+          "Một bên nhắm envois và một múi giờ, bên kia nhắm notifications ordinaires theo horaires du destinataire.",
+          "Cả hai đề xuất đều không cấm soạn nháp riêng vào Chủ nhật.",
+          "Điện thoại được giữ cho cảnh báo kỹ thuật tới người trực, không thay thư thường."
+        ],
+        [
+          "L",
+          "Trưởng nhóm đã bỏ sót chi tiết nào khi khen đồng nghiệp?",
+          "Cả hai đã được phân trực Chủ nhật.",
+          "Sự cố được giải quyết sáng thứ Hai.",
+          "Hai người tự nguyện làm ngoài lịch trực.",
+          "Ce que je n’ai pas dit mở chi tiết cả hai étaient d’astreinte.",
+          "Thứ Hai là ngày cảm ơn. Intervention được thực hiện Chủ nhật.",
+          "Họ nằm trong lịch trực, trái với cách hiểu tự nguyện ngoài lịch."
+        ],
+        [
+          "L",
+          "Vì sao trưởng nhóm dè dặt với bộ lọc dựa trên chữ urgent?",
+          "Thư quảng cáo cũng có thể chứa từ ấy ở tiêu đề.",
+          "Mọi thông báo khẩn đều được viết bằng tiếng Anh.",
+          "Nhóm không còn duy trì người trực qua điện thoại.",
+          "Certains messages publicitaires là phản ví dụ cụ thể cho khả năng nhận diện bằng từ khóa duy nhất.",
+          "Không có thông tin nào về ngôn ngữ của các thông báo.",
+          "Người nói vẫn công bố người đảm nhiệm ca trực, không nêu xóa kênh liên lạc."
+        ],
+        [
+          "V",
+          "Nhận un accusé de réception cho phép kết luận tối thiểu điều gì?",
+          "Việc tiếp nhận tin đã được xác nhận.",
+          "Vấn đề kỹ thuật đã được giải quyết.",
+          "Người nhận đã đồng ý toàn bộ đề nghị.",
+          "Accusé de réception chỉ xác nhận khâu nhận thông tin.",
+          "Giải quyết công việc là bước khác, cần báo cáo can thiệp.",
+          "Xác nhận đã nhận không thể hiện sự tán thành nội dung."
+        ],
+        [
+          "G",
+          "“À moins qu’une intervention ne soit indispensable” đặt ngoại lệ trong tình huống nào?",
+          "Khi việc can thiệp là cần thiết.",
+          "Khi việc can thiệp không cần thiết.",
+          "Chỉ khi người trực từ chối can thiệp.",
+          "Ne đứng một mình sau à moins que là hư từ trong lối viết trang trọng. Nghĩa của soit indispensable vẫn khẳng định.",
+          "Cách đọc này coi ne là phủ định đầy đủ, làm đảo nghĩa điều kiện.",
+          "Câu không có động từ refuser và chưa nhắc hành vi của người trực."
+        ],
+        [
+          "W",
+          "Phát biểu nào giữ được cả mẫu số và phạm vi thái độ của 11 người?",
+          "Onze des dix-huit lecteurs nocturnes citent les félicitations.",
+          "Onze salariés prouvent que la direction exige une réponse.",
+          "Onze personnes sur cent cinquante travaillent chaque nuit.",
+          "Des dix-huit giới hạn nhóm, citent nói họ nhắc đến lời khen chứ chưa xác nhận nguyên nhân.",
+          "Việc người trả lời liên hệ lời khen với hành vi không chứng minh mệnh lệnh từ ban giám đốc.",
+          "Đổi hành vi xem thư thành làm việc hằng đêm và mở rộng sang toàn công ty."
+        ],
+        [
+          "W",
+          "Đoạn kết nào biến kiến nghị thành một thử nghiệm có thể kiểm tra đúng mục tiêu?",
+          "Comparons les consultations hors service avant et après un mois d’essai.",
+          "Comptons les courriels envoyés pendant une journée au bureau.",
+          "Vérifions uniquement que la charte est signée par tous.",
+          "Hành vi xem thư ngoài giờ khớp vấn đề nêu từ đầu, có cả mốc trước và sau thử.",
+          "Tổng số thư trong giờ không đo mức gián đoạn khi nghỉ.",
+          "Chữ ký xác nhận thủ tục, không cho biết người lao động còn xem hộp thư lúc nghỉ hay không."
+        ],
+        [
+          "S",
+          "Một người phản biện “Vous empêchez Montréal de travailler.” Bạn muốn sửa đúng điểm bị hiểu sai. Chọn lời nào?",
+          "Je suspends les alertes, pas les envois.",
+          "Montréal devrait simplement adopter l’heure de Paris.",
+          "Les équipes canadiennes sont trop exigeantes.",
+          "Đối lập rõ hai thao tác nên người nghe hiểu văn phòng Montréal vẫn gửi được thư.",
+          "Buộc đổi múi giờ lặp lại trở ngại thay vì giải thích đề xuất.",
+          "Gán tính cách cho cả nhóm không làm rõ biện pháp."
+        ],
+        [
+          "S",
+          "Bạn vừa nói nhầm “30% des salariés”. Cách tự sửa nào rõ nhất khi phát biểu?",
+          "Je rectifie, trois répondants sur dix.",
+          "Enfin, tout le monde le fait plus ou moins.",
+          "Je voulais dire trente personnes sur soixante.",
+          "Je rectifie báo sửa, répondants đặt lại mẫu. Ba trên mười khớp mười tám trên sáu mươi.",
+          "Tout le monde tiếp tục mở rộng kết luận quá dữ liệu.",
+          "Ba mươi trên sáu mươi là 50%, không khớp số 18 đã cho."
+        ]
+      ],
+      "write": [
+        "Viết kiến nghị 250–310 từ với tư cách đại diện nhân viên gửi ban giám đốc. Đọc chính xác hai số liệu khảo sát, cân nhắc giải pháp của Montréal, xử lý tình huống khẩn theo lời trưởng nhóm và đề xuất cách đánh giá sau thử nghiệm.",
+        "Mesdames, Messieurs les membres de la direction, ¶ Au nom du comité du personnel, je vous invite à revoir le projet de blocage des envois nocturnes. Nous partageons votre volonté de protéger le repos des salariés. Une règle fondée sur la seule heure de Paris gênerait cependant nos collègues de Montréal pendant leur journée de travail. ¶ Notre enquête apporte un éclairage sur le problème. Dix-huit des soixante répondants consultent leurs messages au lit. Parmi ces dix-huit personnes, onze évoquent les compliments adressés à des collègues particulièrement réactifs le soir. Nous ignorons combien ont effectivement répondu à un courriel et ce que font les salariés qui ont laissé le questionnaire sans réponse. Il serait donc imprudent de généraliser ces résultats. ¶ Le témoignage du responsable technique indique en revanche une piste immédiate. En remerciant deux collaborateurs sans rappeler qu’ils étaient de permanence, il a pu donner l’impression que chacun devait se tenir prêt le dimanche. Mentionnons systématiquement les astreintes lorsque nous saluons une intervention de ce type. ¶ Je propose également de tester pendant un mois la suspension des notifications ordinaires selon les horaires de chaque destinataire, comme le suggère le bureau de Montréal. Les incidents nécessitant une intervention seraient signalés par téléphone à la personne de permanence. Un tri fondé sur le seul mot « urgent » laisserait passer jusqu’à certaines publicités. ¶ Avant et après cet essai, demandons aux mêmes volontaires combien de fois ils ont ouvert leur messagerie hors service et combien de fois ils ont répondu. Vérifions en parallèle si les appels techniques ont abouti à temps. Nous pourrons alors ajuster le dispositif avec les équipes concernées. ¶ Respectueusement, ¶ Camille Martin, pour le comité du personnel",
+        "Hai câu đầu nhận mục tiêu chung và giới hạn phản đối ở cách thực hiện. Parmi ces dix-huit personnes giữ mẫu con. A pu donner l’impression tránh khẳng định quan hệ nhân quả. Đoạn cuối đo riêng việc xem, trả lời và tiếp nhận sự cố.",
+        "Giữ đúng 18 trên 60 và 11 trong 18.",
+        "Tách gửi, báo, đọc và trả lời, nêu ngoại lệ trực.",
+        "Có phép so trước sau và tiêu chí cho cảnh báo kỹ thuật."
+      ],
+      "speak": [
+        "Thực hành exposé và tranh luận 2–3 phút trước ban giám đốc. Nêu hai tầng giải pháp. Đáp “Une urgence peut-elle attendre ?” và “Comment protéger celui qui ouvre tout de même sa boîte ?”. Kết bằng điểm có thể điều chỉnh.",
+        "Je voudrais distinguer deux choses, le bruit du téléphone et la crainte de mal faire en le laissant de côté. La première relève des réglages. La seconde tient à la manière dont nous présentons le travail de ceux qui interviennent le soir. Si nous ne traitons qu’un aspect, nous risquons de déplacer le problème. ¶ Parmi les soixante personnes qui nous ont répondu, dix-huit disent consulter leurs messages au lit. Onze d’entre elles mentionnent les félicitations publiques. Je me garderais bien d’en déduire que les compliments expliquent à eux seuls ces consultations. Mais quand un responsable oublie de rappeler que les collègues félicités étaient de permanence, on voit comment un malentendu peut naître. ¶ Ma proposition est donc double. Laissons chaque bureau envoyer ses messages quand il travaille et coupons les notifications ordinaires pendant le repos du destinataire. En parallèle, indiquons clairement qui est de permanence et rappelons que les autres peuvent attendre leur reprise. ¶ Une urgence peut-elle attendre ? Certainement pas. C’est justement pourquoi je réserverais aux incidents un appel direct à la personne désignée. Une publicité portant la mention « urgent » ne devrait réveiller personne. ¶ Et celui qui ouvre sa boîte malgré le silence de son téléphone ? Je reconnais que le réglage ne le protège pas entièrement. Je proposerais aux responsables de programmer eux-mêmes leurs envois non prioritaires pour l’heure de reprise de leur équipe. Si le bilan montre que des collègues se sentent toujours obligés de répondre le soir, je suis prêt à revoir avec vous les pratiques d’évaluation qui pourraient entretenir cette impression.",
+        "Cách mở bằng hai hiện tượng đời thường giúp theo dõi hai tầng giải pháp. Je me garderais bien d’en déduire giữ khoảng cách với suy diễn. Câu trả lời ngắn certainement pas phải đi liền với kênh xử lý khẩn để tránh hiểu thành bác bỏ giải pháp.",
+        "Mở rõ hai vấn đề và giới hạn khảo sát.",
+        "Trả lời riêng về ca khẩn và thói quen tự xem.",
+        "Kết bằng điều kiện xem lại cách đánh giá."
+      ],
+      "links": {
+        "R": [
+          [
+            "sauf pour les personnes d’astreinte",
+            "Ngoại lệ của quyền không trả lời",
+            "",
+            "Sauf tách người có ca trực khỏi quy định dành cho đồng nghiệp sau giờ làm."
+          ],
+          [
+            "Onze de ces dix-huit",
+            "Thu hẹp mẫu khảo sát lần thứ hai",
+            "",
+            "Ces dix-huit chỉ những người xem thư trên giường. Mười một người nêu lời khen thuộc nhóm đó."
+          ],
+          [
+            "en fonction des horaires du destinataire",
+            "Căn cứ đặt giờ tắt báo",
+            "",
+            "Destinataire là người nhận. Khung giờ cá nhân thay cho một khung giờ chung tính tại Paris."
+          ]
+        ],
+        "L": [
+          [
+            "j’aurais dû le préciser",
+            "Nhìn lại điều đáng lẽ phải giải thích",
+            "",
+            "Conditionnel passé của devoir gợi tiếc nuối về việc đã quên nói hai người được khen đang trực."
+          ],
+          [
+            "Depuis, j’indique toujours qui assure la permanence",
+            "Thay đổi thói quen sau sự cố",
+            "",
+            "Depuis lấy lần thông báo thiếu sót làm mốc cho cách công khai tên người trực hiện nay."
+          ],
+          [
+            "dans l’objet de certains messages publicitaires",
+            "Phản ví dụ cho bộ lọc theo từ khóa",
+            "",
+            "Ngay thư quảng cáo cũng có chữ urgent trong tiêu đề, làm mất tính chọn lọc của dấu hiệu này."
+          ]
+        ],
+        "W": [
+          [
+            "Nous partageons votre volonté de protéger le repos",
+            "Thiết lập điểm chung với ban giám đốc",
+            "",
+            "Partager l’objectif tạo cơ sở để phản đối cách chặn thư mà vẫn cùng hướng bảo vệ thời gian nghỉ."
+          ],
+          [
+            "Il serait donc imprudent de généraliser ces résultats",
+            "Giới hạn kết luận rút từ khảo sát",
+            "",
+            "Donc dựa vào hai khoảng trống vừa nêu, gồm số người thực sự trả lời thư và hành vi của người không tham gia."
+          ],
+          [
+            "demandons aux mêmes volontaires",
+            "Giữ ổn định nhóm để so trước và sau",
+            "",
+            "Mêmes yêu cầu hỏi lại chính những người tình nguyện cũ, tránh thay cả thời điểm và thành phần mẫu."
+          ]
+        ],
+        "S": [
+          [
+            "la crainte de mal faire en le laissant de côté",
+            "Áp lực vẫn tồn tại khi tắt báo",
+            "",
+            "Le thay le téléphone. Nỗi sợ làm không đúng kỳ vọng giải thích vì sao nhân viên có thể tự mở thư."
+          ],
+          [
+            "Je me garderais bien d’en déduire",
+            "Tránh suy rộng sang quan hệ nhân quả",
+            "",
+            "Se garder de đánh dấu điều người nói chủ động tránh kết luận từ các câu trả lời có nhắc lời khen."
+          ],
+          [
+            "je réserverais aux incidents un appel direct",
+            "Giữ kênh xử lý việc khẩn",
+            "",
+            "Réserver à phân cuộc gọi trực tiếp cho sự cố nhằm tách kênh này khỏi thư thông thường."
+          ]
+        ]
+      }
+    }
+  ]
+}

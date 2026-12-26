@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "C2",
+    "title": "Chính luận và phản biện",
+    "action": "Phân tích ai có tiếng nói trong văn bản và ai bị lược đi. Bảo vệ một nhận định rồi tự đưa ra phản biện mạnh nhất.",
+    "goal": "Bản thu 3–5 phút hoặc bài tự luận có dẫn chứng. Kiểm tra từng khái quát hóa còn quá rộng.",
+    "anchor": [
+      "DE1701",
+      "DE0785",
+      "DEX0112",
+      "DEX0004"
+    ],
+    "start": 52,
+    "end": 58
+  },
+  "lessons": [
+    {
+      "n": 15,
+      "chapter": 8,
+      "id": "DE-15",
+      "title": "Ai được ngồi ở quảng trường?",
+      "objective": "Nhận ra giọng mỉa mai và tiền đề ngầm của một bài chính luận, rồi chuyển lập trường ấy sang lời điều trần có phản đề.",
+      "refs": [
+        "DE1155",
+        "DE1162",
+        "DEY0603"
+      ],
+      "teach": [
+        [
+          "Đọc hai tầng của lời khen",
+          "Trong câu Welch großzügige Geste, uns den eigenen Platz stundenweise zurückzugeben!, bề mặt là khen rộng rãi. Cụm den eigenen Platz đặt cạnh zurückgeben làm nảy ra nghịch lý về quyền sở hữu. Đọc lại bằng lời trung tính như Die Autorin kritisiert, dass der Zugang zeitlich beschränkt wird. Nếu không chỉ được từ tạo lệch nghĩa, hãy giữ ngỏ khả năng lời khen là thật."
+        ],
+        [
+          "Nhượng bộ không cần obwohl",
+          "So einladend die Terrasse auch sein mag, sie ersetzt keine öffentliche Bank thừa nhận vẻ hấp dẫn nhưng bác kết luận thay thế. Dạng Mag die Terrasse noch so einladend sein, … đưa động từ lên đầu. Khi hai mệnh đề đã tách bằng dấu phẩy như hai mẫu này, vế sau có thể giữ trật tự sie ersetzt. So sánh Obwohl die Terrasse einladend ist, ersetzt sie … với động từ chính đứng ngay sau vế obwohl."
+        ],
+        [
+          "Chuyển thể từ bình luận sang điều trần",
+          "Trong bài báo có thể dùng câu hỏi tu từ đẩy tiền đề tới hệ quả vô lý. Khi nói trước hội đồng, tách rõ nguyên tắc, thiệt hại quan sát được, lập luận có lợi nhất cho phía kia và tiêu chí quyết định. Một nhượng bộ có giá trị phải cho thấy bạn sẵn sàng đổi gì. Chẳng hạn chấp nhận bàn quán trong một phần quảng trường nếu vẫn có ghế công không kèm điều kiện."
+        ]
+      ],
+      "vocab": [
+        [
+          "zum Verweilen einladen",
+          "tạo cảm giác muốn nán lại",
+          "Schattige Bänke sollen zum Verweilen einladen.",
+          "Cụm quen trong quảng cáo đô thị. Xem kỹ ai thực sự có thể ngồi ở đó."
+        ],
+        [
+          "eine Selbstverständlichkeit",
+          "điều vốn được xem là đương nhiên",
+          "Ein Sitzplatz ohne Bestellung galt hier als eine Selbstverständlichkeit.",
+          "Dùng zur Selbstverständlichkeit werden khi một điều dần thành thông lệ."
+        ],
+        [
+          "in Anspruch nehmen",
+          "sử dụng, chiếm một phần nguồn lực",
+          "Wie viel Fläche darf die Terrasse in Anspruch nehmen?",
+          "Diện tích, thời gian và dịch vụ đều có thể làm tân ngữ với nghĩa hơi khác nhau."
+        ],
+        [
+          "an eine Bedingung knüpfen",
+          "gắn với một điều kiện",
+          "Darf man die Nutzung an eine Bedingung knüpfen?",
+          "Trong etwas an eine Bestellung knüpfen, an đi với Akkusativ."
+        ],
+        [
+          "ins Feld führen",
+          "viện dẫn để bảo vệ một lập trường",
+          "Für den Vertrag lässt sich die zusätzliche Reinigung ins Feld führen.",
+          "Sắc thái tranh luận. Có thể ghi rõ gegen den Antrag để đánh dấu chiều phản đối."
+        ],
+        [
+          "etwas in Kauf nehmen",
+          "chấp nhận một hệ quả không mong muốn",
+          "Wer die Fläche teilt, muss womöglich etwas in Kauf nehmen, etwa weniger Tische.",
+          "Việc chấp nhận chi phí không đồng nghĩa chủ động mong muốn nó."
+        ]
+      ],
+      "reading": [
+        "Một trang bình luận trên báo địa phương",
+        "Endlich hat unser Marktplatz den Aufstieg ins Wohnzimmer geschafft. Das versichert jedenfalls die Broschüre, die seit Freitag im Rathaus ausliegt. Im Wohnzimmer standen früher sechs Bänke. Heute stehen dort zweiundvierzig Stühle, sämtlich mit der höflichen Bitte versehen, sich die Speisekarte reichen zu lassen. Welch ein Gewinn an Sitzgelegenheiten!¶Man wird mir entgegenhalten, für den Preis eines Kaffees dürfe ich sogar länger bleiben, als der Kaffee warm sei. Gewiss. Nur hatte ich in meinem eigenen Wohnzimmer bislang die sonderbare Angewohnheit, mich gelegentlich auch ohne Durst hinzusetzen.¶Nichts gegen die Wirtin. Sie hat mir gestern, als es zu regnen begann, einen Schirm geliehen. Mit der Großzügigkeit einer Einzelnen ließe sich gut leben, wenn man auf sie verzichten könnte. Einen öffentlichen Platz erkenne ich unter anderem daran, dass ich der Wirtin für einen Augenblick Ruhe weder Geld noch Dank schulde."
+      ],
+      "listening": [
+        "Phản hồi trong buổi phát thanh của chủ quán",
+        "An der Formulierung mit dem Wohnzimmer bin ich übrigens völlig unschuldig. Was mich an der Debatte ärgert, ist die Vorstellung, ich dürfte die Fläche praktisch umsonst nutzen. Im Vertrag steht, dass ich den gesamten Platz reinigen lasse, auch den Teil vor der Post. Dafür zahle ich jeden Monat eine Firma. Von mir aus kann die Stadt dort morgen wieder Bänke aufstellen. Wenn ich allerdings für deren Reinigung ebenfalls aufkommen soll, möchte ich vorher über die Höhe der Pacht sprechen. Meine Gäste würden übrigens selbst gern einmal draußen sitzen, ohne dass gleich jemand mit dem Besen um ihre Füße fährt."
+      ],
+      "guide": [],
+      "order": [
+        "Mit dem neuen Pachtvertrag verschwanden die letzten frei zugänglichen Bänke.",
+        "An ihre Stelle traten Stühle, deren Benutzung an eine Bestellung geknüpft ist.",
+        "Wer diese Stühle als vollwertigen Ersatz zählt, setzt stillschweigend Zahlungsbereitschaft voraus.",
+        "Genau diese Voraussetzung sollte auf einem öffentlichen Platz zur Debatte stehen.",
+        "Ihre Stelle chỉ vị trí các ghế công đã biến mất. Diese Stühle nối tới chỗ ngồi phải gọi món. Voraussetzung ở cuối quay lại tiền đề Zahlungsbereitschaft vừa được rút ra, chuyển từ mô tả sang tranh luận."
+      ],
+      "questions": [
+        [
+          "R",
+          "Worin besteht die Pointe von „Welch ein Gewinn an Sitzgelegenheiten!“?",
+          "Die Zahl der Stühle verdeckt eine neu entstandene Zugangshürde.",
+          "Die Kolumne zieht die im Rathaus verbreitete Zahl der Stühle in Zweifel.",
+          "Die Kolumne würdigt, dass für den Preis eines Kaffees lange geblieben werden darf.",
+          "Câu cảm thán theo sau yêu cầu xem thực đơn. Tăng số ghế chưa giải quyết việc có thể ngồi mà không phải mua gì.",
+          "Giọng mỉa hướng vào ý nghĩa của phép đếm. Tác giả không đặt nghi vấn về việc thực sự có bốn mươi hai ghế.",
+          "Lưu lại lâu là phản biện được tác giả dự đoán ở đoạn sau. Nó vẫn đòi hỏi mua đồ uống nên chưa giải tỏa ý mỉa."
+        ],
+        [
+          "R",
+          "Welche Funktion hat die Episode mit dem geliehenen Schirm?",
+          "Sie trennt persönliche Hilfsbereitschaft vom Anspruch auf freien Zugang.",
+          "Sie soll belegen, dass ein Getränk den Verleih eines Schirms einschließt.",
+          "Sie entkräftet die Kritik, weil die Wirtin Ausnahmen grundsätzlich zusichert.",
+          "Ô được cho mượn cho thấy chủ quán tử tế. Câu tiếp nhấn không nên phải phụ thuộc vào lòng tốt đó mới được nghỉ.",
+          "Tác giả không gắn việc cho mượn ô với một hóa đơn hay quyền lợi mua hàng.",
+          "Một cử chỉ cá nhân chưa bảo đảm ngoại lệ cho mọi người và không xóa lời phê bình."
+        ],
+        [
+          "L",
+          "Gegen welche Zuschreibung wehrt sich die Wirtin vor allem?",
+          "Sie trage kaum Kosten für die Nutzung des Platzes.",
+          "Sie lehne die Aufstellung von Bänken vor der Post strikt ab.",
+          "Sie habe die Reinigung des Platzes vollständig der Stadt überlassen müssen.",
+          "Sie dürfte die Fläche praktisch umsonst nutzen là ý khiến bà bực. Khoản trả công ty hằng tháng là bằng chứng phản biện.",
+          "Bà nói Von mir aus kann die Stadt … Bänke aufstellen, tức chấp nhận việc đặt ghế.",
+          "Bà tự thuê công ty theo hợp đồng, không nói buộc phải để thành phố phụ trách toàn bộ."
+        ],
+        [
+          "L",
+          "Unter welcher Bedingung möchte die Wirtin über die Pacht verhandeln?",
+          "Wenn sie zusätzlich für die Reinigung der Bänke aufkommen soll.",
+          "Sobald der Vertrag zur Reinigung des Bereichs vor der Post in Kraft tritt.",
+          "Falls die Stadt vor der Post Bänke aufstellt und sie selbst sauber hält.",
+          "Wenn … für deren Reinigung ebenfalls aufkommen soll đặt điều kiện phát sinh chi phí làm sạch ghế.",
+          "Làm sạch khu trước bưu điện vốn nằm trong hợp đồng hiện tại. Việc chủ quán yêu cầu thương lượng chỉ phát sinh nếu phải chăm thêm ghế.",
+          "Nếu thành phố tự làm sạch thì không phát sinh đúng khoản chi mà chủ quán gắn với điều kiện thương lượng."
+        ],
+        [
+          "V",
+          "Welche Formulierung kennzeichnet die Reinigung als Argument zugunsten des Vertrags?",
+          "Die Wirtin führt die Reinigung für den Vertrag ins Feld.",
+          "Die Wirtin nimmt die Reinigung widerwillig in Kauf.",
+          "Die Wirtin stellt die Reinigung ausdrücklich infrage.",
+          "Für … ins Feld führen nêu một luận cứ bênh vực hợp đồng, đúng hướng của câu hỏi.",
+          "In Kauf nehmen nêu gánh nặng được chấp nhận, chưa dùng nó để bảo vệ thỏa thuận.",
+          "Infrage stellen thể hiện nghi vấn về việc làm sạch thay vì viện dẫn lợi ích."
+        ],
+        [
+          "G",
+          "Welche Variante räumt den Reiz der Terrasse ein, ohne ihr die Funktion einer öffentlichen Bank zuzuschreiben?",
+          "So reizvoll die Terrasse auch sein mag, sie ersetzt keine öffentliche Bank.",
+          "Je reizvoller die Terrasse wird, desto eher ersetzt sie eine öffentliche Bank.",
+          "Weil die Terrasse so reizvoll ist, kann sie die öffentliche Bank ersetzen.",
+          "So … auch sein mag tạm chấp nhận ưu điểm rồi mệnh đề chính phủ nhận khả năng thay thế.",
+          "Je … desto thiết lập chiều đồng biến giữa sức hấp dẫn và khả năng thay thế.",
+          "Weil đưa sức hấp dẫn thành lý do đồng ý cho thay ghế, trái kết luận cần giữ."
+        ],
+        [
+          "W",
+          "Chuyển hình ảnh phòng khách sang văn bản kiến nghị theo lối trung tính. Câu nào giữ đúng trọng tâm?",
+          "Auch ohne Verzehr muss ein Teil der Sitzplätze zugänglich bleiben.",
+          "Die private Einrichtung des Platzes entspricht kaum dem Geschmack der Anwohner.",
+          "Für alle Gäste ist unabhängig von der Sitzdauer ein Getränk zu ermäßigen.",
+          "Ohne Verzehr diễn đạt quyền ngồi khi không tiêu dùng, giữ luận điểm cuối bài mà không dùng mỉa mai.",
+          "Vấn đề không phát sinh từ thị hiếu trang trí nội thất của người dân.",
+          "Giảm giá vẫn buộc có giao dịch, chưa bảo đảm quyền nghỉ không cần gọi món."
+        ],
+        [
+          "W",
+          "Bên thuê quán bị cho là được dùng đất gần như miễn phí. Câu nào trình bày phản biện có căn cứ nhất của họ?",
+          "Die Pächterin finanziert auch die Reinigung der Flächen außerhalb ihrer Terrasse.",
+          "Die Pächterin wäre bereit, auf einen Teil der Terrasse zu verzichten.",
+          "Die Pächterin hat der Verfasserin bei Regen ihren Schirm überlassen.",
+          "Bà trả để làm sạch cả khu trước bưu điện, nên có cơ sở yêu cầu tính đủ đối ứng trong hợp đồng.",
+          "Việc đồng ý cho đặt thêm ghế công trước bưu điện chưa xác nhận phải nhường một phần sân quán và chưa nêu chi phí đang chi.",
+          "Cho mượn ô là lòng tốt với một người, chưa cho thấy phần nghĩa vụ tài chính trong quan hệ thuê đất."
+        ],
+        [
+          "S",
+          "Bạn muốn đề xuất một nhượng bộ có thể đàm phán mà vẫn bảo vệ quyền nghỉ không cần mua hàng.",
+          "Über die Pacht können wir reden, sofern frei nutzbare Bänke fest vereinbart werden.",
+          "Wir verzichten auf die Bänke, sofern der Kaffee künftig günstiger angeboten wird.",
+          "Solange es freie Tische gibt, kann die Wirtin im Einzelfall Ausnahmen zulassen.",
+          "Câu mở tiền thuê để thương lượng đồng thời buộc ghi thành thỏa thuận quyền sử dụng ghế tự do.",
+          "Cà phê rẻ hơn vẫn đòi trả tiền và lời đề nghị còn từ bỏ ghế miễn phí.",
+          "Trao quyền cho cá nhân tùy cho ngoại lệ duy trì chính sự phụ thuộc mà bài báo phê bình."
+        ],
+        [
+          "S",
+          "Một đại biểu chỉ đếm tổng chỗ ngồi. Câu hỏi nào kiểm tra tiền đề ẩn sau chỉ số ấy?",
+          "Wie viele dieser Plätze kann ich nutzen, ohne etwas zu bestellen?",
+          "Wie viele Personen konnten früher auf jeder der sechs Bänke sitzen?",
+          "Wie viele Stühle sind an einem Markttag durchschnittlich besetzt?",
+          "Ohne etwas zu bestellen tách khả năng ngồi thực tế của người không tiêu dùng khỏi số vật dụng.",
+          "Sức chứa mỗi ghế cũ giúp sửa phép đếm số chỗ, nhưng chưa kiểm tra người không gọi món có được ngồi hay không.",
+          "Tỷ lệ sử dụng thực tế có thể chỉ phản ánh khách đã gọi món. Nó chưa cho biết điều kiện để một người bất kỳ được ngồi."
+        ]
+      ],
+      "write": [
+        "Viết bài chính luận 210–255 từ cho báo địa phương. Mở bằng một hình ảnh châm biếm mới, diễn giải tiền đề hai bên, thừa nhận chi phí thật của quán rồi nêu một phương án có thể kiểm tra tại chỗ.",
+        "Eine Eintrittskarte für den Marktplatz lässt sich neuerdings auch mit Hafermilch bestellen. Natürlich steht das so auf keiner Rechnung. Dort steht ein Kaffee. Wer aber nach dem Einkauf kurz verschnaufen möchte, findet auf dem Platz nur noch Stühle, auf denen er zum Gast einer Wirtschaft wird.¶Inzwischen stehen dort zweiundvierzig Stühle. Hinter dieser stattlichen Zahl steckt die Annahme, wer sich setzen wolle, werde schon etwas bestellen. Eine kleine Ausgabe, gewiss. Doch seit wann muss jemand seine Anwesenheit auf dem eigenen Marktplatz durch einen Kauf begründen? Wer bloß auf die nächste Straßenbahn wartet, hat doch denselben Weg hinter sich wie der Gast am Nebentisch.¶Die Wirtin hat ihrerseits guten Grund, sich gegen den Vorwurf zu wehren, die Stadt verschenke öffentlichen Boden. Sie bezahlt eine Firma, die auch vor der Post sauber macht. Wer nun verlangt, dass dieselbe Firma zusätzlich sechs neue Bänke reinigt, sollte die Kosten dafür offen benennen. Es wäre bequem, der Wirtin Großzügigkeit auf fremde Rechnung zu empfehlen.¶Ich schlage vor, zunächst drei Bänke vor der Post und drei im Schatten der Linden aufzustellen. Die Stadt übernimmt ihre Pflege und legt bei der nächsten Vertragsrunde offen, welche Leistungen bereits mit der Pacht abgegolten sind. Nach einem Monat sollten zwei Ratsmitglieder den Platz an einem Markttag besuchen. Finden sie auch mittags einen frei zugänglichen Sitzplatz, und ist dieser ohne Umweg mit einem Rollator erreichbar? Die Antwort wäre aufschlussreicher als eine neue Möbelzählung.",
+        "Ý vé vào quảng trường kèm sữa yến mạch làm điều kiện tiêu dùng trở nên hữu hình. Đoạn giữa chuyển từ câu hỏi tu từ sang chi phí của quán. Ba ghế mỗi khu và cuộc khảo sát là đề xuất mới, được đánh dấu bằng Ich schlage vor. Hai tiêu chí cuối kiểm tra cả khả năng tới ghế và quyền ngồi.",
+        "Hình ảnh mở bài có liên hệ rõ với điều kiện tiêu dùng",
+        "Phản biện đúng ý chủ quán trước khi chia chi phí",
+        "Phương án có địa điểm và tiêu chí quan sát được"
+      ],
+      "speak": [
+        "Điều trần khoảng 3 phút trước hội đồng. Trình bày nhu cầu của người không mua hàng, lời phản bác mạnh nhất của quán, một nhượng bộ và cách xác minh kết quả. Dùng giọng tôn trọng cả hai phía.",
+        "Sehr geehrte Mitglieder des Rates, ich möchte Ihnen eine kurze Frage stellen. Wenn Sie auf dem Weg von der Post zum Wochenmarkt fünf Minuten auf eine Bekannte warten, wo setzen Sie sich hin? Wer ohnehin einen Kaffee trinken möchte, hat heute eine größere Auswahl als früher. Wer nur warten möchte, muss auf dem Marktplatz offenbar stehen bleiben. Genau über diesen Unterschied sollten wir sprechen.¶Für die Stadt ist die neue Terrasse attraktiv. Sie belebt den Platz, und die Pächterin übernimmt eine Aufgabe, für die sonst öffentliche Mittel nötig wären. Im Rundfunk hat sie erläutert, dass ihre Reinigungsfirma sogar den Bereich vor der Post betreut. Ich hielte es für unfair, ihr nun auch noch die Pflege zusätzlicher Bänke aufzubürden, ohne die vertragliche Gegenleistung zu prüfen.¶Andererseits sollte die Möglichkeit, sich kurz auszuruhen, weder vom eigenen Geldbeutel noch von einer freundlichen Ausnahme abhängen. Denken Sie etwa an jemanden, der nach einer Operation nur kurze Strecken zu Fuß zurücklegen kann. Die Frage, ob gerade eine Bedienung Zeit hat, über eine Ausnahme zu entscheiden, sollte sich für diese Person gar nicht erst stellen.¶Deshalb würde ich die Terrasse erhalten und einen Teil der Fläche wieder für frei zugängliche Bänke reservieren. Wo genau diese Bänke stehen, könnten wir gemeinsam mit der Wirtin und dem Seniorenbeirat festlegen. Ich wäre auch bereit, über eine Anpassung der Pacht zu sprechen, falls der Betrieb nachweislich zusätzliche Aufgaben übernimmt.¶Prüfen wir nach sechs Wochen vor Ort, ob die Wege frei geblieben sind und ob sich zu verschiedenen Tageszeiten tatsächlich jemand ohne Bestellung setzen kann. Dabei sollten wir auch die fragen, die heute am Rand des Platzes stehen und womöglich in keiner Gästebefragung auftauchen. Wären Sie bereit, eine solche Begehung noch vor der nächsten Vertragsentscheidung gemeinsam durchzuführen?",
+        "Câu hỏi đầu tạo thử nghiệm gần gũi với cử tọa. Sau lời bênh vực quán, andererseits trở lại nguyên tắc quyền nghỉ. Cụm Denken Sie etwa đánh dấu ví dụ giả định. Nhấn nachweislich để làm rõ điều kiện thương lượng và dành khoảng lặng trước câu hỏi cuối.",
+        "Cân bằng lập luận của người dùng và bên thuê đất",
+        "Giữ một nguyên tắc đồng thời nêu điểm có thể thương lượng",
+        "Đề xuất khảo sát có mốc thời gian và người thường bị bỏ sót"
+      ],
+      "links": {
+        "R": [
+          [
+            "Welch ein Gewinn an Sitzgelegenheiten!",
+            "Lời khen mang nghĩa mỉa mai",
+            "",
+            "Câu cảm thán đứng ngay sau lời mời xem thực đơn. Chi tiết ấy khiến sự gia tăng số ghế chưa chắc giúp người chỉ muốn nghỉ."
+          ],
+          [
+            "Sie hat mir gestern, als es zu regnen begann, einen Schirm geliehen.",
+            "Tách lòng tốt cá nhân khỏi vấn đề chính sách",
+            "",
+            "Kỷ niệm mượn ô thừa nhận chủ quán tử tế, giúp người đọc nhận ra phê bình nhắm vào sự phụ thuộc vào lòng tốt đó."
+          ],
+          [
+            "weder Geld noch Dank schulde",
+            "Tiêu chí nhận ra một nơi công cộng",
+            "",
+            "Weder … noch loại hai món nợ khi nghỉ chân, cả tiền phải trả lẫn cảm giác mang ơn người cho phép."
+          ]
+        ],
+        "L": [
+          [
+            "An der Formulierung mit dem Wohnzimmer bin ich übrigens völlig unschuldig.",
+            "Phủ nhận vai trò đặt khẩu hiệu",
+            "",
+            "Formulierung giới hạn điều chủ quán phủ nhận ở cách ví quảng trường với phòng khách, không phải hợp đồng sử dụng đất."
+          ],
+          [
+            "Dafür zahle ich jeden Monat eine Firma.",
+            "Phản chứng cho ý kiến quán gần như dùng miễn phí",
+            "",
+            "Dafür gọi lại việc thuê làm sạch cả sân. Jeden Monat cho thấy đây là khoản chi thường xuyên."
+          ],
+          [
+            "Wenn ich allerdings für deren Reinigung ebenfalls aufkommen soll",
+            "Điều kiện dẫn đến thương lượng lại tiền thuê",
+            "",
+            "Deren quy về các băng ghế công mới. Ebenfalls chỉ phần chi phí thêm mà chủ quán muốn được tính khi bàn giá."
+          ]
+        ],
+        "W": [
+          [
+            "Eine Eintrittskarte für den Marktplatz lässt sich neuerdings auch mit Hafermilch bestellen.",
+            "Hình ảnh châm biếm mở bài",
+            "",
+            "Ghép vé vào quảng trường với sữa dùng trong cà phê làm lộ chi phí ngầm để có chỗ ngồi."
+          ],
+          [
+            "wer sich setzen wolle, werde schon etwas bestellen",
+            "Tiền đề ẩn sau việc đếm ghế",
+            "",
+            "Wolle và werde thuật lại giả định rằng mọi người cần ngồi đều sẽ tiêu dùng, điểm mà đoạn sau chất vấn."
+          ],
+          [
+            "ist dieser ohne Umweg mit einem Rollator erreichbar?",
+            "Kiểm tra khả năng tiếp cận trên thực địa",
+            "",
+            "Dieser chỉ chỗ ngồi tự do. Rollator đặt ra thử nghiệm cụ thể xem người dùng khung tập đi có tới được thuận tiện không."
+          ]
+        ],
+        "S": [
+          [
+            "Ich hielte es für unfair",
+            "Thừa nhận giới hạn chi phí có thể giao cho chủ quán",
+            "",
+            "Hielte dùng giọng đánh giá cá nhân trước lập luận rằng phải xem lại đối ứng nếu chủ quán gánh thêm tiền chăm ghế."
+          ],
+          [
+            "falls der Betrieb nachweislich zusätzliche Aufgaben übernimmt",
+            "Điều kiện để cân nhắc điều chỉnh tiền thuê",
+            "",
+            "Falls thu hẹp sự nhượng bộ và nachweislich yêu cầu có bằng chứng về công việc phát sinh."
+          ],
+          [
+            "die heute am Rand des Platzes stehen und womöglich in keiner Gästebefragung auftauchen",
+            "Nhóm dễ vắng mặt trong khảo sát của quán",
+            "",
+            "Người đứng ở rìa quảng trường có thể chưa dùng dịch vụ. Chỉ hỏi khách mua hàng sẽ bỏ qua trải nghiệm của họ."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "chapter": 8,
+      "id": "DE-16",
+      "title": "Khi phim tài liệu dựng lại hiện trường",
+      "objective": "Phân tích ai chịu trách nhiệm về một phát ngôn, diễn đạt mức độ tin cậy bằng động từ tình thái và xây dựng nguyên tắc ghi chú cho cảnh tái hiện.",
+      "refs": [
+        "DE1151",
+        "DE1158",
+        "DEY0906"
+      ],
+      "teach": [
+        [
+          "Đọc động từ tình thái như dấu vết nguồn tin",
+          "Das Band soll verschwunden sein thường có nghĩa theo lời người khác, cuộn băng được cho là đã mất. Der Regisseur will das Band gesehen haben cho biết chính đạo diễn nói mình đã xem. Chủ ngữ của will đồng thời là người tự nhận. Die Aufnahme dürfte älter sein là phỏng đoán có cơ sở của người phát ngôn. Dùng nguyên mẫu hoàn thành như gesehen haben để đặt sự việc trước lời nhận định."
+        ],
+        [
+          "Giữ động từ tình thái trong lời gián tiếp",
+          "Nữ đạo diễn nói Wir mussten die Szene nachstellen. Ghi Die Regisseurin erklärt, das Team habe die Szene nachstellen müssen. Khi động từ tình thái đi với nguyên mẫu khác trong Perfekt, dùng Ersatzinfinitiv müssen thay cho gemusst. Trong vế dass trang trọng, trợ động từ thường đứng trước hai nguyên mẫu như dass das Team die Szene habe nachstellen müssen. So với das Team hätte die Szene nachstellen müssen, dạng sau có thể đưa vào nghĩa lẽ ra phải làm."
+        ],
+        [
+          "Đối chiếu ba lớp xác thực",
+          "Hãy phân biệt một sự kiện từng xảy ra, vật liệu nghe nhìn thực sự ghi được lúc đó và cách bộ phim gắn hai thứ với nhau. Câu nêu tên người kể chỉ xác nhận nguồn lời kể. Nó chưa tự cho biết hình hoặc tiếng đi kèm có cùng ngày không. Khi tranh luận, thử so hai cách dựng giữ nguyên chi tiết nhưng đổi vị trí chú thích. Điểm nào người xem có thể đã suy ra trước lúc thấy chú thích?"
+        ]
+      ],
+      "vocab": [
+        [
+          "eine Szene nachstellen",
+          "tái hiện một cảnh để quay",
+          "Für den Film ließ das Team eine Szene nachstellen.",
+          "Nachstellen tách thành stellt … nach. Phân biệt với eine Szene nacherzählen là kể lại."
+        ],
+        [
+          "sich auf Quellen stützen",
+          "dựa vào các nguồn tư liệu",
+          "Eine Rekonstruktion muss sich auf Quellen stützen.",
+          "Stützen auf đi với Akkusativ. Nêu rõ nguồn làm căn cứ cho chi tiết nào."
+        ],
+        [
+          "der Eindruck entsteht",
+          "nảy sinh ấn tượng",
+          "Wenn der Eindruck entsteht, beide Stimmen stammten vom selben Tag, fehlt ein Hinweis.",
+          "Chủ ngữ Eindruck đưa ấn tượng lên trước, giúp người viết tránh quy sẵn chủ ý đánh lừa cho người dựng."
+        ],
+        [
+          "an Glaubwürdigkeit gewinnen",
+          "trở nên đáng tin hơn",
+          "Der Bericht könnte durch eine genaue Datierung an Glaubwürdigkeit gewinnen.",
+          "An đi với Dativ trong cụm này. Cặp đối là an Glaubwürdigkeit verlieren."
+        ],
+        [
+          "etwas kenntlich machen",
+          "đánh dấu để nhận ra một điều",
+          "Wie lässt sich etwas kenntlich machen, das man nur hört?",
+          "Khi nêu rõ đối tượng, dùng die Szene als Rekonstruktion kenntlich machen."
+        ],
+        [
+          "in die Irre führen",
+          "dẫn tới cách hiểu sai",
+          "Auch ein richtig datiertes Foto kann in die Irre führen.",
+          "Dùng với jemanden ở Akkusativ. Có thể mô tả hệ quả mà chưa phán xét động cơ."
+        ]
+      ],
+      "reading": [
+        "Tranh luận sau buổi chiếu phim về xưởng dệt",
+        "Man sieht, wie eine Arbeiterin den roten Schalter umlegt. Das Rattern der Webstühle bricht ab. Aus dem Dunkel sagt eine Frau, so still sei es sonst nur sonntags gewesen. Die Szene eröffnet den Dokumentarfilm „Feierabend“ über die Schließung einer Weberei. Erst im Abspann erfährt man, dass die Hand am Schalter einer Schauspielerin gehört.¶Die Regisseurin verteidigt den Schnitt. Sie habe auf die Geste nicht verzichten wollen, weil drei voneinander unabhängig befragte Arbeiterinnen sie nahezu gleich beschrieben hätten. Eine Filmaufnahme des letzten Arbeitstags existiere ihres Wissens nicht. Der Ton stamme dagegen aus dem Werksarchiv.¶Gerade dieser letzte Satz wirft für mich die entscheidende Frage auf. Ein Archiv ist ein Ort, kein Datum. Dass die Maschinen einmal so geklungen haben, will ich gern glauben. Dass wir sie hier verstummen hören, weil eben diese Hand sie an eben diesem Abend abgeschaltet hat, ist eine Behauptung, die der Schnitt aufstellt, ohne dass jemand sie aussprechen müsste."
+      ],
+      "listening": [
+        "Lời của kỹ thuật viên âm thanh tại tọa đàm",
+        "Ich habe die Tonspur damals zusammengesetzt. Auf der Schachtel mit dem Maschinenband stand lediglich „Halle drei, laufender Betrieb“. Ein Jahr war nicht vermerkt. Das Verstummen, auf das Sie anspielen, ist tatsächlich meine Arbeit. Ich habe die Aufnahme an der Stelle abgeschnitten, an der die Hand den Schalter berührt. Die Stimme gehört einer ehemaligen Weberin. Das Gespräch mit ihr fand im Frühjahr nach der Schließung statt. Ich hatte vorgeschlagen, die erste Einstellung ganz ohne Maschinengeräusch zu lassen. Im Schneideraum fanden wir dann aber, die spätere Stille verliere dadurch an Gewicht."
+      ],
+      "guide": [],
+      "order": [
+        "Die Schachtel verzeichnet den Aufnahmeort, verschweigt aber das Jahr.",
+        "Diese Lücke wäre für eine bloße Klangprobe der Webstühle womöglich unerheblich.",
+        "Zur vermeintlichen Aufnahme des letzten Arbeitstags wird die Klangprobe erst durch den Schnitt auf die Hand am Schalter.",
+        "Eben diesen Übergang müsste ein Hinweis als nachträgliche Montage erkennbar machen.",
+        "Diese Lücke chỉ năm còn thiếu. Klangprobe được giới thiệu như cách dùng âm thanh độc lập rồi được đổi chức năng khi gắn với bàn tay. Diesen Übergang ở cuối đòi người đọc đã nhận ra sự đổi chức năng ấy."
+      ],
+      "questions": [
+        [
+          "R",
+          "Worauf zielt die Bemerkung „Ein Archiv ist ein Ort, kein Datum“?",
+          "Die Herkunft der Tonspur verbürgt nicht ihre zeitliche Zuordnung.",
+          "Die Angabe zum Archiv widerlegt die Zuordnung des Tons zum letzten Arbeitstag.",
+          "Die fehlende Datierung entkräftet die Erinnerung an die Bewegung der Hand.",
+          "Câu tách nơi lưu trữ khỏi ngày ghi. Có tư liệu âm thanh thật chưa chứng thực đây là âm thanh đúng tối đóng cửa.",
+          "Biết nơi lưu chưa đủ chứng minh đúng ngày, nhưng cũng không tự chứng minh băng được thu vào ngày khác.",
+          "Mốc ghi âm là vấn đề của băng máy. Động tác tay có căn cứ độc lập từ lời ba công nhân."
+        ],
+        [
+          "R",
+          "Wie weit reicht das Argument der Regisseurin mit den drei voneinander unabhängigen Aussagen?",
+          "Es stützt die Plausibilität der dargestellten Geste.",
+          "Es belegt die zeitgleiche Aufnahme von Bild und Ton.",
+          "Es widerlegt die Mitwirkung einer Schauspielerin.",
+          "Ba lời miêu tả gần giống giúp biện minh việc tái hiện cử chỉ, đúng phạm vi lý do sau weil.",
+          "Chứng thực một động tác qua ký ức chưa xác lập lúc ghi hình hay thu tiếng.",
+          "Phần cuối phim công bố bàn tay thuộc về diễn viên, lời đạo diễn không hề phủ nhận."
+        ],
+        [
+          "L",
+          "Welcher Bestandteil der Eröffnung entstand laut Tontechniker durch einen gezielten Eingriff?",
+          "Das genau mit der Handbewegung zusammenfallende Verstummen.",
+          "Das laufende Maschinengeräusch als solches.",
+          "Die Erinnerung der Weberin an die sonntägliche Ruhe.",
+          "Kỹ thuật viên nói đã cắt bản ghi đúng lúc tay chạm công tắc, tự tạo sự trùng khớp.",
+          "Âm máy khi chạy có trên băng mang nhãn Halle drei. Điều được tạo là lúc ngắt.",
+          "Lời nữ công nhân thuộc cuộc trò chuyện ghi sau khi đóng xưởng, không được mô tả là sáng tác của kỹ thuật viên."
+        ],
+        [
+          "L",
+          "Warum wurde die zunächst erwogene tonlose Einstellung verworfen?",
+          "Die anschließende Stille hätte weniger Wirkung entfaltet.",
+          "Das Rattern sollte eine Pause im späteren Interview verdecken.",
+          "Die Stimme der Weberin wäre ohne das Rattern schwerer verständlich gewesen.",
+          "Die spätere Stille verliere dadurch an Gewicht nêu lý do thẩm mỹ khi nhóm dựng so hai phương án.",
+          "Người nói nhắc phần cắt ở thao tác chạm công tắc. Không có chủ đích dùng tiếng máy để che chỗ ngừng của phỏng vấn.",
+          "An Gewicht verlieren chỉ hiệu quả cảm xúc của im lặng, không nói về độ rõ của giọng người được phỏng vấn."
+        ],
+        [
+          "V",
+          "Wie verlangt man Transparenz, ohne dem Team Täuschungsabsicht zu unterstellen?",
+          "Die nachträgliche Montage sollte kenntlich gemacht werden.",
+          "Das Team hat sein Publikum wissentlich belogen.",
+          "Die Regisseurin hat die Zeugenaussagen frei erfunden.",
+          "Kenntlich machen yêu cầu làm rõ thao tác dựng, không khẳng định chủ ý hoặc hành vi nói dối.",
+          "Wissentlich quy chủ tâm lừa người xem khi chưa có bằng chứng về ý định.",
+          "Frei erfunden phủ nhận tư liệu lời kể, đi xa hơn vấn đề cần minh bạch."
+        ],
+        [
+          "G",
+          "Übertragen Sie „Wir mussten die Szene nachstellen“ mit das Team in die indirekte Rede. Die Verpflichtung lag in der Vergangenheit.",
+          "Sie erklärt, das Team habe die Szene nachstellen müssen.",
+          "Sie erklärt, das Team müsse die Szene nachstellen.",
+          "Sie erklärt, das Team habe die Szene nachstellen gemusst.",
+          "Habe đánh dấu Konjunktiv I, hai nguyên mẫu nachstellen müssen thể hiện nghĩa vụ trong quá khứ.",
+          "Müsse … nachstellen thuật nghĩa vụ hiện tại hoặc sắp tới, không giữ mốc quá khứ.",
+          "Khi müssen đi với một nguyên mẫu khác trong cấu trúc này, tiếng Đức chuẩn dùng Ersatzinfinitiv müssen."
+        ],
+        [
+          "W",
+          "Bạn muốn nêu một nhân viên tự nhận đã thấy băng gốc, chưa xác minh được. Câu nào giữ người tự nhận làm nguồn tin?",
+          "Ein Mitarbeiter will das Originalband gesehen haben.",
+          "Ein Mitarbeiter dürfte das Originalband gesehen haben.",
+          "Ein Mitarbeiter soll das Originalband gesehen haben.",
+          "Will … gesehen haben gắn lời tuyên bố về việc đã xem với chính nhân viên đó.",
+          "Dürfte là phỏng đoán của người viết về khả năng nhân viên đã xem.",
+          "Soll … gesehen haben gắn tuyên bố với một nguồn tường thuật bên ngoài, không đánh dấu chính người nhân viên tự nhận như will."
+        ],
+        [
+          "W",
+          "Welche Einblendung trennt Herkunft, Datierung und Eingriff besonders präzise?",
+          "Geste nachgestellt, Maschinenton undatiert, Abbruch nachträglich gesetzt.",
+          "Originalton vom letzten Schichtende, ergänzt durch historische Bilder.",
+          "Halle drei, letzter Abend, aufgezeichnet von der anwesenden Belegschaft.",
+          "Ba thành phần lần lượt cho biết động tác được diễn, ngày tiếng máy chưa rõ và điểm ngắt do người dựng đặt.",
+          "Bản ghi chưa được xác minh thuộc ca cuối, hình ảnh tay cũng không phải phim tư liệu tại thời điểm ấy.",
+          "Lời này thêm cả ngày lẫn người ghi mà hộp băng không nêu."
+        ],
+        [
+          "S",
+          "Ein Zuhörer meint, der Hinweis im Abspann genüge. Welche Rückfrage prüft die Wirkung seines Zeitpunkts?",
+          "Was halten die Zuschauer bis zum Abspann bereits für eine Originalaufnahme?",
+          "Welche Angaben über die Datierung der Tonspur enthält der Abspann?",
+          "Wie verständlich ist die Unterscheidung zwischen Rekonstruktion und Archivton im Abspann?",
+          "Câu hỏi khảo sát cách hiểu người xem đã hình thành trong thời gian trước khi gặp chú thích.",
+          "Nội dung chú thích về ngày thu có thể thiếu, nhưng câu hỏi này chỉ xem ghi điều gì, chưa kiểm tra ảnh hưởng của thời điểm ghi.",
+          "Độ rõ câu chữ lúc kết phim khác với việc người xem đã tin vào điều gì trong lúc chờ lời đính chính."
+        ],
+        [
+          "S",
+          "Nhượng bộ nào giữ được cả giá trị nghệ thuật và câu hỏi về nguồn?",
+          "Der Kontrast wirkt. Woran erkennen wir, dass er erst beim Schnitt entstand?",
+          "Wenn der Kontrast wirkt, erübrigt sich jede Angabe zur Herkunft.",
+          "Wer eine Szene nachstellt, kann grundsätzlich keinen Dokumentarfilm drehen.",
+          "Câu đầu công nhận hiệu quả nghệ thuật. Câu hỏi sau buộc chỉ ra dấu hiệu của can thiệp dựng phim.",
+          "Erübrigt sich xóa yêu cầu xác định nguồn chỉ vì cảnh có hiệu ứng tốt.",
+          "Phủ nhận toàn bộ thể loại dùng tái hiện bỏ qua câu hỏi có thể ghi chú ra sao."
+        ]
+      ],
+      "write": [
+        "Viết bài phê bình 225–270 từ cho tạp chí điện ảnh. Mô tả hiệu quả cảnh đầu, phân biệt cơ sở của hình, tiếng và điểm cắt, trình bày lý do của ê kíp, rồi đề xuất cách dựng có chú thích ngắn.",
+        "Was in „Feierabend“ am längsten nachhallt, ist ein Geräusch, das ausbleibt. Eine Hand berührt den Schalter, die Webstühle verstummen, und für einen Augenblick scheint es, als säßen wir mitten in der verlassenen Halle. Diese Wirkung verdankt der Film einer Entscheidung, über die sein Abspann erstaunlich wenig verrät.¶Dass eine Schauspielerin den Schalter bedient, erfahren wir immerhin. Für die Geste kann sich die Regisseurin auf drei ehemalige Beschäftigte berufen, die den Vorgang unabhängig voneinander ähnlich beschrieben haben. Man müsste schon gute Gründe anführen, wollte man dem Film jede solche Rekonstruktion verwehren.¶Anders verhält es sich mit der scheinbaren Gleichzeitigkeit. Auf der Schachtel des Tonbands war die Halle vermerkt, ein Aufnahmejahr fehlte. Der Tontechniker berichtet, er habe das Rattern genau in dem Moment abgeschnitten, in dem die Hand den Schalter berührt. Auch die Stimme der Weberin wurde erst im folgenden Frühjahr aufgenommen. Das Schweigen der Maschinen bezeugt also zunächst eine Entscheidung im Schneideraum.¶Für diese Entscheidung spricht ein starkes ästhetisches Argument. Wer die Halle vorher nicht gehört hat, wird ihre plötzliche Stille kaum als Verlust empfinden. Ich würde den Kontrast deshalb erhalten. Vor dem ersten Bild könnte jedoch eine knappe Einblendung stehen. „Geste nach Erinnerungen rekonstruiert. Maschinengeräusch aus dem Werksarchiv, Aufnahmejahr unbekannt. Tonfolge montiert. Die Stimme der Zeitzeugin wurde im Frühjahr nach der Schließung aufgezeichnet.“¶Dann könnten wir uns von der Stille treffen lassen und zugleich würdigen, wie genau der Film sie komponiert hat.",
+        "Câu mở biến nghịch lý âm thanh vắng mặt thành vấn đề phê bình. Der Tontechniker berichtet, er habe gắn chứng cứ kỹ thuật với người nói. Câu điều kiện Wer … cho lập luận nghệ thuật có sức nặng trước kiến nghị. Chú thích nằm trước cảnh để người xem hiểu ngay.",
+        "Chỉ rõ nguồn từng lớp hình, âm và điểm ngắt",
+        "Trình bày nghiêm túc lý do thẩm mỹ của ê kíp",
+        "Đưa nguyên văn chú thích và vị trí đề nghị"
+      ],
+      "speak": [
+        "Đóng vai người điều phối buổi chiếu trong khoảng 3 phút. Bênh vực một lựa chọn của đoàn phim, phản biện một lựa chọn khác, đối chiếu hai giải pháp và đặt câu hỏi để khán giả kiểm tra nhận định của bạn.",
+        "Bevor wir über die Verantwortung der Regisseurin sprechen, möchte ich Sie bitten, sich an einen kurzen Moment zu erinnern. Wann genau hatten Sie zum ersten Mal das Gefühl, hier ende eine ganze Epoche? Bei der Hand am Schalter? Beim Satz der ehemaligen Weberin? Für mich war es der Augenblick, in dem das Rattern abbrach.¶Die Entscheidung, die Bewegung der Hand nachzustellen, kann ich gut nachvollziehen. Es gibt offenbar keine bekannte Filmaufnahme des letzten Arbeitstags. Drei Arbeiterinnen haben den Vorgang unabhängig voneinander ähnlich geschildert. Ein Dokumentarfilm darf meines Erachtens versuchen, eine solche Erinnerung sichtbar zu machen.¶Meine Schwierigkeit beginnt dort, wo die Hand den Ton scheinbar abschaltet. Der Tontechniker hat uns erklärt, dass das Maschinenband aus dem Archiv stammt und kein Aufnahmejahr trägt. Er selbst hat den Ton genau an dieser Stelle unterbrochen. Diese Information verändert für mich das Bild. Ich höre jetzt, wie sich jemand im Schneideraum das Ende der Arbeit vorgestellt hat.¶Man könnte die Szene ohne Maschinenlärm zeigen. Dafür spricht, dass wir dann kaum auf die Idee kämen, Zeugen einer historischen Tonaufnahme vom letzten Abend zu sein. Dagegen spricht, dass die Stille ihren Kontrast und damit womöglich einen großen Teil ihrer Wirkung verlöre.¶Mir wäre eine zweite Lösung lieber. Wir behalten die Tonfolge bei und sagen gleich zu Beginn, dass Bild und Ton aus unterschiedlichen Quellen zu einer Szene zusammengesetzt wurden. Wer es genauer wissen möchte, findet die Einzelheiten im Abspann.¶Vielleicht überschätze ich allerdings, wie stark der erste Eindruck unsere Erinnerung prägt. Wollen wir die Szene noch einmal mit einer solchen Einblendung ansehen? Mich würde interessieren, ob Sie die Stille danach anders empfinden und ob sich für Sie auch verändert, was der Film über den letzten Arbeitstag tatsächlich belegt.",
+        "Các câu hỏi đầu gợi trải nghiệm trước khi phán xét. Ich höre jetzt chuyển từ nhận định kỹ thuật sang phản ứng cá nhân. Dafür spricht và dagegen spricht cân hai hệ quả của phương án bỏ âm. Câu cuối phân biệt thay đổi cảm xúc với thay đổi về điều khán giả cho là bằng chứng.",
+        "Nêu điều có thể biện hộ và điểm cần phản biện",
+        "So hai phương án trên cùng tiêu chí hiệu quả và minh bạch",
+        "Mời khán giả kiểm tra cả cảm xúc lẫn nhận định về bằng chứng"
+      ],
+      "links": {
+        "R": [
+          [
+            "Erst im Abspann erfährt man",
+            "Thời điểm muộn mới tiết lộ việc diễn lại",
+            "",
+            "Erst nhấn khán giả phải chờ tới cuối phim mới biết bàn tay thuộc về diễn viên."
+          ],
+          [
+            "drei voneinander unabhängig befragte Arbeiterinnen sie nahezu gleich beschrieben hätten",
+            "Căn cứ bênh vực động tác tái hiện",
+            "",
+            "Sie thay die Geste. Ba công nhân được hỏi riêng đều tả gần giống nhau, cung cấp căn cứ cho động tác đó."
+          ],
+          [
+            "Ein Archiv ist ein Ort, kein Datum.",
+            "Chất vấn sự đồng nhất xuất xứ và thời điểm",
+            "",
+            "Việc xác định được nơi lưu băng không tự xác định ngày thu tiếng, điều then chốt của cảnh đóng xưởng."
+          ]
+        ],
+        "L": [
+          [
+            "„Halle drei, laufender Betrieb“",
+            "Dữ kiện có trên nhãn hộp băng",
+            "",
+            "Nhãn ghi xưởng số ba và trạng thái máy đang chạy, không ghi năm hay nói đây là ca cuối."
+          ],
+          [
+            "Das Verstummen, auf das Sie anspielen, ist tatsächlich meine Arbeit.",
+            "Người dựng nhận trách nhiệm về lúc âm thanh ngừng",
+            "",
+            "Meine Arbeit gắn khoảnh khắc im bặt với quyết định kỹ thuật của người nói. Phần sau giải thích việc cắt đúng lúc tay chạm nút."
+          ],
+          [
+            "die spätere Stille verliere dadurch an Gewicht",
+            "Lý do thẩm mỹ để giữ tiếng máy ban đầu",
+            "",
+            "Dadurch quay về phương án để cảnh đầu không có âm máy. Nhóm lo sự im lặng đến sau sẽ kém sức nặng."
+          ]
+        ],
+        "W": [
+          [
+            "Was in „Feierabend“ am längsten nachhallt, ist ein Geräusch, das ausbleibt.",
+            "Dùng nghịch lý để đặt vấn đề phê bình",
+            "",
+            "Nachhallt gợi dư âm, còn ausbleibt chỉ âm vắng đi. Hai ý trái chiều thu hút chú ý vào điểm âm thanh bị ngắt."
+          ],
+          [
+            "Anders verhält es sich mit der scheinbaren Gleichzeitigkeit.",
+            "Chuyển từ bảo vệ động tác sang xét sự đồng thời",
+            "",
+            "Anders đổi trọng tâm sau khi tác giả chấp nhận tái hiện cử chỉ. Scheinbar đặt dấu hỏi vào quan hệ thời gian hình và tiếng."
+          ],
+          [
+            "Vor dem ersten Bild könnte jedoch eine knappe Einblendung stehen.",
+            "Đề xuất vị trí chú thích",
+            "",
+            "Vor dem ersten Bild giúp người xem nhận biết cảnh ghép ngay từ đầu. Könnte trình bày đây là lựa chọn biên tập mới."
+          ]
+        ],
+        "S": [
+          [
+            "Bei der Hand am Schalter? Beim Satz der ehemaligen Weberin?",
+            "Mời người xem định vị trải nghiệm cảm xúc",
+            "",
+            "Hai câu hỏi ngắn đưa ra các thời điểm khác nhau để cử tọa tự nhớ lúc mình cảm thấy một thời kỳ đã khép lại."
+          ],
+          [
+            "die Stille ihren Kontrast und damit womöglich einen großen Teil ihrer Wirkung verlöre",
+            "Mặt bất lợi của phương án bỏ tiếng máy",
+            "",
+            "Dagegen chuyển từ lợi ích tránh hiểu lầm sang nguy cơ mất tương phản vốn làm sự im lặng có hiệu quả."
+          ],
+          [
+            "Vielleicht überschätze ich allerdings, wie stark der erste Eindruck unsere Erinnerung prägt.",
+            "Tự chất vấn giả định của người điều phối",
+            "",
+            "Vielleicht và überschätze mở khả năng chính người nói đánh giá quá cao tác động ấn tượng đầu, tạo lý do xem thử lần nữa."
+          ]
+        ]
+      }
+    }
+  ]
+}

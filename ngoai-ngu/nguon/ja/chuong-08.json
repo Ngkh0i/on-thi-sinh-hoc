@@ -1,0 +1,586 @@
+{
+  "stage": {
+    "level": "N1+",
+    "title": "Thuyết trình và đối đáp",
+    "action": "Trả lời khi khách đổi yêu cầu. Sau đó điều phối hai ý kiến trái nhau, nhắc đúng điểm đã thống nhất và việc còn phải quyết.",
+    "goal": "Một cuộc đối thoại có lượt hỏi bất ngờ và đoạn đánh giá theo tiêu chí giao tiếp.",
+    "anchor": [
+      "JA0409",
+      "JA0702",
+      "JA0704",
+      "JA0706"
+    ],
+    "start": 52,
+    "end": 58
+  },
+  "lessons": [
+    {
+      "n": 15,
+      "chapter": 8,
+      "id": "JA-15",
+      "title": "Trình bày sản phẩm khi khách đổi yêu cầu",
+      "objective": "Chuyển bài giới thiệu thành cuộc trao đổi, làm rõ một câu hỏi bất ngờ và thương lượng phạm vi cam kết với khách.",
+      "refs": [
+        "JA0695",
+        "JA0421",
+        "JA0684"
+      ],
+      "teach": [
+        [
+          "Bắt đầu bằng thao tác của người nghe",
+          "Chọn một thao tác để khách tự kiểm chứng. まず、目を閉じたまま二冊を区別してみてください là lời mời thử phân biệt hai cuốn khi nhắm mắt. Theo sau bằng ここでご注目いただきたいのは…です để hướng sự chú ý đến chi tiết quyết định. Khi người nghe chưa chạm được vật mẫu, mô tả vị trí và hình dạng trước khi nói “ở đây”."
+        ],
+        [
+          "Hỏi lại một từ có nhiều cách hiểu",
+          "Với câu 間に合いますか (まにあいますか, có kịp không), xác định mốc thời gian, số lượng và hành động cần hoàn thành. Dùng …とおっしゃるのは、…という意味でしょうか để kiểm tra cách hiểu. Khi khách nói 初回分 (しょかいぶん, phần của đợt đầu), đừng tự hiểu là toàn bộ đơn hàng. Sau khi họ trả lời, nhắc lại mốc đã xác nhận."
+        ],
+        [
+          "Cam kết trong phạm vi mình quyết định được",
+          "確約いたします (かくやくいたします) là cam kết chắc chắn. 手配できる見込みです là dự kiến thu xếp được, còn 確認の上、改めてご連絡します hẹn kiểm tra và liên hệ lại. Nếu còn chờ xưởng, có thể cam kết chính xác thời điểm phản hồi. Khi tập đóng vai, ghi âm lần đầu rồi thay câu hỏi của khách và trả lời lại mà không đọc mẫu."
+        ]
+      ],
+      "vocab": [
+        [
+          "手触り",
+          "Cảm giác bề mặt khi sờ tay",
+          "二種類の紙は手触りが異なります。",
+          "Đọc てざわり. Mô tả cụ thể ざらざら (ráp) hay つるつる (trơn nhẵn)."
+        ],
+        [
+          "見分ける",
+          "Nhận ra sự khác nhau để phân biệt",
+          "背表紙の印で二冊を見分けることができます。",
+          "Đọc みわける. 背表紙 (せびょうし) là gáy sách, 印 (しるし) là dấu hiệu."
+        ],
+        [
+          "試作品",
+          "Sản phẩm mẫu để thử nghiệm",
+          "試作品には丸い印を付けました。",
+          "Đọc しさくひん. Phân biệt với 量産品 (りょうさんひん), sản phẩm làm hàng loạt."
+        ],
+        [
+          "納品",
+          "Việc giao hàng theo đơn đặt",
+          "納品は二回に分けても構いません。",
+          "Đọc のうひん. Phân biệt với 発送 (はっそう), gửi đi. Khi có hạn nhận, nói rõ hàng đến nơi nào."
+        ],
+        [
+          "見込み",
+          "Triển vọng, dự tính dựa trên thông tin hiện có",
+          "残りは月末に仕上がる見込みです。",
+          "Đọc みこみ. 仕上がる (しあがる) là hoàn thành chế tác, chưa chắc đã đến tay khách."
+        ],
+        [
+          "持ち帰って検討する",
+          "Xin mang vấn đề về bàn nội bộ rồi xem xét",
+          "追加のご要望については、一度持ち帰って検討する必要があります。",
+          "Đọc もちかえってけんとうする. Gắn thời điểm phản hồi để tránh bị hiểu là từ chối khéo."
+        ]
+      ],
+      "reading": [
+        "Phiếu hướng dẫn người thuyết trình tại hội chợ văn phòng phẩm",
+        "新しい手帳は、表紙の色を見なくても仕事用と私用を見分けられるよう、背表紙の上部に指で触れて分かる印を付けた。仕事用には丸を一つ、私用には丸を二つ付けている。まず来場者に二冊を手に取ってもらい、その後で印の違いを説明すること。試作品では印が取れやすいとの指摘があったため、販売用は貼り付ける方式から紙自体に凹凸を付ける方式に変更した。¶商談では、標準仕様の手帳なら今月二十日までに百冊を先方の会場へ届けられると伝えてよい。会社名を入れる場合、同じ日までに届けられるのは四十冊までである。会社名入りの残り六十冊は、用紙の入荷が予定どおりなら月末に完成する。納品日は工場に確認すること。値引きの判断は営業責任者に委ねる。"
+      ],
+      "listening": [
+        "Khách giải thích cụm “kịp ngày 20” sau buổi giới thiệu",
+        "先ほど二十日までに百冊と申し上げたんですが、少し補足させてください。当日は研修の講師にお渡しする分だけあればいいんです。講師は全部で三十人ですから、予備の五冊を含めて三十五冊ですね。そちらにはぜひ会社の名前を入れてください。受講者にお渡しする残りの六十五冊については、社名なしでも結構です。できれば一緒に届けていただきたいんですが、同じ便に載せられないようなら、受講者の分は翌週でも差し支えありません。送料が変わるかどうかだけ、あしたの正午までに教えていただけますか。"
+      ],
+      "guide": [
+        "あたらしい てちょうは、 ひょうしの いろを みなくても しごとようと しようを みわけられるよう、 せびょうしの じょうぶに ゆびで ふれて わかる しるしを つけた。 しごとようには まるを ひとつ、 しようには まるを ふたつ つけている。 まず らいじょうしゃに にさつを てに とってもらい、 そのごで しるしの ちがいを せつめいすること。 しさくひんでは しるしが とれやすいとの してきが あった ため、 はんばいようは はりつける ほうしきから かみじたいに おうとつを つける ほうしきに へんこうした。 ¶ しょうだんでは、 ひょうじゅんしようの てちょうなら こんげつ はつかまでに ひゃくさつを せんぽうの かいじょうへ とどけられると つたえてよい。 かいしゃめいを いれる ばあい、 おなじひまでに とどけられるのは よんじゅうさつまでである。 かいしゃないりの のこり ろくじゅうさつは、 ようしの にゅうかが よていどおりなら げつまつに かんせいする。 のうひんびは こうじょうに かくにんすること。 ねびきの はんだんは えいぎょうせきにんしゃに ゆだねる。",
+        "さきほど はつかまでに ひゃくさつともうしあげたんですが、 すこし ほそくさせてください。 とうじつは けんしゅうの こうしに おわたしする ぶんだけ あれば いいんです。 こうしは ぜんぶで さんじゅうにんですから、 よびの ごさつを ふくめて さんじゅう ごさつですね。 そちらには ぜひ かいしゃの なまえを いれてください。 じゅこうしゃに おわたしする のこりの ろくじゅう ごさつに ついては、 しゃめい なしでも けっこうです。 できれば いっしょに とどけて いただきたいんですが、 おなじ びんに のせられないようなら、 じゅこうしゃの ぶんは よくしゅうでも さしつかえありません。 そうりょうが かわるか どうかだけ、 あしたの しょうごまでに おしえて いただけますか。"
+      ],
+      "order": [
+        "お客様から「初回分は二十日に間に合いますか」と尋ねられた。",
+        "そこで、「初回分とは講師の方の分でしょうか」と伺った。",
+        "「ええ、予備も入れて三十五冊です」とのお返事だった。",
+        "この冊数なら、社名入りでもご指定の日までにお届けできるとお答えした。",
+        "初回分 trong câu hỏi đầu được nhắc lại để làm rõ. ええ xác nhận cách hiểu và cung cấp số lượng. この冊数 ở câu cuối cần con số 35 vừa xuất hiện để đối chiếu với năng lực giao hàng."
+      ],
+      "questions": [
+        [
+          "R",
+          "Thiết kế nào của mẫu bán chính thức xử lý phàn nàn về nguyên mẫu?",
+          "Tạo dấu nổi lõm ngay trên giấy",
+          "Chuyển cả hai dấu xuống cuối gáy",
+          "Sơn hai bìa cùng một màu",
+          "紙自体に凹凸を付ける cho biết dấu liền với giấy, khắc phục nguy cơ bong.",
+          "背表紙の上部 ghi rõ phía trên gáy. Không có thay đổi vị trí xuống dưới.",
+          "Phân biệt không cần nhìn màu khác với quy định hai bìa phải cùng màu."
+        ],
+        [
+          "R",
+          "Người thuyết trình có quyền xác nhận ngay điều gì cho đơn 100 cuốn đều in tên công ty?",
+          "Giao tối đa 40 cuốn đến nơi trước hoặc đúng ngày 20",
+          "Giao nốt 60 cuốn đến hội trường ngày cuối tháng",
+          "Áp dụng giảm giá nếu đặt trọn 100 cuốn trong hôm nay",
+          "会社名を入れる場合 giới hạn số có thể giao kịp ở 四十冊まで.",
+          "月末に完成 còn tùy giấy về đúng hẹn và chỉ nói sản xuất xong. Ngày giao phải hỏi xưởng.",
+          "値引き do phụ trách kinh doanh quyết định, ngoài thẩm quyền người trình bày."
+        ],
+        [
+          "L",
+          "Khách bắt buộc nhận những cuốn nào vào ngày 20?",
+          "35 cuốn có tên công ty",
+          "30 cuốn có tên và 5 cuốn trơn",
+          "65 cuốn trơn dành cho học viên",
+          "Ba mươi giảng viên và năm cuốn dự phòng tạo thành nhóm 35. そちらにはぜひ áp dụng cho cả nhóm.",
+          "予備の五冊を含めて đưa năm cuốn dự phòng vào lô cần in tên.",
+          "Khách muốn giao chung nếu được nhưng chấp nhận lô học viên đến tuần sau."
+        ],
+        [
+          "L",
+          "Khách cần biết điều gì chậm nhất trưa mai?",
+          "Phí giao có thay đổi không",
+          "Liệu có thêm năm giảng viên",
+          "Ngày sản xuất xong giấy mới",
+          "送料が変わるかどうかだけ giới hạn thông tin cần trả lời trước hạn trưa.",
+          "Năm là số cuốn dự phòng, số giảng viên đã xác định là ba mươi.",
+          "Khách không hỏi lịch giấy về. Chi tiết này có trong phiếu bên bán."
+        ],
+        [
+          "V",
+          "Trong 月末に完成する見込みです, cách hiểu nào đúng mức cam kết?",
+          "Dự kiến hoàn thành cuối tháng",
+          "Bảo đảm đã giao trước cuối tháng",
+          "Quyết định dời sang tháng sau",
+          "見込み dự báo việc hoàn thành, có thể thay đổi theo tình hình.",
+          "完成 chỉ sản xuất xong, thiếu cả việc giao tới nơi lẫn mức bảo đảm.",
+          "月末 vẫn nằm trong tháng hiện tại, chưa có quyết định hoãn."
+        ],
+        [
+          "G",
+          "Bạn hỏi lại ý khách một cách trang trọng. Điền 初回分と＿のは、講師の方の分でしょうか。",
+          "おっしゃる",
+          "申し上げる",
+          "伺う",
+          "おっしゃる tôn người đã nói cụm 初回分, ở đây là khách.",
+          "申し上げる là cách khiêm nhường của phía mình khi trình bày, đổi vai người phát ngôn.",
+          "伺う khiêm nhường khi phía mình hỏi hoặc nghe, không thay cho hành động khách vừa nói."
+        ],
+        [
+          "W",
+          "Ghi điều khách chấp nhận về lô học viên. Dòng nào chính xác?",
+          "同梱が難しければ、受講者分は翌週でも可。",
+          "受講者分は必ず翌週に別送すること。",
+          "同梱できない場合は受講者分を取り消す。",
+          "難しければ giữ điều kiện khó gửi chung, でも可 ghi nhận sự chấp nhận đến tuần sau.",
+          "必ず biến phương án dự phòng thành yêu cầu bắt buộc tách lô.",
+          "取り消す là hủy, trong khi khách chỉ nới thời gian nhận."
+        ],
+        [
+          "W",
+          "Câu nào cam kết phản hồi mà không tự chốt phí vận chuyển?",
+          "送料の変更の有無は明日の正午までにご連絡します。",
+          "送料は変わりませんので、ご安心ください。",
+          "送料の件は機会があればご説明します。",
+          "有無 để ngỏ cả có và không đổi. 正午までに ấn định đúng hạn.",
+          "変わりません khẳng định chưa có căn cứ về phí.",
+          "機会があれば nghĩa là khi có dịp, bỏ mất hạn khách cần."
+        ],
+        [
+          "S",
+          "Khách không nhìn thấy vật mẫu. Câu mở đầu nào hướng dẫn tự kiểm chứng?",
+          "背表紙の上のほうに指を当ててみてください。",
+          "こちらの色の違いをご覧ください。",
+          "正面の下にある文字をお読みください。",
+          "背表紙の上のほう định vị phần trên gáy, 指を当てる mời dùng ngón tay cảm nhận.",
+          "Yêu cầu nhìn màu bỏ qua khả năng tiếp cận của khách và cơ chế phân biệt bằng tay.",
+          "Cả vị trí lẫn yêu cầu đọc chữ đều lệch thao tác cần thử."
+        ],
+        [
+          "S",
+          "Khách bất ngờ đòi giảm giá. Bạn chưa có quyền quyết định. Đáp thế nào để trao đổi tiếp?",
+          "責任者に確認し、本日中に一度ご連絡します。",
+          "百冊でしたら、私の判断で一割引きにします。",
+          "値引きの件はこれで終了とさせてください。",
+          "確認し đưa vấn đề đến đúng người, 本日中に hẹn liên hệ trong ngày mà không hứa kết quả.",
+          "一割引き cam kết giảm 10％ vượt thẩm quyền ghi trên phiếu.",
+          "終了 đóng trao đổi ngay cả khi vẫn có thể hỏi người có quyền."
+        ]
+      ],
+      "write": [
+        "Viết email sau cuộc gọi khoảng 160–220 chữ. Xác nhận lô bắt buộc, điều kiện lô còn lại và hạn trả lời về phí. Đừng tự hứa có thể ghép hai lô lên cùng chuyến.",
+        "本日は手帳の実演にお立ち寄りいただき、ありがとうございました。講師の皆様の分は、予備五冊を含めた三十五冊に社名を入れ、今月二十日までに会場へお届けいたします。¶受講者用の六十五冊は社名なしで、同じ便をご希望とのこと、承知しました。別便の場合は翌週でも差し支えないとうかがっております。同じ便でお届けできるか確認し、送料の変更の有無と併せて明日の正午までにご連絡いたします。",
+        "お届けいたします cam kết lô khả thi. ご希望 và 場合は tách mong muốn khỏi phương án có thể chấp nhận. Câu cuối chỉ hứa trả lời về việc ghép chuyến và phí.",
+        "Đủ 35 cuốn in tên gồm năm dự phòng.",
+        "Đúng 65 cuốn trơn và phương án tuần sau.",
+        "Hẹn phản hồi phí chậm nhất trưa mai."
+      ],
+      "speak": [
+        "Đóng vai người giới thiệu trong 60–90 giây. Mời khách thử bằng tay, giải thích thay đổi thiết kế, dừng để nghe câu “初回分は間に合いますか”, hỏi lại số lượng rồi xử lý yêu cầu trong bài nghe.",
+        "まず、二冊を手に取って、背表紙の上のほうに指を当ててみてください。丸が一つなら仕事用、二つなら私用です。試作品の印は取れやすかったため、今は紙そのものに凹凸を付けています。ご質問ありがとうございます。初回分とおっしゃるのは、講師の皆様にお渡しになる分でしょうか。予備を含めて三十五冊ですね。それでしたら、社名を入れて二十日までに会場へお届けできます。受講者用の六十五冊も同じ便に載せられるか、送料が変わるかどうかと併せて、明日の正午までにご連絡いたします。",
+        "Nghỉ sau でしょうか như đang chờ khách xác nhận. それでしたら giới hạn lời bảo đảm vào số 35. Thử thu lần hai với yêu cầu 50 cuốn có tên và chuyển phần vượt 40 sang bước hỏi xưởng.",
+        "Mời sờ đúng chỗ trước khi giải thích.",
+        "Có câu làm rõ và xác nhận số lượng.",
+        "Chỉ cam kết điều đã biết và hẹn trả lời phần còn lại."
+      ],
+      "links": {
+        "R": [
+          [
+            "背表紙の上部に指で触れて分かる印",
+            "Cách nhận biết sổ bằng xúc giác",
+            "",
+            "上部 định vị phần trên gáy, 指で触れて hướng người dùng phân biệt sổ qua dấu sờ được."
+          ],
+          [
+            "用紙の入荷が予定どおりなら",
+            "Điều kiện để phần còn lại làm xong đúng lịch",
+            "",
+            "なら đòi giấy phải về theo kế hoạch. Mốc sau đó là hoàn thiện sản xuất, còn giao hàng phải hỏi xưởng."
+          ],
+          [
+            "値引きの判断は営業責任者に委ねる",
+            "Giới hạn thẩm quyền người giới thiệu",
+            "",
+            "委ねる giao quyết định chiết khấu cho người phụ trách kinh doanh, nên người tại quầy chưa được tự chốt."
+          ]
+        ],
+        "L": [
+          [
+            "予備の五冊を含めて三十五冊",
+            "Số lượng bắt buộc cho buổi tập huấn",
+            "",
+            "含めて cộng năm cuốn dự phòng vào ba mươi cuốn cho giảng viên. Cả nhóm cần in tên."
+          ],
+          [
+            "受講者の分は翌週でも差し支えありません",
+            "Mức linh hoạt cho lô của học viên",
+            "",
+            "でも差し支えありません chấp nhận giao tuần sau nếu không thể chung chuyến, chưa yêu cầu phải tách."
+          ],
+          [
+            "送料が変わるかどうかだけ",
+            "Điểm khách cần giải đáp trước hạn",
+            "",
+            "かどうか yêu cầu xác nhận có đổi hay không, だけ giới hạn nội dung vào cước vận chuyển."
+          ]
+        ],
+        "W": [
+          [
+            "今月二十日までに会場へお届けいたします",
+            "Lời hứa giao lô có tên",
+            "",
+            "お届けいたします là cam kết đến nơi, với số lượng ba mươi lăm thuộc năng lực đã xác nhận."
+          ],
+          [
+            "同じ便をご希望とのこと、承知しました",
+            "Ghi nhận mong muốn đi cùng chuyến",
+            "",
+            "ご希望 xác định đây là nguyện vọng phía khách. 承知しました ở đây mới xác nhận đã hiểu."
+          ],
+          [
+            "送料の変更の有無と併せて明日の正午までに",
+            "Hạn báo kết quả kiểm tra và phí",
+            "",
+            "と併せて gộp thông tin về phí với việc có ghép chuyến được không. Hạn liên hệ là trưa mai."
+          ]
+        ],
+        "S": [
+          [
+            "背表紙の上のほうに指を当ててみてください",
+            "Mời khách trực tiếp thử sổ",
+            "",
+            "Sau khi cầm hai cuốn, khách được chỉ đúng nơi đặt ngón tay trước khi nghe giải thích về số dấu."
+          ],
+          [
+            "初回分とおっしゃるのは",
+            "Hỏi rõ ý nghĩa “đợt đầu”",
+            "",
+            "おっしゃる nhắc từ chính khách dùng một cách tôn trọng, mở câu xác nhận có phải lô cho giảng viên."
+          ],
+          [
+            "それでしたら、社名を入れて",
+            "Cam kết có điều kiện sau khi chốt số lượng",
+            "",
+            "それでしたら quy chiếu về ba mươi lăm cuốn vừa xác nhận, tránh hứa in tên cho toàn bộ một trăm cuốn."
+          ]
+        ]
+      },
+      "autoGuide": true
+    },
+    {
+      "n": 16,
+      "chapter": 8,
+      "id": "JA-16",
+      "title": "Điều phối tranh luận về phòng học chung",
+      "objective": "Tách mục tiêu khỏi biện pháp, diễn đạt lại phản biện một cách công bằng và chốt phương án có điều kiện xem xét lại.",
+      "refs": [
+        "JA0704",
+        "JA0705",
+        "JA0685"
+      ],
+      "teach": [
+        [
+          "Khôi phục lập luận trước khi phản biện",
+          "Tách một lượt nói thành 主張 (しゅちょう, nhận định), 根拠 (こんきょ, căn cứ) và lý do căn cứ đó dẫn đến nhận định. Từ chỗ “nhiều ghế để trống” đến “nên hủy đặt trước” còn thiếu giả thiết rằng chính cách đặt trước gây ra ghế trống. Hỏi その根拠をもう少し具体的に伺えますか để xin dẫn chứng cho đúng bước còn thiếu."
+        ],
+        [
+          "Đồng ý đến đâu thì nói đến đó",
+          "Với 趣旨には賛成です。ただ、方法については… (tôi đồng ý về mục đích, còn về cách thực hiện…), từ は khoanh phần đã đồng thuận. Dùng …というご懸念ですね (ý anh chị lo là… đúng không ạ) để kiểm tra trước khi đáp. Nếu đối phương nói về người đến đột xuất, đừng thay bằng “anh chị phản đối mọi đặt chỗ”."
+        ],
+        [
+          "Điều phối bằng một câu có điều kiện",
+          "Một thỏa thuận thử cần thời hạn, việc ai làm và căn cứ quyết định sau thử nghiệm. Trong 一か月に限って試し、支障があれば見直す (chỉ thử một tháng, có trở ngại thì xem lại), に限って đặt giới hạn còn あれば mở điều kiện xem xét. Kết cuộc họp bằng câu hỏi ここまでの理解でよろしいでしょうか để các bên sửa bản tóm tắt."
+        ]
+      ],
+      "vocab": [
+        [
+          "先着順",
+          "Theo thứ tự người đến trước",
+          "当日の席は先着順でご案内します。",
+          "Đọc せんちゃくじゅん. Xem mốc là đến quầy hay gửi đơn. Trường hợp này là có mặt trong ngày."
+        ],
+        [
+          "無断欠席",
+          "Vắng mặt mà không báo trước",
+          "無断欠席が続くと、空席が増えてしまう。",
+          "Đọc むだんけっせき. Khác với 事前のキャンセル (じぜんのキャンセル), có báo hủy từ trước."
+        ],
+        [
+          "一理ある",
+          "Có phần có lý",
+          "予約を減らすべきだという意見にも一理ある。",
+          "Đọc いちりある. Thừa nhận một phần lập luận, chưa nhất thiết tán thành cả phương án."
+        ],
+        [
+          "折衷案",
+          "Phương án dung hòa hai cách làm",
+          "双方の意見を取り入れた折衷案を示した。",
+          "Đọc せっちゅうあん. Nếu dùng từ này, nêu rõ mỗi phía giữ được điểm gì."
+        ],
+        [
+          "試行期間",
+          "Giai đoạn thực hiện thử",
+          "試行期間の終了後に利用者の声を集めた。",
+          "Đọc しこうきかん. Phân biệt với 移行期間 (いこうきかん), giai đoạn chuyển đổi giữa hai cơ chế."
+        ],
+        [
+          "異議",
+          "Ý kiến phản đối một điểm cụ thể",
+          "集計の方法について異議が出た。",
+          "Đọc いぎ. Đồng âm với 意義 (いぎ) là ý nghĩa, giá trị. 異議を唱える là nêu phản đối."
+        ]
+      ],
+      "reading": [
+        "Hai ý kiến gửi hội sinh viên",
+        "提案者　自習室の三十席は、現在すべて先着順である。先月、夕方に来室した学生から「遠くから来たのに、満席で利用できなかった」との声が相次いだ。せめて出発前に席が確保できれば、移動の負担は減る。そこで、夕方に限り、全席を前日から予約できるようにしたい。¶学生委員　遠方の学生が無駄足を踏まずに済む仕組みは必要だ。ただ、実験の終了時刻が読めず、当日にならないと予定を決められない学生もいる。別棟の研修室では、全席を予約制にした結果、予約上は満席なのに、実際には空席が目立つ日があったという。自習室でも同じことが起きると決めつけるつもりはないが、当日枠を残した上で、予約した人が来なかった席をどう扱うか決めておくべきだ。"
+      ],
+      "listening": [
+        "Chủ tọa tóm tắt phần đã thống nhất và phần còn bỏ ngỏ",
+        "ここまでの話を整理します。夕方の三十席のうち、二十席を予約できるように、という案も出ましたが、まずは半分ずつで一か月試してみることで一致しましたね。予約した方が開始から十五分たっても現れない場合は、待っている方に席を回します。一方で、遅れると連絡があった場合も同じ扱いにするかどうかは、まだ意見が分かれています。来週、受付の方にも入っていただいて、この点を決めましょう。それまでに私が、別棟では空いた席をどのように回しているのか聞いておきます。"
+      ],
+      "guide": [
+        "ていあんしゃ じしゅうしつの さんじゅうせきは、 げんざい すべて せんちゃくじゅんである。 せんげつ、 ゆうがたに らいしつした がくせいから 「 とおくから きたのに、 まんせきで りよう できなかった」 との こえが あいついだ。 せめて しゅっぱつまえに せきが かくほ できれば、 いどうの ふたんは へる。 そこで、 ゆうがたにかぎり、 ぜんせきを ぜんじつから よやく できるようにしたい。 ¶ がくせいいいんえんぽうの がくせいが むだあしを ふまずに すむ しくみは ひつようだ。 ただ、 じっけんの しゅうりょう じこくが よめず、 とうじつに ならないと よていを きめられない がくせいも いる。 べつむねの けんしゅうしつでは、 ぜんせきを よやくせいにした けっか、 よやくじょうは まんせきなのに、 じっさいには くうせきが めだつひが あったと いう。 じしゅうしつでも おなじことが おきると きめつけるつもりは ないが、 とうじつ わくを のこしたうえで、 よやくした ひとが こなかった せきを どう あつかうか きめておくべきだ。",
+        "ここまでの はなしを せいりします。 ゆうがたの さんじゅうせきのうち、 にじゅうせきを よやく できるように、 と いう あんも でましたが、 まずは はんぶんずつで いちかげつ ためしてみることで いっちしましたね。 よやくしたほうが かいしから じゅう ごふん たっても あらわれない ばあいは、 まっているかたに せきを まわします。 いっぽうで、 おくれると れんらくが あった ばあいも おなじ あつかいにするか どうかは、 まだ いけんが わかれています。 らいしゅう、 うけつけのほうにも はいって いただいて、 このてんを きめましょう。 それまでに わたしが、 べつむねでは あいた せきを どのように まわしているのか きいておきます。"
+      ],
+      "order": [
+        "まず、遠方から来る学生が席を確保できないという問題が挙がった。",
+        "その解決策として、全席を予約制にする案が出された。",
+        "これに対し、当日まで予定の立たない学生が利用しにくくなるとの指摘があった。",
+        "双方の事情を踏まえ、予約席と当日席を半分ずつ設ける案にまとまった。",
+        "その解決策 bắt nguồn từ khó khăn của người ở xa. これに対し đáp lại đề xuất đặt toàn bộ ghế. Phải nghe lo ngại của nhóm thứ hai thì 双方の事情 mới đủ nghĩa để dẫn đến phương án chia đôi."
+      ],
+      "questions": [
+        [
+          "R",
+          "Hai bên đồng ý ở điểm nào trước khi tranh luận về cách làm?",
+          "Cần giảm nguy cơ đi xa rồi không có chỗ",
+          "Phải cho đặt cả 30 ghế từ hôm trước",
+          "Phải bỏ mọi hình thức đặt trước",
+          "提案者 nói 移動の負担は減る. 委員 cũng cho rằng cần tránh 無駄足, tức đi một chuyến vô ích.",
+          "全席 là giải pháp của bên đề xuất. Ủy viên muốn giữ 当日枠, suất trong ngày.",
+          "Ủy viên đề nghị phối hợp hai loại ghế, không bác toàn bộ cơ chế đặt."
+        ],
+        [
+          "R",
+          "Ví dụ phòng tập huấn ở tòa khác có vai trò gì trong ý kiến của ủy viên?",
+          "Nêu rủi ro cần có phương án xử lý trước",
+          "Chứng minh phòng tự học cũng đang bỏ trống ghế đã đặt",
+          "Xác nhận số người không đến đúng giờ tại cả hai tòa",
+          "同じことが起きると決めつけるつもりはない giới hạn phép suy. Ví dụ gợi nhu cầu có cách trả ghế về cho người chờ.",
+          "Phòng tự học hiện áp dụng すべて先着順 nên chưa có ghế đặt bị bỏ trống theo cơ chế mới.",
+          "意 kiến chỉ mô tả 空席が目立つ日, không có số đếm của cả hai tòa."
+        ],
+        [
+          "L",
+          "Phương án thử được thống nhất là gì?",
+          "15 ghế đặt trước, 15 ghế trong ngày suốt một tháng",
+          "20 ghế đặt trước, 10 ghế trong ngày suốt một tháng",
+          "30 ghế đặt trước, bắt đầu từ tuần sau",
+          "半分ずつ chia đều 30 ghế. 一か月 xác định thời hạn thử.",
+          "Hai mươi chỉ là 案も出ましたが, phương án đã được nêu trước khi chốt giải pháp khác.",
+          "来週 là thời điểm bàn tiếp một vấn đề. Cả 30 ghế đặt trước là đề xuất ban đầu."
+        ],
+        [
+          "L",
+          "Điều gì vẫn cần hỏi bộ phận tiếp tân và bàn tiếp?",
+          "Xử lý người đã báo sẽ đến muộn",
+          "Có thử đúng một tháng không",
+          "Chủ tọa có đi hỏi tòa bên không",
+          "遅れると連絡があった場合…まだ意見が分かれています đánh dấu vấn đề còn khác ý kiến.",
+          "一か月…一致しました xác nhận các bên đã thống nhất thời gian.",
+          "私が…聞いておきます là phần việc chủ tọa tự nhận, không phải quyết định còn bỏ ngỏ."
+        ],
+        [
+          "V",
+          "Trong phát biểu その案にも一理あります, người nói cam kết đến đâu?",
+          "Nhìn nhận phương án có điểm hợp lý",
+          "Chấp nhận tất cả điều kiện của phương án",
+          "Đề nghị loại hẳn phương án khỏi cuộc họp",
+          "一理ある mở đường cho đồng ý một phần và vẫn có thể nối tiếp bằng ただ.",
+          "Chấp nhận toàn bộ cần cách nói mạnh hơn như 全面的に賛成です.",
+          "Cụm này công nhận giá trị của ý kiến, không trực tiếp yêu cầu loại bỏ."
+        ],
+        [
+          "G",
+          "Chọn câu giới hạn chính xác việc thử vào các buổi chiều tối trong một tháng.",
+          "一か月間、夕方に限って試行する。",
+          "一か月後、夕方に限らず試行する。",
+          "一か月間、夕方を除いて試行する。",
+          "一か月間 cho thời lượng, 夕方に限って thu hẹp khung giờ mỗi ngày.",
+          "一か月後 là sau một tháng, còn に限らず mở rộng ngoài chiều tối.",
+          "を除いて loại chính khung giờ cần thử."
+        ],
+        [
+          "W",
+          "Biên bản phải ghi riêng nội dung còn tranh cãi. Chọn câu không biến nó thành quyết định.",
+          "遅刻の連絡があった場合の扱いは保留とする。",
+          "連絡の有無を問わず十五分で席を開放する。",
+          "連絡した人の席は必ず確保しておく。",
+          "保留 (ほりゅう) giữ vấn đề chờ quyết định, đúng trạng thái hiện tại.",
+          "有無を問わず áp chung dù có báo hay không, tự quyết phần đang tranh luận.",
+          "必ず確保 cũng chốt trước một phương án chưa được các bên nhất trí."
+        ],
+        [
+          "W",
+          "Muốn đánh giá có người bị từ chối khi ghế đặt vẫn trống hay không. Ghi dữ liệu nào trực tiếp nhất?",
+          "満席で断った時刻と、その時点の未使用予約席数",
+          "前日の予約件数と、一日の平均利用時間",
+          "学生の住所と、自習室の月間利用者数",
+          "Ghép cùng thời điểm bị từ chối với số ghế đặt chưa dùng giúp kiểm tra hai việc có đồng thời xảy ra không.",
+          "Số đặt và giờ trung bình không cho biết ghế nào trống lúc có người đến.",
+          "Địa chỉ có thể phục vụ câu hỏi người ở xa, nhưng thiếu tình trạng ghế tại giờ từ chối."
+        ],
+        [
+          "S",
+          "Bạn muốn kiểm tra đã hiểu công bằng ý ủy viên trước khi phản hồi. Nói thế nào?",
+          "当日まで予定が立たない方への配慮が必要ということですね。",
+          "遠くから来る方のことは考えなくていいということですね。",
+          "予約は一切認められないということですね。",
+          "Câu diễn đạt lại đúng khó khăn của nhóm làm thí nghiệm và kiểm tra bằng ですね.",
+          "Ủy viên mở đầu bằng công nhận nhu cầu tránh đi xa vô ích.",
+          "一切 nhận định phản đối toàn bộ, trong khi họ yêu cầu giữ một phần ghế trong ngày."
+        ],
+        [
+          "S",
+          "Chủ tọa muốn đưa người trực quầy vào bàn đúng phần chưa ngã ngũ. Cách mời nào sát nhất?",
+          "遅れると連絡があった際の対応について、ご意見を伺えますか。",
+          "一か月の試行を取り消すようお願いできますか。",
+          "全席予約制への移行日をお決めいただけますか。",
+          "連絡があった際 xác định đúng tình huống còn vướng. ご意見を伺えますか xin kinh nghiệm trực tiếp.",
+          "Hủy thử nghiệm đi ngược quyết định đã thống nhất và không hỏi cách xử lý ca muộn.",
+          "Cơ chế chọn là chia đôi, chưa có lịch chuyển sang đặt cả phòng."
+        ]
+      ],
+      "write": [
+        "Viết biên bản 150–220 chữ. Nêu lý do của hai phía, quyết định chia ghế và xử lý người không tới, đánh dấu ngoại lệ còn bỏ ngỏ cùng việc chủ tọa cần làm.",
+        "遠方の学生の移動が無駄にならないようにする一方、当日まで予定が決まらない学生にも配慮し、夕方の三十席を予約席と当日席に十五席ずつ分けて一か月試行する。開始後十五分たっても利用者が来ない席は、待っている学生に回す。¶ただし、遅刻の連絡があった場合の扱いは保留とし、来週、受付担当者を交えて協議する。それまでに議長が別棟での運用を確認する。",
+        "一方 nối hai nhu cầu thay vì liệt kê tên người. ただし tách ngoại lệ chưa quyết, 保留とし ghi trạng thái. 議長 (ぎちょう, chủ tọa) đi sát động từ phân công và mốc trước buổi họp.",
+        "Nêu hai nhóm và cách chia 15–15.",
+        "Ghi một tháng, 15 phút và ngoại lệ chưa quyết.",
+        "Có chủ thể hỏi tòa bên và thời hạn."
+      ],
+      "speak": [
+        "Điều phối trong 60–90 giây. Một người chen ngang “Chia đôi thế này có giải quyết được gì?”. Hãy công nhận giới hạn, nói vì sao thử, đề xuất cách đo và xin nhóm xác nhận. Đừng gán cách đo mới cho biên bản.",
+        "半分ずつにすれば問題が解決するのか、というご質問ですね。確かに、十五席が適切かどうかは、今の段階では分かりません。ただ、全席を予約制にすると、当日になって初めて予定が決まる方が困ります。そこで一か月、両方の席を用意して試すことで合意しました。ここからは私の提案です。満席で利用をお断りしたときに、まだ使われていない予約席が何席あったかを記録しませんか。試行後にその記録を見て、配分を見直したいと思います。この進め方でよろしいでしょうか。",
+        "Mở đầu nhắc lại chất vấn, thừa nhận chưa biết số ghế tối ưu. 合意しました khép phần đã thống nhất. ここからは私の提案です báo rõ cách đo do người điều phối đưa thêm.",
+        "Diễn đạt lại phản biện và trả lời thẳng.",
+        "Tách điều đã thống nhất khỏi chỉ số đề xuất.",
+        "Xin xác nhận và hẹn xem lại sau thử."
+      ],
+      "links": {
+        "R": [
+          [
+            "出発前に席が確保できれば",
+            "Giả thiết để giảm chuyến đi vô ích",
+            "",
+            "できれば gắn lợi ích cho người ở xa với khả năng bảo đảm có ghế trước khi rời nhà."
+          ],
+          [
+            "実験の終了時刻が読めず",
+            "Lý do một nhóm khó đặt chỗ sớm",
+            "",
+            "読めず ở đây nghĩa là không dự đoán được khi nào xong thí nghiệm. Lịch học chỉ rõ vào đúng ngày."
+          ],
+          [
+            "同じことが起きると決めつけるつもりはない",
+            "Giới hạn suy luận từ tòa bên",
+            "",
+            "決めつけるつもりはない tránh khẳng định rủi ro ghế bỏ trống ở phòng khác chắc chắn cũng xảy ra tại đây."
+          ]
+        ],
+        "L": [
+          [
+            "半分ずつで一か月試してみる",
+            "Phương án thử đã được đồng thuận",
+            "",
+            "半分ずつ chia ba mươi chỗ thành hai nhóm mười lăm. Mốc một tháng gắn với thời gian thử."
+          ],
+          [
+            "遅れると連絡があった場合",
+            "Ngoại lệ còn tranh cãi",
+            "",
+            "連絡があった tách người đã báo muộn khỏi người tự ý vắng. Nhóm còn chưa thống nhất áp cùng quy tắc hay không."
+          ],
+          [
+            "別棟では空いた席をどのように回しているのか",
+            "Nội dung chủ tọa sẽ tìm hiểu",
+            "",
+            "どのように đặt câu hỏi về cách giao ghế trống cho người tiếp theo tại tòa khác trước phiên họp sau."
+          ]
+        ],
+        "W": [
+          [
+            "当日まで予定が決まらない学生にも配慮し",
+            "Ghi nhận quyền lợi nhóm khó dự tính lịch",
+            "",
+            "にも bổ sung sinh viên không biết trước lịch vào nhóm cần được quan tâm ngoài người ở xa."
+          ],
+          [
+            "開始後十五分たっても利用者が来ない席",
+            "Điều kiện thông thường để chuyển ghế",
+            "",
+            "開始後 lấy lúc bắt đầu làm mốc chờ. たっても diễn tả quá mười lăm phút vẫn chưa thấy người đặt."
+          ],
+          [
+            "来週、受付担当者を交えて協議する",
+            "Hẹn bàn lại với người trực quầy",
+            "",
+            "交えて đưa nhân viên tiếp tân vào cuộc trao đổi tuần sau để giải quyết tình huống còn bảo lưu."
+          ]
+        ],
+        "S": [
+          [
+            "十五席が適切かどうかは、今の段階では分かりません",
+            "Thừa nhận giới hạn của phương án thử",
+            "",
+            "今の段階では thu hẹp nhận định ở thời điểm hiện tại, tránh hứa rằng chia đôi chắc chắn thành công."
+          ],
+          [
+            "ここからは私の提案です",
+            "Ranh giới giữa đồng thuận và sáng kiến cá nhân",
+            "",
+            "ここから chuyển khỏi phần đã nhất trí. Ý ghi số ghế trống sau đó mới là đề xuất của người nói."
+          ],
+          [
+            "この進め方でよろしいでしょうか",
+            "Mời các bên xác nhận cách tiếp tục",
+            "",
+            "この進め方 dẫn lại việc ghi và xem lại số liệu. でしょうか dành lượt để người dự họp phản hồi."
+          ]
+        ]
+      },
+      "autoGuide": true
+    }
+  ]
+}

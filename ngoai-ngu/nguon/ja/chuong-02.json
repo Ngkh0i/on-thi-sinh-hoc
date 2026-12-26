@@ -1,0 +1,585 @@
+{
+  "stage": {
+    "level": "N5",
+    "title": "Lập câu đầu tiên",
+    "action": "Lấy một mẫu từ thẻ thành viên và một mẫu hẹn giờ. Đổi trợ từ hoặc thời điểm rồi nghe xem nghĩa thay đổi thế nào.",
+    "goal": "Một tin nhắn và đoạn tự giới thiệu. Đọc được một truyện ngắn không tra từng chữ.",
+    "anchor": [
+      "JA0089",
+      "JA0365",
+      "JA0650",
+      "JA0114",
+      "JA0688"
+    ],
+    "start": 7,
+    "end": 13
+  },
+  "lessons": [
+    {
+      "n": 3,
+      "chapter": 2,
+      "id": "JA-03",
+      "title": "Thẻ thành viên câu lạc bộ đọc sách",
+      "objective": "Giới thiệu vai trò và sở thích, phân biệt nơi ở với nơi diễn ra hoạt động rồi rủ bạn cùng đọc.",
+      "refs": [
+        "JA0672",
+        "JA0024",
+        "JA0032"
+      ],
+      "teach": [
+        [
+          "Nhìn chữ trong cả từ",
+          "Chữ Hán trong tiếng Nhật gọi là kanji. Học 生 qua 学生 (がくせい, học sinh hoặc sinh viên) và 先生 (せんせい, thầy cô). 本 (ほん) đứng riêng là sách, còn 日本語 (にほんご) là tiếng Nhật. Viết これは本です (đây là sách), sau đó thay 本 bằng 日本語の本 để được “đây là sách tiếng Nhật”. Trong AのB, B là vật chính, A bổ nghĩa cho B."
+        ],
+        [
+          "Ghép nơi, vật và động từ",
+          "ハノイに住んでいます nghĩa là tôi sống ở Hà Nội, に đánh dấu nơi cư trú. Trong 学校で本を読みます (tôi đọc sách ở trường), で chỉ nơi thực hiện việc đọc, を đọc là o và đứng sau vật được đọc. Động từ ở cuối. 読みます là dạng lịch sự chỉ thói quen hay việc sắp làm. Đổi đuôi thành 読みません để nói không đọc. 学校 (がっこう) có cả một nhịp っ lẫn một nhịp kéo dài ở cuối."
+        ],
+        [
+          "Từ sở thích đến lời mời",
+          "Trong わたしは本が好きです (tôi thích sách), は nêu người có sở thích, が đánh dấu thứ được thích. も nghĩa là cũng, như わたしもです (tôi cũng thế). Muốn rủ người khác, ghép いっしょに (cùng nhau) với dạng phủ định và か. いっしょに読みませんか là lời mời. Có thể đáp いいですね (hay đấy) rồi dùng 読みましょう (cùng đọc nhé) để chốt."
+        ]
+      ],
+      "vocab": [
+        [
+          "学生",
+          "Học sinh, sinh viên",
+          "わたしは学生です。",
+          "Đọc がくせい. 大学 (だいがく) là trường đại học. Khi tự giới thiệu, nêu vai trò sau tên, có thể bỏ わたしは ở câu tiếp theo."
+        ],
+        [
+          "住んでいます",
+          "Đang sinh sống ở một nơi",
+          "ホーチミン市に住んでいます。",
+          "Đọc すんでいます. 市 (し) là thành phố. Dùng に trước động từ chỉ nơi cư trú."
+        ],
+        [
+          "本",
+          "Sách",
+          "これはねこの本です。",
+          "Đọc ほん, giữ một nhịp cho ん. ねこの本 là sách về mèo trong ngữ cảnh nói về chủ đề."
+        ],
+        [
+          "図書館",
+          "Thư viện",
+          "図書館で日本語の本を読みます。",
+          "Đọc としょかん. しょ chỉ một nhịp. Dùng で khi hoạt động diễn ra ở thư viện."
+        ],
+        [
+          "好きです",
+          "Thích, có cảm tình với",
+          "マンガが好きです。",
+          "Đọc すきです. マンガ là truyện tranh. Đặt が sau tên thứ mình thích."
+        ],
+        [
+          "読みます",
+          "Đọc sách, chữ hoặc văn bản",
+          "うちでマンガを読みます。",
+          "Đọc よみます. うちで nghĩa là ở nhà. Dạng từ điển là 読む (よむ)."
+        ]
+      ],
+      "reading": [
+        "Thẻ của một thành viên mới",
+        "はじめまして。ランです。大学の学生です。ハノイに住んでいます。ねこの本が好きです。学校の図書館で日本語の本を読みます。うちではマンガを読みます。"
+      ],
+      "listening": [
+        "Một thành viên gửi lời mời",
+        "こんにちは、ミンです。わたしは日本語の先生です。マンガが好きです。いつも、うちで読みます。あしたは、学校の図書館でいっしょに読みませんか。"
+      ],
+      "guide": [
+        "はじめまして。ランです。だいがくのがくせいです。ハノイにすんでいます。ねこのほんがすきです。がっこうのとしょかんでにほんごのほんをよみます。うちではマンガをよみます。",
+        "こんにちは、ミンです。わたしはにほんごのせんせいです。マンガがすきです。いつも、うちでよみます。あしたは、がっこうのとしょかんでいっしょによみませんか。"
+      ],
+      "order": [
+        "ランさん、どんな本が好きですか。",
+        "ねこの本が好きです。",
+        "わたしもです。いっしょに読みませんか。",
+        "いいですね。図書館で読みましょう。",
+        "どんな hỏi loại sách. Đáp án về mèo phải có trước わたしもです để biết điều hai người cùng thích. Lời mời 読みませんか dẫn đến câu đồng ý và chốt chỗ đọc bằng ましょう."
+      ],
+      "questions": [
+        [
+          "R",
+          "Theo thẻ, Lan thường đọc gì ở nhà?",
+          "マンガ",
+          "日本語の本",
+          "ねこの本",
+          "Sau うちでは, Lan ghi thẳng マンガを読みます, đọc truyện tranh.",
+          "日本語の本 gắn với 学校の図書館で, thư viện trường.",
+          "Lan thích sách về mèo nhưng thẻ không nói rõ đọc loại này ở đâu."
+        ],
+        [
+          "R",
+          "Thông tin nào mô tả đúng cả vai trò lẫn nơi ở của Lan?",
+          "Sinh viên ở Hà Nội",
+          "Giáo viên ở Hà Nội",
+          "Sinh viên ở TP.HCM",
+          "学生です và ハノイに住んでいます nằm cạnh nhau, cùng mô tả Lan.",
+          "Vế địa điểm khớp, nhưng giáo viên sẽ là 先生.",
+          "学生 đúng, còn ハノイ chỉ Hà Nội, khác ホーチミン市."
+        ],
+        [
+          "L",
+          "Minh giới thiệu mình đang làm gì?",
+          "Dạy tiếng Nhật",
+          "Học ở trường",
+          "Làm tại thư viện",
+          "日本語の先生 xác định người nói là giáo viên tiếng Nhật.",
+          "学校 xuất hiện trong tên địa điểm hẹn, chưa cho thấy Minh là học sinh.",
+          "Thư viện là nơi được đề nghị để đọc chung, không được nêu là nơi làm việc."
+        ],
+        [
+          "L",
+          "Nơi Minh thường đọc và nơi Minh rủ bạn đến ngày mai khác nhau thế nào?",
+          "Ở nhà rồi ở thư viện",
+          "Ở thư viện rồi ở nhà",
+          "Hai lần đều ở nhà",
+          "いつも (thường ngày) đi với うちで, còn あした (ngày mai) chuyển sang 学校の図書館で.",
+          "Thứ tự này đảo hai cụm thời gian của lời nhắn.",
+          "Chỉ phần nói về thói quen dùng うち, phần mời có nơi khác."
+        ],
+        [
+          "V",
+          "Chọn cách đọc đủ nhịp cho 図書館.",
+          "としょかん",
+          "としよかん",
+          "としょがく",
+          "Tách と・しょ・か・ん, chữ ょ nhỏ đi cùng し.",
+          "よ lớn thêm một nhịp yo riêng ở giữa từ.",
+          "がく là cách đọc 学 trong 学生, không phải phần cuối 館."
+        ],
+        [
+          "G",
+          "Chọn cặp trợ từ đúng theo thứ tự trong ハノイ＿住んでいます。うち＿本を読みます。",
+          "に、で",
+          "で、に",
+          "を、で",
+          "に gắn với nơi sinh sống, で đặt sau nơi thực hiện việc đọc.",
+          "Đổi chỗ hai trợ từ làm cả nơi cư trú lẫn nơi hành động đều sai cấu trúc đã học.",
+          "で ở vế sau đúng, nhưng Hà Nội không phải tân ngữ để dùng を với 住んでいます."
+        ],
+        [
+          "W",
+          "Ghi trên thẻ rằng bạn thích sách tiếng Nhật. Chọn câu giữ đúng sở thích.",
+          "日本語の本が好きです。",
+          "本の日本語が好きです。",
+          "日本語の本を読みます。",
+          "本 là danh từ chính sau の, cả cụm đi với が好きです.",
+          "本の日本語 chuyển trọng tâm sang phần tiếng Nhật trong sách.",
+          "読みます nêu một hoạt động, người viết có thể đọc sách ấy dù không thích."
+        ],
+        [
+          "W",
+          "Dòng nào ghi rằng bạn không đọc truyện tranh ở trường?",
+          "学校でマンガを読みません。",
+          "学校でマンガを読みます。",
+          "うちでマンガを読みません。",
+          "学校で nêu đúng nơi và 読みません là dạng phủ định lịch sự.",
+          "Đuôi ます khẳng định việc đọc ở trường, đảo nghĩa yêu cầu.",
+          "Đúng đuôi phủ định, nhưng うちで chuyển địa điểm về nhà."
+        ],
+        [
+          "S",
+          "Một bạn vừa nói マンガが好きです. Bạn cũng thích. Đáp lời nào để nhấn vào điểm chung?",
+          "わたしもです。",
+          "わたしは学生です。",
+          "マンガですか。",
+          "も nối sở thích của bạn với điều người trước vừa nói.",
+          "学生 chỉ cung cấp vai trò mới, không nêu sở thích chung.",
+          "マンガですか xác nhận thứ vừa nghe, chưa nói bạn cũng thích."
+        ],
+        [
+          "S",
+          "Muốn mời bạn đọc cùng và để bạn tự quyết định, bạn hỏi gì?",
+          "いっしょに読みませんか。",
+          "どんな本が好きですか。",
+          "うちで読みません。",
+          "いっしょに kết hợp ませんか mời người nghe tham gia.",
+          "どんな本 hỏi thể loại sách, thích hợp trước khi chọn sách để mời.",
+          "Thiếu か và ý cùng nhau nên đây là lời phủ định thói quen đọc tại nhà."
+        ]
+      ],
+      "write": [
+        "Viết thẻ 4–5 câu cho câu lạc bộ. Nêu tên, vai trò, thành phố đang ở, thứ mình thích và nơi thường đọc.",
+        "リンです。学生です。ダナンに住んでいます。マンガが好きです。うちでマンガを読みます。",
+        "Mỗi câu thêm một thông tin. Trong hai câu cuối, cùng một từ マンガ đi với が khi nêu sở thích và với を khi nêu việc đọc.",
+        "Nêu tên và vai trò bằng です.",
+        "Dùng に sau tên thành phố.",
+        "Phân biệt が好きです với を読みます."
+      ],
+      "speak": [
+        "Trong 15–25 giây, giới thiệu mình với nhóm, cho biết thích loại sách nào rồi mời cả nhóm đọc ở thư viện vào ngày mai.",
+        "はじめまして、アンです。学生です。ねこの本が好きです。あした、図書館でいっしょに読みませんか。",
+        "Ngắt sau tên rồi thêm vai trò. Chuyển từ sở thích cá nhân sang lời mời bằng あした. Giữ một nhịp ngắt trong いっしょに và một nhịp cho しょ.",
+        "Tự giới thiệu và nêu loại sách.",
+        "Chỉ rõ ngày mai và thư viện.",
+        "Kết lời mời bằng ませんか."
+      ],
+      "links": {
+        "R": [
+          [
+            "大学の学生です",
+            "Vai trò của Lan",
+            "",
+            "大学 giới hạn 学生 vào bậc đại học. Tên Lan đã được nêu ở câu trước."
+          ],
+          [
+            "ねこの本が好きです",
+            "Loại sách Lan yêu thích",
+            "",
+            "ねこの本 là sách về mèo. が好きです gắn loại sách đó với sở thích."
+          ],
+          [
+            "うちではマンガを読みます",
+            "Thứ Lan đọc ở nhà",
+            "",
+            "うちで là ở nhà. は thêm sắc thái đối chiếu với nơi đọc sách tiếng Nhật ở câu trước."
+          ]
+        ],
+        "L": [
+          [
+            "日本語の先生です",
+            "Công việc của Minh",
+            "",
+            "先生 là giáo viên. 日本語 đứng trước の cho biết môn Minh dạy."
+          ],
+          [
+            "いつも、うちで読みます",
+            "Thói quen đọc tại nhà",
+            "",
+            "いつも bao quát việc thường ngày. Nghe うちで để tìm nơi hành động xảy ra."
+          ],
+          [
+            "あしたは、学校の図書館でいっしょに読みませんか",
+            "Hẹn cùng đọc ở trường ngày mai",
+            "",
+            "あしたは chuyển sang ngày mai, いっしょに và ませんか cùng tạo lời rủ ở thư viện trường."
+          ]
+        ],
+        "W": [
+          [
+            "ダナンに住んでいます",
+            "Nơi cư trú ở Đà Nẵng",
+            "",
+            "Sau tên thành phố là に, trợ từ thường dùng để nêu nơi ở với 住んでいます."
+          ],
+          [
+            "マンガが好きです",
+            "Nêu sở thích truyện tranh",
+            "",
+            "が đánh dấu thứ được yêu thích, chưa cho biết đọc ở đâu."
+          ],
+          [
+            "うちでマンガを読みます",
+            "Đưa ví dụ về thói quen đọc",
+            "",
+            "で chỉ nơi là nhà, còn を sau マンガ xác định vật được đọc."
+          ]
+        ],
+        "S": [
+          [
+            "はじめまして、アンです",
+            "Bắt đầu làm quen và xưng tên",
+            "",
+            "Đưa lời làm quen trước tên An, bỏ さん khi nói tên mình."
+          ],
+          [
+            "ねこの本が好きです",
+            "Gợi chủ đề chung để kết bạn",
+            "",
+            "Nêu cụ thể sách về mèo trước lời mời giúp người nghe biết có thể cùng đọc gì."
+          ],
+          [
+            "図書館でいっしょに読みませんか",
+            "Mời nhóm đến thư viện đọc cùng",
+            "",
+            "いっしょに hướng đến hoạt động chung. Đuôi ませんか dành chỗ cho người nghe quyết định."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "chapter": 2,
+      "id": "JA-04",
+      "title": "Nhắn giờ hẹn rồi kể lại chuyến đi",
+      "objective": "Phân biệt giờ xuất phát và giờ gặp, đổi động từ lịch sự sang quá khứ, viết lại một buổi đi chơi.",
+      "refs": [
+        "JA0014",
+        "JA0656",
+        "JA0650"
+      ],
+      "teach": [
+        [
+          "Đọc giờ và khoảng thời gian",
+          "時 sau con số đọc là じ. Thử 一時 (いちじ), 二時 (にじ), 三時 (さんじ), 四時 (よじ), 五時 (ごじ), 六時 (ろくじ), 七時 (しちじ), 八時 (はちじ), 九時 (くじ), 十時 (じゅうじ). Thêm 半 (はん) để chỉ giờ rưỡi. 九時に là lúc chín giờ, 九時から十時まで là từ chín đến mười. Với きのう (hôm qua), きょう (hôm nay) hay あした (ngày mai) thường bỏ に sau từ chỉ ngày."
+        ],
+        [
+          "Ai đến đâu, bằng gì và làm gì",
+          "Trong バスで駅に行きます, バスで chỉ phương tiện xe buýt, 駅に là đích đến. Với 駅で友だちに会います, で theo sau nơi gặp và に theo sau người sẽ gặp. Đọc ngược từ động từ cuối để hiểu vai trò của từng từ. 出ます (でます) là rời đi trong うちを出ます, khi đó を đánh dấu nơi rời khỏi."
+        ],
+        [
+          "Kể theo thứ tự",
+          "Đổi ます thành ました để kể việc đã làm. 食べます thành 食べました, đã ăn. Phủ định quá khứ là 食べませんでした (đã không ăn). Nối hai việc bằng それから (sau đó). Tính từ đuôi い đổi い thành かった trước です, như おいしいです thành おいしかったです (đã rất ngon). Ngoại lệ いい (tốt) chuyển thành よかった."
+        ]
+      ],
+      "vocab": [
+        [
+          "駅",
+          "Nhà ga",
+          "駅で友だちに会います。",
+          "Đọc えき. 友だち (ともだち) nghĩa là bạn bè."
+        ],
+        [
+          "九時半",
+          "Chín giờ rưỡi",
+          "九時半にうちを出ます。",
+          "Đọc くじはん. Tránh đọc 九 là きゅう khi nói giờ này."
+        ],
+        [
+          "行きます",
+          "Đi đến một nơi",
+          "バスで公園に行きます。",
+          "Đọc いきます. Dạng từ điển là 行く (いく). Phân biệt với 来ます (きます), đến phía người nói."
+        ],
+        [
+          "会います",
+          "Gặp một người",
+          "十時にランさんに会います。",
+          "Đọc あいます. Hai chữ に lần lượt đánh dấu thời điểm và người gặp."
+        ],
+        [
+          "公園",
+          "Công viên",
+          "公園でパンを食べます。",
+          "Đọc こうえん. Gõ こ・う・え・ん để giữ âm dài đầu và ん cuối từ."
+        ],
+        [
+          "食べました",
+          "Đã ăn",
+          "きのう、うちでケーキを食べました。",
+          "Đọc たべました. ケーキ là bánh ngọt, phân biệt với パン là bánh mì."
+        ]
+      ],
+      "reading": [
+        "Nhật ký của Yui",
+        "きのう、九時にうちを出ました。バスで駅に行きました。九時半に駅でランさんに会いました。それから、ふたりで公園に行きました。公園でパンを食べました。ランさんはケーキも食べました。わたしはケーキを食べませんでした。"
+      ],
+      "listening": [
+        "Tin nhắn chốt kế hoạch ngày mai",
+        "ランさん、あしたは九時半にうちを出ます。十時に駅で会いましょう。駅から公園まで、バスで行きましょう。パンはうちにあります。わたしが持って行きますね。"
+      ],
+      "guide": [
+        "きのう、くじにうちをでました。バスでえきにいきました。くじはんにえきでランさんにあいました。それから、ふたりでこうえんにいきました。こうえんでパンをたべました。ランさんはケーキもたべました。わたしはケーキをたべませんでした。",
+        "ランさん、あしたはくじはんにうちをでます。じゅうじにえきであいましょう。えきからこうえんまで、バスでいきましょう。パンはうちにあります。わたしがもっていきますね。"
+      ],
+      "order": [
+        "きのう、八時にうちを出ました。",
+        "八時半に駅でランさんに会いました。",
+        "それから、ふたりで公園に行きました。",
+        "そこでパンを食べました。",
+        "Tám giờ rời nhà trước tám rưỡi gặp Lan. Sau khi gặp mới thành ふたり (hai người). そこで chỉ tại nơi vừa nêu, tức công viên ở câu có それから."
+      ],
+      "questions": [
+        [
+          "R",
+          "Yui làm gì lúc chín rưỡi hôm qua?",
+          "Gặp Lan ở ga",
+          "Ra khỏi nhà",
+          "Đến công viên",
+          "九時半に đứng ngay trước 駅でランさんに会いました, chỉ giờ gặp bạn.",
+          "出ました gắn với 九時, sớm hơn nửa giờ.",
+          "Công viên xuất hiện sau それから, nhật ký không ghi giờ đến."
+        ],
+        [
+          "R",
+          "Ai đã ăn bánh ngọt?",
+          "Chỉ Lan",
+          "Chỉ Yui",
+          "Cả Yui và Lan",
+          "ランさんはケーキも食べました xác nhận Lan ăn thêm bánh ngọt. Yui phủ định ở câu cuối.",
+          "わたし chỉ Yui trong nhật ký và đi với 食べませんでした.",
+          "Hai người cùng đi công viên, nhưng câu phủ định loại Yui khỏi nhóm ăn ケーキ."
+        ],
+        [
+          "L",
+          "Ngày mai Lan cần có mặt ở ga lúc nào?",
+          "十時",
+          "九時半",
+          "九時",
+          "Sau 十時に có 駅で会いましょう, lời hẹn gặp ở ga.",
+          "九時半 là giờ người nhắn rời nhà. Hai người chưa gặp lúc đó.",
+          "九時 thiếu 半 trong giờ rời nhà và cũng không khớp với giờ hẹn."
+        ],
+        [
+          "L",
+          "Theo lời nhắn, hai bạn sẽ đi xe buýt trên chặng nào?",
+          "Từ ga đến công viên",
+          "Từ nhà người nói đến ga",
+          "Từ công viên về nhà",
+          "駅から公園まで đặt ga làm điểm đầu và công viên làm điểm cuối trước バスで.",
+          "Người nói chỉ cho biết lúc rời nhà, chưa nói đi đến ga bằng cách nào.",
+          "Công viên đứng trước まで nên là đích của chặng, chưa có thông tin lượt về."
+        ],
+        [
+          "V",
+          "Cách nào đọc đúng 九時半?",
+          "くじはん",
+          "きゅうじはん",
+          "くじばん",
+          "九 trong giờ chín đọc ngắn là く, tiếp theo là じ và はん.",
+          "きゅう là cách đọc thường gặp của số chín khi đếm riêng, không dùng ở đây.",
+          "半 trong giờ rưỡi đọc はん, không thêm dấu thành ばん."
+        ],
+        [
+          "G",
+          "Hoàn thành バス＿公園＿行きました để kể đã đi xe buýt đến công viên.",
+          "で、に",
+          "に、で",
+          "を、に",
+          "で đánh dấu phương tiện, còn に gắn với đích của 行きました.",
+          "公園で chỉ nơi thực hiện hoạt động, trong câu này công viên là đích đến.",
+          "バスを thường xuất hiện khi xuống xe với 降ります, chưa diễn đạt đi bằng xe."
+        ],
+        [
+          "W",
+          "Yui muốn thêm vào nhật ký câu “Bánh mì đã rất ngon”. Viết cách nào?",
+          "パンはおいしかったです。",
+          "パンはおいしいでした。",
+          "パンはおいしくなかったです。",
+          "Đổi い cuối của おいしい thành かった rồi thêm です để nhận xét trong quá khứ.",
+          "Tính từ đuôi い tự biến đổi thì, không giữ nguyên rồi gắn でした.",
+          "おいしくなかった diễn đạt đã không ngon, đảo đánh giá của Yui."
+        ],
+        [
+          "W",
+          "Bạn đã rời nhà, rồi mới gặp Lan. Từ nào mở câu thứ hai để kể tiếp?",
+          "それから",
+          "きのう",
+          "ふたりで",
+          "それから nối hai việc theo thứ tự trước và sau.",
+          "きのう ghi ngày, cả hai việc vẫn có thể diễn ra theo bất kỳ thứ tự nào.",
+          "ふたりで nghĩa là hai người cùng làm gì, chưa biểu đạt quan hệ thời gian."
+        ],
+        [
+          "S",
+          "Bạn nghe 九時に駅で会いましょう nhưng chỉ có thể gặp lúc chín rưỡi. Đề nghị đổi thế nào?",
+          "九時半はどうですか。",
+          "九時に会いましょう。",
+          "九時半にうちを出ます。",
+          "九時半はどうですか nghĩa là chín rưỡi thì sao, trực tiếp đề xuất giờ gặp mới.",
+          "会いましょう với 九時 giữ nguyên giờ hẹn cũ.",
+          "出ます đổi sang giờ rời nhà, khiến người nghe chưa biết giờ gặp."
+        ],
+        [
+          "S",
+          "Bạn muốn hẹn gặp ở công viên lúc bốn giờ. Nên nói câu nào?",
+          "四時に公園で会いましょう。",
+          "四時に公園を出ましょう。",
+          "四時に駅で会いましょう。",
+          "四時に (よじに) chỉ đúng giờ và 公園で chỉ nơi gặp.",
+          "公園を出ましょう rủ rời công viên lúc bốn giờ.",
+          "Giờ đúng nhưng 駅で chuyển điểm hẹn đến ga."
+        ]
+      ],
+      "write": [
+        "Viết nhật ký bốn câu. Hôm qua rời nhà 8 giờ, gặp bạn ở ga 8 giờ rưỡi, sau đó đi công viên và đã không ăn bánh ngọt.",
+        "きのう、八時にうちを出ました。八時半に駅で友だちに会いました。それから、公園に行きました。ケーキは食べませんでした。",
+        "Hai mốc giờ tách việc ra khỏi nhà và gặp bạn. Câu cuối dùng は để đưa bánh ngọt thành chủ đề đối chiếu. Cũng có thể dùng を như trong bài đọc.",
+        "Gắn hai mốc giờ đúng hành động.",
+        "Nối chuyến đi sau cuộc gặp bằng それから.",
+        "Kết bằng phủ định quá khứ."
+      ],
+      "speak": [
+        "Gửi tin thoại 15–25 giây cho một người bạn. Nêu giờ rời nhà, hẹn giờ và nơi gặp khác với lúc xuất phát, đề nghị đi xe buýt đến công viên.",
+        "あした、九時にうちを出ます。九時半に駅で会いましょう。それから、バスで公園に行きましょう。",
+        "Đọc 九時 rồi ngừng nhẹ trước hành động. Khi thêm 半 cho giờ hẹn, giữ rõ ん để người nghe bắt được chênh lệch nửa giờ. ましょう đưa người nghe vào kế hoạch.",
+        "Phân biệt hai giờ khi đọc.",
+        "Nêu điểm gặp kèm で.",
+        "Rủ cùng đi bằng xe buýt đến công viên."
+      ],
+      "links": {
+        "R": [
+          [
+            "九時にうちを出ました",
+            "Rời nhà lúc chín giờ",
+            "",
+            "に theo sau 九時 đánh dấu giờ, うちを chỉ nơi xuất phát với động từ 出ました."
+          ],
+          [
+            "九時半に駅でランさんに会いました",
+            "Gặp Lan tại ga nửa giờ sau",
+            "",
+            "Chữ 半 thêm ba mươi phút. 駅で chỉ nơi gặp, ランさんに chỉ người được gặp."
+          ],
+          [
+            "わたしはケーキを食べませんでした",
+            "Người kể đã không ăn bánh ngọt",
+            "",
+            "Chủ đề đổi từ Lan sang わたし. Kết thúc ませんでした phủ định việc ăn trong quá khứ."
+          ]
+        ],
+        "L": [
+          [
+            "十時に駅で会いましょう",
+            "Giờ và nơi hẹn chính thức",
+            "",
+            "Lắng nghe 会いましょう để bắt đúng mười giờ tại ga. Chín rưỡi là giờ người nói rời nhà."
+          ],
+          [
+            "駅から公園まで",
+            "Hai đầu chặng đi xe buýt",
+            "",
+            "から đánh dấu điểm khởi hành ở ga, まで đặt đích đến ở công viên."
+          ],
+          [
+            "わたしが持って行きますね",
+            "Người nói nhận mang bánh mì",
+            "",
+            "が nhấn vào chính người nhắn. Vật được mang đã nêu ở câu trước bằng パン."
+          ]
+        ],
+        "W": [
+          [
+            "きのう、八時にうちを出ました",
+            "Mở nhật ký bằng thời điểm xuất phát",
+            "",
+            "きのう nêu ngày, 八時に thêm giờ. 出ました đưa việc rời nhà vào quá khứ."
+          ],
+          [
+            "八時半に駅で友だちに会いました",
+            "Ghi cuộc gặp bạn lúc tám rưỡi",
+            "",
+            "Giữa hai chữ に là địa điểm 駅で. Chữ に thứ hai đi sau người mình gặp."
+          ],
+          [
+            "それから、公園に行きました",
+            "Nối sang chặng đi chơi kế tiếp",
+            "",
+            "それから cho biết việc đi công viên xảy ra sau cuộc gặp, không phải nơi gặp ban đầu."
+          ]
+        ],
+        "S": [
+          [
+            "九時にうちを出ます",
+            "Báo kế hoạch cá nhân",
+            "",
+            "Đuôi ます đi với ngày mai ở đầu tin. Mốc chín giờ gắn với rời nhà."
+          ],
+          [
+            "九時半に駅で会いましょう",
+            "Đề xuất mốc gặp chung",
+            "",
+            "Thêm 半 khi nhắc giờ và chuyển sang ましょう để mời bạn cùng thực hiện."
+          ],
+          [
+            "バスで公園に行きましょう",
+            "Rủ đi công viên bằng xe buýt",
+            "",
+            "で sau バス chỉ phương tiện, に sau 公園 xác định nơi đến của cả hai."
+          ]
+        ]
+      }
+    }
+  ]
+}

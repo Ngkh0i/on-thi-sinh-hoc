@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "IELTS",
+    "title": "Speaking · nói linh hoạt cả ba phần",
+    "action": "Thu lại hai lần. Lượt đầu kể một kỷ niệm có diễn biến. Lượt sau thảo luận một vấn đề xã hội và trả lời một câu phản biện chưa chuẩn bị.",
+    "goal": "Hai bản thu và bản chép một phút. Đánh dấu ngập ngừng, tự sửa, trọng âm và chỗ thiếu lý do.",
+    "anchor": [
+      "EN04",
+      "EN0097",
+      "EN0102",
+      "EN0103",
+      "EN0104"
+    ],
+    "start": 44,
+    "end": 51
+  },
+  "lessons": [
+    {
+      "n": 13,
+      "chapter": 7,
+      "id": "EN-13",
+      "title": "Speaking Part 1–2 · Người dạy tôi một kỹ năng",
+      "objective": "Chuyển từ câu trả lời cá nhân ngắn sang lượt nói 1–2 phút có tình tiết, trọng âm đối chiếu và phần kết bám câu hỏi.",
+      "refs": [
+        "EN14",
+        "EN0097",
+        "EN0693"
+      ],
+      "teach": [
+        [
+          "Từ câu ngắn đến chuyện kể",
+          "Speaking Part 1 kéo dài khoảng 4–5 phút cho nhiều câu hỏi về chủ đề quen thuộc. Với Do you like learning practical skills?, có thể trả lời I do, especially when I can see the result straight away. I made my first dumplings last month. Sang Part 2, bạn có một phút chuẩn bị rồi nói 1–2 phút. Dùng chính chi tiết nhỏ như chiếc bánh đầu tiên để mở thành câu chuyện khi phù hợp với thẻ đề."
+        ],
+        [
+          "Dùng một phút chuẩn bị thế nào?",
+          "Với thẻ về người dạy kỹ năng, ghi từ khóa cho người, nơi gặp, động tác khó, một lần thất bại và điều thay đổi sau đó. Dành vài giây cuối nhìn lại yêu cầu why hoặc how. Khi kể, dùng was trying cho cảnh đang diễn ra và showed cho sự kiện chen vào. Had never done it before đặt trải nghiệm sớm hơn câu chuyện. Không cần ép mọi thì vào cùng một câu."
+        ],
+        [
+          "Tự kiểm nhịp và phát âm",
+          "Thu hai lượt, lần hai đổi ví dụ hoặc cách mở đầu. Chép một phút rồi đánh dấu nơi bạn ngừng để nghĩ ý và nơi bạn tìm mãi một từ. Đọc I was pressing HARDER when I should have been using LESS filling, đặt trọng âm vào hai lựa chọn trái nhau. Nối âm trong pick it up, vẫn giữ âm cuối của picked khi kể quá khứ. Người nghe cần nhận ra chỗ mấu chốt ngay cả khi không có bản chép."
+        ]
+      ],
+      "vocab": [
+        [
+          "get the hang of",
+          "dần nắm được cách làm",
+          "It took me an hour to get the hang of folding the dough.",
+          "Thân mật, hợp khi mô tả kỹ năng vừa học được. Sau of có thể dùng dạng ing."
+        ],
+        [
+          "talk someone through",
+          "hướng dẫn ai từng bước bằng lời",
+          "It’s hard to talk someone through a knot over the phone.",
+          "Thay someone bằng người được hướng dẫn, chẳng hạn talk me through it."
+        ],
+        [
+          "have a go at",
+          "thử tự tay làm",
+          "May I have a go at shaping the next one?",
+          "Sau at dùng danh từ hoặc động từ đuôi ing. Trong ngữ cảnh khác have a go at someone có thể là chỉ trích."
+        ],
+        [
+          "come apart",
+          "bung ra, rời thành từng phần",
+          "The edges will come apart if they’re too dry.",
+          "Diễn tả vật tự bung ra, khác với take it apart là chủ động tháo nó."
+        ],
+        [
+          "from then on",
+          "từ lúc đó trở đi",
+          "I kept a tiny spoon on the table from then on.",
+          "Cần một sự kiện làm mốc trước đó."
+        ],
+        [
+          "pass on a skill",
+          "truyền lại một kỹ năng",
+          "A patient teacher can pass on a skill without giving a long lecture.",
+          "Thêm to trước người được truyền dạy."
+        ]
+      ],
+      "reading": [
+        "Người dạy học cách đứng yên",
+        "For years, whenever a beginner struggled to tie a knot in my sailing class, I would reach across and finish it. The rope looked right, the boat was ready and I took the speed of the lesson as a sign that I was teaching well. Then one afternoon I injured my wrist and had to talk a student through the entire knot without touching the rope. She made three attempts, correcting a different error each time. The following week, she was the only member of the group who could tie it without prompting. I would hesitate to draw a general rule from one student, but the experience changed what I watch for. When a knot comes loose now, I look at the learner’s hands before I look at the rope. I want to see whether the learner knows which move to undo."
+      ],
+      "listening": [
+        "Người học kể về hai cách hướng dẫn cầm máy ảnh",
+        "My brother showed me how to hold his camera. Or at least, he showed me how he held it, which wasn’t terribly useful because his hands are twice the size of mine. My aunt took a different approach. She asked me to take a photograph of the lettering on a shop window, then look closely at the edges of the letters. When I rested my elbows against my ribs and tried again, those edges were much sharper. I still use that trick. What I’d forgotten until yesterday was that she never actually told me where to put my elbows. I worked that bit out for myself."
+      ],
+      "guide": [],
+      "order": [
+        "My aunt asked me to photograph some lettering in a shop window.",
+        "The edges of the letters in my first shot looked fuzzy.",
+        "To steady the camera, I drew my elbows in and tried again.",
+        "This time the outlines were sharp enough to see a tiny crack in the paint.",
+        "Some lettering xác định vật chụp. My first shot tạo điều kiện cho tried again, còn fuzzy lý giải vì sao cần giữ máy chắc hơn. This time chuyển sang kết quả lần thứ hai."
+      ],
+      "questions": [
+        [
+          "R",
+          "What prompted the instructor to change the way a knot was taught on the day described?",
+          "An injury to the wrist",
+          "A request from a struggling student",
+          "A decision to test competing methods",
+          "Injured my wrist khiến người kể không thể trực tiếp làm hộ và phải hướng dẫn bằng lời.",
+          "Không có lời đề nghị đổi cách dạy từ học viên. Chấn thương mới là nguyên nhân.",
+          "Thay đổi xảy ra do tình thế bất ngờ, chưa có kế hoạch làm thí nghiệm từ trước."
+        ],
+        [
+          "R",
+          "Which observation would now matter most to the writer?",
+          "A learner can locate and reverse an error.",
+          "The rope looks tidy at the end of the lesson.",
+          "The boat is ready earlier than scheduled.",
+          "Knows which move to undo cho thấy người học tự nhận ra và sửa được bước sai.",
+          "Dây trông đúng là tiêu chí cũ vì trước kia chính người dạy làm hộ.",
+          "Tốc độ chuẩn bị cũng là điều trước kia người dạy từng đánh giá quá cao."
+        ],
+        [
+          "L",
+          "What made copying the brother’s grip impractical?",
+          "The difference in hand size",
+          "The unfamiliar camera controls",
+          "The position of the shop window",
+          "His hands are twice the size of mine giải thích vì sao cách cầm của anh không vừa với người kể.",
+          "Người kể không phàn nàn về nút điều khiển. Vấn đề là độ vừa tay.",
+          "Cửa sổ thuộc bài tập người cô giao sau đó, chưa liên quan cách cầm của anh."
+        ],
+        [
+          "L",
+          "Which part of the solution did the speaker discover independently?",
+          "Where to position the elbows",
+          "Which object to photograph",
+          "Which feature of the photo to inspect",
+          "She never actually told me where to put my elbows và I worked that bit out xác nhận điều tự phát hiện.",
+          "Chính người cô chọn lettering on a shop window làm đối tượng chụp.",
+          "Người cô yêu cầu xem kỹ edges of the letters, nên đó là phần đã được hướng dẫn."
+        ],
+        [
+          "V",
+          "“After my fourth attempt, I finally understood how to do it.” Which phrase best conveys that change in a casual story?",
+          "I got the hang of it.",
+          "I talked him through it.",
+          "I took it apart.",
+          "Got the hang of it là bắt đầu biết cách làm sau vài lượt thử.",
+          "Talked him through it đặt người nói vào vai hướng dẫn người khác.",
+          "Took it apart diễn tả tháo một vật, không khẳng định đã học được kỹ năng."
+        ],
+        [
+          "G",
+          "Điền cặp thì tạo cảnh nền và sự kiện chen vào. While I ___ to hold the rope, the instructor ___ a different grip.",
+          "was trying / suggested",
+          "tried / had been suggesting",
+          "was try / was suggested",
+          "Was trying là việc đang diễn ra. Suggested là lời gợi ý được đưa ra đúng lúc đó.",
+          "Had been suggesting kéo lời gợi ý về quá trình trước một mốc quá khứ khác, không thể hiện một can thiệp ngắn như yêu cầu.",
+          "Was try sai vì thiếu ing. Was suggested cũng biến người hướng dẫn thành chủ ngữ bị động không phù hợp."
+        ],
+        [
+          "W",
+          "Trong một khảo sát duy nhất, 70% người trẻ và 40% người lớn tuổi chọn video. Câu nào đúng giới hạn thời gian?",
+          "Video was more popular with the younger group.",
+          "Preference for video fell by thirty points over time.",
+          "Older adults had stopped watching instructional videos.",
+          "More popular so hai nhóm trong cùng khảo sát, đúng dữ kiện.",
+          "Hai nhóm tuổi không phải hai mốc thời gian để kết luận suy giảm.",
+          "Bốn mươi phần trăm vẫn chọn video. Không có lịch sử cá nhân để kết luận stopped."
+        ],
+        [
+          "W",
+          "Bảng ghi tỷ lệ người chọn học trực tiếp. Nhóm A 20%, B 40%. Câu nào so đúng tỷ lệ mà không suy ra quy mô nhóm?",
+          "The share in B was twice that in A.",
+          "Exactly twice as many people in B chose this option.",
+          "The share in A was twenty per cent lower than in B.",
+          "40% gấp đôi 20% và that thay cho share, tránh so số người.",
+          "Chưa biết hai nhóm bằng nhau về quy mô nên không suy được số người gấp đôi.",
+          "Từ 40 xuống 20 là ít hơn một nửa, hay 20 điểm phần trăm. Twenty per cent lower sẽ ra 32%."
+        ],
+        [
+          "S",
+          "Part 1. “Who do you usually ask for help?” Câu nào trả lời gọn và cho lý do cá nhân?",
+          "My sister, usually. She lets me try things for myself.",
+          "I’ve just started taking a cookery course on Saturdays.",
+          "I think asking for help is a useful skill for young people.",
+          "My sister xác định người, usually ghép đúng tần suất, câu sau lý giải tại sao chọn chị.",
+          "Một khóa học có thể có người giúp nhưng câu chưa trả lời who.",
+          "Nhận xét chung về người trẻ rời khỏi trải nghiệm cá nhân cần có ở đây."
+        ],
+        [
+          "S",
+          "Part 2. Bạn đã kể ai dạy và dạy gì nhưng chưa trả lời why it mattered. Câu kết nào bổ sung đúng phần thiếu?",
+          "I can now make the dish my dad misses most when he’s away.",
+          "It was on a Sunday, probably towards the end of September.",
+          "My aunt had brought a bowl, a cloth and two wooden spoons.",
+          "Khả năng nấu món cha nhớ tạo ý nghĩa cá nhân rõ cho kỹ năng.",
+          "Thêm thời điểm khi đề còn thiếu tác động hoặc ý nghĩa.",
+          "Danh sách đồ dùng tiếp tục phần bối cảnh, chưa giải thích giá trị."
+        ]
+      ],
+      "write": [
+        "Ôn IELTS Academic Writing Task 1. Khoảng 20 phút, ít nhất 150 từ. The table gives the percentage of respondents in each age group who chose one preferred way of learning a practical skill in a survey in 2025. Summarise the main features and compare the groups.¶Age — Video — In-person class — Friend or relative — Printed guide¶18–29 — 50% — 20% — 25% — 5%¶30–49 — 35% — 30% — 25% — 10%¶50 and over — 20% — 40% — 25% — 15%",
+        "The table compares how respondents in three age groups preferred to learn a practical skill in 2025. Each participant selected one of four methods, ranging from watching a video to using a printed guide.¶Overall, video was the leading choice among the two younger groups, while an in-person class was the most popular option among those aged 50 and over. Printed instructions ranked last in all three groups.¶Half of the respondents aged 18 to 29 chose video, compared with 35% of those aged 30 to 49 and just 20% of the oldest group. The pattern for classes was reversed. They attracted 20% of the youngest group, 30% of the middle group and 40% of the oldest.¶Exactly a quarter of respondents in each age range preferred to learn from a friend or relative. By contrast, the proportion choosing a printed guide varied from 5% among the youngest participants to 15% among the oldest, with the middle group recording 10%.",
+        "Mở bài xác định khảo sát tại một thời điểm, nên so theo tuổi bằng among và compared with. Tổng quan nêu hai lựa chọn đứng đầu và vị trí cuối. Thân bài ghép video với lớp trực tiếp vì hai mẫu phân bố trái chiều, sau đó tách tỷ lệ 25% cố định khỏi sách hướng dẫn.",
+        "Không biến nhóm tuổi thành xu hướng qua thời gian",
+        "Chỉ ra vị trí đầu, cuối và tỷ lệ 25% ở cả ba nhóm",
+        "Ít nhất 150 từ và mọi so sánh đúng mẫu số"
+      ],
+      "speak": [
+        "Speaking Part 2. Chuẩn bị 1 phút, nói 1–2 phút cho giám khảo. Describe someone who taught you a practical skill. Say who the person was, what you learnt, how they taught you and why the experience mattered to you.",
+        "My aunt Lin taught me to make dumplings one rainy Sunday when I was staying with her. I’d eaten hundreds of them by then, but I’d never actually made one. I thought folding the little pleats along the top would be the tricky part. As it turned out, I couldn’t even get the edges to stick together.¶I was pressing harder and harder, and the filling kept squeezing out onto the table. My aunt watched me for a minute, handed me a teaspoon and said, “Try half as much.” That was it. With a bit of space round the edge, I could close the dumpling quite easily. She left me to work out the pleats while she put the kettle on.¶A few months later my dad was working away from home and mentioned how much he missed those dumplings. I made a batch, froze them and took them up to him on the train. They were all different shapes, but he recognised the taste straight away. That was the first time I’d been able to give someone a little piece of home just by cooking for them.",
+        "I’d eaten và I’d never made đặt đối lập trước buổi học. Chi tiết nhân bánh trào ra và lời Try half as much tạo bước ngoặt nên nhấn half rồi nghỉ ngắn. Chuyến thăm cha trả lời why it mattered. Khi kể lại, thay người và sự việc bằng trải nghiệm thật, giữ mạch khó khăn, gợi ý, kết quả.",
+        "Bao quát bốn ý của thẻ trong 1–2 phút",
+        "Người nghe nhận ra thao tác sai và cách sửa",
+        "Kết bằng tác động cá nhân, nghe lại nhịp và âm cuối"
+      ],
+      "links": {
+        "R": [
+          [
+            "I took the speed of the lesson as a sign that I was teaching well",
+            "Thước đo cũ của người dạy",
+            "",
+            "Buổi học trôi nhanh vì thầy thường thắt nốt nút dây hộ học viên. Tốc độ ấy dễ khiến thầy đánh giá cao cách dạy của mình."
+          ],
+          [
+            "the only member of the group who could tie it without prompting",
+            "Bằng chứng học viên đã tự làm được",
+            "",
+            "Sau ba lần tự sửa lỗi, cô là người duy nhất tuần sau vẫn thắt được nút dây mà chẳng cần ai nhắc."
+          ],
+          [
+            "I would hesitate to draw a general rule from one student",
+            "Giới hạn của kết luận",
+            "",
+            "Trải nghiệm với một học viên đủ để người kể thay đổi cách quan sát, nhưng chưa đủ để khái quát cho cả lớp."
+          ]
+        ],
+        "L": [
+          [
+            "Or at least, he showed me how he held it",
+            "Đính chính cách người anh hướng dẫn",
+            "",
+            "Người kể thu hẹp ý vừa nói. Anh chỉ làm mẫu cách cầm máy của mình, trong khi bàn tay anh to gấp đôi tay người kể."
+          ],
+          [
+            "those edges were much sharper",
+            "Dấu hiệu tư thế mới có tác dụng",
+            "",
+            "Sau khi ép khuỷu tay sát sườn, người kể thấy viền chữ trong ảnh chụp lại rõ hơn hẳn."
+          ],
+          [
+            "I worked that bit out for myself",
+            "Tự tìm ra cách đặt khuỷu tay",
+            "",
+            "Dì chỉ yêu cầu soi kỹ viền chữ. Cụm “that bit” chỉ phần điều chỉnh tư thế mà dì chưa hề chỉ dẫn."
+          ]
+        ],
+        "W": [
+          [
+            "Printed instructions ranked last in all three groups",
+            "Điểm chung về lựa chọn ít phổ biến nhất",
+            "",
+            "Tỉ lệ chọn tài liệu in thay đổi theo tuổi, nhưng phương pháp này luôn đứng cuối bảng ở từng nhóm."
+          ],
+          [
+            "The pattern for classes was reversed",
+            "Chuyển sang xu hướng ngược với video",
+            "",
+            "Từ nhóm trẻ nhất đến nhóm lớn tuổi nhất, tỉ lệ chọn video giảm từ 50% xuống 20%, còn tỉ lệ chọn lớp học tăng từ 20% lên 40%."
+          ],
+          [
+            "Exactly a quarter of respondents in each age range",
+            "Tỉ lệ học từ người quen bằng nhau",
+            "",
+            "Cụm “in each age range” cho biết bạn bè hoặc người thân được đúng 25% người trong từng nhóm tuổi lựa chọn."
+          ]
+        ],
+        "S": [
+          [
+            "As it turned out, I couldn’t even get the edges to stick together",
+            "Khó ngay ở bước tưởng dễ",
+            "",
+            "Người kể cứ nghĩ xếp nếp mới khó. Từ “even” nhấn mạnh sự bất ngờ khi hai mép bánh còn chưa dính được vào nhau."
+          ],
+          [
+            "Try half as much.",
+            "Lời khuyên giúp gói được bánh",
+            "",
+            "Nhân cứ trào ra nên dì bảo giảm lượng nhân đi một nửa. Nhờ vậy, mép bánh còn đủ chỗ để miết kín."
+          ],
+          [
+            "give someone a little piece of home just by cooking for them",
+            "Khép chuyện bằng ý nghĩa của món ăn",
+            "",
+            "Bố đi làm xa vẫn nhận ra hương vị quen thuộc dù bánh méo đủ kiểu. Người kể hiểu mình có thể giúp bố vơi nỗi nhớ nhà."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "chapter": 7,
+      "id": "EN-14",
+      "title": "Speaking Part 3 · Người nổi tiếng lên tiếng",
+      "objective": "Phát triển một quan điểm xã hội, xử lý câu hỏi phản biện ngay khi nói và viết bài nêu rõ mức độ đồng ý về vai trò của người nổi tiếng.",
+      "refs": [
+        "EN0103",
+        "EN0104",
+        "EN04"
+      ],
+      "teach": [
+        [
+          "Từ ví dụ cá nhân đến cơ chế xã hội",
+          "Part 3 thường kéo dài 4–5 phút cho cả cuộc thảo luận, gắn với chủ đề Part 2 nhưng mở sang vấn đề khái quát hơn. Sau thẻ kể một người bạn ngưỡng mộ, giám khảo có thể hỏi Why do campaigns use famous faces? Thay vì kể thêm tiểu sử, thử phân biệt khả năng kéo người xem tới một vấn đề với khả năng thuyết phục họ hành động. Ví dụ cần giải thích được cơ chế vừa nêu."
+        ],
+        [
+          "Khi câu hỏi tiếp theo làm khó lập luận cũ",
+          "Giả sử bạn vừa nói Fame helps a campaign. Với What if the person knows very little about it?, có thể trả lời That matters more if they’re explaining the policy than if they’re introducing a guest. Cấu trúc more… than… tách hai vai trò, giúp bạn bảo vệ phần còn đúng và thu hẹp phần quá rộng. Nếu cần sửa một từ, đặt từ thay thế gần chỗ sai rồi tiếp tục ý."
+        ],
+        [
+          "Dùng thang Speaking để nghe lại",
+          "Nghe hai trích đoạn Part 3 đính kèm và ghi thời điểm có một luận điểm được mở rộng, một cách diễn đạt lại và một chỗ nhấn làm rõ ý. Khi tự nghe, dùng bốn tiêu chí Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, Pronunciation. Điểm của trích đoạn tham khảo không dự báo điểm của bạn. Để đánh giá toàn kỹ năng cần một lượt thi đủ ba phần, thường 11–14 phút."
+        ]
+      ],
+      "vocab": [
+        [
+          "draw attention to",
+          "thu hút sự chú ý vào",
+          "A familiar voice can draw attention to an overlooked issue.",
+          "Đích sau to là vấn đề được chú ý. Chưa hàm ý người nghe đã đồng tình."
+        ],
+        [
+          "lend credibility to",
+          "làm tăng độ tin cậy cho",
+          "An independent review could lend credibility to the claim.",
+          "Nêu nguồn khiến một nhận định đáng tin hơn trong mắt người đọc."
+        ],
+        [
+          "speak on behalf of",
+          "phát biểu đại diện cho",
+          "Did residents ask the actor to speak on behalf of the community?",
+          "Có hàm ý đại diện. Tự kể trải nghiệm của mình có phạm vi hẹp hơn."
+        ],
+        [
+          "in the public eye",
+          "thường xuyên được công chúng chú ý",
+          "People in the public eye face unusual scrutiny.",
+          "Áp dụng với người có mức độ hiện diện công khai cao."
+        ],
+        [
+          "take a back seat",
+          "lùi về vai trò ít nổi bật hơn",
+          "The host should take a back seat once the discussion begins.",
+          "Dùng tự nhiên khi người dẫn chủ động nhường lời."
+        ],
+        [
+          "follow through on",
+          "thực hiện đến cùng điều đã hứa hoặc định làm",
+          "Will viewers follow through on their pledges?",
+          "Phân biệt lời hứa lúc đầu với hành động về sau."
+        ]
+      ],
+      "reading": [
+        "Một gương mặt quen thuộc xuất hiện trong chiến dịch",
+        "A housing charity invited a television presenter to introduce a short film about temporary accommodation. Online views rose sharply in the week of her appearance. A trustee, eager to renew the arrangement, described the experiment as proof that the presenter had won the public’s trust. The director was less convinced. Anyone who watched even the opening seconds counted as a viewer, and most people who reached the donation page had arrived through a link in a tenants’ newsletter. The director nevertheless defended inviting the presenter back, this time to interview residents about their proposals. In her view, the presenter’s greatest asset was a willingness to disappear from the conversation once a guest had found the words to describe an experience that outsiders routinely misunderstood. The next film would be judged partly on whether viewers could recall what the residents had asked for."
+      ],
+      "listening": [
+        "Nhà sản xuất chọn đoạn mở cho một chương trình gây quỹ",
+        "We recorded three openings with the singer. In the first, she explains how the emergency fund allocates money. She got every detail right, as it happens, but viewers in our trial seemed to think she was on the committee. In the second, she tells a story about moving house as a child. Everyone remembered the story, hardly anyone remembered the fund. So we’re going with the third, where she asks a volunteer what happens to the first pound someone gives. You still hear a voice you recognise, but the person answering is somebody who actually handles donations."
+      ],
+      "guide": [],
+      "order": [
+        "A familiar face can persuade people to stop and watch a campaign film.",
+        "That initial attention is easily mistaken for agreement.",
+        "To distinguish the two, organisers could ask viewers which proposal they support and why.",
+        "Their replies would reveal more about persuasion than a count of video plays.",
+        "That initial attention tóm việc dừng xem. The two nối chú ý với đồng ý. Their replies cần một câu hỏi đã đặt cho người xem, qua đó trở về tiêu chí đánh giá sức thuyết phục."
+      ],
+      "questions": [
+        [
+          "R",
+          "Which claim would the director be most likely to endorse?",
+          "A presenter can make room for residents’ own accounts.",
+          "Increased viewing figures demonstrate public confidence.",
+          "The presenter personally drove most traffic to the donation page.",
+          "Willingness to disappear from the conversation là khả năng nhường chỗ để cư dân tự nói, điều giám đốc đánh giá cao.",
+          "Đây là suy luận của trustee mà director còn hoài nghi vì chỉ vài giây cũng tính một lượt.",
+          "Phần lớn người tới trang quyên góp đi qua bản tin của người thuê nhà. Không có căn cứ gán họ cho người dẫn."
+        ],
+        [
+          "R",
+          "What would the proposed recall test capture that a view count misses?",
+          "Whether the residents’ requests registered with viewers",
+          "Whether the presenter was recognised in the opening shot",
+          "Whether viewers subsequently donated via the newsletter",
+          "Recall what the residents had asked for đo xem thông điệp cụ thể có được ghi nhớ.",
+          "Không có đề xuất kiểm tra mức nhận diện người dẫn, dù người này nổi tiếng.",
+          "Nhớ một yêu cầu và thực hiện quyên góp là hai kết quả khác nhau. Bài kiểm tra chỉ hỏi điều thứ nhất."
+        ],
+        [
+          "L",
+          "Why was the first opening rejected despite its accuracy?",
+          "It gave a misleading impression of the singer’s role.",
+          "The committee objected to how donations were spent.",
+          "Test viewers forgot the singer’s childhood story.",
+          "Viewers… thought she was on the committee là suy diễn sai về thẩm quyền, dù lời giải thích đúng.",
+          "Không có phát biểu phản đối chi tiêu từ hội đồng. Nhóm đưa phản hồi là người xem thử.",
+          "Câu chuyện thời thơ ấu thuộc đoạn hai. Mọi người lại nhớ chuyện hơn nhớ quỹ."
+        ],
+        [
+          "L",
+          "In the selected opening, who explains what happens to a donation?",
+          "A volunteer who handles contributions",
+          "The singer who introduces the question",
+          "A member of the trial audience",
+          "Trong phương án ba, người trả lời là tình nguyện viên trực tiếp xử lý tiền.",
+          "Ca sĩ đặt câu hỏi, chuyển vai trò giải thích cho người xử lý tiền.",
+          "Khán giả thử chỉ tham gia đánh giá bản quay, không trả lời câu hỏi trong đoạn được chọn."
+        ],
+        [
+          "V",
+          "“She was asked to represent the tenants at the hearing.” Which phrase best describes her role?",
+          "Speak on behalf of the tenants.",
+          "Draw attention to the tenants.",
+          "Follow through on a promise to the tenants.",
+          "On behalf of thể hiện vai trò được đề nghị phát biểu đại diện.",
+          "Gây chú ý tới người thuê không nhất thiết có quyền đại diện họ.",
+          "Thực hiện lời hứa không đồng nghĩa được chỉ định làm đại diện tại phiên họp."
+        ],
+        [
+          "G",
+          "Điền cặp từ để so mức độ quan trọng giữa hai vai trò. Expertise matters ___ when explaining a policy ___ when introducing a guest.",
+          "more / than",
+          "as much / than",
+          "more / as",
+          "More đi với than để so mức cao hơn giữa hai tình huống song song.",
+          "As much cần theo sau bằng as khi diễn tả bằng nhau.",
+          "More không bắt cặp với as trong cấu trúc so sánh hơn này."
+        ],
+        [
+          "W",
+          "Đề hỏi liệu người nổi tiếng nên dẫn dắt các chiến dịch hay không. Luận đề nào ủng hộ sự tham gia của họ nhưng giới hạn quyền quyết định?",
+          "They can attract an audience, but those affected should set the agenda.",
+          "Public campaigns are important, and many famous people are willing to help.",
+          "I fully endorse celebrity leadership whenever a campaign seeks public support.",
+          "Câu giao vai trò thu hút công chúng cho người nổi tiếng, còn quyền định hướng cho người chịu tác động.",
+          "Chỉ nêu hai sự thật chung, chưa đánh giá ai nên dẫn dắt.",
+          "Fully endorse ủng hộ trọn vẹn trong phạm vi rộng nêu ra, thiếu ranh giới giữa hai vai trò."
+        ],
+        [
+          "W",
+          "Đoạn thân bài cho rằng sự nổi tiếng có thể lấn át thông điệp. Ví dụ nào kiểm tra trực tiếp lập luận này?",
+          "Viewers remembered the singer but could not name the cause.",
+          "The film attracted a larger audience than the organiser expected.",
+          "The singer had been involved with local charities for several years.",
+          "Hai vế so ngay điều người xem giữ lại về gương mặt và về mục tiêu.",
+          "Khán giả đông chưa cho thấy họ nhớ ai hoặc nhớ điều gì.",
+          "Thời gian tham gia từ thiện thuộc lý lịch người nổi tiếng, không đo sự lấn át thông điệp."
+        ],
+        [
+          "S",
+          "“But surely more attention is always good?” Câu nào vừa tiếp nhận ý người hỏi vừa chỉ ra giới hạn?",
+          "It helps initially, unless the guest becomes the whole story.",
+          "Yes, publicity gets attention because people notice publicity.",
+          "I’ve got a favourite actor who appears in a lot of adverts.",
+          "Initially thừa nhận lợi ích đầu, unless nêu ngoại lệ khi nhân vật chiếm hết nội dung.",
+          "Câu chỉ dùng notice để lặp lại attention, không xét giới hạn của always.",
+          "Sở thích diễn viên không kiểm tra giả định về hiệu quả của chú ý."
+        ],
+        [
+          "S",
+          "“Would an expert always be a better spokesperson?” Câu nào phân biệt hiểu biết và cách truyền đạt?",
+          "Not necessarily. Knowing the subject and explaining it are different skills.",
+          "Yes. Anyone with a qualification can always hold an audience’s attention.",
+          "An expert probably knows more technical terms than a television presenter.",
+          "Not necessarily trực tiếp bác always và tách năng lực chuyên môn khỏi khả năng diễn giải.",
+          "Anyone và always gộp hai kỹ năng thành bảo đảm chưa được chứng minh.",
+          "Biết nhiều thuật ngữ là một khía cạnh chuyên môn, chưa nói có thể truyền đạt dễ hiểu không."
+        ]
+      ],
+      "write": [
+        "IELTS Writing Task 2. Khoảng 40 phút, ít nhất 250 từ. Some people believe that famous people should take the leading role in public campaigns for social change. To what extent do you agree or disagree? Support your view with reasons and examples.",
+        "A well-known face can bring an obscure problem to the attention of millions of people. I would welcome the involvement of public figures in many campaigns, but I largely disagree that they should lead them. The ability to attract an audience is a poor basis on which to decide who sets a campaign’s priorities.¶There are circumstances in which a famous person is particularly well placed to open a debate. Consider an actor who struggled to read at school and is willing to talk about the experience on television. An adult who feels embarrassed about attending a literacy class might find it reassuring to hear someone they admire describe the same difficulty. A short interview could prompt that viewer to look for a local course.¶Deciding what the campaign should ask for, however, requires a different kind of knowledge. The actor may have benefited from a private tutor and understandably want to promote individual tuition. Adults currently trying to enrol in classes might identify a more pressing obstacle, such as the absence of childcare during evening lessons. If the actor controls the campaign, the appeal of a personal success story could divert funds from a service that would enable many more learners to attend.¶I would therefore give learners and course providers the authority to determine the campaign’s objectives. They could then invite the actor to introduce a discussion in which potential students explain what would make a difference to them. A public figure who also has relevant experience of organising such services might reasonably chair that discussion, but it is the experience, rather than the fame, that would justify the appointment.",
+        "Largely disagree xác định mức độ bác việc dẫn dắt dù vẫn hoan nghênh tham gia. Cùng một ví dụ xóa mù chữ được dùng hai lần với chức năng khác nhau. Đoạn hai nêu khả năng gỡ mặc cảm. Đoạn ba cho thấy câu chuyện cá nhân có thể dẫn đến phân bổ tiền sai nhu cầu. Điều kiện cuối làm rõ vì sao có ngoại lệ.",
+        "Phân biệt tham gia với quyền quyết định",
+        "Duy trì mức độ đồng ý qua ví dụ và kết luận",
+        "Ít nhất 250 từ, dùng giả định đúng và kiểm tra đại từ quy chiếu"
+      ],
+      "speak": [
+        "Part 3. Ghi âm hai lượt trả lời liền nhau, tổng cộng khoảng 65–85 giây. Giám khảo hỏi Why do charities invite famous people to work with them? Sau câu trả lời đầu, xử lý câu tiếp But what if an ordinary volunteer knows much more about the issue?",
+        "Well, a charity can spend months trying to get five minutes on a national radio programme. If a singer with a new album out agrees to talk about its work, the producer may suddenly find a slot. That gives the charity a chance to reach people who’d never think of looking at its website. Whether they remember anything beyond the singer’s name is another matter.¶In that case, I’d have the volunteer do most of the talking. Say the charity delivers meals to older people. The singer might ask why a visit takes half an hour when it takes ten seconds to hand over a bag. A volunteer could explain that, for some people, it’s the only conversation they’ll have all day. I think that exchange would stay with me far longer than a celebrity asking me to be generous.",
+        "Lượt đầu phân biệt có được thời lượng phát sóng và khiến người nghe nhớ. Lượt sau dùng In that case để bám phản biện. Tạo khoảng nghỉ ngắn giữa half an hour và ten seconds, rồi hạ giọng ở all day. Đối chiếu bản thu với bốn tiêu chí ở mục học, đừng chấm phát âm qua chữ viết.",
+        "Lượt đầu nêu cơ chế tiếp cận công chúng",
+        "Lượt sau trực tiếp xét lợi thế của tình nguyện viên",
+        "Thu đủ hai lượt và đánh dấu chỗ nhấn làm rõ tương phản"
+      ],
+      "links": {
+        "R": [
+          [
+            "Anyone who watched even the opening seconds counted as a viewer",
+            "Điểm yếu của số lượt xem",
+            "",
+            "Chỉ xem vài giây cũng được tính một lượt, nên mức tăng này chưa đủ chứng minh công chúng tin tưởng người dẫn chương trình."
+          ],
+          [
+            "a willingness to disappear from the conversation",
+            "Lý do giám đốc vẫn muốn mời lại",
+            "",
+            "Khi khách mời đã tìm được lời để kể, người dẫn sẵn lòng nhường lời cho chính những cư dân thường bị người ngoài hiểu lầm."
+          ],
+          [
+            "whether viewers could recall what the residents had asked for",
+            "Tiêu chí đánh giá bộ phim tiếp theo",
+            "",
+            "Điều cần kiểm tra sau khi xem là khán giả có nhớ các đề xuất của cư dân hay không."
+          ]
+        ],
+        "L": [
+          [
+            "viewers in our trial seemed to think she was on the committee",
+            "Đoạn đầu khiến người xem hiểu nhầm vai trò",
+            "",
+            "Ca sĩ giải thích đúng mọi chi tiết về cách phân bổ tiền, nhưng cách trình bày khiến người xem tưởng cô thuộc ban điều hành quỹ."
+          ],
+          [
+            "Everyone remembered the story, hardly anyone remembered the fund",
+            "Kỷ niệm tuổi thơ lấn át thông điệp",
+            "",
+            "Ở bản thứ hai, hai vế lặp lại “remembered” để làm nổi bật khoảng cách giữa số người nhớ câu chuyện và số người nhớ quỹ."
+          ],
+          [
+            "she asks a volunteer what happens to the first pound someone gives",
+            "Cách mở đầu được chọn",
+            "",
+            "Ở bản thứ ba, giọng ca quen thuộc thu hút người nghe bằng câu hỏi, còn người trực tiếp xử lý tiền quyên góp sẽ trả lời."
+          ]
+        ],
+        "W": [
+          [
+            "I would welcome the involvement of public figures in many campaigns",
+            "Thừa nhận lợi ích của việc tham gia",
+            "",
+            "Tác giả ủng hộ người nổi tiếng góp mặt, rồi dùng “but” để tách việc góp mặt khỏi quyền lãnh đạo chiến dịch."
+          ],
+          [
+            "the absence of childcare during evening lessons",
+            "Trở ngại mà người trong cuộc thấy rõ",
+            "",
+            "Diễn viên từng được kèm riêng có thể muốn nhân rộng cách học đó, trong khi người học buổi tối lại cần chỗ gửi con để đến lớp."
+          ],
+          [
+            "it is the experience, rather than the fame, that would justify the appointment",
+            "Điều kiện để giao vai trò chủ trì",
+            "",
+            "Tác giả chấp nhận ngoại lệ khi người nổi tiếng từng tổ chức dịch vụ liên quan. Chính kinh nghiệm ấy giúp họ đủ sức điều hành cuộc thảo luận."
+          ]
+        ],
+        "S": [
+          [
+            "the producer may suddenly find a slot",
+            "Sức hút giúp tổ chức có giờ lên sóng",
+            "",
+            "Tổ chức từ thiện có thể chờ hàng tháng để được nói năm phút trên đài. Sự góp mặt của ca sĩ có thể khiến nhà sản xuất thu xếp được lịch."
+          ],
+          [
+            "Whether they remember anything beyond the singer’s name is another matter",
+            "Đặt nghi vấn về điều đọng lại",
+            "",
+            "Sau khi nêu lợi thế tiếp cận thính giả mới, người nói để ngỏ khả năng họ chỉ nhớ tên ca sĩ."
+          ],
+          [
+            "it’s the only conversation they’ll have all day",
+            "Chi tiết cho thấy giá trị của chuyến thăm",
+            "",
+            "Giao túi thức ăn chỉ mất mười giây. Với một số người cao tuổi, nửa giờ tình nguyện viên ở lại là dịp duy nhất trong ngày để trò chuyện."
+          ]
+        ]
+      }
+    }
+  ]
+}

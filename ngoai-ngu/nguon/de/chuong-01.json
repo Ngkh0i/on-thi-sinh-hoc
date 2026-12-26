@@ -1,0 +1,578 @@
+{
+  "stage": {
+    "level": "A1",
+    "title": "Hội thoại cơ bản",
+    "action": "Tự giới thiệu ở lớp nhạc, sau đó hẹn bạn tại ga. Ghi danh từ kèm mạo từ và luyện lại từng mốc giờ.",
+    "goal": "Giới thiệu bản thân, hỏi giờ, địa điểm và viết một tin nhắn hẹn.",
+    "anchor": [
+      "DE0019",
+      "DE0933",
+      "DE0001",
+      "DE0004"
+    ],
+    "start": 1,
+    "end": 6
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "chapter": 1,
+      "id": "DE-01",
+      "title": "Làm quen ở lớp nhạc",
+      "objective": "Chào đúng vai, nói tên, quê quán và nơi ở, hỏi lại khi nghe chưa rõ họ.",
+      "refs": [
+        "DE0019",
+        "DE0023",
+        "DEY0704"
+      ],
+      "teach": [
+        [
+          "Đọc tên và nghe nguyên âm",
+          "Trong wie và Sie, ie thường ghi âm i dài /iː/. Trong mein và heißen, ei trượt từ a sang i /aɪ̯/. Đọc chậm Wie heißen Sie? rồi ghép liền ba tiếng. Để tạo âm /ç/ cuối ich, giữ đầu lưỡi gần răng dưới, nâng phần giữa lưỡi lên gần vòm cứng rồi thổi nhẹ. Thử luân phiên ich và auch. Sau au trong auch, chỗ tạo âm /x/ lùi về phía sau."
+        ],
+        [
+          "Chọn cách xưng hô và chia động từ",
+          "Với nhân viên lạ, dùng Guten Tag! Wie heißen Sie? Khi hai bạn đã xưng du, hỏi Hallo! Wie heißt du? Học theo cặp ich bin, du bist, Sie sind và ich heiße, du heißt, Sie heißen. Đại từ lịch sự Sie viết hoa cả giữa câu. Sau lời chào có dấu phẩy ở đầu thư, câu tiếp tục bằng chữ thường nếu từ đầu là ich."
+        ],
+        [
+          "Ba thông tin dễ nghe lẫn",
+          "Ich komme aus Hue trả lời Woher? về xuất xứ. Ich wohne in Bonn trả lời Wo? về nơi ở. Ich spiele gern Klavier nói điều mình thích làm. Trong câu kể, động từ đã chia đứng ở vị trí thứ hai tính theo cụm. Đổi Ich wohne jetzt in Bonn thành Jetzt wohne ich in Bonn và nghe xem ich chuyển đi đâu. Muốn hỏi có hay không, đưa động từ lên trước như Wohnen Sie in Bonn? Để phủ định địa điểm, đặt nicht trước cụm đó trong Ich wohne nicht in Bonn."
+        ]
+      ],
+      "vocab": [
+        [
+          "Guten Tag",
+          "Xin chào, dùng lịch sự ban ngày",
+          "Guten Tag, Frau Berger!",
+          "Dùng Frau hoặc Herr với họ khi chào người lớn chưa thân."
+        ],
+        [
+          "ich heiße",
+          "tôi tên là",
+          "Hallo, ich heiße Nina.",
+          "Dạng nguyên mẫu là heißen. Chữ ß ở đây đọc như /s/."
+        ],
+        [
+          "aus Vietnam",
+          "từ Việt Nam, quê ở Việt Nam",
+          "Ich komme aus Vietnam.",
+          "Ở đây tên nước đi sau aus và không cần mạo từ."
+        ],
+        [
+          "in Leipzig",
+          "ở Leipzig",
+          "Jetzt wohne ich in Leipzig.",
+          "Trong câu này, in chỉ thành phố đang cư trú."
+        ],
+        [
+          "gern singen",
+          "thích hát",
+          "Ich möchte gern singen.",
+          "Với động từ đã chia, dùng ich singe gern. Gern bổ nghĩa cho hành động. Ich möchte gern singen diễn tả mong muốn được hát."
+        ],
+        [
+          "Wie bitte?",
+          "Xin nhắc lại được không?",
+          "Wie bitte? Meinen Sie Mai oder Kai?",
+          "Lên giọng nhẹ rồi nói rõ phần mình nghe chưa chắc."
+        ]
+      ],
+      "reading": [
+        "Tấm thẻ của bạn cùng lớp",
+        "Hallo! Ich heiße Mai Tran. Ich komme aus Vietnam. Jetzt wohne ich in Leipzig. Ich singe gern. Mein Bruder Nam wohnt in Dresden. Er spielt Klavier. Wir lernen beide Deutsch."
+      ],
+      "listening": [
+        "Lời nhắn đầu tiên của thầy dạy nhạc",
+        "Guten Tag! Mein Name ist Paul Klein. Klein mit K. Ich komme aus Wien und wohne jetzt in Bonn. Ich spiele Gitarre. Frau Wolf singt heute mit Ihnen. Bis bald!"
+      ],
+      "guide": [],
+      "order": [
+        "Guten Tag, wie heißen Sie?",
+        "Ich heiße Jan Weiß.",
+        "Wie bitte, Weiß mit W?",
+        "Ja, genau, mein Name ist Weiß.",
+        "Câu mở đầu hỏi tên theo lối lịch sự. Jan cho biết họ Weiß để người nghe có thể hỏi lại chữ cái W. Ja, genau xác nhận đúng chi tiết vừa được hỏi."
+      ],
+      "questions": [
+        [
+          "R",
+          "Mai sống ở thành phố nào?",
+          "Leipzig",
+          "Dresden",
+          "Hà Nội",
+          "Mai tự nói Jetzt wohne ich in Leipzig. Jetzt đánh dấu nơi ở hiện tại.",
+          "Dresden đi với Mein Bruder Nam, người anh hoặc em trai.",
+          "Thẻ chỉ nêu Việt Nam là quê của Mai, không nêu Hà Nội."
+        ],
+        [
+          "R",
+          "Cả hai anh em cùng làm gì?",
+          "Học tiếng Đức",
+          "Chơi đàn piano",
+          "Hát trong lớp",
+          "Wir lernen beide Deutsch dùng beide để gộp cả hai người.",
+          "Er spielt Klavier nói riêng về Nam qua đại từ er.",
+          "Ich singe gern cho biết sở thích của Mai. Chưa biết Nam có hát cùng không."
+        ],
+        [
+          "L",
+          "Thầy tự giới thiệu họ của mình thế nào?",
+          "Klein mit K",
+          "Wolf mit W",
+          "Paul mit P",
+          "Thầy lặp Klein rồi nói mit K để người nghe ghi đúng họ.",
+          "Wolf là họ của người sẽ hát cùng lớp.",
+          "Paul là tên riêng đứng trước Klein. Thầy chỉ đánh vần phần họ."
+        ],
+        [
+          "L",
+          "Hôm nay ai hát cùng người nghe?",
+          "Frau Wolf",
+          "Herr Klein",
+          "Herr Wolf",
+          "Cụm Frau Wolf singt heute mit Ihnen xác định cả người lẫn hoạt động.",
+          "Herr Klein tự giới thiệu mình chơi ghi ta.",
+          "Lời nhắn gọi Frau Wolf, đổi thành Herr sẽ chỉ người khác."
+        ],
+        [
+          "V",
+          "Bạn muốn biết quê quán. Chọn câu hỏi khớp với Ich komme aus Vietnam.",
+          "Woher kommen Sie?",
+          "Wo wohnen Sie jetzt?",
+          "Wie heißen Sie?",
+          "Woher hỏi từ đâu đến nên đáp bằng aus kèm địa danh.",
+          "Wo wohnen hỏi nơi đang sống, có thể khác quê.",
+          "Wie heißen hỏi tên nên cần họ tên làm câu trả lời."
+        ],
+        [
+          "G",
+          "Đưa Jetzt lên đầu câu Ich wohne jetzt in Bonn. Chọn trật tự chuẩn.",
+          "Jetzt wohne ich in Bonn.",
+          "Jetzt ich wohne in Bonn.",
+          "Jetzt wohnen ich in Bonn.",
+          "Jetzt chiếm vị trí đầu, wohne đứng thứ hai rồi mới tới ich.",
+          "Đặt ich trước wohne làm động từ lùi sang vị trí thứ ba.",
+          "Wohnen không chia theo ich. Ngôi thứ nhất số ít là wohne."
+        ],
+        [
+          "W",
+          "Bạn gửi thư lần đầu cho cô Weber ở văn phòng. Cách mở nào lịch sự và đúng dấu câu?",
+          "Guten Tag, Frau Weber,",
+          "Hallo, wie heißt du?",
+          "Guten Tag, Herr Weber,",
+          "Frau đi với họ Weber, lời chào có dấu phẩy để tiếp tục thư.",
+          "Du quá thân trong tình huống này và bạn đã biết họ cô.",
+          "Herr đi với người nam, trong thư này người nhận là cô Weber."
+        ],
+        [
+          "W",
+          "Sau lời chào kết thúc bằng dấu phẩy, dòng nào viết đúng để tự giới thiệu?",
+          "ich heiße Linh Le.",
+          "Ich bin Linh Le.",
+          "ich heißen Linh Le.",
+          "Câu tiếp tục sau dấu phẩy nên ich viết thường, heiße chia cho ich.",
+          "Chữ I hoa phù hợp sau dấu chấm hoặc dấu chấm than khi bắt đầu câu mới.",
+          "Heißen cần đổi thành heiße khi chủ ngữ là ich."
+        ],
+        [
+          "S",
+          "Một bạn cùng lớp bảo cứ xưng du. Bạn hỏi lại tên thế nào?",
+          "Wie heißt du?",
+          "Wie heißen Sie?",
+          "Woher kommst du?",
+          "Du đi với heißt trong câu hỏi tên giữa hai bạn đã đồng ý xưng thân mật.",
+          "Sie vẫn giữ khoảng cách sau lời mời xưng du.",
+          "Woher hỏi quê quán dù đã chọn đúng đại từ."
+        ],
+        [
+          "S",
+          "Bạn nghe họ có thể là Mai hoặc Kai. Lời nào kiểm tra đúng chỗ chưa rõ?",
+          "Wie bitte, Mai oder Kai?",
+          "Ja, genau, Sie heißen Mai.",
+          "Wohnen Sie auch in Wien?",
+          "Wie bitte báo cần nghe lại, hai khả năng giúp người kia sửa ngay.",
+          "Ja, genau xác nhận Mai khi bạn chưa chắc mình nghe đúng.",
+          "Hỏi về Wien dẫn cuộc trò chuyện sang nơi ở."
+        ]
+      ],
+      "write": [
+        "Viết 20–35 từ cho cô Wolf. Chào lịch sự, cho biết tên, quê, thành phố đang sống và một sở thích âm nhạc. Ký tên.",
+        "Guten Tag, Frau Wolf,¶ich heiße An Le. Ich komme aus Vietnam und wohne jetzt in Bonn. Ich singe gern und spiele Gitarre. Meine Schwester spielt auch Gitarre.¶Viele Grüße¶An Le",
+        "Dòng đầu dùng họ người nhận. Hai động từ komme và wohne cùng chia theo ich, còn jetzt đánh dấu nơi ở hiện tại. Dòng Viele Grüße không cần dấu phẩy trước chữ ký.",
+        "Có lời chào bằng Frau và chữ ký",
+        "Tách quê với nơi ở bằng aus và in",
+        "Dùng gern với một hoạt động âm nhạc"
+      ],
+      "speak": [
+        "Làm quen với bạn cùng lớp đã xưng du trong khoảng 20 giây. Tự giới thiệu và hỏi tên bạn.",
+        "Hallo! Ich heiße Minh. Ich komme aus Hanoi. Jetzt wohne ich in Leipzig. Ich spiele gern Klavier. Und du? Wie heißt du?",
+        "Nghỉ nhẹ sau tên và sau mỗi địa danh. Đọc ie dài trong wie, chuyển âm ở ei trong heißt. Câu hỏi cuối nhường lượt cho bạn học.",
+        "Nói rõ tên và hai địa danh",
+        "Động từ đứng ngay sau Jetzt",
+        "Hỏi tên bằng du và heißt"
+      ],
+      "links": {
+        "R": [
+          [
+            "Ich komme aus Vietnam.",
+            "Quê của người viết",
+            "",
+            "Komme aus trả lời câu hỏi Woher? Danh từ sau aus là nơi Mai xuất thân."
+          ],
+          [
+            "Mein Bruder Nam wohnt in Dresden.",
+            "Nơi ở của Nam",
+            "",
+            "Chủ ngữ chuyển từ ich sang mein Bruder Nam. Vì vậy Dresden gắn với Nam."
+          ],
+          [
+            "Wir lernen beide Deutsch.",
+            "Điểm chung của hai anh em",
+            "",
+            "Wir gom Mai và Nam vào một nhóm. Beide cho biết cả hai cùng học tiếng Đức."
+          ]
+        ],
+        "L": [
+          [
+            "Klein mit K.",
+            "Chữ cái đầu của họ",
+            "",
+            "Paul vừa nói cả tên lẫn họ. Lặp Klein rồi thêm mit K giúp ghi đúng phần họ."
+          ],
+          [
+            "wohne jetzt in Bonn",
+            "Nơi sống hiện nay của thầy",
+            "",
+            "Jetzt chuyển mốc về hiện tại. Wien ở trước đó đi với komme aus nên là nơi xuất thân."
+          ],
+          [
+            "Frau Wolf singt heute mit Ihnen.",
+            "Người hát cùng lớp hôm nay",
+            "",
+            "Frau Wolf đứng ngay trước singt. Ihnen là cách thầy gọi người nghe lịch sự sau mit."
+          ]
+        ],
+        "W": [
+          [
+            "Guten Tag, Frau Wolf,",
+            "Mở thư lịch sự",
+            "",
+            "Người viết dùng Frau với họ của người nhận và để dấu phẩy cuối dòng chào."
+          ],
+          [
+            "ich heiße An Le.",
+            "Tự giới thiệu sau lời chào",
+            "",
+            "Heiße đi với ich. Chữ i viết thường vì câu tiếp tục từ lời chào có dấu phẩy."
+          ],
+          [
+            "Ich singe gern und spiele Gitarre.",
+            "Nói về sở thích âm nhạc",
+            "",
+            "Gern gắn với việc hát. Und nối thêm hoạt động chơi ghi ta của cùng người viết."
+          ]
+        ],
+        "S": [
+          [
+            "Ich komme aus Hanoi.",
+            "Giới thiệu nơi xuất thân",
+            "",
+            "Sau komme aus là Hà Nội, thành phố quê của Minh. Câu sau mới cho biết nơi đang ở."
+          ],
+          [
+            "Jetzt wohne ich in Leipzig.",
+            "Chuyển sang địa chỉ hiện tại",
+            "",
+            "Mở bằng Jetzt nên wohne đứng trước ich. In Leipzig trả lời câu hỏi ở đâu."
+          ],
+          [
+            "Und du? Wie heißt du?",
+            "Nhường lượt bằng câu hỏi tên",
+            "",
+            "Người nói chuyển từ ich sang du. Động từ heißt mang dạng dành cho bạn đang trò chuyện."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "chapter": 1,
+      "id": "DE-02",
+      "title": "Hẹn gặp trước khi tàu chạy",
+      "objective": "Đọc giờ, phân biệt giờ hẹn với giờ khởi hành và mô tả điểm gặp trong nhà ga.",
+      "refs": [
+        "DE0047",
+        "DE0057",
+        "DE07"
+      ],
+      "teach": [
+        [
+          "Nghe đồng hồ theo giờ kế tiếp",
+          "Halb neun là tám giờ rưỡi, đã đi nửa đường tới chín giờ. Viertel vor neun là tám giờ bốn mươi lăm. Trên bảng giờ tàu, 8.45 Uhr đọc là acht Uhr fünfundvierzig. Nghe những từ chỉ quan hệ trước khi chép số. Am đi với ngày trong am Samstag, còn um đặt trước giờ trong um halb neun."
+        ],
+        [
+          "Hỏi vị trí và chọn mạo từ",
+          "Với Wo? chỉ vị trí, dùng Dativ sau vor, neben hoặc in. Der Eingang thành vor dem Eingang, das Café thành neben dem Café và die Halle thành in der Halle. Im là in dem. Danh từ Đức viết hoa. Ghi cả giống và số nhiều, chẳng hạn der Zug, die Züge. Khi mua một vé, nói Ich brauche eine Fahrkarte. Với danh từ giống đực, ein Zug chuyển thành einen Zug trong Ich nehme einen Zug. Khi phủ định danh từ có ein, dùng kein với cùng kiểu đuôi, chẳng hạn Ich habe keine Fahrkarte."
+        ],
+        [
+          "Khung câu và âm tròn môi",
+          "Trong Der Zug fährt um neun ab, fährt đứng thứ hai và ab khép câu. Khi hỏi giờ, nói Wann fährt der Zug ab? Đọc Zug với /uː/, rồi nói Züge với /yː/ bằng cách giữ lưỡi như khi phát âm i dài và làm tròn môi. Thử tương tự với e dài và ö trong schön. Chữ z đầu Zug là /ts/."
+        ]
+      ],
+      "vocab": [
+        [
+          "am Samstag",
+          "vào thứ Bảy",
+          "Wir fahren am Samstag nach Köln.",
+          "Am là an dem trong cụm chỉ ngày."
+        ],
+        [
+          "um halb neun",
+          "lúc tám giờ rưỡi",
+          "Wir kommen um halb neun.",
+          "Nếu cần tránh nhầm sáng tối, ghi thêm morgens hoặc dùng giờ 24 tiếng."
+        ],
+        [
+          "vor dem Eingang",
+          "ở trước lối vào",
+          "Ich warte vor dem Eingang.",
+          "Der Eingang có số nhiều là die Eingänge. Ở đây vor diễn tả vị trí."
+        ],
+        [
+          "in der Halle",
+          "trong sảnh",
+          "Das Café ist in der Halle.",
+          "Die Halle có số nhiều là die Hallen. Der là dạng Dativ số ít ở đây."
+        ],
+        [
+          "am Gleis",
+          "ở chỗ đường tàu",
+          "Wir stehen schon am Gleis.",
+          "Das Gleis, die Gleise. Số sau Gleis giúp tìm đúng chỗ lên tàu."
+        ],
+        [
+          "abfahren",
+          "khởi hành, rời ga",
+          "Wann können wir abfahren?",
+          "Sau können, động từ nguyên mẫu giữ liền. Khi chia trong câu chính, nói wir fahren ab."
+        ]
+      ],
+      "reading": [
+        "Tin nhắn rủ đi Köln",
+        "Hallo Ali, am Samstag fahren wir nach Köln. Der Zug fährt um 9.10 Uhr von Gleis sechs ab. Wir treffen uns um Viertel vor neun in der Halle vor der Bäckerei. Ich kaufe die Fahrkarten. Bring bitte Wasser mit! Bis dann, Eva"
+      ],
+      "listening": [
+        "Bạn báo đổi chỗ hẹn sáng chủ nhật",
+        "Hallo Eva, hier ist Ali. Heute ist Sonntag. Unser Zug fährt um zehn Uhr ab. Wir treffen uns um halb zehn. Das Café ist zu. Ich warte vor dem Eingang neben der Uhr. Bis gleich!"
+      ],
+      "guide": [],
+      "order": [
+        "Wann fährt unser Zug ab?",
+        "Um acht Uhr, aber wir brauchen noch Fahrkarten.",
+        "Dann treffen wir uns schon um halb acht am Automaten.",
+        "Gut, ich bin um sieben Uhr dreißig dort.",
+        "Câu hỏi mở ra giờ tàu chạy. Aber thêm việc cần mua vé. Dann dùng thông tin ấy để đề nghị đến sớm. Dort chỉ máy bán vé và sieben Uhr dreißig xác nhận lại halb acht."
+      ],
+      "questions": [
+        [
+          "R",
+          "Theo tin nhắn của Eva, Ali nên có mặt lúc nào?",
+          "8 giờ 45",
+          "9 giờ 10",
+          "9 giờ 45",
+          "Viertel vor neun là trước chín giờ mười lăm phút, tức 8 giờ 45.",
+          "9 giờ 10 là giờ tàu rời ga sau lúc hẹn.",
+          "9 giờ 45 sẽ là Viertel vor zehn, muộn hơn cả giờ khởi hành."
+        ],
+        [
+          "R",
+          "Việc nào Eva nhờ Ali làm?",
+          "Mang nước",
+          "Mua vé tàu",
+          "Mua bánh mì",
+          "Bring bitte Wasser mit là lời nhờ đem nước theo.",
+          "Eva nhận phần mua vé qua Ich kaufe die Fahrkarten.",
+          "Bäckerei dùng làm mốc gặp nhau, không có lời nhờ mua bánh."
+        ],
+        [
+          "L",
+          "Hai bạn hẹn trước giờ tàu chạy bao lâu?",
+          "Ba mươi phút",
+          "Mười lăm phút",
+          "Một giờ đồng hồ",
+          "Halb zehn là 9 giờ 30, tàu chạy lúc zehn Uhr nên có nửa giờ.",
+          "Khoảng mười lăm phút sẽ ứng với Viertel vor zehn.",
+          "Nếu sớm một giờ thì phải hẹn lúc neun Uhr."
+        ],
+        [
+          "L",
+          "Ali đang chờ ở đâu?",
+          "Trước lối vào, cạnh đồng hồ",
+          "Trong quán cà phê ở nhà ga",
+          "Bên tiệm bánh trong sảnh",
+          "Vor dem Eingang và neben der Uhr cùng xác định một điểm.",
+          "Das Café ist zu có nghĩa quán đóng cửa.",
+          "Tiệm bánh là hẹn thứ Bảy trong bài đọc. Ali nói về ngày chủ nhật."
+        ],
+        [
+          "V",
+          "Bạn chỉ giờ khởi hành của tàu. Động từ nào hợp với Der Zug kann jetzt … ?",
+          "abfahren",
+          "warten",
+          "ankommen",
+          "Abfahren nêu lúc phương tiện rời điểm xuất phát.",
+          "Warten diễn tả đứng đợi, chưa rời đi.",
+          "Ankommen nhìn về lúc phương tiện đến đích."
+        ],
+        [
+          "G",
+          "Hoàn thành câu chỉ vị trí Ich stehe vor … Eingang.",
+          "dem",
+          "den",
+          "der",
+          "Eingang là giống đực, vor chỉ vị trí đi với Dativ nên dùng dem.",
+          "Den là Akkusativ giống đực số ít. Stehe ở đây chỉ nơi đứng.",
+          "Der là Nominativ của Eingang, không phải Dativ của danh từ giống đực này."
+        ],
+        [
+          "W",
+          "Bạn xác nhận hẹn thứ Sáu lúc bảy giờ. Cụm nào dùng đúng hai giới từ?",
+          "am Freitag um sieben Uhr",
+          "um Freitag am sieben Uhr",
+          "im Freitag um sieben Uhr",
+          "Am đứng trước ngày trong tuần, um đứng trước giờ cụ thể.",
+          "Hai giới từ đã đổi chỗ, khiến ngày và giờ đều sai.",
+          "Im dùng được với tháng như im Mai. Với Freitag cần am."
+        ],
+        [
+          "W",
+          "Bạn viết câu kể bắt đầu bằng Der Zug. Câu nào tách tiền tố đúng?",
+          "Der Zug fährt um acht ab.",
+          "Der Zug abfährt um acht.",
+          "Der Zug um acht fährt ab.",
+          "Trong câu chính, fährt ở vị trí hai, ab ở cuối sau giờ.",
+          "Abfährt viết liền có thể đứng cuối mệnh đề phụ. Câu này là câu chính.",
+          "Cụm um acht chen giữa chủ ngữ và động từ đã chia."
+        ],
+        [
+          "S",
+          "Bạn nghe halb elf và muốn đọc lại bằng giờ buổi sáng. Chọn lời xác nhận đúng.",
+          "Also um zehn Uhr dreißig?",
+          "Also um elf Uhr dreißig?",
+          "Also um zehn Uhr fünfzehn?",
+          "Halb elf lấy mười một giờ làm mốc kế tiếp nên là mười giờ rưỡi.",
+          "Mười một giờ rưỡi là halb zwölf.",
+          "Mười giờ mười lăm là Viertel nach zehn."
+        ],
+        [
+          "S",
+          "Bạn đã biết giờ nhưng chưa biết đường tàu số mấy. Hỏi thế nào?",
+          "Von welchem Gleis fährt der Zug ab?",
+          "Wann fährt der Zug nach Bonn ab?",
+          "Wo kaufe ich die Fahrkarten?",
+          "Von welchem Gleis yêu cầu người trả lời nêu đúng đường tàu khởi hành.",
+          "Wann yêu cầu nhắc lại giờ, thông tin bạn đã có.",
+          "Wo kaufe ich hỏi địa điểm mua vé."
+        ]
+      ],
+      "write": [
+        "Nhắn cho một người bạn 25–40 từ. Hẹn tại ga vào sáng thứ Bảy, nêu giờ và mốc gặp, giờ khởi hành muộn hơn và ai mua vé.",
+        "Hallo Mia,¶wir treffen uns am Samstagmorgen um halb acht vor dem Café im Bahnhof. Der Zug nach Mainz fährt um acht Uhr ab. Ich kaufe die Fahrkarten.¶Bis Samstag!¶Leo",
+        "Halb acht đi trước acht Uhr đúng nửa giờ. Vor dem Café im Bahnhof thu hẹp điểm gặp đến nơi cả hai có thể nhận ra. Câu cuối xác định người mua vé.",
+        "Có ngày và hai giờ theo đúng thứ tự",
+        "Dùng vor với Dativ để chỉ điểm gặp",
+        "Nêu rõ người mua vé"
+      ],
+      "speak": [
+        "Để lại lời nhắn khoảng 20–30 giây cho bạn. Quán cũ đóng cửa. Đề nghị điểm hẹn mới, đọc giờ theo hai cách và hỏi bạn có đồng ý không.",
+        "Hallo Tim, hier ist Lea. Das Café ist heute zu. Wir treffen uns vor der Bäckerei in der Halle. Geht es um halb neun, also um acht Uhr dreißig? Passt das für dich?",
+        "Nhấn zu để báo thay đổi. Ngắt sau halb neun rồi nhắc lại bằng số. Trong für, giữ đầu lưỡi ở phía trước và tròn môi khi phát âm ü.",
+        "Nêu lý do đổi chỗ",
+        "Đọc hai cách cho cùng một giờ",
+        "Kết bằng câu hỏi để bạn xác nhận"
+      ],
+      "links": {
+        "R": [
+          [
+            "um 9.10 Uhr von Gleis sechs",
+            "Giờ và đường tàu khởi hành",
+            "",
+            "Hai cụm nằm giữa fährt và ab, lần lượt nêu thời điểm rời ga và đường tàu số sáu."
+          ],
+          [
+            "um Viertel vor neun",
+            "Giờ hai bạn gặp nhau",
+            "",
+            "Viertel vor lùi mười lăm phút so với chín giờ, tức tám giờ bốn mươi lăm."
+          ],
+          [
+            "Bring bitte Wasser mit!",
+            "Việc nhờ Ali làm",
+            "",
+            "Bring và mit tạo mệnh lệnh của mitbringen. Người nhận được nhờ đem nước đi cùng."
+          ]
+        ],
+        "L": [
+          [
+            "Unser Zug fährt um zehn Uhr ab.",
+            "Tàu đi lúc mười giờ",
+            "",
+            "Fährt … ab bao lấy cụm giờ, cho biết thời điểm khởi hành của tàu."
+          ],
+          [
+            "Wir treffen uns um halb zehn.",
+            "Hẹn lúc chín giờ rưỡi",
+            "",
+            "Halb lấy mười giờ làm mốc kế tiếp nên hai người gặp trước lúc tàu đi nửa giờ."
+          ],
+          [
+            "vor dem Eingang neben der Uhr",
+            "Mốc tìm Ali",
+            "",
+            "Vor dem Eingang chỉ lối vào, còn neben der Uhr thu hẹp vị trí đến cạnh đồng hồ."
+          ]
+        ],
+        "W": [
+          [
+            "am Samstagmorgen um halb acht",
+            "Hẹn sáng thứ Bảy lúc bảy rưỡi",
+            "",
+            "Am chỉ buổi gắn với ngày. Um đi trước giờ và halb acht là nửa giờ trước tám giờ."
+          ],
+          [
+            "vor dem Café im Bahnhof",
+            "Xác định đúng điểm gặp",
+            "",
+            "Vor dem Café cho biết đứng ngoài quán, im Bahnhof xác định quán trong ga."
+          ],
+          [
+            "Ich kaufe die Fahrkarten.",
+            "Người viết nhận mua vé",
+            "",
+            "Chính ich đứng trước kaufe. Mia có thể yên tâm Leo phụ trách phần vé."
+          ]
+        ],
+        "S": [
+          [
+            "Das Café ist heute zu.",
+            "Lý do rời chỗ hẹn cũ",
+            "",
+            "Zu đi sau ist ở đây nghĩa là đóng cửa. Heute giới hạn thông tin trong hôm nay."
+          ],
+          [
+            "um halb neun, also um acht Uhr dreißig",
+            "Nói lại cùng giờ theo cách khác",
+            "",
+            "Also đưa ra cách đọc rõ bằng số cho tám giờ rưỡi, tránh hiểu nhầm thành chín rưỡi."
+          ],
+          [
+            "Passt das für dich?",
+            "Xin bạn xác nhận",
+            "",
+            "Das gọi lại phương án vừa nêu. Für dich hướng câu hỏi về sự thuận tiện của người nghe."
+          ]
+        ]
+      }
+    }
+  ]
+}

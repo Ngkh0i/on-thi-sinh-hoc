@@ -1,0 +1,579 @@
+{
+  "stage": {
+    "level": "B2",
+    "title": "Lập luận có đối chứng",
+    "action": "Phân biệt nguyên nhân, hệ quả và nhượng bộ. Đặt hai nhóm chịu ảnh hưởng cạnh nhau trước khi đề xuất cách xử lý.",
+    "goal": "Một đoạn ý kiến có ví dụ, một luận điểm đối lập và phản hồi bằng lời.",
+    "anchor": [
+      "FR0124",
+      "FR0125",
+      "FRX0783",
+      "FRX0972",
+      "FR0016"
+    ],
+    "start": 21,
+    "end": 27
+  },
+  "lessons": [
+    {
+      "n": 7,
+      "chapter": 4,
+      "id": "FR-07",
+      "title": "Mang hộp về rồi trả ở đâu?",
+      "objective": "Đối chiếu hai phương án hoàn vỏ hộp, viết đoạn nhượng bộ và bảo vệ lựa chọn bằng một tình huống cụ thể.",
+      "refs": [
+        "FR0124",
+        "FR0016",
+        "FRY0102"
+      ],
+      "teach": [
+        [
+          "Bốn kiểu nối có mục đích khác nhau",
+          "Puisque les caisses ferment tôt, on installe une borne lấy một lý do đã biết làm điểm xuất phát. Les caisses ferment tôt, si bien que certains renoncent nêu hệ quả thực tế. Certes, la borne coûte cher. Elle reste toutefois utile thừa nhận một bất lợi rồi giới hạn sức nặng của nó. En revanche chuyển sang mặt đối chiếu khác, chẳng hạn phí vận hành của phương án thứ hai."
+        ],
+        [
+          "So sánh cùng một việc",
+          "Khi ai đó khẳng định une solution plus simple, hãy hỏi plus simple pour qui et à quel moment ? Tách thao tác trả hộp, nhận lại tiền và xử lý sự cố. Câu Le retour est immédiat mais le remboursement prend deux jours cho thấy hai tốc độ có thể khác nhau."
+        ],
+        [
+          "Câu điều kiện có thể thực hiện",
+          "Trong Si le magasin accepte tous les formats, les clients viendront plus souvent, mệnh đề sau si dùng hiện tại, kết quả dự đoán dùng tương lai đơn. Muốn trình bày như giả định thận trọng hơn, dùng Si le magasin acceptait tous les formats, les clients viendraient plus souvent."
+        ]
+      ],
+      "vocab": [
+        [
+          "la consigne",
+          "tiền đặt cọc bao bì",
+          "La consigne est de trois euros par boîte.",
+          "Trong ngữ cảnh thi, consigne lại là yêu cầu của đề. Ở đây số tiền và hộp xác định nghĩa."
+        ],
+        [
+          "un point de collecte",
+          "điểm thu gom",
+          "Un point de collecte ouvrira près du marché.",
+          "Collecte chỉ khâu nhận lại, chưa nói cách hoàn tiền."
+        ],
+        [
+          "une borne de retour",
+          "máy nhận đồ trả lại",
+          "Une borne de retour fonctionne même le soir.",
+          "Borne trong dịch vụ thường là thiết bị tự phục vụ."
+        ],
+        [
+          "rendre la monnaie",
+          "thối lại tiền lẻ",
+          "Cette caisse peut rendre la monnaie.",
+          "Phân biệt với rembourser la consigne là hoàn đúng khoản đặt cọc."
+        ],
+        [
+          "un avoir",
+          "phiếu hoặc khoản ghi có để mua lần sau",
+          "Le magasin lui a proposé un avoir.",
+          "Gắn với việc mua tiếp, khác với khoản tiền khách có thể tự do sử dụng."
+        ],
+        [
+          "en revanche",
+          "đổi lại, xét ở mặt khác",
+          "La caisse ferme tôt. En revanche, on y reçoit des espèces.",
+          "Dùng khi đổi góc so sánh giữa hai mặt khác nhau của cùng vấn đề."
+        ]
+      ],
+      "reading": [
+        "Bản thử nghiệm hộp dùng nhiều lần ở chợ",
+        "Les trois traiteurs du marché vendent désormais leurs plats dans des boîtes consignées à trois euros. Deux formules de retour coexistent pendant six semaines. À la caisse de n’importe lequel des trois commerces, le client récupère immédiatement sa consigne en espèces, même sans ticket. Les caisses ferment cependant à quatorze heures. ¶ Une borne reste accessible jusqu’à vingt-deux heures à l’entrée du parking. Elle reconnaît les boîtes grâce au code imprimé sur le couvercle et délivre un avoir valable un mois chez les trois traiteurs. Si le code est effacé, il faut présenter la boîte à un commerçant. À la fin de l’essai, les vendeurs devront choisir un dispositif permanent. Ils sollicitent notamment l’avis des clients qui ne viennent au marché qu’occasionnellement."
+      ],
+      "listening": [
+        "Ý kiến của người bán trong cuộc họp chợ",
+        "J’entends dire que la borne nous ferait gagner une heure par jour. C’est vrai qu’on passe moins de temps à manipuler des pièces. En revanche, chaque matin, je dois vider la machine et trier les boîtes par taille. Hier, cette opération m’a pris quarante minutes parce que plusieurs couvercles étaient coincés. D’habitude, vingt minutes suffisent. À mon avis, avant d’annoncer un gain, il faudrait compter aussi ce travail du matin."
+      ],
+      "guide": [],
+      "order": [
+        "À la caisse, la consigne est rendue en espèces.",
+        "Ce remboursement immédiat convient aux clients de passage.",
+        "Ces derniers trouvent toutefois souvent les caisses fermées à leur arrivée.",
+        "Pour concilier ces deux contraintes, proposons une permanence en fin de journée.",
+        "Ce remboursement nhắc lại việc hoàn bằng tiền mặt. Ces derniers trỏ về clients de passage. Chỉ sau khi biết cả nhu cầu hoàn ngay và trở ngại giờ mở cửa, người viết mới có thể nói ces deux contraintes."
+      ],
+      "questions": [
+        [
+          "R",
+          "Khách qua đường muốn lấy lại tiền mặt lúc 13 giờ, vừa làm mất hóa đơn. Họ có thể làm gì?",
+          "Đến quầy bất kỳ trong ba quầy.",
+          "Chỉ đến nơi đã bán hộp ban đầu.",
+          "Đưa hộp vào máy để nhận tiền mặt.",
+          "N’importe lequel và même sans ticket cho phép trả ở cả ba quầy trước 14 giờ mà không cần hóa đơn.",
+          "Bài cố ý nói n’importe lequel, gỡ hạn chế phải quay lại nơi mua.",
+          "Máy chỉ cấp avoir, không trả tiền mặt."
+        ],
+        [
+          "R",
+          "Vì sao máy có thể kém hấp dẫn với người rất ít quay lại chợ?",
+          "Phiếu mua hàng chỉ có hạn một tháng.",
+          "Chỉ một cửa hàng chấp nhận phiếu.",
+          "Máy đóng cùng lúc với các quầy.",
+          "Khách có thể không quay lại kịp hạn un mois để dùng khoản ghi có.",
+          "Phiếu dùng được chez les trois traiteurs, đủ cả ba cửa hàng.",
+          "Máy mở đến 22 giờ, muộn hơn giờ đóng quầy tám tiếng."
+        ],
+        [
+          "L",
+          "Bốn mươi phút là thời gian cho việc gì và trong hoàn cảnh nào?",
+          "Dọn và phân loại hôm có nắp bị kẹt.",
+          "Phân loại thường ngày khi máy hoạt động tốt.",
+          "Số phút tiết kiệm khi bớt trả tiền lẻ.",
+          "Hier và parce que plusieurs couvercles étaient coincés cho biết đó là một ca đặc biệt của việc dọn máy và phân loại.",
+          "Bình thường vingt minutes suffisent, tức khoảng hai mươi phút.",
+          "Người bán chưa tính được thời gian tiết kiệm ròng nên không thể gán số này cho khoản tiết kiệm."
+        ],
+        [
+          "L",
+          "Người bán đồng tình với nhận xét hẹp nào?",
+          "Thời gian xử lý tiền xu đã giảm.",
+          "Mỗi ngày chắc chắn tiết kiệm một giờ.",
+          "Việc phân loại hộp đã biến mất.",
+          "C’est vrai qu’on passe moins de temps à manipuler des pièces là phần người nói nhận là đúng.",
+          "Một giờ là ý người khác nêu qua j’entends dire. Người nói muốn tính lại.",
+          "Vider la machine et trier les boîtes vẫn là công việc mỗi sáng."
+        ],
+        [
+          "V",
+          "Khách nhận un avoir sau khi trả hộp. Người đó đang có gì?",
+          "Khoản có thể trừ vào lần mua tới.",
+          "Tiền lẻ nhận thừa khi thanh toán.",
+          "Hóa đơn xác nhận đã đặt cọc.",
+          "Un avoir tạo quyền sử dụng số tiền tại nơi chấp nhận trong thời hạn quy định.",
+          "Tiền thối lại là monnaie và có thể tiêu ở nơi khác.",
+          "Ticket ghi giao dịch ban đầu, không phải khoản ghi có mới."
+        ],
+        [
+          "G",
+          "Giữ điều kiện khả thi và dự báo ở tương lai trong “Si la caisse ... plus tard, je reviendrai.”",
+          "ferme",
+          "fermera",
+          "fermerait",
+          "Sau si chỉ điều kiện có thể xảy ra, dùng présent ferme với chủ ngữ la caisse.",
+          "Futur simple phù hợp ở vế kết quả reviendrai, không ở mệnh đề điều kiện này.",
+          "Conditionnel présent không đứng sau si theo kiểu điều kiện này."
+        ],
+        [
+          "W",
+          "Bạn đã viết “Certes, la borne reste accessible le soir.” Câu nào giới hạn lợi thế ấy đối với khách vãng lai?",
+          "Encore faut-il pouvoir utiliser l’avoir à temps.",
+          "Elle ouvre même après la fermeture des caisses.",
+          "C’est pourquoi son horaire est très pratique.",
+          "Encore faut-il đặt thêm điều kiện để lợi thế có giá trị, cụ thể là dùng phiếu kịp hạn.",
+          "Câu này chỉ diễn đạt lại ưu thế mở muộn vừa thừa nhận.",
+          "C’est pourquoi rút ra điểm thuận lợi, chưa tạo bước nhượng bộ ngược mong đợi."
+        ],
+        [
+          "W",
+          "Cần tóm tắt lời người bán mà không biến ngày bất thường thành thường lệ. Chọn câu nào?",
+          "Le tri a pris hier deux fois le temps habituel.",
+          "Le tri exige toujours quarante minutes.",
+          "La borne fait gagner quarante minutes par jour.",
+          "Quarante chia vingt bằng hai. Hier giữ đúng phạm vi một lần dọn và phân loại.",
+          "Toujours loại bỏ chi tiết ngày thường chỉ cần hai mươi phút.",
+          "Lời kể đo thời gian bỏ ra, chưa đo thời gian tiết kiệm."
+        ],
+        [
+          "S",
+          "Người đối thoại nói “La caisse, c’est trop lent.” Bạn muốn biết họ tính khâu nào. Hỏi gì?",
+          "Vous parlez de l’attente ou du remboursement ?",
+          "Vous voulez fermer toutes les caisses ?",
+          "Vous trouvez que trois euros, c’est excessif ?",
+          "Câu hỏi tách thời gian xếp hàng khỏi lúc hoàn tiền nên làm rõ chữ lent.",
+          "Gán cho họ chủ trương đóng quầy khi họ chỉ nhận xét về tốc độ.",
+          "Ba euro chuyển sang chi phí, không làm rõ khâu gây chậm."
+        ],
+        [
+          "S",
+          "Bạn muốn phản biện lịch sự nhận định “Tout le monde préfère la borne.” Câu nào đưa ra một trường hợp cụ thể?",
+          "Et le visiteur qui repart demain avec un avoir ?",
+          "Vous n’avez rien compris aux habitudes des clients.",
+          "Tout le monde adore les espèces.",
+          "Câu hỏi đưa khách sắp rời đi vào lập luận để thử độ bao quát của tout le monde.",
+          "Nhận xét nhắm vào năng lực người nói, không kiểm tra luận điểm.",
+          "Dùng một khẳng định tuyệt đối khác mà không có bằng chứng cá biệt."
+        ]
+      ],
+      "write": [
+        "Viết 130–160 từ góp ý cho ban quản lý chợ. So hai cách trả theo cùng tiêu chí, nhượng bộ một điểm, dẫn lời người bán có giới hạn rồi đề xuất cách thử.",
+        "Pour un client qui vient rarement au marché, la question est simple. Quand pourra-t-il réellement disposer de ses trois euros ? À la caisse, il repart avec cet argent en poche. Devant la borne, il doit prévoir un nouvel achat dans le mois. ¶ Certes, les horaires de la borne conviennent mieux à ceux qui travaillent loin du marché. Encore faut-il que ces personnes aient envie de revenir. Il faut aussi tenir compte du travail des vendeurs. L’un d’eux explique que le tri prend généralement vingt minutes et qu’un incident peut doubler cette durée. ¶ Je propose donc de maintenir une caisse ouverte deux soirs par semaine pendant un mois. Demandons ensuite aux visiteurs occasionnels s’ils ont récupéré leur argent et aux commerçants combien de temps ils ont consacré aux retours, toutes tâches comprises.",
+        "Câu hỏi đầu đặt một tiêu chí cho cả quầy lẫn máy là khi nào thực sự dùng lại được tiền. Certes nhận ưu thế về giờ. L’un d’eux và généralement giữ đúng nguồn, tần suất. Đề xuất cuối kiểm tra cả hai phía.",
+        "So quầy và máy theo cùng tiêu chí.",
+        "Có nhượng bộ và dẫn đúng lời một người.",
+        "Nêu cách thử kèm dữ liệu cần thu."
+      ],
+      "speak": [
+        "Bạn đại diện khách mua hàng. Trong 50–70 giây, đáp lời “La borne suffit, puisqu’elle ferme tard.” Hãy nhận ưu điểm, nêu một ngoại lệ và thương lượng giải pháp.",
+        "Vous avez raison sur les horaires. Si je sors du bureau à six heures, je peux encore rendre ma boîte. Mais imaginons que je sois ici pour une seule journée. Que vais-je faire d’un avoir valable seulement dans ce marché ? Et si le code du couvercle est illisible, je devrai de toute façon chercher un vendeur. Je garderais donc la borne, avec un autre mode de remboursement pour les visiteurs de passage. Est-ce qu’on pourrait, par exemple, essayer un virement pour ceux qui le souhaitent et conserver une permanence à la caisse pour les autres ?",
+        "Ngắt sau sur les horaires để khoanh phạm vi đồng ý. Imaginons que je sois đưa ra giả định, không gán cho tất cả khách. Je garderais và est-ce qu’on pourrait mời thương lượng giải pháp mới.",
+        "Thừa nhận đúng lợi thế giờ mở cửa.",
+        "Kể một trường hợp làm lộ hạn chế.",
+        "Dùng câu hỏi để thương lượng."
+      ],
+      "links": {
+        "R": [
+          [
+            "même sans ticket",
+            "Ngoại lệ về chứng từ",
+            "",
+            "Même cho thấy dù không có hóa đơn, khách vẫn nhận tiền mặt tại quầy."
+          ],
+          [
+            "un avoir valable un mois",
+            "Giới hạn thời gian dùng khoản hoàn",
+            "",
+            "Avoir là quyền mua lại, còn valable un mois khiến khách ít ghé có thể không dùng kịp."
+          ],
+          [
+            "Si le code est effacé",
+            "Trường hợp phải quay sang người bán",
+            "",
+            "Máy đọc mã trên nắp. Si mở điều kiện khiến khâu trả tự động không thực hiện được."
+          ]
+        ],
+        "L": [
+          [
+            "J’entends dire que",
+            "Thông tin do người khác đưa ra",
+            "",
+            "Người bán đang dẫn con số một giờ nghe từ người khác, chưa xác nhận bằng số liệu riêng."
+          ],
+          [
+            "En revanche, chaque matin",
+            "Chuyển sang công việc thường bị bỏ sót",
+            "",
+            "En revanche đối chiếu thời gian bớt đếm tiền với công thu dọn máy lặp lại hằng sáng."
+          ],
+          [
+            "D’habitude, vingt minutes suffisent",
+            "Mốc so cho ngày không có trục trặc",
+            "",
+            "D’habitude đưa người nghe trở về thời gian điển hình sau ví dụ nắp bị kẹt hôm qua."
+          ]
+        ],
+        "W": [
+          [
+            "Quand pourra-t-il réellement disposer de ses trois euros ?",
+            "Đặt tiêu chí chung để so sánh",
+            "",
+            "Disposer de hỏi lúc thực sự dùng được số tiền, bao quát cả quầy lẫn máy."
+          ],
+          [
+            "Encore faut-il que ces personnes aient envie de revenir",
+            "Điều kiện để ưu thế giờ giấc có giá trị",
+            "",
+            "Mở muộn giúp khách trả hộp, còn người cầm phiếu phải có nhu cầu quay lại để dùng."
+          ],
+          [
+            "toutes tâches comprises",
+            "Xác định phạm vi đo công lao động",
+            "",
+            "Comprises buộc tính cả công phân loại và dọn máy khi so thời gian người bán bỏ ra."
+          ]
+        ],
+        "S": [
+          [
+            "Vous avez raison sur les horaires",
+            "Đồng ý trong giới hạn cụ thể",
+            "",
+            "Sur les horaires khoanh phần được thừa nhận, chưa chấp nhận kết luận chỉ cần máy trả hộp."
+          ],
+          [
+            "imaginons que je sois ici pour une seule journée",
+            "Tạo phản ví dụ về khách vãng lai",
+            "",
+            "Imaginons và sois báo tình huống giả định để thử lợi ích của phiếu mua lần sau."
+          ],
+          [
+            "essayer un virement pour ceux qui le souhaitent",
+            "Đề xuất hoàn khoản cọc theo nguyện vọng",
+            "",
+            "Essayer để ngỏ thử nghiệm, còn ceux qui le souhaitent giúp tránh buộc mọi người chuyển sang nhận tiền qua ngân hàng."
+          ]
+        ]
+      }
+    },
+    {
+      "n": 8,
+      "chapter": 4,
+      "id": "FR-08",
+      "title": "Sân thể thao sáng đến mấy giờ?",
+      "objective": "Phân biệt nhượng bộ, nguyên nhân và điều kiện khi soạn kiến nghị về ánh sáng và tiếng ồn tại sân thể thao.",
+      "refs": [
+        "FR0125",
+        "FRX1509",
+        "FRY0100"
+      ],
+      "teach": [
+        [
+          "Bien que, même si và malgré",
+          "Bien que le terrain soit éclairé đi với subjonctif. Même si le terrain est éclairé dùng indicatif. Malgré l’éclairage đổi mệnh đề thành cụm danh từ. Ba cách đều có thể mở ý nhượng bộ. Chọn theo phần theo sau và điều muốn nhấn, tránh chép nguyên một động từ đã chia sau malgré."
+        ],
+        [
+          "Tách hai nguồn phiền toái",
+          "Trong cụm Les projecteurs, dont les riverains se plaignent, sont orientables, động từ se plaindre de đòi de nên dùng dont. Viết Les cris qui réveillent les enfants để xác định nguồn âm thanh. Đừng để ils hoặc cela khiến người đọc lẫn cách xử lý đèn với cách xử lý tiếng ồn."
+        ],
+        [
+          "Giới hạn của một thỏa hiệp",
+          "Phân biệt à condition que, điều kiện cần, với pour que, mục đích. Cả hai thường dẫn vào subjonctif như à condition que chacun respecte l’horaire và pour que les enfants puissent dormir. Khi đề xuất, nêu ai làm việc gì và điều gì khiến bạn phải đổi ý."
+        ]
+      ],
+      "vocab": [
+        [
+          "les riverains",
+          "cư dân sống sát một địa điểm",
+          "Les riverains demandent un rendez-vous.",
+          "Có thể nói les riverains du stade. Phạm vi hẹp hơn toàn bộ dân trong thành phố."
+        ],
+        [
+          "l’éblouissement",
+          "tình trạng lóa mắt",
+          "Un écran réduit l’éblouissement.",
+          "Danh từ giống đực, liên quan đến ánh sáng quá mạnh hoặc hướng chiếu."
+        ],
+        [
+          "un créneau",
+          "một khung giờ dành riêng",
+          "Le club cherche un créneau le mercredi.",
+          "Có thể là thời gian được bố trí cho một hoạt động, không nhất thiết đúng một giờ."
+        ],
+        [
+          "à titre d’essai",
+          "dưới dạng thử nghiệm",
+          "Le terrain ouvrira le soir à titre d’essai.",
+          "Để ngỏ khả năng điều chỉnh sau giai đoạn thử."
+        ],
+        [
+          "en contrepartie",
+          "đổi lại điều vừa nêu",
+          "Les joueurs obtiennent une heure de plus. En contrepartie, ils rangent le matériel.",
+          "Hai vế thể hiện sự trao đổi giữa các bên."
+        ],
+        [
+          "veiller à ce que",
+          "chú ý bảo đảm sao cho",
+          "Le responsable doit veiller à ce que chacun puisse sortir.",
+          "Sau que dùng subjonctif. Có thể dùng veiller à kèm danh từ như veiller au calme."
+        ]
+      ],
+      "reading": [
+        "Biên bản họp về sân bóng rổ",
+        "L’association des basketteuses demande deux entraînements par semaine jusqu’à vingt-deux heures, contre vingt heures aujourd’hui. Ses adhérentes qui travaillent dans les restaurants ne peuvent pas rejoindre le terrain avant vingt heures trente. Le service des sports propose de réorienter les projecteurs vers le centre du terrain. Selon un essai effectué lundi, cette mesure empêche la lumière d’atteindre les fenêtres du premier étage. ¶ Des riverains font cependant remarquer que le lundi est un jour de repos pour le club. Aucune joueuse n’étant présente lors de l’essai, la question des cris et du bruit des ballons demeure entière. Le conseil de quartier accepte de financer un deuxième essai avec les joueuses, à condition qu’un responsable recueille les remarques des habitants le soir même. Il ne s’est pas encore prononcé sur les nouveaux horaires."
+      ],
+      "listening": [
+        "Đề xuất của huấn luyện viên trên đài khu phố",
+        "On pourrait garder le mardi soir pour les exercices avec ballon et consacrer le jeudi à la préparation physique. En fait, je préférerais faire l’inverse, puisque la salle couverte est libre le jeudi. Ce soir-là, on y jouerait au basket. Le mardi, dehors, on terminerait par des étirements sans musique. Ça réduirait le bruit, mais il resterait une difficulté. Les clés de la salle ne sont disponibles qu’à partir de vingt et une heures."
+      ],
+      "guide": [],
+      "order": [
+        "Les joueuses ont demandé deux séances tardives.",
+        "Cette demande inquiète les voisins dont les fenêtres donnent sur le terrain.",
+        "Pour les rassurer, le club propose de déplacer une séance en salle.",
+        "Cette concession suppose pourtant que la salle soit disponible.",
+        "Cette demande thay cho đề nghị đầu tiên. Les trong pour les rassurer chỉ voisins. Cette concession gọi lại đề xuất tập trong nhà, rồi pourtant nêu trở ngại kèm subjonctif soit."
+      ],
+      "questions": [
+        [
+          "R",
+          "Lần thử thứ Hai cho phép kết luận hẹp nào?",
+          "Ánh đèn đã tránh cửa sổ tầng một.",
+          "Tiếng bóng không lọt qua cửa sổ khi tập.",
+          "Mọi tầng nhà đều đã hết lóa khi có đội tập.",
+          "Le premier étage xác định phạm vi cửa sổ, còn biện pháp được thử là réorienter les projecteurs.",
+          "Không có người chơi hôm đó nên chưa có tiếng bóng khi tập để kiểm tra.",
+          "Bài chỉ đề cập một tầng và nêu rõ không có đội tập."
+        ],
+        [
+          "R",
+          "Hội đồng đã chấp thuận điều gì?",
+          "Tài trợ thử nếu hỏi dân ngay tối đó.",
+          "Cho tập hai tối đến 22 giờ từ tuần sau.",
+          "Dời hết buổi tập sang thứ Hai hằng tuần.",
+          "Accepte de financer un deuxième essai đi cùng à condition qu’un responsable recueille ... le soir même.",
+          "Il ne s’est pas encore prononcé xác nhận chưa quyết lịch mới.",
+          "Thứ Hai là ngày nghỉ của đội, không có đề nghị chuyển toàn bộ buổi tập."
+        ],
+        [
+          "L",
+          "Theo phương án sau cùng của huấn luyện viên, hoạt động nào diễn ra thứ Năm?",
+          "Chơi bóng trong nhà.",
+          "Giãn cơ ngoài trời, không nhạc.",
+          "Tập thể lực ngoài sân cả buổi.",
+          "Faire l’inverse đảo kế hoạch đầu. Ce soir-là và y lần lượt trỏ về jeudi và salle couverte.",
+          "Giãn cơ ngoài trời chuyển sang thứ Ba trong phương án mới.",
+          "Tập thể lực được bàn cho ngày còn lại, phòng trong nhà thứ Năm dành cho bóng rổ."
+        ],
+        [
+          "L",
+          "Trở ngại còn lại được nêu rõ là gì?",
+          "Chỉ lấy được chìa từ 21 giờ.",
+          "Phòng kín đã có đội khác thuê.",
+          "Đội không thể bỏ nhạc lúc giãn cơ.",
+          "Ne sont disponibles qu’à partir de vingt et une heures giới hạn giờ nhận chìa.",
+          "La salle couverte est libre le jeudi xác nhận thứ Năm còn trống.",
+          "Sans musique chính là cách huấn luyện viên đã đề xuất."
+        ],
+        [
+          "V",
+          "Khi đàm phán, “en contrepartie” báo hiệu phần nào?",
+          "Điều một bên chấp nhận làm để đổi lại.",
+          "Một ví dụ khác cùng chiều với ý trước.",
+          "Thời hạn hết hiệu lực của hợp đồng.",
+          "Cụm này nối nhượng bộ của một phía với điều phía kia cam kết.",
+          "Par exemple thích hợp hơn khi chỉ muốn bổ sung ví dụ.",
+          "En contrepartie không tự xác định mốc thời gian hay hạn chót."
+        ],
+        [
+          "G",
+          "Điền vào “Bien que la salle ... libre, nous attendons les clés.”",
+          "soit",
+          "est",
+          "sera",
+          "Bien que đòi subjonctif, être ở ngôi thứ ba số ít thành soit.",
+          "Est là présent de l’indicatif, phù hợp nếu đổi bien que thành même si.",
+          "Sera là futur simple, không đáp ứng thức cần sau bien que."
+        ],
+        [
+          "W",
+          "Cần đổi “Même si les voisins protestent” thành một cụm danh từ nhượng bộ. Chọn cách nào?",
+          "Malgré les protestations des voisins",
+          "Puisque les voisins protestent",
+          "Malgré les voisins protestent",
+          "Malgré đi với danh từ protestations, des voisins giữ người phản đối.",
+          "Puisque đổi nhượng bộ thành lý do đã được chấp nhận.",
+          "Đặt mệnh đề đã chia trực tiếp sau malgré làm sai cấu trúc."
+        ],
+        [
+          "W",
+          "Bạn muốn xác định rõ vấn đề biện pháp chỉnh đèn còn bỏ ngỏ. Câu nào đạt mục tiêu?",
+          "Le bruit des ballons reste à évaluer.",
+          "Cette question a été réglée lundi.",
+          "Ils devront encore y réfléchir.",
+          "Le bruit des ballons gọi đích danh biến chưa có người chơi để kiểm tra.",
+          "Đặt vấn đề ở trạng thái đã giải quyết, trái với demeure entière.",
+          "Cả ils và y đều thiếu đối tượng rõ khi có nhiều bên và nhiều vấn đề."
+        ],
+        [
+          "S",
+          "Một cầu thủ nói “Le conseil a accepté nos horaires.” Bạn chỉnh lại sao cho chính xác và mềm mỏng?",
+          "Si j’ai bien compris, il finance un essai ?",
+          "Évidemment, il nous a refusé les deux soirs.",
+          "Le conseil ne s’intéresse pas à nos horaires.",
+          "Si j’ai bien compris mở cơ hội kiểm tra cách hiểu. Nội dung đã chấp nhận là kinh phí thử.",
+          "Chưa quyết khác với từ chối cả hai tối.",
+          "Biên bản không nêu thái độ thờ ơ của hội đồng."
+        ],
+        [
+          "S",
+          "Bạn chỉ đồng ý thử nếu lấy ý kiến trong tối đó. Phát biểu nào đúng điều kiện?",
+          "D’accord, à condition qu’on recueille les avis ce soir-là.",
+          "D’accord, même si personne ne donne son avis.",
+          "D’accord, puisqu’on a recueilli les avis hier.",
+          "À condition que đặt yêu cầu cho lần thử sắp tới, ce soir-là chỉ đúng buổi.",
+          "Même si ... personne biểu thị vẫn chấp nhận dù không ai góp ý.",
+          "Puisque và hier biến yêu cầu tương lai thành lý do đã xảy ra hôm qua."
+        ]
+      ],
+      "write": [
+        "Viết 140–175 từ cho hội đồng khu phố. Nêu nhu cầu của đội, giới hạn lần thử đầu, đề xuất thử có điều kiện và chỉ ra một chi tiết còn phải xác minh từ lời huấn luyện viên.",
+        "Mesdames, Messieurs, ¶ Fermer le terrain à vingt heures revient à exclure les joueuses qui travaillent dans la restauration. Je soutiens donc le principe de deux séances tardives, sans demander pour autant une autorisation définitive dès aujourd’hui. ¶ Bien que le réglage des projecteurs ait donné satisfaction au premier étage, le terrain était vide lundi. Les habitants ignorent encore si leurs enfants pourront dormir pendant un match. Je propose un essai en présence de toute l’équipe, à condition qu’un responsable passe chez les voisins volontaires le soir même pour recueillir leurs observations. ¶ La solution suggérée par notre entraîneur mérite également votre attention. Jouer en salle le jeudi permettrait de limiter les nuisances à l’extérieur. Encore faudrait-il vérifier si les clés peuvent être remises avant vingt et une heures. À défaut, le temps de jeu serait très court. ¶ Je vous remercie de votre attention. Camille Leroy",
+        "Bien que đi với ait donné, dạng subjonctif passé cho kết quả thử đã có. À condition que đi với passe cho điều kiện tương lai. À défaut dự báo hậu quả nếu không lấy chìa sớm.",
+        "Tách nhu cầu của đội khỏi quyết định hội đồng.",
+        "Giới hạn đúng kết quả về ánh sáng, đề xuất cách nghe ý kiến.",
+        "Hỏi về chìa khóa và giải thích vì sao."
+      ],
+      "speak": [
+        "Trong 60–80 giây, đại diện đội trả lời cư dân cho rằng “Vous avez réglé la lumière, mais nos enfants entendent chaque rebond.” Hãy thừa nhận giới hạn, đề xuất lịch và hỏi cách đánh giá.",
+        "Vous avez raison de distinguer les deux problèmes. Lundi, on a vérifié où arrivait la lumière, mais personne ne jouait. Je ne peux donc pas vous promettre que le bruit sera acceptable. Ce que je vous propose, c’est de réserver la salle du jeudi aux exercices avec ballon. Il faudra bien sûr régler la question des clés. Le mardi, on pourrait rester dehors pour la préparation physique et finir sans musique. ¶ Avant de retenir ce calendrier, faisons un essai avec l’équipe au complet. Un membre du club pourrait passer vous voir pendant les exercices puis à la sortie des joueuses. Est-ce que ces deux moments vous permettraient de juger du bruit depuis chez vous, ou préféreriez-vous qu’on reste plus longtemps ?",
+        "Nhấn personne ne jouait trước khi bác bỏ lời hứa quá mức. Ce que je vous propose, c’est de đưa ra lịch cụ thể. Câu hỏi cuối nhường cư dân quyền đề xuất thời điểm nghe tiếng ồn.",
+        "Phân biệt lóa mắt và tiếng bóng.",
+        "Nêu lịch hai ngày cùng trở ngại chìa khóa.",
+        "Hỏi cụ thể về cách nhận phản hồi."
+      ],
+      "links": {
+        "R": [
+          [
+            "contre vingt heures aujourd’hui",
+            "Giờ kết thúc hiện hành để đối chiếu",
+            "",
+            "Contre đặt mức hiện nay bên cạnh đề nghị kéo dài đến 22 giờ, cho thấy chênh hai giờ."
+          ],
+          [
+            "Aucune joueuse n’étant présente lors de l’essai",
+            "Giới hạn về bố trí lần thử đầu",
+            "",
+            "Cụm phân từ nêu lý do chưa thể kết luận về tiếng bóng khi sân có người chơi."
+          ],
+          [
+            "Il ne s’est pas encore prononcé sur les nouveaux horaires",
+            "Lịch mới còn chờ quyết định",
+            "",
+            "Il trỏ về hội đồng, pas encore giới hạn việc được duyệt ở kinh phí cho lần thử nữa."
+          ]
+        ],
+        "L": [
+          [
+            "je préférerais faire l’inverse",
+            "Báo đảo phương án vừa nêu",
+            "",
+            "L’inverse yêu cầu người nghe cập nhật ngày nào dùng bóng và ngày nào rèn thể lực."
+          ],
+          [
+            "Ce soir-là, on y jouerait au basket",
+            "Thứ Năm chơi bóng trong phòng",
+            "",
+            "Ce soir-là quay về jeudi, còn y quay về salle couverte được nêu ngay trước."
+          ],
+          [
+            "ne sont disponibles qu’à partir de vingt et une heures",
+            "Giới hạn thực tế về giờ nhận chìa",
+            "",
+            "Ne ... que đặt giờ sớm nhất là 21 giờ, làm thu hẹp thời lượng có thể dùng phòng."
+          ]
+        ],
+        "W": [
+          [
+            "sans demander pour autant une autorisation définitive",
+            "Đặt giới hạn cho sự ủng hộ",
+            "",
+            "Tác giả đồng ý về nguyên tắc với tập muộn nhưng chưa yêu cầu thông qua vĩnh viễn."
+          ],
+          [
+            "Bien que le réglage des projecteurs ait donné satisfaction",
+            "Nhượng bộ về kết quả chỉnh đèn",
+            "",
+            "Ait donné ở subjonctif passé thừa nhận một kết quả đã có trước khi nêu vấn đề sân trống."
+          ],
+          [
+            "À défaut, le temps de jeu serait très court",
+            "Hệ quả nếu không lấy được chìa sớm",
+            "",
+            "À défaut thay cho điều kiện vừa nhắc. Serait báo dự đoán chứ chưa khẳng định thời lượng thực."
+          ]
+        ],
+        "S": [
+          [
+            "Je ne peux donc pas vous promettre",
+            "Từ chối bảo đảm vượt quá bằng chứng",
+            "",
+            "Donc nối việc chưa thử khi có người chơi với giới hạn điều đại diện đội có thể hứa."
+          ],
+          [
+            "faisons un essai avec l’équipe au complet",
+            "Mời cùng thử trong điều kiện sát thực tế",
+            "",
+            "Mệnh lệnh ngôi nous biến lịch đề nghị thành việc cùng làm, lần này có đủ đội."
+          ],
+          [
+            "ou préféreriez-vous qu’on reste plus longtemps ?",
+            "Mở phương án kéo dài quan sát",
+            "",
+            "Ou đưa quyền chọn thời lượng cho cư dân, conditionnel préféreriez giảm áp lực phải đồng ý ngay."
+          ]
+        ]
+      }
+    }
+  ]
+}
